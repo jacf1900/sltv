@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+</head>
+
+<style>
+
+body{
+         height:100%;
+         width:1270px;
+         color: #fff;
+         background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+
+.btn {
+          display:inline-block;
+          width:600px;
+          text-decoration:none;
+          color: transparent;
+          background: none;
+          border: 4px solid;
+          border-radius:12px;
+          border-color:transparent;
+          font: inherit;
+          line-height: 1;
+          margin: 10px;
+          padding: 0.4em 0.9em;
+          font: 400 1.35em 'Fira Sans', sans-serif;
+}
+a{
+   color:orange;
+}
+.btn:hover, .btn:focus {
+                          border-color: var(--hover);
+                          color: yellow;
+                          background: green;
+}
+#back{
+        position: fixed;
+        top: 620px;
+        left:315px;
+        width:600px;
+        padding: 5px;
+        font: 400 1.35em 'Fira Sans', sans-serif;
+       
+}
+#back:hover{
+          background: rgb(235, 114, 114);
+          color: yellow;
+}  
+
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#footer{
+        position:fixed;
+        top:600px;
+        left:430px;
+        background:transparent;
+        width:400px;
+        height:75px;
+        overflow:scroll;
+        overflow-x:hidden;
+
+}
+hr.ldw{
+        position:fixed;
+        width:450px;
+        top:570px;
+        left:410px;
+       border: 2px solid white;
+    
+}
+
+#title{
+       display:inline-block;
+       width:600px;
+       color: transparent;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                display: block;
+                position:fixed;
+                top:120px;
+                left:290px;
+                background:transparent;
+                width:700px;
+                height:480px;
+                overflow:scroll;
+                overflow-x:hidden;
+  
+}
+.conteiner a {
+                 
+                  font-size: 25px;
+                  border: 2px solid transparent;
+                  color: transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 5px;
+}
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >Second Life Radio Streams</p> 
+</div>
+
+
+
+<div class="conteiner">
+ 
+  
+    <a  id="slrad01"  onClick="reply_click()" href='./sl_radio_player?http://sc-bossanovahits.1.fm:10068/&Samba Cafe'class="btn first">Samba Cafe</a>  
+    <a  id="slrad02"  onClick="reply_click()" href='./sl_radio_player?http://ice.somafm.com/dronezone&Black Kite'class="btn first">Black Kite</a>  
+    <a  id="slrad03"  onClick="reply_click()" href='./sl_radio_player?http://stream2.10223.cc:8025/cc_sim_v4_b12&Chouchou'class="btn first">Chouchou</a>  
+    <a  id="slrad04"  onClick="reply_click()" href='./sl_radio_player?http://stream2.10223.cc:8025/memento_v3&Memento mori'class="btn first">Memento Mori</a>  
+    <a  id="slrad05"  onClick="reply_click()" href='./sl_radio_player?http://q2stream.wqxr.org/q2&Delicatessen'class="btn first">Delicatessen</a>  
+    <a  id="slrad06"  onClick="reply_click()" href='./sl_radio_player?http://d-oo-b.cc:8008/stream&Two Fish'class="btn first">Two Fish</a>  
+    <a  id="slrad07"  onClick="reply_click()" href='./sl_radio_player?http://ice1.somafm.com/suburbsofgoa-128-mp3&Acc Alpha'class="btn first">Acc Alpha</a>  
+    <a  id="slrad08"  onClick="reply_click()" href='./sl_radio_player?http://listen.radionomy.com/abc-lounge&Retrospect'class="btn first">Retrospect </a>  
+    <a  id="slrad09"  onClick="reply_click()" href='./sl_radio_player?http://ice.somafm.com/suburbsofgoa&Magilis al Jinn'class="btn first">Magilis al Jinn</a> 
+    <a  id="slrad10"  onClick="reply_click()" href='./sl_radio_player?http://dixmixgallery.sl-radio.online:8130/radio.mp3&Dixmix Gallery' class="btn first">Dixmix Gallery</a>  
+ 
+    <a  id="slrad11"  onClick="reply_click()" href='./sl_radio_player?http://listen.shoutcast.com/CINEMIX-1&Sommergewitter'class="btn first">Sommergewitter</a>  
+    <a  id="slrad12"  onClick="reply_click()" href='./sl_radio_player?http://188.40.23.212:9753/unity.mp3'class="btn first">Cannibal</a>  
+    <a  id="slrad13"  onClick="reply_click()" href='./sl_radio_player?http://eagle.streemlion.com:6410/stream&Ocho Tango'class="btn first">Ocho Tango</a>  
+    <a  id="slrad14"  onClick="reply_click()" href='./sl_radio_player?http://sc-blues.1.fm:8030&Vincents Blues'class="btn first">Vincents Blues</a>  
+    <a  id="slrad15"  onClick="reply_click()" href='./sl_radio_player?http://server3.luschaudio.com:10304/stream&OZ Nightclub'class="btn first">OZ Nightclub</a>  
+    <a  id="slrad16"  onClick="reply_click()" href='./sl_radio_player?http://185.33.21.112:80/radiogaia_128&Natural Wilderness'class="btn first">Natural Wilderness</a>  
+    <a  id="slrad17"  onClick="reply_click()" href='./sl_radio_player?http://204.187.100.18:1780/FOXXIES&Foxxies Jazz Club'class="btn first">Foxxies Jazz Club</a>  
+    <a  id="slrad18"  onClick="reply_click()" href='./sl_radio_player?http://stream1.megarockradio.net:8240/&Turlaccor Store'class="btn first">Turlaccor Store</a>  
+    <a  id="slrad19"  onClick="reply_click()" href='./sl_radio_player?http://heartbeatz.fm:8008/;&Hypnotic Romance'class="btn first">Hypnotic Romance</a>  
+    <a  id="slrad20"  onClick="reply_click()" href='./sl_radio_player?http://steampunk.radioriel.org&Galerie des Machines'class="btn first">Galerie des Machines</a>  
+  
+    <a  id="slrad31"  onClick="reply_click()" href='./sl_radio_player?http://quartz.virtualradio.co.za:8004/stream&End of Days Club'class="btn first">End of Days Club</a>  
+    <a  id="slrad32"  onClick="reply_click()" href='./sl_radio_player?http://144.217.49.251/stream1&Rocca Sorrentina'class="btn first">Rocca Sorrentina</a>  
+    <a  id="slrad33"  onClick="reply_click()" href='./sl_radio_player?http://88.198.70.10:8001/;&Amara'class="btn first">Amara</a>  
+    <a  id="slrad34"  onClick="reply_click()" href='./sl_radio_player?http://pstnet5.shoutcastnet.com:50180/stream&Waterfalls'class="btn first">Waterfalls</a>  
+    <a  id="slrad35"  onClick="reply_click()" href='./sl_radio_player?http://185.33.22.15:11025&Tag Dance Club'class="btn first">Tag Dance Club</a>  
+    <a  id="slrad36"  onClick="reply_click()" href='./sl_radio_player?https://whmsonic.playerfullhd.com/9986/stream&TANGO with NOTTOO'class="btn first">TANGO with NOTTOO</a>  
+    <a  id="slrad37"  onClick="reply_click()" href='./sl_radio_player?http://199.180.75.118:80/stream&Grand Canyon 'class="btn first">Grand Canyon South</a>  
+    <a  id="slrad38"  onClick="reply_click()" href='./sl_radio_player?http://199.180.72.2:8015/stream& West Egg 'class="btn first"> West Egg</a>  
+    <a  id="slrad39"  onClick="reply_click()" href='./sl_radio_player?http://mandara.sakura.ne.jp/Tempura-simstream77779.mp3&Japan tempura 'class="btn first">Japan tempura</a>  
+    <a  id="slrad40"  onClick="reply_click()" href='./sl_radio_player?https://streamingp.shoutcast.com/hotmixradio-golds-128.mp3&Old French 'class="btn first">Old French</a>  
+
+  
+</div>
+
+
+<a id="back" onclick="location.href = './../radios-menu';" class="btn" >BACK</a>
+
+<script>
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+       
+       
+/////////////////////////////////////////////
+
+const colorChange = () => {
+
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+  
+   
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./../colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+             //  console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }         
+
+ function reply_click(){
+                         var a=(event.srcElement.id);
+                         console.log(a);
+                         var title = document.getElementById(a).textContent;
+                         console.log (title);
+
+
+                         $.ajax({
+                         type:"POST",
+                         url:"http://format.atwebpages.com/php/contador.php",
+                         data:"id=" + a + "&title=" + title,
+                         dataType:"json",
+                         success: function(data) {
+                        // $('.result').append('<ul class="list-group"></ul>');
+                         }
+                         });
+ }           
+ 
+    
+</script>
+
+</body>
+</html>

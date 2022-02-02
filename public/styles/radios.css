@@ -1,0 +1,240 @@
+
+
+html {
+    box-sizing: border-box;
+}
+
+*,:after,:before {
+    box-sizing: inherit;
+}
+
+
+body {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    background: #002e3b;
+    color: #005f79;
+    font: 16px/1.2 Arial,Helvetica Neue,Helvetica,sans-serif;
+    min-width: 320px;
+}
+.text-box{
+           
+    position: fixed;
+    top:580px;
+    left: 600px;
+}
+#radios {
+    width: 1100px;
+    position: fixed;
+    left:70px;
+    top:85px;
+    letter-spacing: -.32em;
+    margin: 5px 5px 45px;
+    text-align: center;
+}
+
+#radios li {
+    display: inline-block;
+    vertical-align: top;
+    letter-spacing: 0;
+    padding: 5px;
+    width: 25%;
+}
+
+@media (min-width: 480px) {
+    #radios li {
+        height:auto;
+        width: auto;
+    }
+}
+
+#radios li span {
+    border: 2px solid chocolate;
+    display: block;
+    padding: 9px;
+    position: relative;
+}
+
+@media (min-width: 480px) {
+    #radios li span {
+        height:86px;
+        width: 116px;
+    }
+}
+
+#radios li a {
+    display: block;
+}
+
+#radios li a:before {
+    bottom: -1px;
+    left: -1px;
+    position: absolute;
+    right: -1px;
+    top: -1px;
+    border: 3px solid yellow;
+    box-shadow: 0 0 20px 0 rgba(0,46,59,.2);
+    content: "";
+    display: none;
+}
+
+#radios li a:hover:before {
+    display: block;
+}
+
+
+#header h1{
+    position: fixed;
+    top:5px;
+    left: 400px;
+    line-height: 20px;
+    min-height: 20px;
+    text-align: center;
+    font-size: 40px;
+    color: goldenrod;
+}
+.img-box{
+    position: fixed;
+    top:620px;
+    left: 275px;
+    line-height: 20px;
+    min-height: 20px;
+    text-align: center;
+    font-size: 40px;
+    color: goldenrod;
+}
+.text-box{
+    display: block;
+    left: 0px;
+    width: 100%;
+    padding: 10px;
+    font-size: 25px;
+    color: goldenrod;
+}
+
+
+
+
+
+.radio-controls{
+    width: 30px;
+    height: 30px;
+}
+
+
+
+
+/* DEFINE BUTAO PLAY */
+.btn-external,.btn-play {
+    display: inline-block;
+    vertical-align: middle;
+    background: #fff;
+    border-radius: 50%;
+    height: 53px;
+    position: relative;
+    text-align: center;
+    width: 53px;
+}
+
+.btn-external img,.btn-play img {
+    height: 18px;
+    left: 18px;
+    position: absolute;
+    top: 17px;
+    width: 18px;
+}
+
+.btn-flash {
+    margin-top: 7px;
+    height: 53px;
+}
+
+
+
+.ico-load,.ico-sound img{
+    display: inline-block;
+    vertical-align: middle;
+    height: 40px;
+    width: 40px;
+    padding: 0px;
+    
+    color: white;
+}
+
+.ico-sound {
+    margin: 0 7px -6px 12px;
+    width:50px;
+     height:60px;
+   
+}
+
+
+
+
+
+
+
+
+
+
+.radio-section .radio-player {
+    position: fixed;
+    top: 630px;
+    left: 400px;
+    height: 70px;
+    overflow: hidden;
+    padding: 22px 15px;
+    background:rgb(85, 121, 141);
+    padding: 5px 120px;
+    border-radius: 25px;
+    border: 2px solid goldenrod;
+}
+
+
+.btn:hover,
+.btn:focus {
+  animation: btn 1s;
+  box-shadow: 0 0 0 2em rgba(255, 255, 255, 0);
+  background-color: rgb(49, 121, 49);
+  color: yellow;
+}
+
+@keyframes btn {
+  0% {
+    box-shadow: 0 0 0 0 var(--hover);
+  }
+}
+
+
+.btn {
+  --color: #ffa260;
+  --hover: #e5ff60;
+}
+
+
+button {
+    position: relative;
+  color: var(--color);
+  transition: 0.25s;
+}
+button:hover, button:focus {
+  border-color: var(--hover);
+  color: #fff;
+}
+#bback{
+    position: fixed;
+    top: 625px;
+    left: 1110px;
+    font-size: 30px;
+    border-radius: 25%;
+    color: goldenrod;
+}
+
+#hide{
+        position:fixed;
+        top:680px;
+        left:1050px;
+        z-index:10000000;
+         background: #191c17;
+         color: #191c17;
+    }

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+ <style>
+ 
+body{
+     height:100%;
+     width:1270px;
+ 
+     color: #fff;
+     background: #191c17;
+     font: 200 2em 'Fira Sans', sans-serif;
+     justify-content: center;
+     align-content: center;
+     align-items: center;
+     text-align: center;
+     margin:0px
+}
+
+#errorBut{
+        display:none;
+        position:fixed;
+        top:420px;
+        left:530px;
+        font-size: 47px;
+        color:green;
+        background:yellowgreen;
+        border: 3px solid;
+       border-radius:12px;
+       border-color:white;
+        padding: 5px;
+        width:400px;
+        font-size: 35px;
+}
+#errorMsg{
+       display:none;
+        position:fixed;
+        top:315px;
+        left:520px;
+        font-size: 47px;
+        color:red;
+        background:transparent;
+      
+        padding: 5px;
+        width:400px;
+        font-size: 35px;
+}
+
+input{
+    position:fixed;
+     top:350px;
+     left:510px;
+        font-size: 37px;
+        color: green;
+        border: 3px solid;
+        border-radius:12px;
+        border-color:white;
+}
+input:focus{
+        outline:none;
+}
+
+#backBut{
+     
+     position:fixed;
+     top:580px;
+     left:1040px;
+     background:transparent;
+     color:yellow;
+
+}
+#title{
+     position:fixed;
+     top:60px;
+     left:180px;
+     color:red;
+     font-size:60px;
+
+}
+#l1{
+     position:fixed;
+     top:160px;
+     left:270px;
+     color:white;
+     font-size:36px;
+}
+#l2{
+     position:fixed;
+     top:220px;
+     left:90px;
+     color:white;
+     font-size:36px;
+}
+#sub{
+     position:fixed;
+     top:315px;
+     left:320px;
+     color:yellow;
+     font-size:38px;
+}
+
+button {
+  
+  background: none;
+   border: 3px solid;
+       border-radius:12px;
+       border-color:white;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 0.3em 0.9em;
+  font: 400 1.3em 'Fira Sans', sans-serif;
+}
+button:hover, button:focus {
+  border-color: black;
+  outline:none;
+  color: black !important;
+  background: rgb(235, 114, 114) !important;
+          color: yellow;
+}
+img{
+     width : 0px;
+     height:0px;   
+}
+ </style> 
+</head>
+
+   <!-- ***********    BODY START   ******************  -->
+ <body> 
+     
+
+ 
+
+<div id="title" >  ATTENTION TO ADULT CONTENT </div>
+
+<div id="l1" > ( the following pages are for adult viewers only ) </div>
+<div id="l2" > ( enter your password to access or click the Back button to get back ) </div>
+
+<div id="sub" >
+<p>  Password: <input  type="password" id="myPsw" value=""></p>
+</div>
+
+<p id="errorMsg"></p>
+
+
+<button   id='errorBut' onclick="tryAgain();" class="btn" >TRY AGAIN</button>
+
+<button   id='backBut' onclick="back();" class="btn" >BACK</button>
+
+</div>
+
+<div id="footer" >
+<p>  <p>       
+</div>
+
+
+<script>
+
+
+
+function back(){
+    
+         location.href = "./";
+      
+}
+
+function checkPswd() {
+  var x = document.getElementById("myPsw").value;
+  if (x=="slxxx")
+  { 
+   
+       window.location.href = './xxx-index'; 
+      
+ 
+  }
+  else
+  {
+     document.getElementById("errorMsg").innerHTML = "Wrong Password !!";
+    
+     $('#errorBut').show();
+     $('#errorMsg').show();
+     $('#myPsw').val("");
+       }
+};
+
+function tryAgain() {
+                     $('#errorBut').hide();
+                      $('#errorMsg').hide();
+}
+  
+  
+  /* Cache the password input. */
+var pswd = document.getElementById("myPsw");
+
+/* Call 'checkPswd' when the 'Enter' key is released. */
+pswd.onkeyup = function (e) {
+   if (e.which == 13) checkPswd();
+};
+
+/* Prevent the form from submitting. */
+pswd.parentElement.onsubmit = function () {
+   return false;
+};
+ 
+
+ /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+      var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+       var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      
+       // Store
+          sessionStorage.setItem("pic", pic);
+  // Retrieve
+         pic = sessionStorage.getItem("pic");
+         console.log("BACKPIC: " + pic);
+        
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+        
+///////////////////////////////////////////////////////////////////////////////        
+const colorChange = () => {
+
+    const swatch = document.querySelectorAll('.btn');
+  
+    for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+    if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+   
+    console.log(`${getHSL()} `);
+ 
+};
+
+/// F4
+const getHSL = () => {
+ 
+  return `hsl(${hue}, ${sat}%, ${light}%)`;
+};        
+
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+               console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                          
+            document.body.style.backgroundImage = "url("+backPic+")";                               
+                                           
+});
+
+
+ }         
+
+
+</script>
+
+  </body>
+</html>

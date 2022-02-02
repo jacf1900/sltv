@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+  
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+ <style>
+
+
+body{
+   
+     background: #191c17;
+    
+    
+    width:1280px;
+    font-family: Charcoal, Charcoal, sans-serif;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.playerDiv {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+     z-index:9990;
+     display: block !important;
+     color:black;
+   
+}
+  
+#header {
+ 
+    position:fixed;
+    width:1260px;
+    height:650px;
+    top:10px;
+    left: 10px;
+    border-radius: 0px 0px 0px 0px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    background:rgba(1, 0, 0, 0.5);
+    color: white;
+    z-index:19999;
+     visibility: hidden;
+  
+  
+}
+#header3 {
+
+    position:fixed;
+    width:1260px;
+    height:150px;
+    top:80px;
+    left: 10px;
+    border-radius: 0px 0px 0px 25px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    z-index:10000002;
+  
+  
+}
+#header2 {
+ 
+    position:fixed;
+    width:40px;
+    height:40px;
+    top:10px;
+    left: 1230px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    opacity: 0.5;
+    background-image: url(../images/menu.jpg);
+    z-index:100002;
+    cursor: pointer;
+    visibility: hidden;
+  
+}
+ #menuBut {
+    position:fixed;
+    top:440px;
+    left:500px;
+    width:300px;
+    background: DarkSlateGray;
+    color: white;
+}
+#backBut {
+    position:fixed;
+    top:340px;
+    left:500px;
+    width:300px;
+    background: DarkSlateGray;
+    color: white;
+}
+#backBut:hover {
+ color: white;
+}
+#footer{
+    position:fixed;
+    width:1030px;
+    height: 60px;
+    top:0px;
+    left:0px;
+    z-index:10000;
+}
+
+
+
+p{
+  font-size:29px;
+  line-height: 1.1;
+  
+    
+}
+.btn {
+    
+             background:#0b5b5b;
+             border: 3px solid yellowgreen;
+   
+             color: white;
+             border-radius: 12px;
+             padding: 7px 20px;
+             text-align: center;
+             text-decoration: none;
+             display: inline-block;
+             font-size: 35px;
+             cursor:pointer;
+             margin:5px;
+             z-index:1000000000;
+}
+.btn:hover {
+               background:yellowgreen;
+}
+#lt1{
+     position:fixed;
+     top:85px;
+     left:60px;
+}
+#lt2{
+     position:fixed;
+     top:135px;
+      left:67px;
+}
+#lt3{
+     position:fixed;
+     top:185px;
+      left:50px;
+}
+
+#l2{
+    position:fixed;
+    top:575px;
+    left:80px;
+    color:black;
+    background:grey;
+    padding:5px 10px;
+
+}
+#l3{
+    position:fixed;
+    top:485px;
+    left:240px;
+    font-size: 40px;
+    color:lime;
+    background:transparent;
+    padding:5px 10px;
+
+}
+#l4{
+    position:fixed;
+    top:220px;
+    left:240px;
+    font-size: 40px;
+    color:lime;
+    background:transparent;
+    padding:5px 10px;
+
+}
+#title{
+        position:fixed;
+        top:0px;
+        left:500px;
+        color:yellow;
+        font-size:40px;
+   
+        
+}
+
+
+</style> 
+</head>
+
+
+
+   <!-- ***********    BODY START   ******************  -->
+ <body> 
+     
+<div class="playerDiv">
+        <div id='player'></div>
+    </div>
+ 
+
+<div id="header2" ></div>
+<div id="header" >
+  
+<p id="title" class="txt">                             INSTRUCTIONS </p>
+
+<p id="lt1"> ( check the  'Youtube settings button'  for better resolutions, mouse hover right/lower corner ) <p>
+<p id="lt2"> ( on PlayList mode use the foward and back arrow buttons to move on the videos playlist ) <p>   
+
+<p id="l2" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
+<p  id="lt3"> ( click the back button to get the previous menu or the main menu button for the main menu ) <p>
+
+<p  id="l3" class="txt"> ( click the screen to hide the instruction  ) <p>    
+<p  id="l4" class="txt"> ( click the screen to hide the instruction  ) <p>    
+ 
+  
+
+
+<button   id='menuBut' onclick="location.href = './../';" class="btn">MAIN MENU</button>    
+<button   id='backBut' onclick="goBack()" class="btn">BACK</button>
+</div>
+
+
+<div id="footer" >
+<p> <p>       
+</div>
+
+    
+  
+<script src="./../socket.io/socket.io.js"></script>
+
+
+   <!-- ***********    SCRIPT START   ******************  --> 
+    <script>
+
+///////////////////////////////////////////////
+var socket = io();
+   
+   var room="" ;
+  
+  function createroom() {
+      
+      socket.emit('createroom', room);
+      
+      socket.on('createroom', function(createroom){
+          console.log(socket.id +" joined " + room);
+      });
+  }
+
+  //createroom();
+
+ /////////////////////////////////////////////
+
+
+
+var el1 = document.getElementById('footer');
+el1.onmouseover = function() {
+
+            document.getElementById('header').style.visibility= "visible";
+}
+
+var el2 = document.getElementById('header2');
+el2.onclick = function() {
+
+            document.getElementById('header').style.visibility= "visible";
+}
+
+var el = document.getElementById('header');
+el.onclick = function() {
+
+            document.getElementById('header').style.visibility= "hidden";
+}
+
+      var video_id = ''; // 26 TINES
+      var list_id = '';
+      var start_time=0;
+      var imageIndex;
+
+/////////////////////////////////////////////////////////////////////////////
+// FUNCION TO LOAD THE YOUTUBE API
+      // 2. This code loads the IFrame Player API code asynchronously.
+      var tag = document.createElement('script');
+
+      tag.src = "https://www.youtube.com/iframe_api";
+      var firstScriptTag = document.getElementsByTagName('script')[0];
+      firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+/////////////////////////////////////////////////////////////////////////////
+// FUNCION TO GET BACK ON CLICK
+function goBack() {
+
+     window.open("./ytmusic?"+pic+"&player&"+scroll,"_self");
+   
+  }
+ 
+
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing
+      queryString = queryString.substring(1);
+      var queries = queryString.split("&");
+
+
+       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
+       console.log("VideoId no player: "+video_id);
+   var pic=(queries[1]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
+   var scroll=(queries[2]);
+   var roomName=(queries[3]);
+     
+      var id_length=video_id.length;
+      console.log("Id lenght: " + id_length);
+       list_id=video_id;
+      
+       console.log("NAME: " + roomName)
+  if(roomName != 'noname')
+    {
+      room=roomName;
+      createroom();
+    }
+////////////////////////////////////////////////////////////////////////////////////
+
+if(id_length >15)
+{
+playerVars={
+          modestbranding : 1,
+          color:'red',
+          disablekb : 1,
+          controls: 1,
+          loop: 1,
+          showinfo: 0,
+          wmode: 'opaque' ,
+          iv_load_policy : '3',
+          fs:0,
+          rel:0,
+          autoplay:1,
+          listType:"playlist",
+          list: list_id,
+          start:start_time,
+        }
+   }
+   else
+   {
+      playerVars={
+          modestbranding : 1,
+          color:'red',
+          disablekb : 1,
+          controls: 1,
+          showinfo: 0,
+          wmode: 'opaque' ,
+          iv_load_policy : '3',
+          fs:0,
+          rel:0,
+          autoplay:1,
+          playlist: video_id,
+          loop: 1,
+          start:start_time,
+        }
+   }
+
+
+   // 2. This code loads the IFrame Player API code asynchronously.
+      var tag = document.createElement('script');
+ 
+          tag.src = "https://www.youtube.com/iframe_api";
+          var firstScriptTag = document.getElementsByTagName('script')[0];
+          firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+ // 3. This function creates an <iframe> (and YouTube player)
+ //    after the API code downloads.
+ var player;
+ var time;
+ function onYouTubeIframeAPIReady() {
+          player = new YT.Player('player', {
+            height: '720',
+            width: '1280',
+            videoId: video_id,
+            playerVars,
+            events: {
+              'onReady': onPlayerReady,
+              'onStateChange': onPlayerStateChange
+            }
+          });
+
+
+} // ENDS YOUTUBE FRAME API SETUP
+
+ // 4. The API will call this function when the video player is ready.
+ function onPlayerReady(event) {
+
+//  socket.emit('toPlay', 0.1 , room);
+//  socket.emit('toPlay', 0.1 , room);
+ // event.target.playVideo();
+}
+
+// 5. The API calls this function when the player's state changes.
+//    The function indicates that when playing a video (state=1)
+var done = false;
+var pState=[];
+function onPlayerStateChange(event) {  // 
+
+  
+var rom=0;
+  console.log("STATUS " + event.data);
+  console.log("Vid: " + video_id);
+  console.log("Time: " + time);
+     
+var currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+
+       if(event.data===1 && rom===1) { 
+          socket.emit('toPlay', currenttime, room);
+        }
+        else if(event.data===1 && rom===0)
+        player.playVideo();
+
+        if(event.data===2 && rom===1) { 
+          socket.emit('toPause', currenttime, room);
+        }
+        else if(event.data===2 && rom===0) 
+        player.pauseVideo();
+
+
+}
+var m=0;
+
+socket.on('Play', function(currenttime){
+
+ if(m===0)
+  {
+    player.seekTo(currenttime, true);
+    player.playVideo();
+    m=1;        
+  }   
+});
+
+socket.on('Pause', function(currenttime){
+     
+   player.playVideo();
+   m=0;
+
+ });
+       
+        
+
+    </script>
+  </body>
+</html>

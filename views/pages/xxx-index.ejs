@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+
+<style>
+
+body{
+         height:100%;
+         width:1270px;
+         color: #fff;
+         background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+.btn {
+  display:inline-block;
+  width:600px;
+  text-decoration:none;
+  color: #ffa260;
+  background: none;
+  border: 4px solid;
+  border-radius:12px;
+ border-color:transparent;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 20px;
+  font-size:25px;
+  cursor:pointer;
+}
+
+.btn:hover, .btn:focus {
+  border-color: var(--hover);
+   color: yellow;
+  background: #5ab565;
+}
+#back{
+        position: fixed;
+        top: 620px;
+        left:315px;
+        width:600px;
+         padding: 5px;
+  font: 400 1.5em 'Fira Sans', sans-serif;
+       
+}
+#back:hover{
+          background: rgb(235, 114, 114);
+          color: black !important;
+}  
+
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#footer{
+        position:fixed;
+        top:600px;
+        left:430px;
+        background:transparent;
+        width:400px;
+        height:75px;
+        overflow:scroll;
+        overflow-x:hidden;
+
+}
+hr.ldw{
+        position:fixed;
+        width:450px;
+        top:570px;
+        left:410px;
+       border: 2px solid;
+    
+}
+
+#title{
+       display:inline-block;
+       width:600px;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                display: block;
+                position:fixed;
+                top:120px;
+                left:290px;
+                background:transparent;
+                width:700px;
+                height:480px;
+                overflow:scroll;
+                overflow-x:hidden;
+  
+}
+.conteiner a {
+                 
+                  font-size: 35px;
+                  border: 3px solid;
+                 border-color:transparent;
+                 color:transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 8px;
+}
+
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >XXX Menu</p> 
+</div>
+
+
+
+<div class="conteiner">
+ 
+    
+    <a  id="xxx01"  onClick="reply_click(); sendUrl('xvideos')" class="btn first">XVIDEOS</a>  
+    <a  id="xxx02"  onClick="reply_click();" href='./red/red' class="btn first">RED TUBE</a>  
+    <a  id="xxx03"  onClick="reply_click(); sendUrl('eporner')" class="btn first">EPORNER</a>  
+    <a  id="xxx04"  onClick="reply_click();" href='./xxx/redbust/redbust' class="btn first"> EROTIC PICS</a> 
+    <a  id="xxx05"  onClick="reply_click();" href='./voypics/voypics' class="btn first"> VOY PICS</a> 
+    <a  id="xxx06"  onClick="reply_click();" href='./voyhd/black/black' class="btn first">BLACK & WHITE </a> 
+  <!--  <a  id="xxx07"  onClick="reply_click();" href='./xxxa_game_index' class="btn first">XXX GAMES</a> -->
+    <a  id="xxx08"  onClick="reply_click();" href='./xxx-browsers' class="btn first">PORN LINKS</a> 
+   
+</div>
+
+
+<a id="back" onclick="back();" class="btn" >BACK</a>
+
+<script>
+
+
+
+function sendUrl(mode){
+         
+         if(mode==="xvideos")     location.href='./xvid/xvid?'+backPic+'&'+'main'+'&'+'A';
+         if(mode==="eporner")     location.href='./xxx/eporner/eporner?'+backPic+'&'+'main'+'&'+'A';
+}
+
+function back(){
+    
+         location.href = "./";
+  }
+
+
+ 
+
+///////////////////////////////////////////////////////////////////////////////               
+/////////////////////////////////////////////
+
+const colorChange = () => {
+
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+  
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+             //  console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+                        document.body.style.backgroundImage = "url("+backPic+")";                                    
+                                           
+});
+ }         
+
+   function reply_click(){
+                         var a=(event.srcElement.id);
+                         console.log(a);
+                         var title = document.getElementById(a).textContent;
+                         console.log (title);
+
+
+                         $.ajax({
+                         type:"POST",
+                         url:"http://format.atwebpages.com/php/contador.php",
+                         data:"id=" + a + "&title=" + title,
+                         dataType:"json",
+                         success: function(data) {
+                        // $('.result').append('<ul class="list-group"></ul>');
+                         }
+                         });
+ }          
+      
+ 
+ 
+</script>
+
+</body>
+</html>

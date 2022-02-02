@@ -1,0 +1,750 @@
+<html>
+  <head>
+  
+ <meta name="referrer" content="no-referrer">
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <style>
+    body{
+      background-color:black;
+     
+    }
+    #main{
+         top:0px;
+        left:35px;
+        position:fixed;
+        background:rgba(255, 255, 255, 0.1);
+        width:1040px;
+        height:720px;
+        overflow:scroll;
+        overflow-x:hidden;
+   
+    }
+    #container{
+                 top:30px;
+        left:30px;
+        position:relative;
+        background:transparent;
+       width:1050px;
+        height:650px;
+      //  overflow:scroll;
+      //  overflow-x:hidden;
+    }
+ 
+
+    #container2{
+                 top:-640px;
+        left:520px;
+        position:relative;
+        background:transparent;
+        width:600px;
+        height:650px;
+      //  overflow:scroll;
+      //  overflow-x:hidden;
+    }
+    
+    
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+  
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#ref{
+    position: fixed;
+    top: 540px;
+  //  left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#ref:focus{
+    outline: 0 !important;
+}
+#ref:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#top{
+    position: fixed;
+    top: 400px;
+  //  left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#top:focus{
+    outline: 0 !important;
+}
+#top:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#bot{
+    position: fixed;
+    top: 460px;
+  //  left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#bot:focus{
+    outline: 0 !important;
+}
+#bot:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#bback{
+    position: fixed;
+    top: 630px;
+    left: 1085px;
+    font-size: 23px;
+    width:170px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+  
+    
+}
+#bback:focus{
+    outline: 0 !important;
+}
+#bback:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+  
+}
+#tags{
+    position: fixed;
+    top: 300px;
+   // left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#tags:focus{
+    outline: 0 !important;
+}
+#tags:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#title{
+          font-family:helvetica_neue_boldcond,Arial,sans;
+          position:relative;
+          font-size:45px;
+          left:200px;
+          top:15px;
+          width:600px;
+          padding:5px 15px 5px 15px;
+           border: 2px solid yellow;
+            border-radius:20px;
+            color:black;
+            text-align:center;
+     content-align:center;
+}
+
+#link{
+      display:inline-block;
+      width:437px;
+      font-size:16px;
+}
+
+
+
+#titleTxt{
+          font-family:helvetica_neue_boldcond,Arial,sans;
+          position:relative;
+          font-size:20px;
+          left:20px;
+          top:25px;
+          width:900px;
+          padding:5px 15px 5px 15px;
+          
+            color:black;
+}
+
+#topics{
+            visibility:hidden;
+            position:fixed;
+            top:220px;
+            left:247px;
+            width:740px;
+            height:235px;
+            font-size:15px;
+            justify-content: center;
+            align-content: center;
+            align-items: center;
+            text-align: center;
+         background:#393f2e9e;
+            overflow-y: auto;
+            z-index:-1;
+}
+#topic:hover{
+            background:yellowgreen;
+            color:black; !important
+}
+
+.btn {
+    
+             background:#0b5b5b;
+             border: 3px solid yellowgreen;
+   
+             color: white;
+             border-radius: 12px;
+             padding: 10px 20px;
+             text-align: center;
+             text-decoration: none;
+             display: inline-block;
+             font-size: 19px;
+             cursor:pointer;
+             margin:5px;
+        
+}
+.btn:hover {
+               background:yellowgreen;
+}
+.bt{
+     position:inline;
+    font-size:18px;
+}
+.bt:hover{
+           color:black; !important
+           background:cyan;
+}
+
+.image:hover{
+           color:black; !important
+           background:cyan;
+          
+}
+
+#post_title{
+         display:inline;
+        font-family:helvetica_neue_boldcond,Arial,sans;
+        font-size : 23px;
+        width : 600px;
+       // height : 100px;
+      //  background : #de9999;
+        color : white;
+        font-weight : 50;
+        padding : 5px 0px 5px 0px;
+        margin : 20px 0px 0px 0px;
+}
+#butGal {
+    display:inline;
+    position:relative;
+     width :185px;
+     height:210px;
+    top:0px;
+    left:0px;
+	color:transparent; 
+    background: transparent;
+	cursor:pointer;
+    border:none;
+ 
+}
+#butGal:focus {
+    outline:none;  
+} 
+.titl{
+         float:left;
+}
+
+#catBack{
+          background:DarkSlateGray; !important
+          color:black; !important
+           border: 3px solid white;
+}
+#catBack:hover{
+          background:green;
+          color:yellow;
+}
+.but{
+    position: fixed;
+    top: 460px;
+    left: 1095px;
+    width:150px;
+    font-size: 17px;
+    padding: 5px 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+.but:focus{
+    outline: 0 !important;
+}
+.but:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+img{
+     //  width : 0px;
+     //  height:0px;   
+}
+ img{
+     position:relative;
+     top:0px;
+     left:0px;
+   float: left;
+}
+
+
+.img-rounded-border {
+  border:10px solid red;
+  border-radius:10px;
+}
+</style>
+
+</head>
+ 
+  
+<body>
+ 
+        <div id="main" > 
+    
+        <div id="title" >RedBust Selected Erotic Pics</div>
+     <!--   <div id="titleTxt" >we still work on this</div> -->
+      <div id="container" >
+
+        
+         </div>
+ 
+    
+      
+
+        <button id='bback' onclick="goBack()" class="btn but" >XXX MENU</button>
+        <button id='ref' onclick="ref()" class="btn but" >BACK</button>
+        <button id='top' onclick="pageTop()" class="btn but" >TOP</button>
+        <button id='bot' onclick="pageBot()" class="btn but" >BOTTOM</button>
+        </div>
+<!-- TOPICS DIV DINAMIC -->  
+        <div id="topics"> </div>
+         
+      
+
+
+
+<script>
+
+
+function zoom(){
+                  galFlag=1;
+                  readVids2(); 
+                    
+}
+
+
+////////////////////////////////////////////////////////////////////////////////     
+function goBack() {
+                       window.location.href = './../xxx-index'; 
+}
+////////////////////////////////////////////////////////////////////////////////  
+function pageTop(){
+                        $('#main').animate({scrollTop: '0px'}, 2000);
+}
+////////////////////////////////////////////////////////////////////////////////  
+function pageBot(){
+                        $('#main').animate({scrollTop: 50000}, 2000);
+}
+////////////////////////////////////////////////////////////////////////////////  
+////////////////////////////////////////////////////////////////////////////////  
+
+function readGallery(url){
+ 
+    functABC(url).then(function(data) {
+// Run this when your request was successful
+console.log("RESPOSTA: " + data);
+if(data==="done") readVids2("./voypics.txt", mode);
+}).catch(function(err) {
+// Run this when promise was rejected via reject()
+ console.log(err)
+})
+
+////////////
+function functABC(url) {
+
+return new Promise(function(resolve, reject) {
+
+
+$.ajax({
+url: '/getPics',
+type: 'POST',
+data: {
+'url': url
+},
+success: function(data) {
+resolve(data) // Resolve promise and go to then()
+},
+error: function(err) {
+reject(err) // Reject the promise and go to catch()
+}
+});
+});
+}
+       galFlag=2;
+}                  
+
+////////////////////////////////////////////////////////////////////////////////
+function ref(){
+                window.location.href = './voypics'; 
+}
+////////////////////////////////////////////////////////////////////////////////
+
+readVids("./voythumbs.txt"); 
+//posts("false", "www");
+function posts(mode,url){
+                      
+    
+console.log("CALLING GETHUMBS");
+
+functABC().then(function(data) {
+// Run this when your request was successful
+console.log("RESPOSTA: " + data);
+if(data==="done") readVids("./voythumbs.txt", mode);
+}).catch(function(err) {
+// Run this when promise was rejected via reject()
+ console.log(err)
+})
+
+}
+////////////
+function functABC() {
+
+return new Promise(function(resolve, reject) {
+
+$.ajax({
+url: '/getThumbs',
+type: 'POST',
+data: {
+
+},
+success: function(data) {
+resolve(data) // Resolve promise and go to then()
+},
+error: function(err) {
+reject(err) // Reject the promise and go to catch()
+}
+});
+});
+}
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+      
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////
+var count=2;
+var galFlag=0;
+function addHtmlContainer1()
+{
+
+// IMAGE DIV //////////////////////////////////////////////////////////////////////
+
+
+if(galFlag===0)
+{
+    var img = document.createElement("img");
+          
+            img.style.width = "185px";
+            img.style.height = "210px";
+            img.style.margin = "5px";
+            img.style.cursor = "pointer";
+            img.src = image ;
+            img.alt=link;
+            img.className="image";
+            img.addEventListener("click", function(e) {
+         
+                     readGallery (e.target.alt);
+                })
+            
+           document.getElementById("container").appendChild(img); 
+}
+
+if(galFlag===2)
+{
+    var img = document.createElement("img");
+          
+            img.style.width = "185px";
+            img.style.height = "210px";
+            img.style.margin = "5px";
+            img.style.cursor = "pointer";
+            img.src = image ;
+            img.alt=link;
+            img.className="image";
+            img.addEventListener("click", function(e) {
+         
+                     zoom();
+                })
+            
+           document.getElementById("container").appendChild(img); 
+}
+
+if(galFlag===1)
+{
+    var img = document.createElement("img");
+          
+            img.style.width = "800px";
+          //  img.style.height = "210px";
+          //  img.style.margin = "5px";
+          //  img.style.cursor = "pointer";
+            img.src = image ;
+            img.alt=link;
+            img.className="image";
+            
+           document.getElementById("container").appendChild(img); 
+}
+
+
+}
+
+//// SECOND CONTAINER
+function addHtmlContainer2()
+{
+
+           
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+var videos;
+var title;
+var desc;
+var image;
+var coment;
+var link;
+var date;
+
+
+function readVids(txt) {
+    console.log(txt);
+    
+     $("#container").empty();
+           $("#container2").empty();
+                                  fetch(txt)
+                                   .then(response => response.text())
+                                   .then(data => {
+                                                 //   console.log(data);
+                                                     videos = JSON.parse(data);
+                                                   console.log(data[0]);
+                                         proc(videos);
+                                          
+                                         
+                                    });
+                            ///////////////////////////       
+                      
+
+                                     
+    }
+    
+    function readVids2() {
+        
+        
+          $("#container").empty();
+           $("#container2").empty();
+         
+          
+                                  fetch('./voypics.txt')
+                                   .then(response => response.text())
+                                   .then(data => {
+                                                 //   console.log(data);
+                                                     videos = JSON.parse(data);
+                                                   console.log(data[0]);
+                                         proc(videos);
+                                          
+                                         
+                                    });
+
+                                     
+    }
+                   
+            
+
+function proc(videos)
+{
+   
+     $.each(videos, function(i, item){
+                                    
+                      
+                                         title = item.title;
+                                        //  desc = item.desc;
+                                          image = item.thumb;
+                                        //  coment=item.comdesc;
+                                          link=item.url;
+                                        //  date=item.date;
+                                          
+                                     if(galFlag===1) {
+                                         image=image.replace("-t", "");;
+                                     }      
+                                          
+//console.log("FLAG: " + galFlag);
+                                  
+                                 addHtmlContainer1();
+                                           
+                             if(galFlag===1) { $('#container').css("left","120px");}
+                                       });
+                                       
+                                
+                                    
+                                    
+                                     $('a').hide();
+}
+
+ /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+      var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+       
+       // Store
+        //  sessionStorage.setItem("pic", pic);
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";      
+ ///////////////////////////////////////////////////////////////////////////////
+
+ const colorChange = () => {
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+   
+    console.log(`${getHSL()} `);
+    
+    
+   
+    
+   
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./../colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+               console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }             
+         
+         </script>         
+         
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+</head>
+
+<style>
+
+body{
+
+    
+         height:100%;
+         width:1270px;
+         color: #fff;
+        background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+.btn {
+          
+          display:inline-block;
+          text-decoration:none;
+          color: transparent;
+          background: none;
+          border: 4px solid;
+          border-radius:12px;
+          border-color:transparent;
+          font: inherit;
+          line-height: 1;
+          margin: 10px;
+          font: 400 1.35em 'Fira Sans', sans-serif;
+}
+a{
+   color:orange;
+}
+.btn:hover, .btn:focus {
+          border-color: var(--hover);
+          color: yellow;
+          background: #5ab565;
+}
+#back{
+        position: fixed;
+        top: 640px;
+        left:315px;
+        width:600px;
+        padding: 5px;
+        font: 400 1.35em 'Fira Sans', sans-serif;
+        cursor:pointer;
+       
+}
+#back:hover{
+          background: rgb(235, 114, 114);
+          color: yellow;
+}  
+
+
+
+
+
+#title{
+       display:inline-block;
+       width:600px;
+       color: transparent;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                position:fixed;
+                top:120px;
+                left:150px;
+                background:transparent;
+                width:1000px;
+                height:480px;
+}
+.conteiner a {
+                 
+                  font-size: 35px;
+                  border: 3px solid transparent;
+                  color: transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 10px 40px;
+}
+
+
+#tag{
+          position:fixed;
+          height:50px;
+          width:400px;
+          top:560px;
+          left:325px;
+          font-size:28px;
+          border: 3px solid white;
+          border-radius: 12px;
+          color:white;
+          background:transparent;
+          z-index:1000000;
+
+}
+#submit{
+      
+          position:fixed;
+          top:556px;
+          left:735px;
+          font-size:33px;
+          background:#5ab565;
+}
+
+.subbut{
+             color: black;
+             border-radius: 12px;
+             border: 2px solid white;
+             padding: 6px 20px;
+             text-align: center;
+             text-decoration: none;
+             display: inline-block;
+             font-size: 20px;
+             cursor:pointer;
+             margin:5px;
+             z-index:1000000000;
+                 background:#2f9e28;
+}
+.subbut:hover{
+         background:yellowgreen;
+         color:white;
+         border-color:black;
+}
+
+#info {
+         position:fixed;
+          top:510px;
+          left:100px;
+
+}
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >Browsers Menu</p> 
+</div>
+
+
+
+<div class="conteiner">
+ 
+  <a id="Brows1" onClick="reply_click();" href = 'https://google.com/' class="btn">Google</a>         
+  <a id="Brows2" onClick="reply_click();" href = 'https://twitter.com/search?q=nature&src=typed_query' class="btn" >Twitter</a>
+  <a id="Brows3" onClick="reply_click();" href = 'https://www.ted.com/' class="btn" >Ted Talks</a>
+  <a id="Brows4" onClick="reply_click();" href = 'https://www.instagram.com/explore/tags/nature/' class="btn" >Instagram</a>
+  <a id="Brows5" onClick="reply_click();"href = 'https://www.facebook.com/' class="btn" >Facebook</a>
+  <a id="Brows6" onClick="reply_click();"href = 'https://www.linkedin.com/' class="btn" >LinkedIn</a>
+  <a id="Brows7" onClick="reply_click();"href = 'https://www.flickr.com/explore/' class="btn" >Flickr</a>
+  <a id="Brows8" onClick="reply_click();"href = 'https://www.skype.com/' class="btn" >Skype</a>
+  <a id="Brows9" onClick="reply_click();"href = 'https://www.reddit.com/' class="btn" >Reddit</a>
+  <a id="Brows10" onClick="reply_click();"href = 'https://www.youtube.com/' class="btn" >Youtube</a>
+  <a id="Brows11" onClick="reply_click();"href = 'https://open.spotify.com/' class="btn" >Spotify</a>
+  <a id="Brows12" onClick="reply_click();"href = 'https://music.youtube.com/' class="btn" >YT Music</a>
+  <a id="Brows13" onClick="reply_click();"href = 'https://amazon.com/' class="btn" >Amazon</a>
+  <a id="Brows14" onClick="reply_click();"href = 'https://www.quora.com/' class="btn" >Quora</a>
+  <a id="Brows15" onClick="reply_click();"href = 'https://vimeo.com/search?q=nature' class="btn" >Vimeo</a>
+  <a id="Brows16" onClick="reply_click();"href = 'https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:P%C3%A1gina_principal' class="btn" >Wikipedia</a>
+  <a id="Brows17" onClick="reply_click();"href = 'https://www.pinterest.pt/search/pins/?q=nature&rs=typed&term_meta[]=nature%7Ctyped' class="btn" >Pinterest</a>
+  <a id="Brows18" onClick="reply_click();"href = 'https://www.deviantart.com/search?q=nature' class="btn" >DeviantArt</a>
+  <a id="Brows19" onClick="reply_click();"href = 'https://www.twitch.tv/' class="btn" >Twitch</a>
+  <a id="Brows20" onClick="reply_click();"href = 'https://www.tiktok.com/' class="btn" >TikTok</a>
+
+<!-- INPUT AND SUBMITE FIELD -->
+       <input id="tag" type="text" name="query" class="sub " onfocus="clearSub();" placeholder="https://www...or http://www... "  />
+       <input id="submit" onclick="submitUrl();"  type="button" value="Submit Url" class="sub subbut" />
+
+<div id="info">after select a external page use the left button to get back to the Tv menu or turn the Tv off and on again</div>
+
+<a id="back" onclick="location.href = './';" class="btn" >BACK</a>
+
+</div>
+
+
+
+<script>
+function clearSub()
+{
+      $("#tag").val("");
+}
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+ 
+ /////////////////////////////////////////////
+
+function submitUrl()
+{
+            var url=$("#tag").val();
+
+            var subUrl1=url.substring(0,6);
+            var subUrl2=url.substring(0,5);
+            var subUrl3=url.substring(0,4);
+           
+            console.log("INVALID" + subUrl3);
+               if(subUrl1==="https:" || subUrl2==="http:")
+
+               window.open (url,"_self");
+      else 
+      {
+               $("#tag").css("color","yellow")
+               $("#tag").val("Url must start with http: or https:");
+      }
+      //  
+
+}
+const colorChange = () => {
+
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+   
+   
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+               console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }         
+
+ function reply_click(){
+                         var a=(event.srcElement.id);
+                         console.log(a);
+                         var title = document.getElementById(a).textContent;
+                         console.log (title);
+
+
+                         $.ajax({
+                         type:"POST",
+                         url:"http://format.atwebpages.com/php/contador.php",
+                         data:"id=" + a + "&title=" + title,
+                         dataType:"json",
+                         success: function(data) {
+                        // $('.result').append('<ul class="list-group"></ul>');
+                         }
+                         });
+ }     
+ 
+       
+      
+ 
+    
+</script>
+
+</body>
+</html>

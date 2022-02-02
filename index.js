@@ -1,0 +1,706 @@
+const express = require('express');
+const user=require('./user');
+const app = express();
+const ejs = require('ejs');
+const http = require('http');
+var path = require('path');
+const server = http.createServer(app);
+const { Server } = require("socket.io");
+const io = new Server(server);
+
+const PORT = process.env.PORT || 3000;
+
+const YouTube = require('./public/lib/youtube');
+const  XVDL  = require('./public/js/main');
+
+const fs = require('fs');
+const bodyParser = require('body-parser');
+
+const voyApi=require('./public/js/voypics_scrap');
+
+//app.use(bodyParser.urlencoded({extended:true}));
+//app.use(bodyParser.json());
+
+app.use(express.json({limit: '50mb'}));
+app.use(express.urlencoded({limit: '50mb', extended: true, parameterLimit: 50000}));
+
+// Render static files
+app.use(express.static('public'));
+// Set the view engine to ejs
+app.set('view engine', 'ejs');
+
+
+
+// *** GET Routes - display pages ***
+// Root Route
+app.get('/', function (req, res) {
+    res.render('pages/index');
+});
+////////////////////////////////////////////////////////////////////////////
+// OPEN RADIOS MENU
+app.get('/radios-menu', function (req, res) {
+   res.render('pages/radios-menu');
+});
+// OPEN SL RADIOS MENU
+app.get('/radios/sl-radio', function (req, res) {
+   res.render('pages/radios/sl-radio');
+});
+// OPEN INTER RADIOS
+app.get('/radios/inter-radio', function (req, res) {
+    res.render('pages/radios/inter-radio');
+ });
+// OPEN SL RADIOS PLAYER
+app.get('/radios/sl_radio_player', function (req, res) {
+    res.render('pages/radios/sl_radio_player');
+ });
+// OPEN PT RADIOS 
+app.get('/radios/pt', function (req, res) {
+  res.render('pages/radios/pt');
+});
+// OPEN NZ RADIOS 
+app.get('/radios/nz', function (req, res) {
+  res.render('pages/radios/nz');
+});
+// OPEN ES RADIOS 
+app.get('/radios/es', function (req, res) {
+  res.render('pages/radios/es');
+});
+// OPEN BR RADIOS 
+app.get('/radios/br', function (req, res) {
+  res.render('pages/radios/br');
+});
+// OPEN UK RADIOS 
+app.get('/radios/uk', function (req, res) {
+  res.render('pages/radios/uk');
+});
+// OPEN FR RADIOS 
+app.get('/radios/fr', function (req, res) {
+  res.render('pages/radios/fr');
+});
+// OPEN IT RADIOS 
+app.get('/radios/it', function (req, res) {
+  res.render('pages/radios/it');
+});
+// OPEN MR RADIOS 
+app.get('/radios/mr', function (req, res) {
+  res.render('pages/radios/mr');
+});
+//////////////////////////////////////////////////////////////////////////
+// OPEN MUSIC MENU
+ app.get('/music-menu', function (req, res) {
+    res.render('pages/music-menu');
+ });
+//OPEN MUSIC SLIDSHOW MENU
+app.get('/music/ytmusic', function (req, res) {
+  res.render('pages/music/ytmusic');
+});
+//OPEN MUSIC PLAYER MENU
+app.get('/music/tvytube', function (req, res) {
+  res.render('pages/music/tvytube');
+});
+ 
+//////////////////////////////////////////////////////////////////////////
+//OPEN MOVIES MENU
+ app.get('/movies-menu', function (req, res) {
+  res.render('pages/movies-menu');
+});
+//OPEN MOVIES SLIDSHOW MENU
+app.get('/movies/ytmovies', function (req, res) {
+  res.render('pages/movies/ytmovies');
+});
+//OPEN MOVIES PLAYER MENU
+app.get('/movies/tvytube', function (req, res) {
+  res.render('pages/movies/tvytube');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN SCOPIT MENU
+app.get('/scopit/scopit', function (req, res) {
+  res.render('pages/scopit/scopit');
+});
+//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+//HELP MENU
+app.get('/help', function (req, res) {
+  res.render('pages/help');
+});
+//////////////////////////
+//HELP VIDEOMENU
+app.get('/playHtml5', function (req, res) {
+  res.render('pages/playHtml5');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN BROWSERS MENU
+app.get('/browsers', function (req, res) {
+  res.render('pages/browsers');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN GAMES MENU
+app.get('/games-menu', function (req, res) {
+  res.render('pages/games-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN FLICKR MENU
+app.get('/flickr', function (req, res) {
+  res.render('pages/flickr');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN SHARE MENU
+app.get('/share-menu', function (req, res) {
+  res.render('pages/share-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN SECOND LIFE MENU
+app.get('/sl/details', function (req, res) {
+  res.render('pages/sl/details');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN TWITTER MENU
+app.get('/sltwiter/sltwiter', function (req, res) {
+  res.render('pages/sltwiter/sltwiter');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN TWITTER1 MENU
+app.get('/sltwiter/sltwiter1', function (req, res) {
+  res.render('pages/sltwiter/sltwiter1');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN TWITTER2 MENU
+app.get('/sltwiter/sltwiter2', function (req, res) {
+  res.render('pages/sltwiter/sltwiter2');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN TWITTER3 MENU
+app.get('/sltwiter/sltwiter3', function (req, res) {
+  res.render('pages/sltwiter/sltwiter3');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN TWITTER4 MENU
+app.get('/sltwiter/sltwiter4', function (req, res) {
+  res.render('pages/sltwiter/sltwiter4');
+});
+
+
+
+//////////////////////////////////////////////////////////////////////////
+//OPEN YOUTUBE SLIDESHOW MENU
+app.get('/youtube/yt', function (req, res) {
+  res.render('pages/youtube/yt');
+});
+//OPEN YOUTUBE PLAYER MENU
+app.get('/youtube/tvytube', function (req, res) {
+  res.render('pages/youtube/tvytube');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN XXX-BROSWERS CHECK MENU
+app.get('/xxx-browsers', function (req, res) {
+  res.render('pages/xxx-browsers');
+});
+///////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+//OPEN XXX CHECK MENU
+app.get('/xxx-check', function (req, res) {
+  res.render('pages/xxx-check');
+});
+///////////////////////////////////
+//OPEN XXX INDEX MENU
+app.get('/xxx-index', function (req, res) {
+  res.render('pages/xxx-index');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN XXX XVIDEOS MENU
+app.get('/xvid/xvid', function (req, res) {
+  res.render('pages/xvid/xvid');
+});
+///////////////////////////////////
+//OPEN XXX XVIDEOS PLAYER MENU
+app.get('/xvid/tvxvid', function (req, res) {
+  res.render('pages/xvid/tvxvid');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN VOY PICS MENU
+app.get('/voypics/voypics', function (req, res) {
+    res.render('pages/voypics/voypics'); // render of voypics.ejs 
+});
+//////////////////////////////////////
+//OPEN VOYPICS THUMBS
+app.post('/getThumbs', function (req, res) {
+    
+     var videosArray=[];
+    
+     voyApi.getThumbs(videosArray, 1, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 2, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 3, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 4, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 5, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 6, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 7, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 8, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 9, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 10, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 11, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 12, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 13, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 14, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 15, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 16, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 17, function (error, data){
+              videosArray=(data);
+            voyApi.getThumbs(videosArray, 18, function (error, data){
+              videosArray=(data);
+           
+                         
+        const resultTxt=(JSON.stringify(videosArray, null, 2));
+       
+         fs.writeFile('./public/voypics/voythumbs.txt', resultTxt, function (err) {
+           if (err) throw err;
+           console.log('Saved!');
+           res.end('done');
+         }); // ENDS FILE WRITE     
+    })})})})})})})})})})})})})})})})})})
+}) // END POST GETTHUMBS
+///////////////////////////////////////
+//OPEN VOYPICS PICS
+app.post('/getPics', function (req, res) {
+      var picUrl=req.body.url; // get the url send by the post on voypics.ejs file
+      voyApi.getPics(picUrl, function (error, data){
+  
+        const resultTxt=(JSON.stringify(data, null, 2));
+        fs.writeFile('./public/voypics/voypics.txt', resultTxt, function (err) {
+            if (err) throw err;
+            console.log('Saved!');
+            res.end('done');
+          }); // ENDS FILE WRITE
+      })
+}); // END POST GETPICS
+//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+//OPEN VOY BLACK MENU
+app.get('/voyhd/black/black', function (req, res) {
+  res.render('pages/voyhd/black/black'); // render of voypics.ejs 
+});
+//////////////////////////////////////
+//OPEN WBLACK pics
+app.post('/getWBPics', function (req, res) {
+
+  var videosArray=[];
+  var url=req.body.url ;
+
+  voyApi.getBWPics( url, function (error, data){
+           videosArray=(data);
+      
+         
+                      
+     const resultTxt=(JSON.stringify(videosArray, null, 2));
+    
+      fs.writeFile('./public/voyhd/black/xpics.txt', resultTxt, function (err) {
+        if (err) throw err;
+        console.log('Saved!');
+        res.end('done');
+      }); // ENDS FILE WRITE     
+ })
+}) // END POST GET BLACK PICS
+//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+//OPEN REDBUST MENU
+app.get('/xxx/redbust/redbust', function (req, res) {
+  res.render('pages/xxx/redbust/redbust'); // render of voypics.ejs 
+});      
+//////////////////////////////////////
+//OPEN REDBUST PICS
+app.post('/getRedPics', function (req, res) {
+
+  var videosArray=[];
+  var url=req.body.url ;
+
+  voyApi.getRedPics( url, function (error, data){
+           videosArray=(data);
+      
+         
+                      
+     const resultTxt=(JSON.stringify(videosArray, null, 2));
+    
+      fs.writeFile('./public/xxx/redbust/red_pics.txt', resultTxt, function (err) {
+        if (err) throw err;
+        console.log('Saved!');
+        res.end('done');
+      }); // ENDS FILE WRITE     
+ })
+}) // END POST REDBUST PICS  
+//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+//OPEN EPORNER MENU
+app.get('/xxx/eporner/eporner', function (req, res) {
+  res.render('pages/xxx/eporner/eporner'); // render of voypics.ejs 
+});      
+//////////////////////////////////////
+///////////////////////////////////
+//OPEN EPORNER PLAYER MENU
+app.get('/xxx/eporner/tveporn', function (req, res) {
+  res.render('pages/xxx/eporner/tveporn');
+});
+
+
+
+
+
+
+
+/////////////////////////////////
+app.post('/playVideo', function (req, res) {
+ 
+  var videoUrl=req.body.videoUrl;
+   
+XVDL.getInfo(videoUrl)
+.then(function(data) { console.log(data); res.json(data);})
+.catch(e => console.error(e));
+       
+}); // ENDS POST
+
+app.post('/search', function (req, res) {
+ 
+  var searchUrl=req.body.searchUrl;
+  var  videosArray= [];
+
+XVDL.browse(searchUrl, videosArray)
+    .then(info => {
+        
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=1', videosArray)
+        .then(info => {
+            
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=2', videosArray)
+        .then(info => {
+
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=3', videosArray)
+        .then(info => { 
+      
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=4', videosArray)
+        .then(info => {
+      
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=5', videosArray)
+        .then(info => {
+      
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=6', videosArray)
+        .then(info => {
+      
+        videosArray=info;
+        XVDL.browse(searchUrl+'&p=7', videosArray)
+        .then(info => {
+            
+         const resultTxt=(JSON.stringify(info, null, 2));
+          
+            fs.writeFile('./public/xvid/xxx.txt', resultTxt, function (err) {
+              if (err) throw err;
+              console.log('Saved!');
+              res.end('ok');
+            }); // ENDS FILE WRITE
+
+    })})})})})})})})
+}); // ENDS XVIDEO SEARCH POST
+/////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////
+// RECEIVE USER CHANNEL SEARCH AJAX CALL  ///////////////////////
+app.post('/getChannelVideos', function (req, res) {
+ 
+   var type=req.body.type;
+   var mode=req.body.mode;
+   var userId=req.body.userId;
+   var tag=req.body.tag;
+   var order=req.body.order;
+   var page="";
+  
+console.log("TYPE NO INDEX: " + type);
+console.log("MODE NO INDEX: " + mode);
+console.log("USER NO INDEX: " + userId);
+console.log("TAG NO INDEX: " + tag);
+console.log("ORDER NO INDEX: " + order);
+
+   const youTube = new YouTube();
+    
+   youTube.getChannelById(mode, userId, tag, order, page, (error, result) => {
+    if (error) { console.log(error);
+    } else {
+// GET FIRST 50 VIDEOS 
+var totalResults = (result.pageInfo.totalResults);
+console.log("TOTAL: " + totalResults)
+      var nextPage = (result.nextPageToken);
+      const videos = [];
+  console.log("TO PAGE2: " + nextPage);
+      result.items.forEach((video) => {
+        videos.push(video);
+   
+      });
+// GET 50 TO 100 VIDEOS       
+     youTube.getChannelById(mode, userId, tag, order, nextPage, (error, result) => {
+      if(result!=null){
+         nextPage = (result.nextPageToken);
+         
+        result.items.forEach((video) => {
+          videos.push(video);
+        });
+         }
+// GET 100 TO 150 VIDEOS       
+       youTube.getChannelById(mode, userId, tag, order, nextPage, (error, result) => {
+          if(result!=null){      
+          nextPage = (result.nextPageToken);
+        
+        result.items.forEach((video) => {
+          videos.push(video);
+        });
+         }
+// GET 150 TO 200 VIDEOS       
+       youTube.getChannelById(mode, userId, tag, order, nextPage, (error, result) => {
+          if(result!=null){      
+          nextPage = (result.nextPageToken);
+         
+        result.items.forEach((video) => {
+          videos.push(video);
+        });
+        }                
+
+        userId=userId.replace('UU','UC');
+      resultTxt=(JSON.stringify(videos, null, 2));
+      var filename="./public/youtube/ytube.txt";
+      var filename2='./public/movies/ytmovies.txt';
+      
+    if(type==="youtube")  
+    {
+       filename2='./public/youtube/ytube.txt';
+       if(mode ==="userChannel"){
+           filename="./public/youtube/txt/" + userId + ".txt";
+         }
+       if(mode ==="userLists"){
+           filename="./public/youtube/txt/" + userId + "_list.txt";
+         }
+    }
+
+    if(type==="movies")  
+    {
+       filename2='./public/movies/ytube.txt';
+       if(mode ==="userChannel"){
+           filename="./public/movies/txt/" + userId + ".txt";
+         }
+       if(mode ==="userLists"){
+           filename="./public/movies/txt/" + userId + "_list.txt";
+         }
+       if(mode ==="tag"){
+          filename="./public/movies/txt/" + userId + ".txt";
+        }  
+    }
+
+    if(type==="music")  
+    {
+       filename2='./public/music/ytube.txt';
+       if(mode ==="userChannel"){
+           filename="./public/music/txt/" + userId + ".txt";
+         }
+       if(mode ==="userLists"){
+           filename="./public/music/txt/" + userId + "_list.txt";
+         }
+
+         if(mode ==="tag"){
+          filename="./public/music/txt/" + userId + ".txt";
+        }
+    }
+
+
+
+
+
+      fs.writeFile(filename, resultTxt, function (err) {
+        if (err) throw err;
+        console.log('Saved!');
+     //   res.end('ok');
+        }); // ENDS FILE WRITE
+     
+        fs.writeFile(filename2, resultTxt, function (err) {
+          if (err) throw err;
+          console.log('Saved!');
+          res.end('ok');
+          }); // ENDS FILE WRITE
+    
+      }); // ENDS 50-100 VIDEOS
+  }); // ENDS 100-150 VIDEOS
+}); // ENDS 150-200 VIDEOS
+
+         } // ENDS ELSE
+
+      }); // ENDS GETCHANNELBYID
+     
+}); // ENDS POST
+/////////////////////////////////////////////////////////////////////////////
+app.post('/rename', function (req, res) {
+  var filename=req.body.filename;
+  var mode = req.body.mode;
+
+  if(mode=='youtube'){
+  var from = './public/youtube/' + filename;
+  var to = './public/youtube/ytube.txt' ;
+  }
+  if(mode=='music'){
+    var from = './public/music/' + filename;
+    var to = './public/music/ytube.txt' ;
+    }
+  if(mode=='movies'){
+    var from = './public/movies/' + filename;
+    var to = './public/movies/ytube.txt' ;
+    }  
+
+     
+  console.log('From: '+ from)
+  console.log('To' + to)
+
+  // File destination.txt will be created or overwritten by default.
+fs.copyFile(from, to, (err) => {
+  if (err) throw err;
+  console.log(filename + ' was copied to ytube.txt');
+});
+});
+/////////////////////////////////////////////////////////////
+
+app.post('/sl_rename', function (req, res) {
+  var filename=req.body.filename;
+  var title = req.body.mode;
+
+  var from = './public/sl/' + filename;
+  var to = './public/sl/sl.txt' ;
+       
+  console.log('From: '+ from)
+  console.log('To' + to)
+
+  // File destination.txt will be created or overwritten by default.
+fs.copyFile(from, to, (err) => {
+  if (err) throw err;
+  console.log(filename + ' was copied to '+to);
+});
+
+fs.writeFile('./public/sl/title.txt', title, function (err) {
+  if (err) throw err;
+  console.log('Sl txt Saved!');
+  res.end('ok');
+  }); // ENDS FILE WRITE
+
+});
+
+
+
+
+app.post('/saveColors', function (req, res) {
+
+   var data=req.body.data;
+   var index=req.body.index;
+
+  fs.writeFile('./public/colors.txt', data, function (err) {
+    if (err) throw err;
+    console.log('Colors Saved!');
+    //res.end('ok');
+    }); // ENDS FILE WRITE
+
+    fs.writeFile('./public/bkCount.txt', index, function (err) {
+      if (err) throw err;
+      console.log('pic index Saved!');
+      //res.end('ok');
+      }); // ENDS FILE WRITE
+
+});
+app.post('/saveEporner', function (req, res) {
+
+  var data=req.body.data;
+    
+ fs.writeFile('./public/xxx/eporner/eporner.txt', data, function (err) {
+   if (err) throw err;
+   console.log('Eporner Saved!');
+   }); // ENDS FILE WRITE
+
+});
+app.post('/saveXvidTitle', function (req, res) {
+
+  var data=req.body.data;
+    
+ fs.writeFile('./public/xvid/title.txt', data, function (err) {
+   if (err) throw err;
+   console.log('Xvideo title Saved!');
+   }); // ENDS FILE WRITE
+
+});
+
+app.post('/saveEpornerTitle', function (req, res) {
+
+  var data=req.body.data;
+    
+ fs.writeFile('./public/xxx/eporner/title.txt', data, function (err) {
+   if (err) throw err;
+   console.log('Xvideo title Saved!');
+   }); // ENDS FILE WRITE
+
+});
+///////////////////////////////////////////////////
+io.on('connection', function(socket){
+    
+    socket.on('createroom', function(createroom){
+    socket.join(createroom);
+    room = createroom;
+   console.log(socket.id +" joined " + createroom);
+   // console.log('a user connected');
+    var name="ze";
+   // console.log(user.addUser(
+   //   { id: socket.id, name, room }));
+
+  });
+ 
+socket.on('status', function(status){
+  io.emit('status', status);
+  console.log(status);
+});
+
+socket.on('currenttim', function(currenttim){
+  io.in(room).emit('currenttim', currenttim);
+  console.log("TIME: "+currenttim);
+});
+socket.on('toPause', function(currenttime){
+  io.in(room).emit('Pause', currenttime);
+  console.log("TIME to Pause: "+currenttime);
+});
+socket.on('toPlay', function(currenttime){
+  io.in(room).emit('Play', currenttime);
+  console.log("TIME to Play: "+currenttime);
+});
+socket.on('open', function(data){
+  io.in(room).emit('openpage', data);
+  console.log("DATA: "+data);
+});
+
+
+socket.on('disconnect', function () {
+  io.emit('user disconnected');
+  console.log('a user disconnected')
+});
+ID = socket.id;
+console.log('client connected id: ' + socket.id);
+
+  
+});
+
+
+server.listen(PORT, () => console.log(`Listening on ${ PORT }`));

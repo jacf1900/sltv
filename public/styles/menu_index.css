@@ -1,0 +1,152 @@
+body{
+     height:100%;
+     width:1270px;
+ 
+     color: #fff;
+  background: #191c17;
+
+   // background-image: url('https://images.wallpaperscraft.com/image/space_planet_surface_shadow_46631_1280x720.jpg');
+  font: 400 2em 'Fira Sans', sans-serif;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  text-align: center;
+      margin:0px
+      }
+code {
+  color: #e4cb58;
+  font: inherit;
+}
+p {
+  font-size: 35px;
+}
+.side {
+  position: fixed;
+  top: 140px;
+  left: 80px;
+  height: 500px;
+  width: 300px;
+  border: 2px solid #ffa260;
+}
+.side a {
+  display: block;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 0px;
+}
+.conteiner {
+overflow-y:hidden;
+  scroll-behavior: smooth;
+  position: fixed;
+  top: 130px;
+  left: 420px;
+  height: 530px;
+  width: 800px;
+  
+}
+.conteiner a {
+  display: block;
+  font-size: 25px;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 5px;
+}
+.nav {
+      z-index:10000001;
+  position: fixed;
+  top: 665px;
+  left:420px;
+  color: white;
+}
+
+.nav a{
+      z-index:10000001;
+  font-size: 23px;
+  text-decoration: none;
+  border: 2px solid gray;
+  color: white;
+  margin: 10px;
+  padding: 5px 10px 5px 10px;
+}
+#back{
+position: fixed;
+top: 655px;
+left:140px;
+cursor: pointer;
+border: 2px solid #ffa260;
+background:  #e49a65;
+padding: 1px 40px 1px 40px;
+color:black;
+font-size: 35px;
+}
+#back:hover{
+  background: rgb(235, 114, 114);
+  color: yellow;
+}  
+
+
+.btn:hover,
+.btn:focus {
+  animation: btn 1s;
+  box-shadow: 0 0 0 2em rgba(255, 255, 255, 0);
+  background-color: rgb(49, 121, 49);
+  color: yellow;
+}
+
+@keyframes btn {
+  0% {
+    box-shadow: 0 0 0 0 var(--hover);
+  }
+}
+
+
+.btn {
+cursor:pointer;
+  --color: #ffa260;
+  --hover: #e5ff60;
+}
+
+
+button {
+  color: var(--color);
+  transition: 0.25s;
+}
+button:hover, button:focus {
+  border-color: var(--hover);
+  color: #fff;
+}
+
+
+button {
+  
+  background: none;
+  border: 3px solid;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 0.5em 0.9em;
+  font: 400 1.3em 'Fira Sans', sans-serif;
+}
+
+h1 {
+  font-weight: 500;
+}
+
+
+.but{
+  display: block;
+  color: blueviolet;
+}
+
+#hide{
+        position:fixed;
+        top:680px;
+        left:1050px;
+       // z-index:10000000;
+         background: #191c17;
+         color: #191c17;
+    }

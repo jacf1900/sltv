@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+</head>
+
+<style>
+
+body{
+         height:100%;
+         width:1270px;
+     
+         background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+.btn {
+  display:inline-block;
+  width:600px;
+  text-decoration:none;
+  color: transparent;
+  background: none;
+  border: 4px solid;
+  border-radius:12px;
+  border-color:transparent;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 20px;
+  font: 400 1.35em 'Fira Sans', sans-serif;
+  cursor:pointer;
+}
+
+.btn:hover, .btn:focus {
+  border-color: var(--hover);
+   color: yellow;
+  background: green;
+}
+#back{
+        position: fixed;
+        top: 620px;
+        left:315px;
+        width:600px;
+         padding: 5px;
+  font: 400 1.35em 'Fira Sans', sans-serif;
+       
+}
+#back:hover{
+          background: rgb(235, 114, 114);
+          color: yellow;
+}  
+
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#footer{
+        position:fixed;
+        top:600px;
+        left:430px;
+        background:transparent;
+        width:400px;
+        height:75px;
+        overflow:scroll;
+        overflow-x:hidden;
+
+}
+hr.ldw{
+        position:fixed;
+        width:450px;
+        top:570px;
+        left:410px;
+       border: 2px solid white;
+    
+}
+
+#title{
+       display:inline-block;
+       width:600px;
+       color: transparent;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                display: block;
+                position:fixed;
+                top:120px;
+                left:290px;
+                background:transparent;
+                width:700px;
+                height:480px;
+                overflow:scroll;
+                overflow-x:hidden;
+  
+}
+.conteiner a {
+                 
+                  font-size: 32px;
+                  border: 3px solid transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 8px;
+}
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >Music Menu</p> 
+</div>
+
+
+
+<div class="conteiner">
+  
+ 
+<a  id="music01"  onClick="reply_click(); sendUrl('concerts');" class="btn">Live Concerts</a>  
+<a  id="music02"  onClick="reply_click();sendUrl('full');" class="btn first">Full Albuns</a>  
+
+<a  id="music03" style="width:454px;margin-right:0px;" onClick="reply_click();sendUrl('blues');" class="btn first">Blues</a> 
+<a  id="music04" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('blues_list')" class="btn first" >Lists</a>
+
+<a  id="music05" style="width:454px;margin-right:0px;" onClick="reply_click();sendUrl('jazz');" class="btn first">Jazz</a> 
+<a  id="music06" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('jazz_list')" class="btn first" >Lists</a>
+    
+<a  id="music07" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('classic')" class="btn first">Classic Music</a> 
+<a  id="music08" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('classic_list')" class="btn first">Lists</a>
+
+<a  id="music09" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('relax')" class="btn first">Relax Music</a> 
+<a  id="music10" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('relax_list')" class="btn first">Lists</a>
+
+<a  id="music11"  onClick="reply_click();sendUrl('love');" class="btn first">Love Songs</a> 
+<a  id="music12"  onClick="reply_click();sendUrl('slowrock');" class="btn first">Slow Rock</a> 
+<a  id="music13"  onClick="reply_click();sendUrl('rap');" class="btn first">RAP Fight</a> 
+
+<a  id="music14" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('pmb')" class="btn first">PMB Music</a> 
+<a  id="music15" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('pmb_list')" class="btn first">Lists</a>
+
+<a  id="music16" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('boiler')" class="btn first">Boiler Room</a> 
+<a  id="music17" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('boiler_list')" class="btn first">Lists</a>
+
+<a  id="music18" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('majestic')" class="btn first">Majestic Casual</a> 
+<a  id="music19" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('majestic_list')" class="btn first">Lists</a>
+
+
+
+<a id="back" onclick="location.href = './';" class="btn" >BACK</a>
+
+<script>
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+       
+       
+ ///////////////////////////////////
+ 
+function sendUrl(mode){
+         
+         if(mode==="concerts")     location.href='./music/ytmusic?'+pic+'&'+'concerts'+'&'+'mix';
+
+         if(mode==="full")         location.href='./music/ytmusic?'+pic+'&'+'UCXynnXkWjVqGgZo02vCfl9g'+'&'+'user';
+         
+         if(mode==="blues")        location.href='./music/ytmusic?'+pic+'&'+'UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'user';
+         if(mode==="blues_list")   location.href='./music/ytmusic?'+pic+'&'+'UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'list';
+         
+         if(mode==="jazz")         location.href='./music/ytmusic?'+pic+'&'+'UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'user';
+         if(mode==="jazz_list")    location.href='./music/ytmusic?'+pic+'&'+'UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'list';
+         
+         if(mode==="classic")      location.href='./music/ytmusic?'+pic+'&'+'UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'user';
+         if(mode==="classic_list") location.href='./music/ytmusic?'+pic+'&'+'UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'list';
+         
+         if(mode==="relax")        location.href='./music/ytmusic?'+pic+'&'+'UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'user';
+         if(mode==="relax_list")   location.href='./music/ytmusic?'+pic+'&'+'UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'list';
+         
+         if(mode==="slowrock")     location.href='./music/ytmusic?'+pic+'&'+'UC3CX2e-ej3wsG_nA4r4uykg'+'&'+'user';         
+            
+         if(mode==="love")         location.href='./music/ytmusic?'+pic+'&'+'UChR6kXdFtHNPNkIc5S17B2w'+'&'+'user';
+         
+         if(mode==="rap")          location.href='./music/ytmusic?'+pic+'&'+'UCMu5gPmKp5av0QCAajKTMhw'+'&'+'user';
+
+         if(mode==="pmb")          location.href='./music/ytmusic?'+pic+'&'+'UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'user';
+         if(mode==="pmb_list")     location.href='./music/ytmusic?'+pic+'&'+'UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'list';
+       
+         if(mode==="boiler")       location.href='./music/ytmusic?'+pic+'&'+'UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'user';
+         if(mode==="boiler_list")  location.href='./music/ytmusic?'+pic+'&'+'UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'list';
+
+         if(mode==="majestic")     location.href='./music/ytmusic?'+pic+'&'+'UCXIyz409s7bNWVcM-vjfdVA'+'&'+'user';
+         if(mode==="majestic_list")location.href='./music/ytmusic?'+pic+'&'+'UCXIyz409s7bNWVcM-vjfdVA'+'&'+'list';
+         
+        
+}
+
+ 
+ const colorChange = () => {
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+    if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+               console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }  
+   
+   function reply_click(){
+                         var a=(event.srcElement.id);
+                         console.log(a);
+                         var title = document.getElementById(a).textContent;
+                         console.log (title);
+
+
+                         $.ajax({
+                         type:"POST",
+                         url:"http://format.atwebpages.com/php/contador.php",
+                         data:"id=" + a + "&title=" + title,
+                         dataType:"json",
+                         success: function(data) {
+                        // $('.result').append('<ul class="list-group"></ul>');
+                         }
+                         });
+ }
+</script>
+
+</body>
+</html>

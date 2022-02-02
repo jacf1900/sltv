@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+
+<title>Music Menu</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+	
+	
+<style>
+
+.demo-1 {
+ height: 100px;	
+ overflow: hidden;
+ position: fixed;
+ top:-40px;
+ left:0px;
+}
+
+.demo-1 h3 {
+ font-size: 0.5em;
+ color: lime;
+ position: relative;
+ width: 1500px;
+ height: 100%;
+  
+
+ line-height: 80px;
+ text-align: center;
+ /* Starting position */
+ -moz-transform:translateX(100%);
+ -webkit-transform:translateX(100%);	
+ transform:translateX(100%);
+ /* Apply animation to this element */	
+ -moz-animation: demo-1 25s linear infinite;
+ -webkit-animation: demo-1 25s linear infinite;
+ animation: demo-1 25s linear infinite;
+}
+/* Move it (define the animation) */
+@-moz-keyframes demo-1 {
+ 0%   { -moz-transform: translateX(100%); }
+ 100% { -moz-transform: translateX(-100%); }
+}
+@-webkit-keyframes demo-1 {
+ 0%   { -webkit-transform: translateX(100%); }
+ 100% { -webkit-transform: translateX(-100%); }
+}
+@keyframes demo-1 {
+ 0%   { 
+ -moz-transform: translateX(100%); /* Firefox bug fix */
+ -webkit-transform: translateX(100%); /* Firefox bug fix */
+ transform: translateX(100%); 		
+ }
+ 100% { 
+ -moz-transform: translateX(-100%); /* Firefox bug fix */
+ -webkit-transform: translateX(-100%); /* Firefox bug fix */
+ transform: translateX(-100%); 
+ }
+}
+
+
+
+
+
+body{
+     background: #191c17;
+     width:1280px;
+     font-family: Charcoal, Charcoal, sans-serif;
+     justify-content: center;
+     align-content: center;
+     align-items: center;
+     text-align: center;
+}
+
+p{
+      justify-content: center;
+      align-content: center;
+      align-items: center;
+      text-align: center;
+      font-size:46px;
+      left:0%;
+      opacity: 1.0;
+      color:white;
+      line-height:200%;
+}
+
+.btn {
+    
+             background:#0b5b5b;
+             border: 3px solid yellowgreen;
+   
+             color: white;
+             border-radius: 12px;
+             padding: 6px 20px;
+             text-align: center;
+             text-decoration: none;
+             display: inline-block;
+             font-size: 22px;
+             cursor:pointer;
+             margin:5px;
+             z-index:1000000000;
+}
+.btn:hover {
+               background:yellowgreen;
+}
+.backBut{
+              position:fixed;
+              top:680px;
+              left:10px;
+              border: 2px solid gold;
+              border-radius:8px;
+              text-align: center;
+              text-decoration: none;
+            
+              font-size: 23px;
+              width:120px;
+           
+              background: transparent;
+              color:white;
+              cursor:pointer;
+}
+.backBut:hover{
+            background:yellowgreen;
+            color:black;
+}
+
+
+
+
+
+
+#conteiner{
+   
+        position:fixed;
+        top:47px;
+        left:17px;
+        width:1240px;
+        height:620px;
+        background:transparent;
+ 
+        overflow: scroll;
+        overflow-x: hidden;
+}
+#output{
+        
+        position:relative;
+        top:0px;
+        left:15px;
+        width:1230px;
+        height:510px;
+        background:transparent;
+
+}
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+
+#infodw{ 
+          display:none;
+          position:fixed;
+          top:678px;
+          left:100px;
+          font-size:20px;
+          width:300px;
+          background:transparent;
+          border: 2px solid gold;
+          border-radius: 12px;
+          color:white;
+          padding:2px;
+}
+
+#title{
+          display:none;  
+          justify-content: center;
+          align-content: center;
+          align-items: center;
+          text-align: center;
+          padding:0px;
+           left:0%;
+          opacity: 1.0;
+          color:white;
+      
+          background:transparent;
+          color:white;
+         border: 2px solid gold;
+          top:8px;
+          left:200px;
+          font-size:22px;
+          width:900px;
+          height:30px;
+       
+}
+
+.backBut:focus {
+              outline:0;
+}
+
+
+
+.image {
+  display: none;
+
+ 
+}
+.image:hover{
+             background:#96cf2252;
+}
+.thumbs {
+  display: none;
+}
+.Vtitle{
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+</style>	
+</head>
+
+<body>
+ 
+
+<!-- ROLLING TEXT INFO -->           
+ <div class="demo-1">
+ <h3 style="font-size:20px;"> -- to return to this menu when wacthing a video just move your mouse to the top of the screen and a back button option just pop out -- </h3>
+ 
+
+
+<!-- OVERPAGE TXT INFO -->    
+ <input id="title" class="backBut"  />
+            
+ <div id="sed" style="left:1145px;width:80px;" onclick="getBack()"        class="backBut">Exit</div> 
+ <input id="infodw"  style="left:480px" type="button"  class="backbut" value="videos not found" />
+ <div id="sed" style="left:115px;width:180px;" onclick="refresh()"        class="backBut">refresh</div> 
+      
+              
+<!-- GALLERY DISPLAY DIV DINAMIC -->    
+ <div id="conteiner">
+ <div id="output" >
+ </div>
+           
+<!-- HTML END -->
+      
+<script>
+// SCRIPT START //////////////////////////////////////////////
+//////////////////////////////////////////////////////////////
+
+
+function refresh(){
+      console.log("SCROLLLL: " + scroll)
+       if(scroll==='user') {updateFlag=1;get_Svideos(from);}
+       if(scroll==='list') {updateFlag=1;get_Slists(from);}
+       if(scroll==='mix') {updateFlag=1;get_SvideosMix(from);}
+}
+
+function getBack()
+{
+       window.open("./../music-menu", "_self");
+}
+
+/////////////////////////////////////////////////////////////
+
+var updateFlag=1;
+
+function get_SvideosMix(query){
+  var id;
+  var txt;
+                     
+                     if(updateFlag===0){
+                         id=query
+                         console.log("IDflag0: " + id)
+                         txt="./txt/"+id+".txt";
+                         console.log("TXTflag0: " + txt)
+                         readVids(txt,"user");   
+                        }   
+                        if(updateFlag===1){
+                          id=query
+                          id=id.replace('UC','UU');
+                          console.log("IDflag1: " + id)
+                          userSearch ('tag',"full concerts",1);
+                         
+                        }   
+
+}
+function get_Svideos(query){
+  var id;
+  var txt;
+                     
+                     if(updateFlag===0){
+                         id=query
+                         console.log("IDflag0: " + id)
+                         txt="./txt/"+id+".txt";
+                         console.log("TXTflag0: " + txt)
+                         readVids(txt,"user");   
+                        }   
+                        if(updateFlag===1){
+                          id=query
+                          id=id.replace('UC','UU');
+                          console.log("IDflag1: " + id)
+                          userSearch ('userChannel',id,1);
+                        }   
+
+}
+function get_Slists(query){
+
+
+                   if(updateFlag===0){
+                       var id=query
+                       var txt="./txt/"+id+"_list.txt";
+                       readVids(txt,"list");      
+                      }   
+                        if(updateFlag===1){
+                          id=query
+                          userSearch ('userLists',id,1);
+                      }   
+             
+           
+}
+/////////////////////////////////////////////////////////////////////
+// FUNCTION PROC VIDEOS /////////////////////////////////////////////
+
+var proc= function(videos, mode) {
+                                  
+                              $("#output").empty();
+                            //  $("#output").hide();
+                              
+
+              console.log(videos);
+           //    console.log(videos [0].snippet.channelTitle);
+
+           //   var items=videos.items;
+
+            $.each(videos, function(i, item){
+
+if(mode==="user"){
+                var thumb = item.snippet.thumbnails.high.url;
+                var title = item.snippet.title;
+                var desc = item.snippet.description.substring(0,200) + ".....";
+                var vid = item.snippet.resourceId.videoId;
+}
+if(mode==="tags"){
+                var thumb = item.snippet.thumbnails.high.url;
+                var title = item.snippet.title;
+                var desc = item.snippet.description.substring(0,200) + ".....";
+                var vid = item.id.videoId;
+}
+if(mode==="list"){
+                var thumbTest = item.snippet.thumbnails.high;
+                if("high" in item.snippet.thumbnails) thumb = item.snippet.thumbnails.high.url;
+                else thumb = item.snippet.thumbnails.medium.url;
+                var title = item.snippet.localized.title;
+                var desc = item.snippet.description;
+                var vid =   item.id;
+                numVids = item.contentDetails.itemCount;
+                title=title + "    (" + numVids +" videos)";
+}
+
+// add thumbs div
+count ++;
+var div = document.createElement("div");
+div.id='id'+count;
+div.style.position='relative';
+div.style.float = "left";
+div.style.display='inline';
+div.className="thumbs";
+
+document.getElementById("output").appendChild(div);
+//////
+//add title div
+title=title.substring(0,80)
+var div2 = document.createElement("div");
+div2.innerHTML=title
+
+div2.style.position='absolute';
+div2.className="Vtitle";
+div2.style.textAlign= 'center';
+div2.name=vid;
+div2.style.background= '#1b171ca3';
+div2.style.color= 'white';
+div2.style.cursor = "pointer";
+//div2.style.zIndex = "1000";
+
+// add function sendVideo to title div
+div2.addEventListener("click", function(e) {
+                             sendVideo (e.target.name);
+                })
+
+document.getElementById('id'+count).appendChild(div2);
+///////
+// add main image img
+var img = document.createElement("img");
+
+if(m1==0 && m2==0 && m3==0) x = Math.floor((Math.random() * 3) + 1);
+x=2;
+if(x===3) {m3=2; m2=0; m1=0}
+if(x===2) {m2=3; m1=0; m3=0}
+if(x===1) {m1=4; m2=0; m3=0}
+
+if( m3>0 && m2==0 && m1==0) { m3--;img.style.width = "580px";x=0;
+                              div2.style.top= '293px';
+                              div2.style.left= '10px';
+                              div2.style.width= '575px';
+                              div2.style.height= '40px';
+                              div2.style.fontSize='17px';
+}
+if( m2>0 && m3==0 && m1==0) { m2--;img.style.width = "380px";x=0;
+                              div2.style.top= '243px';
+                              div2.style.left= '10px';
+                              div2.style.width= '380px';
+                              div2.style.height= '34px';
+                              div2.style.fontSize='15px';
+}
+if( m1>0 && m2==0 && m3==0) { m1--;img.style.width = "285px";x=0;
+                              div2.style.top= '137px';
+                              div2.style.left= '10px';
+                              div2.style.width= '280px';
+                              div2.style.height= '30px';
+                              div2.style.fontSize='14px';
+}
+
+            img.style.height = "270px";
+            img.style.margin = "6px 8px";
+            img.style.cursor = "pointer";
+            img.src = thumb ;
+            img.style.border = "2px solid white";
+            img.alt=vid;
+            img.className="image";
+           // add function sendVideo to title div  
+            img.addEventListener("click", function(e) {
+                             sendVideo (e.target.alt);
+                })
+                 
+           document.getElementById('id'+count).appendChild(img); 
+          
+
+            });
+
+       $('.image').show();
+       $('.Vtitle').show();
+
+     
+// if call comes from main set scrool to zero e comes from player set scroll to saved scroll
+console.log("FROM " + from)
+
+       if(from==="main") {          
+                     $('#conteiner').scrollTop(0)
+       }
+       if(from==="player") {  
+        console.log("SCROLL " + scroll)        
+                     $('#conteiner').scrollTop(scroll)
+       }
+    
+ 
+      };
+
+// hover functions, scale and change border color on mouse hover
+$(document).on("mouseenter", ".thumbs", function() {
+    $(this).css('margin','0px'); 
+    $(this).css('transform', 'scale(' + 1.06 + ')');
+    
+    var id=($(this).attr('id'));
+    $(this).children('img').css({ "border": "2px solid greenyellow"});
+
+
+    img = document.createElement("img");
+    img.style.position='absolute';
+    img.className="playButton";
+    img.style.textAlign= 'center';
+    img.style.top='130px';
+    img.style.left='180px';
+    img.style.zIndex='1000';
+    img.alt=$(this).children('img').attr('alt');
+    img.style.cursor = "pointer";
+    img.src = './../../../images/playButton.png' ;
+
+    img.addEventListener("click", function(e) {
+                             sendVideo (e.target.alt);
+                })
+
+
+    document.getElementById(id).append(img); 
+   
+});
+// reset values on mouse leave
+$(document).on("mouseleave", ".thumbs", function() {
+    
+   $(this).children('img').css({ "border": "2px solid white"});
+    $(this).css('transform', 'scale(' + 1 + ')');
+    $('.playButton').remove();
+});
+//// FIM DA FUNÇAO PROC  //////////////////////////////////////
+///////////////////////////////////////////////////////////////
+var count=0;
+var x=0;
+var m1=0;
+var m2=0;
+var m3=0;
+///////////////////////////////////////////////////////////////////////
+// FUNCTION TO CALL TVYTUBE SENDING VIDEOID, BACKPIC E SCROLL POSITION 
+function sendVideo(vidId){
+
+    var scrollPos = ($("#conteiner").scrollTop() );
+var roomName="teste";
+    window.open("./tvytube?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+    console.log(vidId)
+     
+}
+///////////////////////////////////////////////////////////////////////       
+//// INICIO DA FUNÇAO SEARCH_USER  ////////////////////////////////////////////////////////////////////////////////////////////// 
+      
+ function userSearch(mode,user,page){
+
+            var userId=user;
+            var order="date";
+            var pages=5;
+            console.log("MODE: " + mode);
+            console.log("USER: " + user);
+
+            functABC(mode,user,pages).then(function(data) {
+    // Run this when your request was successful
+            console.log("RESPOSTA: " + data);
+            if(data==="ok") readVids("./ytube.txt", mode);
+         }).catch(function(err) {
+    // Run this when promise was rejected via reject()
+             console.log(err)
+         })
+           
+}
+////////////
+function functABC(mode,user,pages) {
+   
+    return new Promise(function(resolve, reject) {
+         
+           // var mode=mode;
+            var userId=user;
+            var tag=user; // in tag search tag comes on user
+            var order='date';
+            var pages=5;
+          
+
+      $.ajax({
+        url: '/getChannelVideos',
+        type: 'POST',
+        data: {
+           'mode'  : mode,
+           'userId': userId,
+           'tag': tag,
+           'order' : order,
+           'type' : 'music'
+           },
+        success: function(data) {
+          resolve(data) // Resolve promise and go to then()
+        },
+        error: function(err) {
+          reject(err) // Reject the promise and go to catch()
+        }
+      });
+    });
+  }
+
+/*
+*
+*
+*
+*/
+readVids("./ytube.txt","");
+ 
+  
+ function readVids(txt, mode) {
+
+     $("#header").hide();
+        
+            fetch(txt)
+                .then(response => response.text())
+                .then(data => {
+
+                 //   console.log(data);
+                 
+                    var videos = JSON.parse(data);
+                    console.log(videos);                 
+                    var numVideos = videos.length;
+                    console.log("Numvideos: " + numVideos);
+       
+                 //   videos=videos.items;
+       
+                 if(videos[0].kind === "youtube#playlistItem")  mode="user";                  
+                 if(videos[0].kind === "youtube#playlist")  mode="list";
+                 if(videos[0].kind === "youtube#searchResult")  mode="tags";
+                 if(videos[0].kind === "youtube#searchListResponse")  mode="tags";
+           
+                 if (mode==="tags")
+                 var channelTitle="mix selection"
+                 else   
+                 channelTitle= videos[0].snippet.channelTitle;
+                    console.log("CHANNEL TITLE: " + channelTitle);
+
+
+            
+            
+ console.log("MODO: " + mode);
+
+                     if(mode==="user") $('#infodw').val(numVideos + " videos found");
+                     if(mode==="list") $('#infodw').val(numVideos + " lists found");
+                     if(mode==="tags") $('#infodw').val(numVideos + " videos found");
+                   
+                     $('#infodw').show();
+                     $('#title').show();
+           
+               
+                     console.log("TXT:" + txt.substring(1));   
+                rename(txt.substring(1),mode);
+                
+                if(mode==="user") { $('#title').val( "Videos of channel:  " + channelTitle);proc(videos, "user");}
+                if(mode==="list") { $('#title').val( "Playlists of channel:  " + channelTitle);proc(videos, "list");}
+                if(mode==="tags") { $('#title').val( "Mix Videos Selection");proc(videos, "tags");}
+                
+              //  $("#output").show();
+
+                });
+                
+ }
+
+function rename(txt, mode){
+                        $.ajax({
+                            type: 'POST',
+                            url: '/rename',
+                        
+                            data: {
+                                    filename:txt,
+                                    mode:'music'
+                                  },
+                        });
+}
+
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+      var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
+
+      document.body.style.backgroundImage = "url("+pic+")";
+     
+console.log("PIC: " + pic);
+console.log("FROM: " + from);
+console.log("SCROOL: " + scroll);
+
+       if(scroll != 'user' && scroll !='list') updateFlag=0;
+       if(scroll === 'mix') {updateFlag=0;get_Svideos('full concerts');}
+      
+       if(scroll==='user') {updateFlag=0;get_Svideos(from);}
+       if(scroll==='list') {updateFlag=0;get_Slists(from);}
+     
+
+
+/////////////////////////////////////////////////////////////////////////////////
+
+
+</script>
+
+</body>
+</html>

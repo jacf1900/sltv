@@ -1,0 +1,1096 @@
+[
+  {
+    "kind": "youtube#playlist",
+    "etag": "A3mlnewxtCy4RMZaqlRHGRsK6FA",
+    "id": "PL0SF9WU-7FYKEFy61gBQWC8RXi8s3IZWl",
+    "snippet": {
+      "publishedAt": "2021-08-31T11:32:03Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Charlie Chaplin Playlist | Master Of Comedy | Retrospective",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/3LFyPGtW0OY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/3LFyPGtW0OY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/3LFyPGtW0OY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/3LFyPGtW0OY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/3LFyPGtW0OY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Charlie Chaplin Playlist | Master Of Comedy | Retrospective",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 13
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "_u1HldPsuQRUcTHcOfbSAZwxc5s",
+    "id": "PL0SF9WU-7FYJNtHTqnrI-8ZSLuxUGk83g",
+    "snippet": {
+      "publishedAt": "2021-08-05T08:58:35Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "👹 Cult Horrors 👹 | Classic Horror Movies Curated By Retrospective",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/L2GSBARUdtI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/L2GSBARUdtI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/L2GSBARUdtI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/L2GSBARUdtI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/L2GSBARUdtI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "👹 Cult Horrors 👹 | Classic Horror Movies Curated By Retrospective",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 37
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "-VyFJ-F1zvlW-ycsFl6X0PVrJUw",
+    "id": "PL0SF9WU-7FYKh2NxWS5hDEgSkB7zOSe0b",
+    "snippet": {
+      "publishedAt": "2021-05-19T11:04:53Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Comedy Movies | Retrospective",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ZOx0L29T0OU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ZOx0L29T0OU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ZOx0L29T0OU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ZOx0L29T0OU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ZOx0L29T0OU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Classic Comedy Movies | Retrospective",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 42
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "rkwfUS_KcRqj8NKZYUt-OEThIAY",
+    "id": "PL0SF9WU-7FYK5jpB8L3DKuYNsItDsDyHg",
+    "snippet": {
+      "publishedAt": "2021-03-18T12:30:57Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Real Discussions With Stars Behind The Movies - Movie Talk",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/xuMuEW_8ZkU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/xuMuEW_8ZkU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/xuMuEW_8ZkU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/xuMuEW_8ZkU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/xuMuEW_8ZkU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Real Discussions With Stars Behind The Movies - Movie Talk",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 16
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "84pOnFdsdM1oNJRv36e07jnXg8o",
+    "id": "PL0SF9WU-7FYKe1OIyAi-UV4fvERYshWO9",
+    "snippet": {
+      "publishedAt": "2021-02-12T16:43:15Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Be My Valentine? | Classic Romance Movies Marathon | Retrospective",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/mSUWMX5-K3U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/mSUWMX5-K3U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/mSUWMX5-K3U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/mSUWMX5-K3U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/mSUWMX5-K3U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Be My Valentine? | Classic Romance Movies Marathon | Retrospective",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 10
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "f3ewzNoNHAGI41uBKMM5Onv5MrI",
+    "id": "PL0SF9WU-7FYJ7B4xeAGmrChmAJQ9-PYZP",
+    "snippet": {
+      "publishedAt": "2021-01-29T11:03:25Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The Western Collection - Retrospective Full Movies",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/68jYJBnF2OE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/68jYJBnF2OE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/68jYJBnF2OE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/68jYJBnF2OE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/68jYJBnF2OE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The Western Collection - Retrospective Full Movies",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 23
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "id-MLjSObWarL2RCm6OL4WTgHAE",
+    "id": "PL0SF9WU-7FYI4RMX4UQdPcsRmcyTceoE_",
+    "snippet": {
+      "publishedAt": "2021-01-29T10:56:10Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The Blaxploitation Collection - Retrospective Full Movies",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1SzAZR-7WyY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/1SzAZR-7WyY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/1SzAZR-7WyY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1SzAZR-7WyY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1SzAZR-7WyY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The Blaxploitation Collection - Retrospective Full Movies",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "J4oy_QmFff83i4GaepkteEpoHeQ",
+    "id": "PL0SF9WU-7FYLs1Q-6QILf-zcySgo6C4wx",
+    "snippet": {
+      "publishedAt": "2021-01-25T15:43:50Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Cult Classics Directed By Roger Corman",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/51WLuTlty6A/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/51WLuTlty6A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/51WLuTlty6A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/51WLuTlty6A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/51WLuTlty6A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Cult Classics Directed By Roger Corman",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "Kz3x47y3VMiZCqdtNIeyZbl4mHg",
+    "id": "PL0SF9WU-7FYIcfYHgpIFcWAoet9WWQfGI",
+    "snippet": {
+      "publishedAt": "2020-11-17T09:49:33Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Musicals - Retrospective",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/okrdwzBoaEs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/okrdwzBoaEs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/okrdwzBoaEs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/okrdwzBoaEs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/okrdwzBoaEs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Classic Musicals - Retrospective",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 22
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "uwME-0xc4M7FqKPwAwWpNSN0Fc0",
+    "id": "PL0SF9WU-7FYLIXEO7VzfX6LYw1Z2tbOut",
+    "snippet": {
+      "publishedAt": "2020-09-02T15:51:34Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Cartoon Classics",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/JzhHmz4Ydr0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/JzhHmz4Ydr0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/JzhHmz4Ydr0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/JzhHmz4Ydr0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/JzhHmz4Ydr0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Cartoon Classics",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 1
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "yuOSg1hi5sa-7FJ0XwRK6X2RbOc",
+    "id": "PL0SF9WU-7FYKviSqUXU4iE1scXG_y_cHc",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:52:50Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 20s Collection - Retrospective",
+      "description": "Iconic movies from the 1920s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/pvg2Ky02_VU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/pvg2Ky02_VU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/pvg2Ky02_VU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/pvg2Ky02_VU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/pvg2Ky02_VU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 20s Collection - Retrospective",
+        "description": "Iconic movies from the 1920s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 11
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "yu_NO2IliJkavjr6yn7M2RSm-mU",
+    "id": "PL0SF9WU-7FYL7mMdg5Sx4QyVOivuD4NXH",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:50:24Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 60s Collection - Retrospective",
+      "description": "Iconic movies from the 1960s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/_y6lrUY_y_g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/_y6lrUY_y_g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/_y6lrUY_y_g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/_y6lrUY_y_g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/_y6lrUY_y_g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 60s Collection - Retrospective",
+        "description": "Iconic movies from the 1960s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 29
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "sZ2B6vg3IfCePvuP0SOpLtHr7UY",
+    "id": "PL0SF9WU-7FYLsgspFW8ZfcMevSV5vlcE7",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:48:21Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 30s Collection - Retrospective",
+      "description": "Iconic movies from the 1930s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/QmX4BJGcEp8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/QmX4BJGcEp8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/QmX4BJGcEp8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/QmX4BJGcEp8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/QmX4BJGcEp8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 30s Collection - Retrospective",
+        "description": "Iconic movies from the 1930s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 39
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "IEI8bG--O4OzXyGXPVBBWh6vT7A",
+    "id": "PL0SF9WU-7FYK-Ye6T6qs5vFEWy2_vL1a2",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:47:01Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 80s Collection - Retrospective",
+      "description": "Iconic movies from the 1980s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/dqX6poSBXh8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/dqX6poSBXh8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/dqX6poSBXh8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/dqX6poSBXh8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/dqX6poSBXh8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 80s Collection - Retrospective",
+        "description": "Iconic movies from the 1980s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "q0dXLS0A9qNd8PeHE_95aA1oOrM",
+    "id": "PL0SF9WU-7FYLSesBomrMc_TO_MveofF0X",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:46:05Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 70s Collection - Retrospective",
+      "description": "Iconic movies from the 1970s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 70s Collection - Retrospective",
+        "description": "Iconic movies from the 1970s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 46
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "4bMYbTpaUknfC10dNfdHzKhFO3w",
+    "id": "PL0SF9WU-7FYL3FiqjTTkgfLpnqmG1TJQd",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:44:38Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 50s Collection - Retrospective",
+      "description": "Iconic movies from the 1950s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/A_iP1kqcbpc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/A_iP1kqcbpc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/A_iP1kqcbpc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/A_iP1kqcbpc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/A_iP1kqcbpc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 50s Collection - Retrospective",
+        "description": "Iconic movies from the 1950s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 28
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "EQ7dbHQT-lGybo2HZwRwBoSxaoY",
+    "id": "PL0SF9WU-7FYINLb0GlmODdp1MA4uhI9SI",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:43:16Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 40s Collection - Retrospective",
+      "description": "Iconic movies from the 1940s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/YPOaSfH2TwY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/YPOaSfH2TwY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/YPOaSfH2TwY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/YPOaSfH2TwY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/YPOaSfH2TwY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 40s Collection - Retrospective",
+        "description": "Iconic movies from the 1940s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 52
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "VhfDqwUiDR6f8iNXU1LTO8HbB-A",
+    "id": "PL0SF9WU-7FYIP8OQAMrij08LVsS81CtY4",
+    "snippet": {
+      "publishedAt": "2020-07-20T15:41:46Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "The 90s Collection - Retrospective",
+      "description": "Iconic movies from the 1990s!",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ojj12aA9J64/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ojj12aA9J64/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ojj12aA9J64/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ojj12aA9J64/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ojj12aA9J64/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "The 90s Collection - Retrospective",
+        "description": "Iconic movies from the 1990s!"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "4FqLwZFBRU0-9TEJMq5INffRH4c",
+    "id": "PL0SF9WU-7FYLrQNIOUQLn3bRxNdK3sL5C",
+    "snippet": {
+      "publishedAt": "2018-09-13T23:37:23Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "British Film Noir",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/8qVRnvDsPMk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/8qVRnvDsPMk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/8qVRnvDsPMk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/8qVRnvDsPMk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/8qVRnvDsPMk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "British Film Noir",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 17
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "-LU0toe7UrIDt-NX-3jl0ttfF5g",
+    "id": "PL0SF9WU-7FYK4NzdzvmZzzPtxzWRvXC2M",
+    "snippet": {
+      "publishedAt": "2018-08-27T20:05:58Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Thrillers",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Classic Thrillers",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 30
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "jkOh2b3zCiVKNKKRYocNtYchqlA",
+    "id": "PL0SF9WU-7FYJwDe6vkWT-NH4TPrQ3aAl0",
+    "snippet": {
+      "publishedAt": "2018-07-11T16:28:58Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Movies in Technicolour",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/BR4-PADx-V0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Movies in Technicolour",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 41
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "GpJn1Drd1bjhGKjA_9EH9XLHL_A",
+    "id": "PL0SF9WU-7FYJD93oLw6t65aB62rBfwzLj",
+    "snippet": {
+      "publishedAt": "2018-07-11T16:27:53Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Black and White Movies",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/i1m9OOPFxfI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/i1m9OOPFxfI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/i1m9OOPFxfI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/i1m9OOPFxfI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/i1m9OOPFxfI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Black and White Movies",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 132
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "Mv1lTCZ2qnUWhW1Dohq83jgmtPY",
+    "id": "PL0SF9WU-7FYKhtH1E9YEG5d2W-K0NneDO",
+    "snippet": {
+      "publishedAt": "2018-05-25T13:01:03Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Film Clips",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Classic Film Clips",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 97
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "_x3SyaBmiBVqh5wzz-onvuzvSfw",
+    "id": "PL0SF9WU-7FYLle7KIJA6LNDIFbQZBheDz",
+    "snippet": {
+      "publishedAt": "2018-05-25T13:00:18Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Latest Releases",
+      "description": "The latest full movies on Retrospective",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/j7Vn3CP6hUI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/j7Vn3CP6hUI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/j7Vn3CP6hUI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/j7Vn3CP6hUI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/j7Vn3CP6hUI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective",
+      "localized": {
+        "title": "Latest Releases",
+        "description": "The latest full movies on Retrospective"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 224
+    }
+  }
+]

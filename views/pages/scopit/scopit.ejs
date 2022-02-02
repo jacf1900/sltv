@@ -1,0 +1,715 @@
+<html>
+  <head>
+  
+  
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <style>
+    body{
+      background-color:black;
+    }
+    #main{
+         top:0px;
+        left:90px;
+        position:fixed;
+        background:rgba(255, 255, 255, 0.1);
+        width:985px;
+        height:720px;
+        overflow:scroll;
+        overflow-x:hidden;
+    }
+    #container{
+                 top:30px;
+        left:15px;
+        position:relative;
+        background:transparent;
+        width:600px;
+        height:650px;
+      //  overflow:scroll;
+      //  overflow-x:hidden;
+    }
+
+    #container2{
+                 top:-620px;
+        left:495px;
+        position:relative;
+        background:transparent;
+        width:600px;
+        height:650px;
+       // overflow:scroll;
+       // overflow-x:hidden;
+    }
+    
+    
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+  
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#ref{
+    position: fixed;
+    top: 540px;
+    left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#ref:focus{
+    outline: 0 !important;
+}
+#ref:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#top{
+    position: fixed;
+    top: 400px;
+    left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#top:focus{
+    outline: 0 !important;
+}
+#top:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#bot{
+    position: fixed;
+    top: 460px;
+    left: 1110px;
+    width:150px;
+    font-size: 22px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#bot:focus{
+    outline: 0 !important;
+}
+#bot:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+}
+#bback{
+    position: fixed;
+    top: 650px;
+    left: 1110px;
+    font-size: 25px;
+    width:150px;
+    padding: 0.4em 0.7em;
+    border-radius: 20px;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#bback:focus{
+    outline: 0 !important;
+}
+#bback:hover{
+    outline: 0 !important;
+    background: rgb(49, 121, 49);
+    color: white !important;
+    border-color:white!important;
+  
+}
+#title{
+          font-family:helvetica_neue_boldcond,Arial,sans;
+          position:relative;
+          font-size:45px;
+          left:180px;
+          top:15px;
+          width:600px;
+          padding:5px 15px 5px 15px;
+           border: 2px solid yellow;
+            border-radius:20px;
+            color:black;
+            text-align:center;
+     content-align:center;
+}
+
+#link{
+      display:inline-block;
+      width:437px;
+      font-size:16px;
+}
+
+#butx1 {
+    display:inline;
+    position:relative;
+    top:-4px;
+     text-decoration:none;
+     text-align:left;
+     content-align:left;
+						       
+                                 left:-120px;
+						          color:yellow; 
+                                  background: rgb(105, 154, 105);
+						          cursor:pointer;
+						          font-size:15px;
+                                  padding:5px 10px;
+                                  margin-left:00px;
+						          border:2px solid white;
+                                
+    border-radius: 8px;
+    z-index:10000000;
+}
+#butx1:hover {
+            background:yellowgreen;
+            color:black;
+}
+
+#titleTxt{
+          font-family:helvetica_neue_boldcond,Arial,sans;
+          position:relative;
+          font-size:20px;
+          left:20px;
+          top:25px;
+          width:900px;
+          padding:5px 15px 5px 15px;
+          
+            color:black;
+}
+  </style>
+
+  </head>
+  
+  <body>
+    <div id="main" > 
+    
+        <div id="title" class="btn">Group Gifts and Freebies</div>
+        <div id="titleTxt" class="btn">teleport dont open in 5s means that is not avaible -- refresh to get recent content, estimated time 10s </div>
+    
+    <div id="container" >
+         
+    
+    
+     </div>
+    
+    
+     <div id="container2" >  </div>
+      </div>
+
+       <button id='bback'onclick="goBack()" class="btn" >BACK</button>
+       <button id='ref'onclick="ref()" class="btn" >REFRESH</button>
+        <button id='top'onclick="pageTop()" class="btn" >TOP</button>
+         <button id='bot'onclick="pageBot()" class="btn" >BOTTOM</button>
+
+         
+         <script>
+     
+function goBack() {
+                       window.location.href = './../'; 
+}
+
+function pageTop(){
+                        $('#main').animate({scrollTop: '0px'}, 2000);
+}
+function pageBot(){
+                        $('#main').animate({scrollTop: 50000}, 2000);
+}
+
+
+function readSite(){
+
+    fetch('./site.txt')
+                    .then(response => response.text())
+                    .then(data => {
+                                 console.log(data);
+                                 
+             var linkCode=(data.substr(0, data.indexOf('?')) ) ;
+               link1 = (decodeURIComponent(linkCode));
+               link1=link1.substring(38);
+               link1="secondlife:/" + link1;
+               console.log("LLINK: "+link1);     
+
+                window.location.href = link1; 
+                
+                 }); 
+}                  
+posts(true);
+function ref(){
+
+                         $("#container").empty();
+                         $("#container2").empty();
+  
+                         posts(false);
+
+}
+function posts(mode){
+                           
+                          
+                $.ajax({
+                            type: 'GET',
+                            url: 'http://slwebtv.epizy.com/scopit/gifts.phpp',
+                            dataType: 'json',
+                            async: mode,
+                            data: {
+                               
+                            
+                            },
+
+                            success: function (obj, textstatus) {
+                                if( !('error' in obj) ) {
+                                    yourVariable = obj.result;
+                                    console.log(yourVariable);
+                                }
+                                else {
+                                    console.log(obj.error);
+                                }
+                            }
+                        });
+                         readVids(); 
+}
+
+
+
+function getLm(link){
+
+                $.ajax({
+                            type: 'GET',
+                            url: './site.php',
+                            dataType: 'json',
+                            async: false,
+                            data: {
+                                    url:link
+                            
+                            },
+
+                            success: function (obj, textstatus) {
+                                if( !('error' in obj) ) {
+                                    yourVariable = obj.result;
+                                    console.log(yourVariable);
+                                }
+                                else {
+                                    console.log(obj.error);
+                                }
+                            }
+
+                             
+                        });
+
+                        
+}
+
+
+$(document).on("click", ".bt", function() {
+
+      if ($(this).hasClass("bt")) {
+       var query = $(this).text();
+
+       console.log(query);
+       getLm(query);
+       readSite();
+      }
+      });
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////
+function addHtmlContainer1()
+{
+
+
+
+// TOP DIV ///////////////////////////////////////////////////////////////////////    
+var div = document.createElement("div");
+div.style.width = "397px";
+div.style.height = "45px";
+div.style.background = "white";
+//div.style.color = "white";
+div.style.backgroundRepeat = "no-repeat";
+div.style.backgroundPosition = "15px 15px";
+div.style.paddingTop = "30px";
+div.style.paddingLeft = "70px";
+div.style.fontSize = "15px";
+div.style.borderBottom = "1px solid";
+div.innerHTML = "Scooped by satus";
+div.style.backgroundImage = "url('https://img.scoop.it/j4IDHXvwMzPpAfHKwFTQjey7_ZqweuUDvdarVjaIR5c=')";
+document.getElementById("container").appendChild(div);
+
+// TITLE DIV /////////////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.style.fontFamily="helvetica_neue_boldcond,Arial,sans";
+div.style.fontSize = "25px";
+div.style.width = "437px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "50";
+div.style.padding = "5px 15px 5px 15px";
+div.innerHTML = title;
+document.getElementById("container").appendChild(div);
+
+// IMAGE DIV //////////////////////////////////////////////////////////////////////
+var img = document.createElement("img");
+            img.style.width = "467px";
+            img.src = image ;
+            var src = document.getElementById("container");
+            src.appendChild(img);
+//////////
+
+// LINK DIV ////////////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.id="link";
+div.style.fontFamily="Roboto,sans-serif";
+
+//div.style.width = "637px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "600";
+div.style.lineHeight="1.4";
+div.style.padding = "15px 15px 15px 15px";
+div.innerHTML = "Post: " + date ;
+document.getElementById("container").appendChild(div);
+
+
+
+var but = "butx"+1;
+                     var $button = $("<input type='button' class='btn bt' />");
+                     $button.val("TELEPORT");
+                     $button.attr('id',but); 
+                     $button.text(link); 
+                      
+                     $("#container").append($button);
+
+
+
+                    
+// DESCRIPTION DIV /////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.style.fontFamily="Roboto,sans-serif";
+div.style.fontSize = "16px";
+div.style.width = "437px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "00";
+div.style.lineHeight="1.4";
+div.style.padding = "0px 15px 15px 15px";
+div.innerHTML = desc;
+document.getElementById("container").appendChild(div);
+
+// COMENT DIV ///////////////////////////////////////////////////////////////
+
+if(coment==null) coment="No comments";
+console.log(coment);
+var div = document.createElement("div");
+div.style.color = "black";
+div.style.width = "407px";
+//div.style.height = "30px";
+div.style.backgroundPosition = "15px 15px";
+div.style.fontFamily="Roboto,sans-serif";
+div.style.backgroundRepeat = "no-repeat";
+div.style.backgroundColor = "#f2f2f1";
+div.style.padding = "15px 10px 10px 50px";
+div.style.margin = "0px 0px 0px 0px";
+div.style.fontSize = "15px";
+div.innerHTML =coment;
+
+div.style.backgroundImage = "url('https://d1uszyxwp7gk2r.cloudfront.net/resources/img/v3/white_quote.png')";
+document.getElementById("container").appendChild(div);
+
+var div = document.createElement("div");
+
+div.style.width = "467px";
+div.style.height = "15px";
+div.style.backgroundColor = "white";
+div.style.margin = "0px 0px 15px 0px";
+document.getElementById("container").appendChild(div);
+
+
+}
+//// SECOND CONTAINER
+function addHtmlContainer2()
+{
+// TOP DIV ///////////////////////////////////////////////////////////////////////    
+var div = document.createElement("div");
+div.style.width = "397px";
+div.style.height = "45px";
+div.style.background = "white";
+//div.style.color = "white";
+div.style.backgroundRepeat = "no-repeat";
+div.style.backgroundPosition = "15px 15px";
+div.style.paddingTop = "30px";
+div.style.paddingLeft = "70px";
+div.style.fontSize = "15px";
+div.style.borderBottom = "1px solid";
+div.innerHTML = "Scooped by satus";
+div.style.backgroundImage = "url('https://img.scoop.it/j4IDHXvwMzPpAfHKwFTQjey7_ZqweuUDvdarVjaIR5c=')";
+document.getElementById("container2").appendChild(div);
+
+// TITLE DIV /////////////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.style.fontFamily="helvetica_neue_boldcond,Arial,sans";
+div.style.fontSize = "25px";
+div.style.width = "437px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "50";
+div.style.padding = "5px 15px 5px 15px";
+div.innerHTML = title;
+document.getElementById("container2").appendChild(div);
+
+// IMAGE DIV //////////////////////////////////////////////////////////////////////
+var img = document.createElement("img");
+            img.style.width = "467px";
+            img.src = image ;
+            var src = document.getElementById("container2");
+            src.appendChild(img);
+//////////
+
+// LINK DIV ////////////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.id="link";
+div.style.fontFamily="Roboto,sans-serif";
+
+//div.style.width = "637px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "600";
+div.style.lineHeight="1.4";
+div.style.padding = "15px 15px 15px 15px";
+div.innerHTML = "Post: " + date ;
+document.getElementById("container2").appendChild(div);
+
+
+
+var but = "butx"+1;
+                     var $button = $("<input type='button' class='btn bt' />");
+                     $button.val("TELEPORT");
+                     $button.attr('id',but); 
+                     $button.text(link); 
+                      
+                     $("#container2").append($button);
+
+                   
+// DESCRIPTION DIV /////////////////////////////////////////////////////////////
+var div = document.createElement("div");
+div.style.fontFamily="Roboto,sans-serif";
+div.style.fontSize = "16px";
+div.style.width = "437px";
+//div.style.height = "100px";
+div.style.background = "white";
+div.style.color = "black";
+div.style.fontWeight = "00";
+div.style.lineHeight="1.4";
+div.style.padding = "0px 15px 15px 15px";
+div.innerHTML = desc;
+document.getElementById("container2").appendChild(div);
+
+// COMENT DIV ///////////////////////////////////////////////////////////////
+
+if(coment==null) coment="No comments";
+console.log(coment);
+var div = document.createElement("div");
+div.style.color = "black";
+div.style.width = "407px";
+//div.style.height = "30px";
+div.style.backgroundPosition = "15px 15px";
+div.style.fontFamily="Roboto,sans-serif";
+div.style.backgroundRepeat = "no-repeat";
+div.style.backgroundColor = "#f2f2f1";
+div.style.padding = "15px 10px 10px 50px";
+div.style.margin = "0px 0px 0px 0px";
+div.style.fontSize = "15px";
+div.innerHTML =coment;
+
+div.style.backgroundImage = "url('https://d1uszyxwp7gk2r.cloudfront.net/resources/img/v3/white_quote.png')";
+document.getElementById("container2").appendChild(div);
+
+var div = document.createElement("div");
+
+div.style.width = "467px";
+div.style.height = "15px";
+div.style.backgroundColor = "white";
+div.style.margin = "0px 0px 15px 0px";
+document.getElementById("container2").appendChild(div);
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+var videos;
+var title;
+var desc;
+var image;
+var coment;
+var link;
+var date;
+
+function readVids() {
+                                  fetch('./gifts.txt')
+                                   .then(response => response.text())
+                                   .then(data => {
+                                                 //   console.log(data);
+                                                     videos = JSON.parse(data);
+                                                   console.log(data[0]);
+                                         proc(videos);
+                                          
+                                         
+                                    });
+
+                                     
+    }
+                   
+            
+
+function proc(videos)
+{
+    var c=1;
+     $.each(videos, function(i, item){
+                                      
+                                         title = item.titl;
+                                          desc = item.desc;
+                                          image = item.imag;
+                                          coment=item.comdesc;
+                                          link=item.link;
+                                          date=item.date;
+
+                                      //     console.log("TITLE: " + title);
+                                           if(c==1) {addHtmlContainer1(); c=2;} else if(c==2) {addHtmlContainer2(); c=1;}             
+                                       });
+}
+
+ /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+      var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+       
+       // Store
+        //  sessionStorage.setItem("pic", pic);
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";      
+ ///////////////////////////////////////////////////////////////////////////////
+
+ const colorChange = () => {
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+   
+    console.log(`${getHSL()} `);
+    
+    
+   
+    
+   
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./../colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                             
+                                     
+           
+                                     
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+               console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }             
+         
+         </script>         
+         
+</body>
+</html>

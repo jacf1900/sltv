@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+    <head prefix="og: http://ogp.me/ns#">
+        <meta charset="UTF-8">
+      
+    <meta name="viewport" content="width=1280">
+       
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> 
+       
+
+<style>
+#header1 h1{
+  position:fixed;
+  top:40px;
+  left:330px;
+  color:goldenrod;
+  font-size:45px;
+  
+  
+}
+body{
+             height:100%;
+         width:1270px;
+         color: #fff;
+      
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+#radio{
+    position:fixed;
+    top:220px;
+    left:320px;
+}
+
+#bback{
+    position: fixed;
+    top: 620px;
+    left: 1110px;
+    font-size: 30px;
+    padding: 0.5em 0.9em;
+    border-radius: 25%;
+     border: 3px solid orange;
+    color: orange;
+    background:transparent;
+    
+}
+#bback:hover,
+.btn:focus {
+  animation: btn 1s;
+  box-shadow: 0 0 0 2em rgba(255, 255, 255, 0);
+  background: rgb(49, 121, 49);
+  color: yellow;
+  border-color:yellow;
+}
+
+@keyframes btn {
+  0% {
+    box-shadow: 0 0 0 0 var(--hover);
+  }
+}
+
+
+.btn {
+cursor:pointer;
+  --color: #ffa260;
+  --hover: #e5ff60;
+  
+}
+#title{
+        position:fixed;
+        top:400px;
+         justify-content: center;
+    align-content: center;
+    align-items: center;
+    text-align: center;
+    font-size:46px;
+      left:0%;
+ }
+</style>
+</head>
+
+
+
+<body>
+        
+    <div id='header1'>
+        <h1>Radio Stream´s from Second Life</h1>
+    </div>          
+
+<div id='radio'> 
+
+
+
+    <script type="text/javascript" src="https://hosted.muses.org/mrp.js"></script>
+    <script type="text/javascript">
+      
+    /////////////////////////////////////////////////////////////////////////////////
+    // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+      var queryString = decodeURIComponent(window.location.search); //parsing 
+          queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+       
+        
+      var url_link=(queries[0]); // GET THE RADIO LINK FROM THE URL
+      var station_name=(queries[1]); // GET THE RADIO NAME FROM THE URL
+  
+  
+    MRP.insert({
+    'url':url_link,
+    'codec':'mp3',
+    'volume':100,
+    'autoplay':true,
+    'buffering':1,
+    'title':station_name,
+    'welcome':'Welcome',
+    'bgcolor':'#FFFFFF',
+    'skin':'retro',
+    'width':869,
+    'height':459
+    });
+    </script>
+    
+     
+ 
+  
+
+       <button id='bback'onclick="goBack()" class="btn" >BACK</button>
+       
+       <script>
+function goBack() {
+                       window.location.href = './sl-radio'; 
+}
+
+     $('#title').html(station_name);
+     
+     
+
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+       
+       
+      
+ 
+    
+
+</script>
+
+     </body>
+
+    

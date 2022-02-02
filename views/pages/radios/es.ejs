@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+    <head prefix="og: http://ogp.me/ns#">
+        <meta charset="UTF-8">
+        
+        <meta name="viewport" content="width=1280">
+      
+    
+        <link rel="stylesheet" href="./../styles/radios.css">
+        <link rel="stylesheet" href="./../styles/menu_index.css">
+
+        <script>
+            window._trackJs = {
+                console: {
+                    display: !1
+                },
+                enabled: 7E-4 > Math.random() ? !0 : !1,
+                token: "73faad723c2e459eafb494db926fccb4",
+                version: "5.0.3"
+            };
+            window.ga = window.ga || function() {
+                (ga.q = ga.q || []).push(arguments)
+            }
+            ;
+            ga.l = +new Date;
+            ga("create", "UA-43921502-1", "auto");
+            ga("set", {
+                anonymize_ip: !0,
+                cookie_domain: "emisora.org.es"
+            });
+            ga("send", "pageview");
+            setTimeout(function() {
+                ga("send", "event", "Read", "60 seconds")
+            }, 6E4);
+            window.SM2_DEFER = !0;
+            var webradioConfig = {
+                countryCode: "ES",
+                debugMode: 0,
+                domainID: 38,
+                languageCode: "es",
+                slugDomain: "emisora-org-es",
+                slugFavorites: "favoritos",
+                urlApi: "https://api.webrad.io/",
+                urlStatic: "https://cdn.webrad.io/",
+                algolia: [{
+                    "applicationId": "3ZTZWUB3YF",
+                    "apiKey": "69c38d1d7696f10303d883840d265170"
+                }],
+                dashJs: {
+                    version: "3.1.3"
+                },
+                hlsJs: {
+                    version: "0.14.16"
+                },
+                txt: {
+                    error: "Error",
+                    live: "En vivo",
+                    loading: "Cargando",
+                    mute: "Desactivar o reactivar audio",
+                    no_audio: "Sin audio durante más de un mes, lo comprobamos semanalmente",
+                    play: "Sonar",
+                    popup: "Escuchar aqui",
+                    search_for: "Resultados de la búsqueda de %s",
+                    search_none: "No hay resultados para %s",
+                    start: "Inicio",
+                    stop: "Parar",
+                    volume: "Control de volumen"
+                }
+            };
+        </script>
+       
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bowser/1.9.4/bowser.min.js" crossorigin="anonymous" defer></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/hogan.js/3.0.2/hogan.min.js" crossorigin="anonymous" defer></script>
+        <script src="https://polyfill.io/v3/polyfill.min.js?features=Array.prototype.find%2CArray.prototype.findIndex%2CArray.prototype.forEach%2CArray.prototype.reduce%2CElement.prototype.closest%2CElement.prototype.remove%2Cfetch%2CObject.assign%2CObject.entries" crossorigin="anonymous" defer></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/soundmanager2/2.97a.20170601/script/soundmanager2-nodebug-jsmin.js" crossorigin="anonymous" defer></script>
+        <script src="https://cdn.webrad.io/js/main-5.0.3.min.js" crossorigin="anonymous" defer></script>
+    
+    </head>
+   
+    <body>
+        
+        <div id='header'>
+            <h1>Live radios from Spain</h1>
+        </div>          
+                    
+        <div class="radio-section" id="content-area">
+                        
+                        <div id="radio">
+                            <div class="loading" id="radio-track"></div>
+                                <div class="left-box">
+                                        <div class="text-box">
+                                            <marquee behavior="scroll" direction="left">       <strong class="title" id="radio-title"></strong>
+                                          <strong class="signal" id="radio-signal"></strong>
+                                          </marquee>
+                                        </div>
+                                </div>
+                                <div class="img-box">
+                                    <img id="radio-logo" src="https://cdn.webrad.io/images/spacer.gif" alt="" height="86" importance="high" width="96">
+                                </div>
+                                
+                                <div class="btn-holder">
+                                    <a  id="radio-link" ></a>
+                                    </div>
+                            </div>
+
+                            <div class="radio-player">
+                                <div class="loading" id="radio-controls" src="https://cdn.webrad.io/images/icon-st.png"  width="20" height="40"title="">
+                                  
+                                </div>
+                                <a class="favorite-button" aria-label="Add to favorites / Remove from favorites" title="Add to favorites / Remove from favorites" data-favorite-button disabled>
+                                </a>
+                              
+                            </div>
+
+                              <div class="img-box">
+                                    <img id="radio-logo" src="https://cdn.webrad.io/images/spacer.gif" alt="" height="86" importance="high" width="96">
+                                </div>
+                        </div>
+
+ <ul id="radios">
+                            <li class="item-1">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#los-40-principales" title="Los 40 Principales">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/los-40-principales.png" alt="Los 40 Principales" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-2">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/noticias/#onda-cero" title="Onda Cero">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/onda-cero.png" alt="Onda Cero" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-42">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#oasis-tenerife" title="Oasis FM (Tenerife)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/oasis-tenerife.png" alt="Oasis FM (Tenerife)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-4">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#flaixbac" title="Radio Flaixbac (Barcelona)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/flaixbac.png" alt="Radio Flaixbac (Barcelona)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-5">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#los40classic" title="Los 40 Classic">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/los40classic.png" alt="Los 40 Classic" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-6">
+                                <span>
+                                    <a href="https://emisora.org.es/region/galicia/#galega-coruna" title="Radio Galega (Santiago de Compostela)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/galega-coruna.png" alt="Radio Galega (Santiago de Compostela)" height="66" width="96"></a>   </a>
+                                </span>
+                            </li>
+                            <li class="item-7">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#es" title="esRadio">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/es.png" alt="esRadio" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-8">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#dance-radio" title="Dance Radio">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/dance-radio.png" alt="Dance Radio" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-9">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#chanquete-malaga" title="Chanquete FM (Málaga)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/chanquete-malaga.png" alt="Chanquete FM (Málaga)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-10">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/contemporaneo/#cadena-cien" title="Cadena 100">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/cadena-cien.png" alt="Cadena 100" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-41">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#inolvidable-canaria" title="Inolvidable FM (Gran Canaria)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/inolvidable-canaria.png" alt="Inolvidable FM (Gran Canaria)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-12">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#megastar" title="MegaStar FM">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/megastar.png" alt="MegaStar FM" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-13">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#capital" title="Radio Capital (Girona)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/capital.png" alt="Radio Capital (Girona)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-14">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#cadena-digital" title="Cadena Digital (Málaga)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/cadena-digital.png" alt="Cadena Digital (Málaga)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-14">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/musica-mundial/#europa" title="Europa FM">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/europa.png" alt="Europa FM" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-17">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#7fm-107-5" title="7FM">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/7fm-107-5.png" alt="7FM" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-18">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/musica-latina/#fiesta-mallorca" title="Fiesta FM (Palma de Mallorca)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/fiesta-mallorca.png" alt="Fiesta FM (Palma de Mallorca)" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-19">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#rock-satelite-espana" title="Rock Satélite">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/rock-satelite-espana.png" alt="Rock Satélite" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-20">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#one-mallorca" title="Radio One Mallorca (Palma de Mallorca)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/one-mallorca.png" alt="Radio One Mallorca (Palma de Mallorca)" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-21">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#luz-dalias" title="Radio Luz (Dalías)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/luz-dalias.png" alt="Radio Luz (Dalías)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-22">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#poniente-almeria" title="Radio Poniente (Almería)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/poniente-almeria.png" alt="Radio Poniente (Almería)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-23">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#dance-malaga" title="Dance Radio (Málaga)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/dance-malaga.png" alt="Dance Radio (Málaga)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-24">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#latino-malaga" title="Latino FM (Málaga)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/latino-malaga.png" alt="Latino FM (Málaga)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-25">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#hit-huesca" title="Hit Huesca Radio">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/hit-huesca.png" alt="Hit Huesca Radio" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-26">
+                                   <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#los-40-classic" title="Los 40 Classic">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/los-40-classic.png" alt="Los 40 Classic" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-28">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#dance-zaragoza" title="Radio Dance (Zaragoza)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/dance-zaragoza.png" alt="Radio Dance (Zaragoza)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-29">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#los-40-dance-zaragoza" title="Los 40 Dance (Zaragoza)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/los-40-dance-zaragoza.png" alt="Los 40 Dance (Zaragoza)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-30">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#teletaxi-tarragona" title="Radio TeleTaxi (Tarragona)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/teletaxi-tarragona.png" alt="Radio TeleTaxi (Tarragona)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-31">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/contemporaneo/#kiss-sevilla" title="Kiss FM (Sevilla)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/kiss-sevilla.png" alt="Kiss FM (Sevilla)" height="66" width="96"></a>
+                                </span>
+                            </li>
+                           
+                            <li class="item-33">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#hit-gijon" title="HIT FM (Gijón)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/hit-gijon.png" alt="HIT FM (Gijón)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-34">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#ayn-zaragoza" title="AYN Radio (Zaragoza)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/ayn-zaragoza.png" alt="AYN Radio (Zaragoza)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-35">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#40-mahon" title="40 Principales Menorca (Mahón)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/40-mahon.png" alt="40 Principales Menorca (Mahón)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-36">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#cadena-mahon" title="Cadena Dial Menorca (Mahón)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/cadena-mahon.png" alt="Cadena Dial Menorca (Mahón)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-37">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#inselradio-mallorca" title="Radio Inselradio (Mallorca)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/inselradio-mallorca.png" alt="Radio Inselradio (Mallorca)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-38">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#ultima-mallorca" title="Última Hora ABC Punto Radio (Mallorca)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/ultima-mallorca.png" alt="Última Hora ABC Punto Radio (Mallorca)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="item-39">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/contemporaneo/#radiole" title="Radiolé">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/radiole.png" alt="Radiolé" height="66" width="96"></a>
+                                </span>
+                            </li>
+                            <li class="item-40">
+                                <span>
+                                    <a href="https://emisora.org.es/genero/top-40/#spectrum-mallorca" title="Spectrum FM (Palma de Mallorca)">
+                                        <img class="cover" src="https://cdn.webrad.io/images/logos/emisora-org-es/spectrum-mallorca.png" alt="Spectrum FM (Palma de Mallorca)" height="66" width="96">
+                                    </a>
+                                </span>
+                            </li>
+                        
+                        </ul>
+
+
+
+                            </div>
+                      
+                        <button id='bback'onclick="location.href = './inter-radio';" class="btn" >BACK</button>
+            </main>
+          
+          
+          <script>
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+         console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+       
+       
+      
+ 
+    
+</script>
+    </body>
+</html>
