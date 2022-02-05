@@ -266,71 +266,96 @@ function readSite(){
                 window.location.href = link1; 
                 
                  }); 
-}                  
-posts(true);
+}  
+readVids();                 
+//posts(true);
 function ref(){
 
                          $("#container").empty();
                          $("#container2").empty();
   
-                         posts(false);
+                         posts(mode);
+                        // posts(false);
 
 }
+//// INICIO DA FUNÇAO POSTS  ////////////////////////////////////////////////////////////////////////////////////////////// 
+      
 function posts(mode){
-                           
-                          
-                $.ajax({
-                            type: 'GET',
-                            url: 'http://slwebtv.epizy.com/scopit/gifts.phpp',
-                            dataType: 'json',
-                            async: mode,
-                            data: {
-                               
-                            
-                            },
+          
 
-                            success: function (obj, textstatus) {
-                                if( !('error' in obj) ) {
-                                    yourVariable = obj.result;
-                                    console.log(yourVariable);
-                                }
-                                else {
-                                    console.log(obj.error);
-                                }
-                            }
-                        });
-                         readVids(); 
+          functABCD(mode).then(function(data) {
+           console.log("RESPOSTA: " + data);
+          if(data==="ok") readVids();
+       }).catch(function(err) {
+  // Run this when promise was rejected via reject()
+           console.log(err)
+       })
+         
 }
+////////////
+function functABCD(mode) {
+ 
+  return new Promise(function(resolve, reject) {
+       
+                
 
-
-
-function getLm(link){
-
-                $.ajax({
-                            type: 'GET',
-                            url: './site.php',
-                            dataType: 'json',
-                            async: false,
-                            data: {
-                                    url:link
-                            
-                            },
-
-                            success: function (obj, textstatus) {
-                                if( !('error' in obj) ) {
-                                    yourVariable = obj.result;
-                                    console.log(yourVariable);
-                                }
-                                else {
-                                    console.log(obj.error);
-                                }
-                            }
-
-                             
-                        });
-
-                        
+    $.ajax({
+      url: '/getGifts',
+      type: 'POST',
+      data: {
+         'mode'  : 'mode'
+        
+         },
+      success: function(data) {
+        resolve(data) // Resolve promise and go to then()
+      },
+      error: function(err) {
+        reject(err) // Reject the promise and go to catch()
+      }
+    });
+  });
 }
+/////////////////////////////////////////////////////////////////////////
+//// INICIO DA FUNÇAO GET SITE ////////////////////////////////////////////////////////////////////////////////////////////// 
+      
+function getLm(query){
+          
+
+          functABC(query).then(function(data) {
+           console.log("RESPOSTA: " + data);
+          if(data==="ok") readSite();
+       }).catch(function(err) {
+  // Run this when promise was rejected via reject()
+           console.log(err)
+       })
+         
+}
+////////////
+function functABC(query) {
+ 
+  return new Promise(function(resolve, reject) {
+       
+                
+
+    $.ajax({
+      url: '/getGiftSite',
+      type: 'POST',
+      data: {
+         'url'  : query
+        
+         },
+      success: function(data) {
+        resolve(data) // Resolve promise and go to then()
+      },
+      error: function(err) {
+        reject(err) // Reject the promise and go to catch()
+      }
+    });
+  });
+}
+/////////////////////////////////////////////////////////////////////////
+
+
 
 
 $(document).on("click", ".bt", function() {
@@ -340,7 +365,7 @@ $(document).on("click", ".bt", function() {
 
        console.log(query);
        getLm(query);
-       readSite();
+       
       }
       });
 
@@ -402,7 +427,7 @@ div.style.padding = "15px 15px 15px 15px";
 div.innerHTML = "Post: " + date ;
 document.getElementById("container").appendChild(div);
 
-
+/*
 
 var but = "butx"+1;
                      var $button = $("<input type='button' class='btn bt' />");
@@ -413,7 +438,7 @@ var but = "butx"+1;
                      $("#container").append($button);
 
 
-
+*/
                     
 // DESCRIPTION DIV /////////////////////////////////////////////////////////////
 var div = document.createElement("div");
@@ -432,7 +457,7 @@ document.getElementById("container").appendChild(div);
 // COMENT DIV ///////////////////////////////////////////////////////////////
 
 if(coment==null) coment="No comments";
-console.log(coment);
+//console.log(coment);
 var div = document.createElement("div");
 div.style.color = "black";
 div.style.width = "407px";
@@ -514,7 +539,7 @@ div.style.padding = "15px 15px 15px 15px";
 div.innerHTML = "Post: " + date ;
 document.getElementById("container2").appendChild(div);
 
-
+/*
 
 var but = "butx"+1;
                      var $button = $("<input type='button' class='btn bt' />");
@@ -523,7 +548,7 @@ var but = "butx"+1;
                      $button.text(link); 
                       
                      $("#container2").append($button);
-
+*/
                    
 // DESCRIPTION DIV /////////////////////////////////////////////////////////////
 var div = document.createElement("div");
@@ -542,7 +567,7 @@ document.getElementById("container2").appendChild(div);
 // COMENT DIV ///////////////////////////////////////////////////////////////
 
 if(coment==null) coment="No comments";
-console.log(coment);
+//console.log(coment);
 var div = document.createElement("div");
 div.style.color = "black";
 div.style.width = "407px";
@@ -576,13 +601,16 @@ var coment;
 var link;
 var date;
 
+
+
+
 function readVids() {
                                   fetch('./gifts.txt')
                                    .then(response => response.text())
                                    .then(data => {
                                                  //   console.log(data);
                                                      videos = JSON.parse(data);
-                                                   console.log(data[0]);
+                                                 
                                          proc(videos);
                                           
                                          
@@ -597,16 +625,14 @@ function proc(videos)
 {
     var c=1;
      $.each(videos, function(i, item){
-                                      
-                                         title = item.titl;
+                                          title = item.title;
                                           desc = item.desc;
-                                          image = item.imag;
+                                          image = item.image;
                                           coment=item.comdesc;
-                                          link=item.link;
+                                          link=item.url;
                                           date=item.date;
 
-                                      //     console.log("TITLE: " + title);
-                                           if(c==1) {addHtmlContainer1(); c=2;} else if(c==2) {addHtmlContainer2(); c=1;}             
+                                          if(c==1) {addHtmlContainer1(); c=2;} else if(c==2) {addHtmlContainer2(); c=1;}             
                                        });
 }
 
@@ -622,7 +648,7 @@ function proc(videos)
         //  sessionStorage.setItem("pic", pic);
   // Retrieve
          var pic = sessionStorage.getItem("pic");
-         console.log(pic);
+        // console.log(pic);
 
  
         document.body.style.backgroundImage = "url("+pic+")";      
@@ -641,13 +667,7 @@ function proc(videos)
    
                      
   }
-   
-    console.log(`${getHSL()} `);
-    
-    
-   
-    
-   
+  
 };
 
 /// F4
@@ -669,7 +689,7 @@ function readIndex(){
                          fetch('./../colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                                //console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      

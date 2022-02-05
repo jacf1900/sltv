@@ -17,6 +17,7 @@ const fs = require('fs');
 const bodyParser = require('body-parser');
 
 const voyApi=require('./public/js/voypics_scrap');
+const Scopit=require('./public/js/scopit');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -655,7 +656,62 @@ app.post('/saveEpornerTitle', function (req, res) {
    }); // ENDS FILE WRITE
 
 });
+
+
+app.post('/getGifts', function (req, res) {
+    
+  var videosArray=[];
+  var videos=[];
+ 
+  Scopit.getGifts("https://www.scoop.it/topic/second-life-freebies-und-mehr",  function (error, data){
+       
+    data.forEach((video) => {
+      videos.push(video);
+    });
+ 
+  Scopit.getGifts("https://www.scoop.it/topic/second-life-freebies-und-mehr?page=2",  function (error, data){
+       
+    data.forEach((video) => {
+      videos.push(video);
+    });
+
+  Scopit.getGifts("https://www.scoop.it/topic/second-life-freebies-und-mehr?page=3",  function (error, data){
+              
+   
+        data.forEach((video) => {
+      videos.push(video);
+         });
+
+
+  const resultTxt=(JSON.stringify(videos, null, 2));
+    
+      fs.writeFile('./public/scopit/gifts.txt', resultTxt, function (err) {
+        if (err) throw err;
+        console.log('Scopit Saved!');
+        res.end('ok');
+      }); // ENDS FILE WRITE     
+ })})})
+}) 
 ///////////////////////////////////////////////////
+app.post('/getGiftSite', function (req, res) {
+    
+  var url=req.body.url;
+
+  Scopit.getSite(url,function (error, data){
+
+       console.log("DATA" + data)
+ 
+  const resultTxt=(JSON.stringify(data, null, 2));
+    
+      fs.writeFile('./public/scopit/site.txt', resultTxt, function (err) {
+        if (err) throw err;
+        console.log('Scopit Saved!');
+        res.end('ok');
+      }); // ENDS FILE WRITE     
+    })
+}) 
+///////////////////////////////////////////////////
+
 io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){
