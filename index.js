@@ -18,6 +18,7 @@ const bodyParser = require('body-parser');
 
 const voyApi=require('./public/js/voypics_scrap');
 const Scopit=require('./public/js/scopit');
+const Sl=require('./public/js/sl');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -443,9 +444,10 @@ console.log("ORDER NO INDEX: " + order);
     if (error) { console.log(error);
     } else {
 // GET FIRST 50 VIDEOS 
-var totalResults = (result.pageInfo.totalResults);
+var totalResults = (result.message);
 console.log("TOTAL: " + totalResults)
-      var nextPage = (result.nextPageToken);
+ 
+var nextPage = (result.nextPageToken);
       const videos = [];
   console.log("TO PAGE2: " + nextPage);
       result.items.forEach((video) => {
@@ -584,8 +586,8 @@ app.post('/sl_rename', function (req, res) {
   var filename=req.body.filename;
   var title = req.body.mode;
 
-  var from = './public/sl/' + filename;
-  var to = './public/sl/sl.txt' ;
+  var from = './public/sl/lists/' + filename;
+  var to = './public/sl/lists/sl.txt' ;
        
   console.log('From: '+ from)
   console.log('To' + to)
@@ -598,7 +600,7 @@ fs.copyFile(from, to, (err) => {
 
 fs.writeFile('./public/sl/title.txt', title, function (err) {
   if (err) throw err;
-  console.log('Sl txt Saved!');
+  console.log('Sl Renamed!');
   res.end('ok');
   }); // ENDS FILE WRITE
 
@@ -657,11 +659,10 @@ app.post('/saveEpornerTitle', function (req, res) {
 
 });
 
-
+//// GET GIFTS ///////////////////////////////////////////////////////////////////
 app.post('/getGifts', function (req, res) {
     
-  var videosArray=[];
-  var videos=[];
+   var videos=[];
  
   Scopit.getGifts("https://www.scoop.it/topic/second-life-freebies-und-mehr",  function (error, data){
        
@@ -711,6 +712,178 @@ app.post('/getGiftSite', function (req, res) {
     })
 }) 
 ///////////////////////////////////////////////////
+//// GET SL ///////////////////////////////////////////////////////////////////
+app.post('/getSl', function (req, res) {
+    
+  var url1=req.body.url;
+  var txtFile=req.body.txtFile;
+  var url=url1 
+ // console.log("UURRLL:" + url )
+  var videos=[];
+  var endFlag=0;
+
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+     
+      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
+      console.log("SIZE1 " + data.length)
+  
+  if(data.length===0)  { endFlag=1}
+     url=url1+'/2';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video);  console.log("DATA2 " + video)});
+     console.log("SIZE2 " + data.length)
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/3';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+      
+     data.forEach((video) => { videos.push(video);  console.log("DATA3 " + video)});
+     console.log("SIZE3 " + data.length)
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/4';  
+      
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video);  console.log("DATA4 " + video)});
+     console.log("SIZE4 " + data.length)
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/5';
+    
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA5 " + video)});
+     console.log("SIZE5 " + data.length)
+
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/6';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA6 " + video)});
+     console.log("SIZE6 " + data.length) 
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/7';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA7 " + video)});
+     console.log("SIZE7 " + data.length)
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/8';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA8 " + video)});
+     console.log("SIZE8 " + data.length)
+  
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/9';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA9 " + video)});
+     console.log("SIZE9 " + data.length)
+
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/10';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA10 " + video)});
+     console.log("SIZE10 " + data.length)
+
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/11';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA10 " + video)});
+     console.log("SIZE11 " + data.length)
+
+     if(data.length===0)  { endFlag=1}
+     url=url1+'/12';
+
+     Sl.getSlThumbs(url, endFlag,  function (error, data){
+   
+     data.forEach((video) => { videos.push(video); console.log("DATA10 " + video)});
+     console.log("SIZE12 " + data.length)
+     
+
+
+ const resultTxt=(JSON.stringify(videos, null, 2));
+   
+     fs.writeFile('./public/sl/slUrls.txt', resultTxt, function (err) {
+       if (err) throw err;
+       console.log('SL Urls Saved!');
+       res.end('ok');
+     }); // ENDS FILE WRITE     
+
+})
+})
+})
+})
+})
+})
+})
+})
+})
+})
+}) //second query
+}) //first query
+}) 
+
+///////////////////////////////////////////////////
+//// GET SL THUMBS///////////////////////////////////////////////////////////////////
+app.post('/getSlThumbs', function (req, res) {
+
+  var url=[];
+  var videos=[];
+  var txtFile=req.body.txtFile;
+      url=req.body.url;
+  
+
+      url=JSON.parse(url)
+      var urlSize=url.length;
+  console.log("NUM VIDEOS:" + urlSize )
+  console.log("TXT FILE:" + txtFile )
+
+  url.forEach(function (item, index){
+
+     Sl.getSlTp(item,  function (error, data){
+      
+        data.forEach((video) => { videos.push(video); });
+
+            if(videos.length===urlSize)  
+              {
+                const resultTxt=(JSON.stringify(videos, null, 2));
+
+                fs.writeFile('./public/sl/lists/'+txtFile, resultTxt, function (err) {
+                  if (err) throw err;
+                  console.log('SL thumbs Saved! to lists folder');
+               //   res.end('ok');
+                }); // ENDS FILE WRITE    
+          
+                 fs.writeFile('./public/sl/lists/sl.txt', resultTxt, function (err) {
+                  if (err) throw err;
+                  console.log('SL thumbs Saved! to sl.txt');
+                  res.end('ok');
+                }); // ENDS FILE WRITE    
+              } // ENDS IF 
+     
+        }) // ENDS FOREACH
+
+      }) // ENDS GETSLTP
+ 
+})// POST END
+
 
 io.on('connection', function(socket){
     
