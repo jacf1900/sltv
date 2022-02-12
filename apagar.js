@@ -4,6 +4,9 @@ const request = require('request');
 const fs = require('fs');
 
 
+getSlThumbs('https://eroticmv.com/category/decades/2010s/')
+
+//getSlThumbs('https://secondlife.com/destinations/new');
 
 function getSlThumbs(siteUrl){
 
@@ -12,20 +15,23 @@ function getSlThumbs(siteUrl){
 
 request(siteUrl, function (error, response, html) {
 
-
-if (!error && response.statusCode == 200) {
   
+if (!error && response.statusCode == 200) {
+
     const $ = cheerio.load(html);
    
+  //  console.log("url: " +  html)
 
-    $('.dg-catterm-list').each((i,item)=>{
+    $('article').each((i,item)=>{
     
          
+       var image= $(item).find('img').attr('src');
        var url= $(item).find('a').attr('href');
    
-       url= 'https://secondlife.com' + url;
+      console.log("IMAGE: " + image)
+      console.log("URL: " + url)
 
-           getSlTp(url,videosArray);
+        //   getSlTp(url,videosArray);
 
            
                  
@@ -75,6 +81,6 @@ function getSlTp(url, videosArray){
   });
   }
 
-  getSlThumbs('https://secondlife.com/destinations/new/2');
+  
 
   module.exports = {};
