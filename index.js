@@ -19,6 +19,7 @@ const bodyParser = require('body-parser');
 const voyApi=require('./public/js/voypics_scrap');
 const Scopit=require('./public/js/scopit');
 const Sl=require('./public/js/sl');
+const EroticMovies=require('./public/js/erotic-movies');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -139,6 +140,11 @@ app.get('/browsers', function (req, res) {
 //OPEN GAMES MENU
 app.get('/games-menu', function (req, res) {
   res.render('pages/games-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN EROTIC MOVIES MENU
+app.get('/xxx/eroticMovies/erotic-movies', function (req, res) {
+  res.render('pages/xxx/eroticMovies/erotic-movies');
 });
 //////////////////////////////////////////////////////////////////////////
 //OPEN FLICKR MENU
@@ -885,6 +891,49 @@ app.post('/getSlThumbs', function (req, res) {
 })// POST END
 
 
+///////////////////////////////////////////////////
+//// GET EROTIC MOVIES ///////////////////////////////////////////////////////////////////
+app.post('/getEroticMovies', function (req, res) {
+    
+  var url1=req.body.url;
+  var txtFile=req.body.txtFile;
+  var url=url1 
+ // console.log("UURRLL:" + url )
+  var videos=[];
+  var endFlag=0;
+
+
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
+      console.log("SIZE1 " + data.length)
+  
+      if(data.length===0)  { endFlag=1}
+      url=url1+'page/2/';
+
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
+      console.log("SIZE1 " + data.length)
+
+
+ const resultTxt=(JSON.stringify(videos, null, 2));
+ 
+ fs.writeFile('./public/xxx/eroticMovies/lists/'+txtFile, resultTxt, function (err) {
+  if (err) throw err;
+  console.log('Erotic Movies Saved! to lists folder');
+//   res.end('ok');
+}); // ENDS FILE WRITE    
+
+ 
+     fs.writeFile('./public/xxx/eroticMovies/lists/movies.txt', resultTxt, function (err) {
+       if (err) throw err;
+       console.log('Erotic movies Saved!');
+       res.end('ok');
+     }); // ENDS FILE WRITE     
+
+}) //second query
+}) //first query
+}) 
+//////////////////////////////////////////////////////////////////////////////////////
 io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){

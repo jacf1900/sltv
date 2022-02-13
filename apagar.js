@@ -24,12 +24,17 @@ if (!error && response.statusCode == 200) {
 
     $('article').each((i,item)=>{
     
-         
+      
        var image= $(item).find('img').attr('src');
        var url= $(item).find('a').attr('href');
+       var title= $(item).find('a').attr('title');
+
+       var url2= $(item).find('.preview-video').attr('data-iframepreview');
    
       console.log("IMAGE: " + image)
       console.log("URL: " + url)
+      console.log("URL2: " + url2)
+      console.log("TITLE: " + title)
 
         //   getSlTp(url,videosArray);
 

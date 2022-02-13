@@ -658,7 +658,7 @@ var updateFlag=0;
 startSetup();
 
 function startSetup() {
-    $('#menu').text('SHOW MENU')
+    $('#menu').text('HIDE MENU')
 
     $('#countInfo').hide();
     $('#title').hide();
@@ -1424,10 +1424,11 @@ function readVids(txt, mode) {
             if(mode==="list") $('#countInfo').val(numVideos + " lists found");
             if(mode==="tags") $('#countInfo').val(numVideos + " videos found");
              
-           
-          //  $("#menu").text("SHOW MENU");
-          //  $("#title").show();
-            menu();
+            if(from==="player"|| from==="load"){  
+            $("#countInfo").show();
+            $("#title").show();
+            }
+           // menu();
            
                
             console.log("TXT:" + txt.substring(1));   
