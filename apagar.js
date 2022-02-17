@@ -4,7 +4,7 @@ const request = require('request');
 const fs = require('fs');
 
 
-getSlThumbs('https://eroticmv.com/category/decades/2010s/')
+getSlThumbs('https://xemovie.co/genres/movies/adventure')
 
 //getSlThumbs('https://secondlife.com/destinations/new');
 
@@ -15,17 +15,33 @@ function getSlThumbs(siteUrl){
 
 request(siteUrl, function (error, response, html) {
 
-  
+ 
 if (!error && response.statusCode == 200) {
 
     const $ = cheerio.load(html);
    
-  //  console.log("url: " +  html)
+  //  console.log("IMAGE: " + html)
 
-    $('article').each((i,item)=>{
+  
+
+var x=$('.block, .flow-root');
+var y=$(x).find('a').attr('href')
+console.log("XX: " + y);
+
+var yy=$('div.py-10').find('h1').text()
+console.log("YY: " + yy);
+
+var a=$('.lazy, .rounded-lg, .loaded, img');
+var s=$(a).find('a').attr('href')
+console.log("ZZ: " + s);
+
+
+
+    $('div.grid div.grid-cols-2 div.gap-3 div.flow-root div.mt-5').each((i,item)=>{
+     // console.log("YY: " + item)
     
-      
-       var image= $(item).find('img').attr('src');
+    //  var imag= $(item).find('div:nth-child(1)')
+       var image= $(item).find('img').attr('data-src');
        var url= $(item).find('a').attr('href');
        var title= $(item).find('a').attr('title');
 
@@ -33,15 +49,15 @@ if (!error && response.statusCode == 200) {
    
       console.log("IMAGE: " + image)
       console.log("URL: " + url)
-      console.log("URL2: " + url2)
-      console.log("TITLE: " + title)
+    //  console.log("URL2: " + url2)
+     // console.log("TITLE: " + title)
 
         //   getSlTp(url,videosArray);
 
            
                  
             }); // ENDS FILE WRITE
-   
+  
   }
 });
 }

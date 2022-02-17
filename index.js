@@ -146,6 +146,10 @@ app.get('/games-menu', function (req, res) {
 app.get('/xxx/eroticMovies/erotic-movies', function (req, res) {
   res.render('pages/xxx/eroticMovies/erotic-movies');
 });
+//OPEN EROTIC MOVIES PLAYER MENU
+app.get('/XXX/eroticMovies/tvmovie', function (req, res) {
+  res.render('pages/xxx/eroticMovies/tvmovie');
+});
 //////////////////////////////////////////////////////////////////////////
 //OPEN FLICKR MENU
 app.get('/flickr', function (req, res) {
@@ -912,7 +916,21 @@ app.post('/getEroticMovies', function (req, res) {
 
       EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
       data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
-      console.log("SIZE1 " + data.length)
+      console.log("SIZE2 " + data.length)
+
+      if(data.length===0)  { endFlag=1}
+      url=url1+'page/3/';
+
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
+      console.log("SIZE3 " + data.length)
+
+      if(data.length===0)  { endFlag=1}
+      url=url1+'page/4/';
+
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
+      console.log("SIZE4 " + data.length)
 
 
  const resultTxt=(JSON.stringify(videos, null, 2));
@@ -929,7 +947,8 @@ app.post('/getEroticMovies', function (req, res) {
        console.log('Erotic movies Saved!');
        res.end('ok');
      }); // ENDS FILE WRITE     
-
+})
+})
 }) //second query
 }) //first query
 }) 

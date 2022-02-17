@@ -628,7 +628,7 @@
 function startSetup() {
         $('#menu').text('HIDE MENU')
 
-        $('#overlay').show();
+        $("#header").show();
         $('#countInfo').hide();
         $('.b11').show();
         $('.b2').show();
@@ -1005,7 +1005,7 @@ function sendVideo(vidId){
 
 var scrollPos = ($("#conteiner").scrollTop() );
 
-//window.open("./tvytube?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+window.open("./tvmovie?"+vidId+"&"+pic+"&"+scrollPos, "_self");
 console.log(vidId)
  
 }
