@@ -286,12 +286,12 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 
        video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
        console.log("VideoId no player: "+video_id);
-   var pic=(queries[1]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
-   var scroll=(queries[2]);
-   var roomName=(queries[3]);
+   var pic=(queries[3]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
+   var scroll=(queries[4]);
+   var roomName=(queries[5]);
      
       var id_length=video_id.length;
-      console.log("Id lenght: " + id_length);
+      console.log("SCROLL: " + scroll);
        list_id=video_id;
       
        console.log("NAME: " + roomName)

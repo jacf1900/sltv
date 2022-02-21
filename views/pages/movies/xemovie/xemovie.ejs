@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=1280">
+
+    <title>Xe Movies Menu</title>
+
+   
+
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+
+        <style>
+          
+            body {
+
+                background: #191c17;
+                width: 1270px;
+                font-family: Charcoal, Charcoal, sans-serif;
+                justify-content: center;
+                align-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            p {
+                justify-content: center;
+                align-content: center;
+                align-items: center;
+                text-align: center;
+                font-size: 46px;
+                left: 0%;
+                opacity: 1.0;
+                color: white;
+                line-height: 200%;
+            }
+
+            #header {
+                display: none;
+                position: fixed;
+                top: 15px;
+                left: 108px;
+                width: 1052px;
+                height: 649px;
+                background: rgba(50, 50, 50, 0.6);
+                border: 3px solid white;
+                border-radius: 8px;
+                z-index: 10000;
+            }
+
+            .btn {
+
+                background: #0b5b5b;
+                border: 3px solid yellowgreen;
+
+                color: white;
+                border-radius: 12px;
+                padding: 10px 20px;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block;
+                font-size: 22px;
+                cursor: pointer;
+                margin: 5px;
+                z-index: 1000000000;
+            }
+
+            .btn:hover {
+                background: yellowgreen;
+            }
+
+            .backBut {
+                font-family: Charcoal, Charcoal, sans-serif;
+                position: fixed;
+                top: 675px;
+                left: 10px;
+                border: 2px solid white;
+                border-radius: 8px;
+                text-align: center;
+                text-decoration: none;
+                line-height: 30px;
+                font-size: 20px;
+                width: 80px;
+                height: 30px;
+                background: rgba(100, 100, 100, 0.5);
+                color: gold;
+                cursor: pointer;
+            }
+
+            .backBut:hover {
+                background: yellowgreen;
+                color: black;
+            }
+
+            #menu {
+
+                position: fixed;
+                top: 675px;
+                left: 10px;
+                border: 2px solid white;
+                border-radius: 8px;
+                text-align: center;
+                text-decoration: none;
+                line-height: 30px;
+                font-size: 20px;
+                width: 150px;
+                height: 30px;
+                background: rgba(100, 100, 100, 0.5);
+                color: gold;
+                cursor: pointer;
+            }
+
+            #menu:hover {
+                background: yellowgreen;
+                color: black;
+            }
+
+
+
+            #mainBut01 {
+                position: fixed;
+                top: 185px;
+            }
+
+            #mainBut02 {
+                position: fixed;
+                top: 440px;
+            }
+
+            #mainBut03 {
+                position: fixed;
+                top: 320px;
+            }
+
+            #mainBut04 {
+                position: fixed;
+                top: 440px;
+            }
+
+            #mainBut05 {
+                position: fixed;
+                top: 540px;
+            }
+
+
+
+            .mainBut {
+                width: 500px;
+                left: 0;
+                right: 0;
+                margin-left: auto;
+                margin-right: auto;
+                background: DarkSlateGray;
+                border: 3px solid yellowgreen;
+                border-radius: 12px;
+                color: #e8f1e4;
+                font-size: 38px;
+
+            }
+
+            .mainBut:hover {
+                background: ForestGreen;
+                border: 3px solid yellow;
+                color: white;
+            }
+
+
+
+            #conteiner {
+
+                position: fixed;
+                top: 56px;
+                left: 17px;
+                width: 1170px;
+                height: 612px;
+                background: transparent;
+
+                overflow: scroll;
+                overflow-x: hidden;
+            }
+
+            #output {
+
+                position: relative;
+                top: -5px;
+                left: 90px;
+                width: 1230px;
+                height: 500px;
+                background: transparent;
+
+            }
+
+            /* width */
+            ::-webkit-scrollbar {
+                width: 12px;
+            }
+
+            /* Track */
+            ::-webkit-scrollbar-track {
+                box-shadow: inset 0 0 5px grey;
+                border-radius: 10px;
+            }
+
+            /* Handle */
+            ::-webkit-scrollbar-thumb {
+                background: red;
+                border-radius: 10px;
+            }
+
+            /* Handle on hover */
+            ::-webkit-scrollbar-thumb:hover {
+                background: yellowgreen;
+            }
+
+
+            #countInfo {
+                display: none;
+                position: fixed;
+                top: 675px;
+                left: 200px;
+                font-size: 20px;
+                width: 250px;
+                background: rgba(100, 100, 100, 0.5);
+                border: 2px solid white;
+                border-radius: 12px;
+                color: gold;
+                height: 34px;
+            }
+
+            #title {
+                display: none;
+                position: fixed;
+                top: 12px;
+                left: 112px;
+                width: 1038px;
+                color: gold;
+                font-size: 26px;
+                border: 2px solid white;
+                border-radius: 8px;
+                background: rgba(100, 100, 100, 0.5);
+                text-align: center;
+                pointer-events: none;
+
+            }
+
+       
+            .image {
+                display: none;
+
+
+            }
+
+            .image:hover {
+                background: #96cf2252;
+            }
+
+            .thumbs {
+                display: none;
+            }
+
+            .Vtitle {
+                display: none;
+                justify-content: center;
+                align-items: center;
+            }
+            .decade{
+                width: 155px;
+                font-size: 35px;
+                top:480px;
+            }
+
+            .loader {
+  display: none;
+  position: fixed;
+  top: 320px;
+  left: 600px;
+  border: 16px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 16px solid #3498db;
+  width: 80px;
+  height: 80px;
+  -webkit-animation: spin 2s linear infinite; /* Safari */
+  animation: spin 2s linear infinite;
+}
+
+/* Safari */
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+        </style>
+    </head>
+
+<body>
+
+<div id="header">
+
+        <!-- MAIN TITLE -->
+<p style="position:fixed;top:20px;left:355px;font-size:56px;color:gold;margin-top:0px;">Worldwide Erotic Movies</p>
+<!-- <p style="position:fixed;top:70px;left:210px;font-size:28px;">the Videos on this slideshow are provide by the public feed</p> -->
+
+
+        <!-- MAIN BUTTONS + INFO BUTTONS -->
+
+<input id="mainBut04" style="left:-810px;top:250px" onclick="getData('adventure',1);" type="button" class="btn mainBut decade" value="Adventure" />
+<input id="mainBut04" style="left:-540px;top:330px" onclick="getData('action',1);" type="button" class="btn mainBut decade" value="Action" />
+<input id="mainBut04" style="left:-270px;top:250px" onclick="getData('1980',1);" type="button" class="btn mainBut decade" value="Crime" />
+<input id="mainBut04" style="left:-0px;top:330px"   onclick="getData('1990',1);" type="button" class="btn mainBut decade" value="Horror" />
+<input id="mainBut04" style="left:270px;top:250px"  onclick="getData('2000',1);" type="button" class="btn mainBut decade" value="Thriller" />
+<input id="mainBut04" style="left:540px;top:330px"  onclick="getData('2010',1);" type="button" class="btn mainBut decade" value="Drama" />
+<input id="mainBut04" style="left:810px;top:250px"  onclick="getData('2020',1);" type="button" class="btn mainBut decade" value="Sci-fi" />
+
+
+<!-- <input id="mainBut05" onclick="getData('input');" type="button" class="btn mainBut" value="Submit Video Url" /> -->
+
+ 
+
+
+    </div> <!-- CONTAINER END -->
+
+    <!-- OVERPAGE TXT INFO -->
+    <input id="title" class="backBut" />
+
+
+    <!-- SEARCH AND EXIT BUTTONS -->
+    <div id="menu" style="left:562px;" onclick="menu()" class="backBut ">HIDE MENU</div>
+    <div id="back" style="left:1080px;width:80px;" onclick="back()" class="backBut">BACK</div>
+   
+    <input id="countInfo" type="button" class="backBut" value="videos not found" />
+    <div id="loader" class="loader"></div> 
+
+    <!-- GALLERY DISPLAY DIV DINAMIC -->
+    <div id="conteiner">
+        <div id="output">
+        </div>
+
+        <!-- HTML END -->
+
+
+
+
+<script>
+
+   
+var updateFlag = 1;
+
+startSetup();
+
+function startSetup() {
+       
+                $('#menu').text('HIDE MENU')
+
+                $("#header").show();
+                $('#countInfo').hide();
+                $('#title').hide();
+              
+
+                var title;
+                fetch('./lists/title.txt')
+                    .then(response => response.text())
+                    .then(data => {
+
+                       //  console.log("TITLE " + data);
+                        title = data;
+                        getTxt("movies.txt", title);
+                        //  menu();
+                    });
+
+} // STARTUP END
+function back() {
+        window.location.href = './../../xxx-index';
+}
+////////////////////////////////////////////////////////////////////////
+function menu() {
+
+if ($("#menu").text() === "HIDE MENU") {
+    $("#menu").text("SHOW MENU");
+    $('#countInfo').show();
+    $('#title').show();
+    $("#header").hide();
+}
+else {
+    $("#menu").text("HIDE MENU");
+    $('#countInfo').hide();
+    $('#title').hide();
+    $("#header").show();
+}
+$("#topics").empty();
+//   clear();
+
+} // MENU END
+
+////////////////////////////////////////////////////////////////////////////
+//// INICIO DA FUNCTION POST //////////////////////////////////////////// 
+
+
+function postQuery(query,txtFile) {
+
+    if(updateFlag===0)
+        {
+            getTxt(txtFile, txtFile);
+        }
+    else
+    {   
+        sendPost(query,txtFile).then(function (data) {
+            console.log("RESPOSTA: " + data);
+            if (data === "ok") getTxt('movies.txt');
+        }).catch(function (err) {
+            // Run this when promise was rejected via reject()
+            console.log(err)
+        }) // end catch
+
+    }
+} // POSTQUERY END
+////////////
+function sendPost(query, txtFile) {
+
+        return new Promise(function (resolve, reject) {
+
+
+                $.ajax({
+                url: '/getMovieThumb',
+                type: 'POST',
+                data: {
+                    'url': query,
+                    'txtFile':txtFile
+
+                },
+                success: function (data) {
+                    resolve(data) // Resolve promise and go to then()
+                },
+                error: function (err) {
+                    reject(err) // Reject the promise and go to catch()
+                }
+            });
+        });
+
+} // SENDPOST END
+
+  
+
+     ////////////////////////////////////////////////////////////////////////////
+    //// INICIO DA FUNÇAO GET SITE 3 ////////////////////////////////////////////////////////////////////////////////////////////// 
+
+    function postQuery3(query, videos) {
+       // console.log("VIDEOS " +videos);
+
+functABCde(query,videos).then(function (data) {
+    console.log("RESPOSTA: " + data);
+    if (data === "ok") insertThumb (videos);
+}).catch(function (err) {
+    // Run this when promise was rejected via reject()
+    console.log(err)
+})
+
+}
+////////////
+function functABCde(query,txtFile) {
+
+JSON.stringify(query)
+return new Promise(function (resolve, reject) {
+
+
+    $.ajax({
+        url: '/getMovieThumb',
+        type: 'POST',
+        data: {
+            'url': query,
+            'txtFile':txtFile
+
+        },
+        success: function (data) {
+            resolve(data) // Resolve promise and go to then()
+        },
+        error: function (err) {
+            reject(err) // Reject the promise and go to catch()
+        }
+    });
+});
+}
+/////////////////////////////////////////////////////////////////////////
+
+var videos
+  
+function getTxt(txtFile, titleFile) {
+
+        $('main').empty();
+
+       
+            fetch('./' + txtFile)
+            .then(response => response.text())
+            .then(data => {
+                // console.log(data);
+                 videos = JSON.parse(data);
+                console.log("numVideos: " + videos.length);
+
+                $('#countInfo').val(videos.length + '  destinations found');
+                console.log("VIDEOS " +videos);
+
+                proc(videos,"a")
+
+
+            }); //end txt read
+           
+
+} // GET TXT END   
+
+////////////////////////////////////////////
+
+function getData(mode, page) {
+
+if (mode === "adventure") { postQuery("https://xemovie.co/genres/movies/adventure?filter[country]=US",'adventure'); menu(); }
+if (mode === "action") { postQuery('https://xemovie.co/genres/movies/action?filtercountry=US"','action'); menu(); }
+
+
+
+if (mode === "2010") { postQuery('https://eroticmv.com/category/decades/2010s/', "2010"); menu(); }
+if (mode === "featured_events") { postQuery('https://secondlife.com/destinations/events', "Featured Events"); menu(); }
+
+if (mode === "dj") { postQuery('https://secondlife.com/destinations/music/djs', 'Live DJ Spots'); menu(); }
+if (mode === "clubs") { postQuery('https://secondlife.com/destinations/adult/clubs', 'Clubs & Entertainment'); menu(); }
+if (mode === "romance") { postQuery('https://secondlife.com/destinations/romance/romance_spots', 'Romantic Spots'); menu(); }
+if (mode === "photo") { postQuery('https://secondlife.com/destinations/photospots', 'Photogenic Spots'); menu(); }
+
+if (mode === "galeries") { postQuery("https://secondlife.com/destinations/arts/galleries",'Galleries'); menu(); }
+if (mode === "art") { postQuery('https://secondlife.com/destinations/arts/exhibits', 'Exhibits & Installations'); menu(); }
+if (mode === "nature") { postQuery('https://secondlife.com/destinations/nature', 'Nature & Parks'); menu(); }
+if (mode === "stores") { postQuery('https://secondlife.com/destinations/fashion/clothing', 'Clothing'); menu(); }
+
+   }
+    
+/////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+var thumb
+var count=0;
+var proc= function(videos, mode) {
+                                  
+                                //  $("#output").empty();
+                                
+                       var item=videos[1]       
+
+                                  var thumb     
+                      $.each(videos, function(i, item){                      
+                                  
+                        insertThumb (item)
+          
+
+
+            }); //end txt read
+
+
+                      
+              
+                             
+ 
+} //END PROC
+var titleToPlayer;
+////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO INSERT THUMB 
+function insertThumb (item){            
+        
+    
+                 
+                    var title = item.title;
+                    var desc = item.desc;
+                    var vid = item.url
+              titleToPlayer=title.substring(0,30);
+                    var thumb = title+'.jpg';
+    
+    // add thumbs div
+    count ++;
+    var div = document.createElement("div");
+    div.id='id'+count;
+    div.style.position='relative';
+    div.style.float = "left";
+    div.style.display='inline';
+    div.className="thumbs";
+    
+    document.getElementById("output").appendChild(div);
+    //////
+    //add title div
+    title=title.substring(0,40)
+    var div2 = document.createElement("div");
+    div2.innerHTML=title
+    
+    div2.style.position='absolute';
+    div2.className="Vtitle";
+    div2.style.textAlign= 'center';
+    div2.name=vid;
+    div2.style.background= '#1b171ca3';
+    div2.style.color= 'white';
+    div2.style.cursor = "pointer";
+    //div2.style.zIndex = "1000";
+    
+    // add function sendVideo to title div
+    div2.addEventListener("click", function(e) {
+                                 sendVideo (e.target.name, titleToPlayer);
+                    })
+    
+    document.getElementById('id'+count).appendChild(div2);
+    ///////
+    // add main image img
+    var img = document.createElement("img");
+    
+               img.style.width = "190px";x=0;
+               div2.style.top= '259px';
+               div2.style.left= '15px';
+               div2.style.width= '180px'; //Title
+               div2.style.height= '36px';
+               div2.style.fontSize='15px';
+    
+    
+    
+                img.style.height = "285px";
+                img.style.margin = "9px 9px";
+                img.style.cursor = "pointer";
+                img.src = thumb ;
+                img.style.border = "2px solid white";
+                img.alt=vid;
+                img.className="image";
+               // add function sendVideo to title div  
+                img.addEventListener("click", function(e) {
+                                 sendVideo (e.target.alt, titleToPlayer);
+                    })
+                     
+               document.getElementById('id'+count).appendChild(img); 
+              
+    
+            //    }); //END
+    
+           $('.image').show();
+           $('.Vtitle').show();
+    
+         
+    // if call comes from main set scrool to zero e comes from player set scroll to saved scroll
+          // console.log("FROM " + from)
+    
+           if(from==="main") {          
+                         $('#conteiner').scrollTop(0)
+           }
+           if(from==="player") {  
+            console.log("SCROLL " + scroll)        
+                         $('#conteiner').scrollTop(scroll)
+           }
+        
+     
+} // INSERT THUMB END
+    
+         // hover functions, scale and change border color on mouse hover
+$(document).on("mouseenter", ".thumbs", function() {
+        $(this).css('margin','0px'); 
+        $(this).css('transform', 'scale(' + 1.06 + ')');
+        
+        var id=($(this).attr('id'));
+        $(this).children('img').css({ "border": "2px solid greenyellow"});
+    
+    
+        img = document.createElement("img");
+        img.style.position='absolute';
+        img.className="playButton";
+        img.style.textAlign= 'center';
+        img.style.top='130px';
+        img.style.left='80px';
+        img.style.zIndex='1000';
+        img.alt=$(this).children('img').attr('alt');
+        img.style.cursor = "pointer";
+        img.src = './../../../images/playButton.png' ;
+    
+        img.addEventListener("click", function(e) {
+                                 sendVideo (e.target.alt, titleToPlayer);
+                    })
+    
+    
+        document.getElementById(id).append(img); 
+       
+});// MOUSE ENTER END 
+
+
+    // reset values on mouse leave
+$(document).on("mouseleave", ".thumbs", function() {
+        
+       $(this).children('img').css({ "border": "2px solid white"});
+        $(this).css('transform', 'scale(' + 1 + ')');
+        $('.playButton').remove();
+});// MOUSE LEAVE END
+
+
+///////////////////////////////////////////////////////////////////////
+// FUNCTION TO CALL TVYTUBE SENDING VIDEOID, BACKPIC E SCROLL POSITION 
+function sendVideo(vidId, title){
+
+var scrollPos = ($("#conteiner").scrollTop() );
+
+window.open("./xemovietv?"+vidId+"&"+pic+"&"+scrollPos+"&"+title, "_self");
+console.log(vidId)
+console.log(title)
+ 
+}
+
+    function more() {
+        $('.b2').hide();
+        $('.menutitle').text('Please select a Topic');
+        $('.menutitle').show();
+        readCat("./txt/catego.txt");
+
+    }
+
+
+    var catego = [];
+
+    function readCat(catList) {
+
+        fetch(catList)
+            .then(response => response.text())
+            .then(data => {
+                //   console.log(JSON.parse(data));
+                addSearchBtns(JSON.parse(data));
+            });
+        $("#buttons").show();
+    }
+
+
+    function addSearchBtns(topic) {
+
+        $("#buttons").empty();
+
+        $("#buttons").html("");
+        for (i = 0; i < topic.length + 1; i++) {
+            var but = "butx" + i;
+            var $button = $("<input type='button' class='btn bt' />");
+            $button.val(topic[i]);
+            $("#buttons").append($button);
+            $button.attr('id', but);
+            $("#buttons").append($button);
+
+        }
+
+        $button.attr('id', "catBack");
+        $button.val("BACK");
+        $("#buttons").append($button);
+
+        $("#buttons").show();
+    }
+    ////////////////////////
+    function rename(txt, title) {
+        $.ajax({
+            type: 'POST',
+            url: '/sl_rename',
+
+            data: {
+                filename: txt,
+                mode: title
+            },
+        });
+    }
+    /////////////////// 
+    var subCat = false;
+
+    $(document).on("click", ".bt", function () {
+
+        if ($(this).hasClass("bt")) {
+            var query = $(this).val();
+
+            if (query === "Music") { readCat("./txt/music.txt"); subCat = true; }
+          
+
+            //console.log(query);
+            // console.log(subCat);
+            if (query === "BACK" && subCat === false) { menuShow(); }
+            if (query === "BACK" && subCat === true) { subCat = false; readCat("./txt/catego.txt"); }
+
+
+        }
+    });
+
+
+   /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
+
+      document.body.style.backgroundImage = "url("+pic+")";
+     
+console.log("PIC: " + pic);
+console.log("FROM: " + from);
+console.log("SCROOL: " + scroll);
+
+
+/////////////////////////////////////////////////////////////////////////////////
+</script>
+
+
+
+</body>
+
+</html>

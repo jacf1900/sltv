@@ -4,9 +4,8 @@ const request = require('request');
 const fs = require('fs');
 
 
-getEroticThumbs('https://eroticmv.com/category/decades/2010s/')
+// getEroticThumbs('https://eroticmv.com/category/decades/2010s/')
 
-//getSlThumbs('https://secondlife.com/destinations/new');
 
 function getEroticThumbs(siteUrl, endFlag, callback){
 
@@ -52,7 +51,7 @@ if (!error && response.statusCode == 200) {
   }
 });
 }  // end ENDFLAG check  
-else      var a=0
+else       callback(null, videosArray);
          //callback(null, videosArray);
 }
 

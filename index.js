@@ -1,4 +1,5 @@
 const express = require('express');
+const request = require('request');
 const user=require('./user');
 const app = express();
 const ejs = require('ejs');
@@ -20,6 +21,7 @@ const voyApi=require('./public/js/voypics_scrap');
 const Scopit=require('./public/js/scopit');
 const Sl=require('./public/js/sl');
 const EroticMovies=require('./public/js/erotic-movies');
+const XeMovies=require('./public/js/xemovie');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -140,6 +142,16 @@ app.get('/browsers', function (req, res) {
 //OPEN GAMES MENU
 app.get('/games-menu', function (req, res) {
   res.render('pages/games-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN XE MOVIES MENU
+app.get('/movies/xemovie/xemovie', function (req, res) {
+  res.render('pages/movies/xemovie/xemovie');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN XE MOVIES PLAYER MENU
+app.get('/movies/xemovie/xemovietv', function (req, res) {
+  res.render('pages/movies/xemovie/xemovietv');
 });
 //////////////////////////////////////////////////////////////////////////
 //OPEN EROTIC MOVIES MENU
@@ -640,36 +652,54 @@ app.post('/saveColors', function (req, res) {
 app.post('/saveEporner', function (req, res) {
 
   var data=req.body.data;
+  
     
  fs.writeFile('./public/xxx/eporner/eporner.txt', data, function (err) {
    if (err) throw err;
    console.log('Eporner Saved!');
    }); // ENDS FILE WRITE
 
+  
+
 });
+//////////////////////
 app.post('/saveXvidTitle', function (req, res) {
 
   var data=req.body.data;
+  var numVideos=req.body.num;
     
  fs.writeFile('./public/xvid/title.txt', data, function (err) {
    if (err) throw err;
    console.log('Xvideo title Saved!');
    }); // ENDS FILE WRITE
+  
+   fs.writeFile('./public/xvid/numVideos.txt', numVideos, function (err) {
+    if (err) throw err;
+    console.log('Xvideo Num Videos Saved!');
+    }); // ENDS FILE WRITE  
 
 });
 
 app.post('/saveEpornerTitle', function (req, res) {
 
   var data=req.body.data;
+  var numVideos=req.body.num;
     
  fs.writeFile('./public/xxx/eporner/title.txt', data, function (err) {
    if (err) throw err;
-   console.log('Xvideo title Saved!');
+   console.log('Eporner title Saved!');
    }); // ENDS FILE WRITE
+   
+   fs.writeFile('./public/xxx/eporner/numVideos.txt', numVideos, function (err) {
+    if (err) throw err;
+    console.log('Eporner Num Videos Saved!');
+    }); // ENDS FILE WRITE  
 
 });
 
-//// GET GIFTS ///////////////////////////////////////////////////////////////////
+
+/////////////////////////////////////////////////////////////////////////////
+//// GET GIFTS //////////////////////////////////////////////////////////////
 app.post('/getGifts', function (req, res) {
     
    var videos=[];
@@ -721,8 +751,11 @@ app.post('/getGiftSite', function (req, res) {
       }); // ENDS FILE WRITE     
     })
 }) 
-///////////////////////////////////////////////////
-//// GET SL ///////////////////////////////////////////////////////////////////
+
+
+
+//////////////////////////////////////////////////////////////////
+//// GET SL //////////////////////////////////////////////////////
 app.post('/getSl', function (req, res) {
     
   var url1=req.body.url;
@@ -850,8 +883,8 @@ app.post('/getSl', function (req, res) {
 }) //first query
 }) 
 
-///////////////////////////////////////////////////
-//// GET SL THUMBS///////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////
+//// GET SL THUMBS///////////////////////////////////////////////////
 app.post('/getSlThumbs', function (req, res) {
 
   var url=[];
@@ -895,8 +928,8 @@ app.post('/getSlThumbs', function (req, res) {
 })// POST END
 
 
-///////////////////////////////////////////////////
-//// GET EROTIC MOVIES ///////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////////
+//// GET EROTIC MOVIES /////////////////////////////////////////////////////
 app.post('/getEroticMovies', function (req, res) {
     
   var url1=req.body.url;
@@ -908,31 +941,39 @@ app.post('/getEroticMovies', function (req, res) {
 
 
       EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
-      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
-      console.log("SIZE1 " + data.length)
-  
-      if(data.length===0)  { endFlag=1}
+      data.forEach((video) => { videos.push(video); });
+     
+      if(data.length < 24)  { endFlag=1}
       url=url1+'page/2/';
-
+console.log("SI: "+ data.length)
       EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
-      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
-      console.log("SIZE2 " + data.length)
-
-      if(data.length===0)  { endFlag=1}
+      data.forEach((video) => { videos.push(video); });
+     
+      if(data.length < 24)  { endFlag=1}
       url=url1+'page/3/';
 
       EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
-      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
-      console.log("SIZE3 " + data.length)
-
-      if(data.length===0)  { endFlag=1}
+      data.forEach((video) => { videos.push(video); });
+    
+      if(data.length < 24)  { endFlag=1}
       url=url1+'page/4/';
 
       EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
-      data.forEach((video) => { videos.push(video); console.log("DATA1 " + video)});
-      console.log("SIZE4 " + data.length)
+      data.forEach((video) => { videos.push(video); });
 
+      if(data.length < 24)  { endFlag=1}
+      url=url1+'page/5/';
 
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); });
+
+      if(data.length < 24)  { endFlag=1}
+      url=url1+'page/6/';
+
+      EroticMovies.getEroticThumbs(url, endFlag,  function (error, data){
+      data.forEach((video) => { videos.push(video); });
+
+      
  const resultTxt=(JSON.stringify(videos, null, 2));
  
  fs.writeFile('./public/xxx/eroticMovies/lists/'+txtFile, resultTxt, function (err) {
@@ -947,12 +988,74 @@ app.post('/getEroticMovies', function (req, res) {
        console.log('Erotic movies Saved!');
        res.end('ok');
      }); // ENDS FILE WRITE     
-})
+})})})
 })
 }) //second query
 }) //first query
-}) 
+}) // **** END POST GET EROTIC MOVIES
+/////////////////////////////////////
+app.post('/erotic_rename', function (req, res) {
+  var filename=req.body.filename;
+  var title = req.body.mode;
+
+  var from = './public/xxx/eroticMovies/lists/' + filename;
+  var to = './public/xxx/eroticMovies/lists/movies.txt' ;
+       
+  console.log('From: '+ from)
+  console.log('To' + to)
+
+  // File destination.txt will be created or overwritten by default.
+fs.copyFile(from, to, (err) => {
+  if (err) throw err;
+  console.log(filename + ' was copied to '+to);
+});
+
+fs.writeFile('./public/xxx/eroticMovies/lists/title.txt', title, function (err) {
+  if (err) throw err;
+  console.log('Erotic Movies Renamed!');
+  res.end('ok');
+  }); // ENDS FILE WRITE
+
+});
+
+
 //////////////////////////////////////////////////////////////////////////////////////
+//// GET MOVIES THUMBS ///////////////////////////////////////////////////////////////
+app.post('/getMovieThumb', function (req, res) {
+
+   var videos;  
+   var url=req.body.url;
+   var tile=req.body.txtFile;
+   console.log('UURL: '+ url)
+   var endFlag=0;
+   XeMovies.browse(url, endFlag,  function (error, data){
+
+
+    data.forEach((video) => { videos.push(video); });
+
+      
+    const resultTxt=(JSON.stringify(videos, null, 2));
+
+    fs.writeFile('./public/movies/xemovie/movies.txt', resultTxt, function (err) {
+      if (err) throw err;
+      console.log('Xe Movies Saved!');
+      res.end('ok');
+      }); // ENDS FILE WRITE 
+
+
+   });
+
+});
+
+//////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////
+
+
+
+//////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////
+
+
 io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){

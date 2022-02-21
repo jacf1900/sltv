@@ -4,8 +4,7 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 
-<title>Epor Api</title>
-
+<title>Eporner Menu</title>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 	
@@ -13,7 +12,7 @@
 <style>
   
     
-  body{
+body{
     background: black;
     font-family: Charcoal, Charcoal, sans-serif;
 }
@@ -30,22 +29,15 @@ p{
 }
 
  #header{
- 
-    position:fixed;
-    top:40px;
-    left:37px;
-    width:1200px;
-    height:618px;
-     font-family: Charcoal, Charcoal, sans-serif;
-      justify-content: center;
-    align-content: center;
-    align-items: center;
-    text-align: center;
-   color:white;
-  border: 3px solid Gold;
-    background: rgba(20, 70, 110, 0.6);
-  z-index:10000;
- 
+                    position: fixed;
+                    top: 15px;
+                    left: 75px;
+                    width: 1134px;
+                    height: 649px;
+                    background: rgba(50, 50, 50, 0.67);
+                    border: 3px solid white;
+                    border-radius: 8px;
+                    z-index:10000;
 }
 
 .btn, label {
@@ -63,43 +55,52 @@ p{
      margin:5px;
      z-index:1000000000;
 }
+.btn2 {
+    
+    background:#803b61;
+    border: 5px solid #dfe3d6;
+    color: white;
+    border-radius: 12px;
+    padding: 11px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 22px;
+    cursor:pointer;
+    margin:5px;
+    z-index:1000000000;
+}
+#countInfo {
+                  display:none;
+                  position:fixed;
+                  top:675px;
+                  left:135px;
+                  font-size:20px;
+                  width:250px;
+                  background: rgba(100, 100, 100, 0.5);
+                  border: 2px solid white;
+                  border-radius: 8px;
+                  color:gold;
+                  height: 34px;
+                  pointer-events: none;
+                }
 
 
-#back{
-      position:fixed;
-      top:670px;
-      left:10px;
-      border: 2px solid white;
-      border-radius:8px;
-      text-align: center;
-      text-decoration: none;
-      line-height:30px;
-      font-size: 20px;
-      width:164px;
-      height:30px;
-      background: transparent;
-      color:white;
-      cursor:pointer;
-}
-#back:hover{
-            background:yellowgreen;
-            color:black;
-}
 #menu{
-      position:fixed;
-      top:670px;
-      left:10px;
-      border: 2px solid white;
-      border-radius:8px;
-      text-align: center;
-      text-decoration: none;
-      line-height:30px;
-      font-size: 20px;
-      width:164px;
-      height:30px;
-      background: transparent;
-      color:white;
-      cursor:pointer;
+          position:fixed;
+          top:675px;
+          left:10px;
+          border: 2px solid white;
+          border-radius:8px;
+          text-align: center;
+          text-decoration: none;
+          line-height:30px;
+          font-size: 20px;
+          width:150px;
+          height:30px;
+          background: rgba(100, 100, 100, 0.5);
+          color:gold;
+          cursor:pointer;
 }
 #menu:hover{
             background:yellowgreen;
@@ -343,11 +344,10 @@ p{
 #buttons{
             display:none;
             position:fixed;
-            top:170px;
-            left:35px;
-            width:1200px;
-            height:480px;
-         
+            top:150px;
+            left:90px;
+            width:1175px;
+            height:510px;
             justify-content: center;
             align-content: center;
             align-items: center;
@@ -355,12 +355,11 @@ p{
             overflow-y: auto;
 }
 #conteiner{
-   
         position:fixed;
-        top:40px;
+        top:55px;
         left:25px;
-        width:1240px;
-        height:620px;
+        width:1210px;
+        height:607px;
         background:transparent;
  
         overflow: scroll;
@@ -369,8 +368,8 @@ p{
 #output{
       
         position:relative;
-        top:3px;
-        left:15px;
+        top:-6px;
+        left:50px;
         width:1200px;
         height:510px;
         background:transparent;
@@ -398,60 +397,42 @@ p{
   background: yellowgreen; 
 }
 
-#infodw{ 
-          display:none;
-          position:fixed;
-          top:670px;
-          left:100px;
-          font-size:19px;
-          width:300px;
-          background:transparent;
-          border: 2px solid white;
-          border-radius: 12px;
-          color:white;
-          padding:3px;
-}
+
 #title{
-          display:none;  
-          justify-content: center;
-          align-content: center;
-          align-items: center;
-          text-align: center;
-          padding:0px;
-           left:0%;
-          opacity: 1.0;
-               
-          background:transparent;
-          color:white;
-          cursor:none;
-          position:fixed;
-          top:8px;left:300px;
-          font-size:22px;
-          width:700px;
-          height:25px;
-       
+                    display: none;
+                    position: fixed;
+                    top: 12px;
+                    left: 82px;
+                    width: 1118px;
+                    color: gold;
+                    font-size: 26px;
+                    border: 2px solid white;
+                    border-radius: 8px;
+                    background: rgba(100, 100, 100, 0.5);
+                    text-align: center;
+                    pointer-events: none;
 }
 .backBut{
-      position:fixed;
-      top:668px;
-      left:10px;
-      border: 2px solid white;
-      border-radius:8px;
-      text-align: center;
-       font-family: Charcoal, Charcoal, sans-serif;
-      text-decoration: none;
-      line-height:30px;
-      font-size: 20px;
-      width:120px;
-      height:30px;
-      background: transparent;
-      color:white;
-      cursor:pointer;
-}
-.backBut:hover{
-            background:yellowgreen;
-            color:black;
-}
+              font-family: Charcoal, Charcoal, sans-serif;
+              position:fixed;
+              top:675px;
+              left:10px;
+              border: 2px solid white;
+              border-radius:8px;
+              text-align: center;
+              text-decoration: none;
+              line-height:30px;
+              font-size: 20px;
+              width:80px;
+              height:30px;
+              background: rgba(100, 100, 100, 0.5);
+              color:gold;
+              cursor:pointer;
+        }
+        .backBut:hover{
+                    background:yellowgreen;
+                    color:black;
+        }
 #group{
           display:none;
           position:fixed;
@@ -502,9 +483,11 @@ p{
  
 <div id="header" >
 
-    <p style="position:fixed;top:5px;left:390px;color:gold;font-size:50px;">Eporner Public Videos</p>
-    <p style="position:fixed;top:105px;left:200px;font-size:30px;">the videos on this slideshow are provide by the public Eporner feed</p>
+    <p style="position:fixed;top:-30px;left:400px;color:gold;font-size:50px;">Eporner Public Videos</p>
+    <p style="position:fixed;top:52px;left:200px;font-size:30px;">the videos on this slideshow are provide by the public Eporner feed</p>
        
+    <hr style="position:fixed; top:135px;width: 970px;left:165px;color:white;"> 
+    <hr style="position:fixed; top:136px;width: 970px;left:165px;color:white;">   
            
 
 <!-- INFO TXT FIELD -->
@@ -534,11 +517,11 @@ p{
        <input id="title" class="backBut"  />
      
 <!-- SEARCH AND EXIT BUTTONS -->            
-       <div id="menu" style="left:560px;"             onclick="toggle_off()"  class="but ">HIDE MENU</div> 
-       <div id="back" style="left:1145px;width:80px;" onclick="back()"        class="but">EXIT</div> 
+<div id="menu" style="left:562px;"          onclick="menu()"  class="backBut ">HIDE MENU</div> 
+<div id="back" style="left:1125px;width:80px;" onclick="back()"        class="backBut">BACK</div> 
+<!-- <button  id="butInfo" class="backBut" style="width:340px;left:750px; top:680px;font-size:21px;"> use Menu to search options</button> -->
 
-      
-         <input id="infodw"  type="button"  class="backbut" value="Videos returned" />
+<input id="countInfo"  type="button"  class="backBut" value="videos not found" />
         
          <div id="loader" class="loader"></div>  
              
@@ -586,18 +569,35 @@ function back()
 {
        window.open("./../../xxx-index", "_self");
 }
+
+//////////////////////////
+startSetup();
+
+function startSetup() {
+        $('#menu').text('HIDE MENU')
+
+        $("#header").show();
+        $('#countInfo').hide();
+        $('#buttons').hide();
+        $('#title').hide();
+        readVids("file"); // startup loader with saved txt file
+}
 ///////////////////////////////////////////////////////////////////////////////////////
 // HIDE/SHOW INFO PAGE 
-function toggle_off(){
+function menu(){
             
             if($("#menu").text()==="HIDE MENU") 
             {
               $("#menu").text("SHOW MENU");
+              $('#countInfo').show();
+              $('#title').show();
               $("#header").hide();
             }
               else
             { 
               $("#menu").text("HIDE MENU");
+              $('#countInfo').hide();
+              $('#title').hide();
               $("#header").show();
             }              
                $("#topics").empty();
@@ -710,7 +710,7 @@ function addSearchBtns(topic) {
   $("#buttons").html("");
   for (i = 0; i < topic.length; i++) {
        var but = "butx"+i;
-    var $button = $("<input type='button' class='btn bt' />");
+    var $button = $("<input type='button' class='btn2 bt' />");
     $button.val(topic[i]);
     $("#buttons").append($button);
     $button.attr('id',but); 
@@ -746,13 +746,19 @@ function submit(){
 //////////////////////////////////////////////////////////////////////////////
 
 //// FIM DA FUNÇAO PROC  ////////////////////////////////////////////////////////////////////////////////////////////////////////
-var proc= function(data, mode) {
+var proc= function(data, title) {
                                   
                                   $("#output").empty();
                              
                                   
                                 var videos=data.videos;
-                  console.log(videos);
+                      
+                                var numVideos=videos.length;
+                    
+                        saveTitle(title,numVideos);
+                       $('#countInfo').val(numVideos + ' videos found');
+           
+                console.log(videos);
               
     
                 $.each(videos, function(i, item){
@@ -801,34 +807,15 @@ var proc= function(data, mode) {
     // add main image img
     var img = document.createElement("img");
     
-    if(m1==0 && m2==0 && m3==0) x = Math.floor((Math.random() * 3) + 1);
-    x=2;
-    if(x===3) {m3=2; m2=0; m1=0}
-    if(x===2) {m2=3; m1=0; m3=0}
-    if(x===1) {m1=4; m2=0; m3=0}
     
-    if( m3>0 && m2==0 && m1==0) { m3--;img.style.width = "580px";x=0;
-                                  div2.style.top= '293px';
-                                  div2.style.left= '10px';
-                                  div2.style.width= '575px';
-                                  div2.style.height= '40px';
-                                  div2.style.fontSize='17px';
-    }
-    if( m2>0 && m3==0 && m1==0) { m2--;img.style.width = "380px";x=0;
+                                  m2--;img.style.width = "360px";
                                   div2.style.top= '205px';
                                   div2.style.left= '15px';
                                   div2.style.width= '370px';
                                   div2.style.height= '30px';
                                   div2.style.fontSize='15px';
-    }
-    if( m1>0 && m2==0 && m3==0) { m1--;img.style.width = "285px";x=0;
-                                  div2.style.top= '137px';
-                                  div2.style.left= '10px';
-                                  div2.style.width= '280px';
-                                  div2.style.height= '30px';
-                                  div2.style.fontSize='14px';
-    }
-    
+  
+   
                 img.style.height = "230px";
                 img.style.margin = "6px 8px";
                 img.style.cursor = "pointer";
@@ -861,11 +848,13 @@ var proc= function(data, mode) {
            }
            if(from==="player") {  
             console.log("SCROLL " + scroll) 
-            $('#menu').text("SHOW MENU");
+        //    $('#menu').text("SHOW MENU");
             $("#header").hide();
             $("#topics").empty();
+             
+             menu();
           
-                         $('#conteiner').scrollTop(scroll)
+             $('#conteiner').scrollTop(scroll)
            }
         
      
@@ -981,17 +970,17 @@ function searchTag(tag)
                 $('#loader').hide();
                 $('#menu').text("SHOW MENU");
                 $('#menu').show();
-            //    $('#infodw').val("NUM VIDEO: " + videos.length); // hide menu button
-                  $('#infodw').show()
+               // $('#countInfo').val("NUM VIDEO: " + videos.length); // hide menu button
+                  $('#countInfo').show()
 
 
                   var title='search results for Tag: '+ tag;
                  
-                          saveTitle(title);
+                         
                           $('#title').val( title);
                           $('#title').show();         
 
-                                                                 proc(data);
+                                                                 proc(data, title);
                               });
                          
 
@@ -999,7 +988,7 @@ function searchTag(tag)
 
 
 
- readVids('file');
+ 
 function readVids(mode) {
                               if(mode==="file") readTitle(); // if read from file read title too
                                   fetch('./eporner.txt')
@@ -1011,12 +1000,13 @@ function readVids(mode) {
                                         proc(videos);
                                     });
 }
-function saveTitle(data){  console.log("TITTTTT:" + data)
+function saveTitle(data,numVideos){  console.log("TITTTTT:" + data)
                           $.ajax({
                           type: 'POST',
                           url: '/saveEpornerTitle',
                           data: {
-                                    data:data
+                                    data:data,
+                                    num:numVideos
                                 },
                           });
 }
@@ -1026,8 +1016,16 @@ function readTitle() {
                               .then(response => response.text())
                               .then(data => {
                                              $('#title').val(data) // set title data
-                                             $('#title').show() // show title
+                                         //    $('#title').show() // show title
                                             });
+
+                                            fetch('./numVideos.txt')
+                              .then(response => response.text())
+                              .then(data => {
+                                             $('#countInfo').val(data+" videos found") // set title data
+                                         //    $('#title').show() // show title
+                                            });   
+
 }
 
  function saveTxt(data){
