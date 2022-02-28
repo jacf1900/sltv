@@ -1,9 +1,13 @@
 <!DOCTYPE html>
-<html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<title>Main Menu Page</title>
 
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	
 
 <style>
 
@@ -406,7 +410,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
             <a id="main9"  onClick="reply_click();  sendUrl('browsers');" class="btn" >BROWSERS</a>
             <a id="main10" onClick="reply_click();  sendUrl('xxx');"      class="btn" >XXX</a>
             <a id="main1"  onClick="reply_click();  sendUrl('share');"    class="btn" >PARTY SHARE</a>
-        <!--    <a id="main8"  onClick="reply_click();  sendUrl('users');"    class="btn" >USERS</a> -->
+        <!--    <a id="main8"  onClick="reply_click();  sendUrl('clip');"     class="btn" >CLIP GAMES</a> -->
          <!--   <a id="main11" onClick="reply_click();  sendUrl('giphy');"     class="btn" >GHIPY</a>  -->
             <a id="main12" onClick="reply_click();  sendUrl('games');"     class="btn" >SIMPLE GAMES</a>
       
@@ -439,10 +443,11 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
             <a id="main17" style="width:250px;"onclick="reply_click(); clockToggle()" class="btn ft" >Clock on/off</a> 
          <!--   <a id="main18" style="width:250px;"onclick="reply_click(); myFunction()" class="btn ft" >empty</a> -->
  
-    
+ <!--
    <div class="demo-1">
 <h3 style="font-size:20px;">we are cleaning and updating some of the Tv content, some problems may be found during the process, we will try get it done soon</h3>
 </div>
+-->
      
 
    <div class="colorpicker" id="colorpicker">
@@ -527,11 +532,11 @@ function sendUrl(mode){
        if(mode==="youtube")  location.href = './youtube/yt?' + tcolor.pic + '&main&0';
        if(mode==="flickr")   location.href = './flickr?' + tcolor.pic + '&main&0';
        if(mode==="users")    location.href = './php/set/slide_check?' + tcolor.pic + '&main&0'; 
-       if(mode==="browsers") location.href = './browsers?' , + tcolor.pic + '&main&0';
-       if(mode==="xxx")      location.href = './xxx-check?' , + tcolor.pic + '&main&0';
-       if(mode==="giphy")    location.href = './giphy/giphy?' , + tcolor.pic + '&main&0';
-       if(mode==="games")    location.href = './games-menu?' , + tcolor.pic + '&main&0';
-  
+       if(mode==="browsers") location.href = './browsers?' + tcolor.pic + '&main&0';
+       if(mode==="xxx")      location.href = './xxx-check?' + tcolor.pic + '&main&0';
+       if(mode==="giphy")    location.href = './giphy/giphy?' + tcolor.pic + '&main&0';
+       if(mode==="games")    location.href = './games-menu?' + tcolor.pic + '&main&0';
+       if(mode==="clip")     location.href = './games/clip-games/clip-games?' + tcolor.pic + '&main&0';
      
       
        if(mode==="twitter")   location.href = './sltwiter/sltwiter?' + tcolor.pic;
@@ -550,6 +555,8 @@ function sendUrl(mode){
 }
 // SEND CLICK COUNTER ///////////////////////////////////////////////////////////////////////
 function reply_click(){
+
+    /*
                          var a=(event.srcElement.id);
                          console.log(a);
                          var title = document.getElementById(a).textContent;
@@ -565,6 +572,7 @@ function reply_click(){
                         
                          }
                          });
+    */                     
  }
 
 

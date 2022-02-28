@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+
+<title>Movies Menu</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+	
+	
+<style>
+
+body{
+         height:100%;
+         width:1270px;
+         background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+.btn {
+  display:inline-block;
+  width:600px;
+  text-decoration:none;
+  color: transparent;
+  background: none;
+  border: 4px solid;
+  border-radius:12px;
+  border-color:transparent;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 20px;
+  font: 400 1.35em 'Fira Sans', sans-serif;
+  cursor:pointer;
+}
+
+.btn:hover, .btn:focus {
+  border-color: var(--hover);
+   color: yellow;
+  background: green;
+}
+#back{
+        position: fixed;
+        top: 620px;
+        left:315px;
+        width:600px;
+         padding: 5px;
+  font: 400 1.35em 'Fira Sans', sans-serif;
+       
+}
+#back:hover{
+          background: rgb(235, 114, 114);
+          color: yellow;
+}  
+
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#footer{
+        position:fixed;
+        top:600px;
+        left:430px;
+        background:transparent;
+        width:400px;
+        height:75px;
+        overflow:scroll;
+        overflow-x:hidden;
+
+}
+hr.ldw{
+        position:fixed;
+        width:450px;
+        top:570px;
+        left:410px;
+       border: 2px solid white;
+    
+}
+
+#title{
+       display:inline-block;
+       width:600px;
+       color: transparent;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                display: block;
+                position:fixed;
+                top:120px;
+                left:290px;
+                background:transparent;
+                width:700px;
+                height:480px;
+                overflow:scroll;
+                overflow-x:hidden;
+  
+}
+.conteiner a {
+                 
+                  font-size: 32px;
+                  border: 3px solid transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 8px;
+}
+#info{
+         position:fixed;
+                top:460px;
+                left:200px;
+                height:100px;
+                width:800px;
+                cursor:none;
+                 pointer-events: none;
+                 font-size:20pX;
+                 background:#525254a6;
+                 line-height:130%;
+}
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >Copyright Movies</p> 
+</div>
+
+
+
+<div class="conteiner">
+
+<a  id="share1"  onClick="reply_click(); sendUrl('kosmi');"      class="btn">Kosmi</a> 
+<a  id="share2"  onClick="reply_click(); sendUrl('twoseven');"   class="btn">TwoSeven</a>
+<a  id="share3"  onClick="reply_click(); sendUrl('plex');"       class="btn">Plex VR</a>
+<a  id="share4"  onClick="reply_click(); sendUrl('scener');"     class="btn">Scener</a>
+<a  id="share5"  onClick="reply_click(); sendUrl('metastream');" class="btn">Metastream</a> 
+
+ <div id="info"  type="button"  class="btn" value="btn">not used to party share apps? search google for more info, this apps allows you to create a public or private room where you can share for example your netflix stream and watch a movie with a friend, have a video chat using your web cam and mic, share your computer screen, play online multiplayer games and a lot more ...  Call your friends and try it !! </div>
+
+
+</div>
+
+<a id="back" onclick="location.href = './../movies-menu';" class="btn" >BACK</a>
+
+<script>
+
+  // Retrieve
+         var pic = sessionStorage.getItem("pic");
+       //  console.log(pic);
+
+ 
+        document.body.style.backgroundImage = "url("+pic+")";
+       
+       
+ ///////////////////////////////////
+ 
+function sendUrl(mode){
+         
+         if(mode==="plex") location.href='https://www.plex.tv/your-media/virtual-reality/';
+      
+         if(mode==="scener") location.href='https://scener.com/';
+         if(mode==="kosmi") location.href='https://xemovie.co/genres/movies/sci-fi?filter%5Bcountry%5D=US';
+         if(mode==="twoseven") location.href='https://www.privatehd.xyz/';
+         if(mode==="metastream") location.href='https://app.getmetastream.com/';
+        
+     
+
+}
+
+ 
+ const colorChange = () => {
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+  
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+ readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./../colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                                console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                    
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+              // console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+});
+ }  
+   
+   function reply_click(){
+                         var a=(event.srcElement.id);
+                         console.log(a);
+                         var title = document.getElementById(a).textContent;
+                         console.log (title);
+
+
+                         $.ajax({
+                         type:"POST",
+                         url:"http://format.atwebpages.com/php/contador.php",
+                         data:"id=" + a + "&title=" + title,
+                         dataType:"json",
+                         success: function(data) {
+                        // $('.result').append('<ul class="list-group"></ul>');
+                         }
+                         });
+ }
+</script>
+
+</body>
+</html>

@@ -1,7 +1,148 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "LJcTaMjXfnATsNlhpuQWyYcDRNY",
+    "etag": "Yv3hSOEL0XUAIPyTEYXz47VtfiE",
+    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVyWUJLOHRnLXhr",
+    "snippet": {
+      "publishedAt": "2022-02-18T05:17:24Z",
+      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
+      "title": "Mike Milligan & Steam Shovel - Bills In My Kitchen",
+      "description": "Album: All My Life - Find More & Download: https://mmss.bandcamp.com/ | https://mikemilligan.homestead.com/ Lyrics: \nI stand before you today\nthere's proof that, I ever was\nRepeat \n\nAll it takes is a will & a mind\nand a little courage\nto take chance\n\nI got bills in my kitchen too\n& they're piled way up to the sky\nrepeat\n\nI feel I'd be much better off\nif I just could just\nlay down here and die\n\nBut I'd rather put my fingers\non the strings\nThen put them on a trigger\nAnd pull back\n\nOnce you dead and gone\nseems there ain't no way\nof coming back\nThere's (???) I know in the world\n\nI stand before you today\nthere's proof that, I ever was \n\nAll it takes is a will & a mind\nand a little courage\nto take a chance\n\nI got bills in my kitchen too\n& they're piled way up to the sky repeat\n\nI feel I'd be much better off\nif I just could just\nlay down here and die \n\nThanks to  Lona Popoki for the lyrics.\n\nPhotos from Carrie Mae Weems: The Kitchen Table Series\n\nFrom Kokomo, Indiana, Mike began playing guitar in 1977 at age 6. Mike grew up hearing his father's soul-rock bands. As a boy, he traveled with them and the Drifters in the mid 1970's throughout the southern United States. He recieved his first guitar at age 5. He purchased his first electric guitar at age 10 with paper route money. His vocals and guitar have been called \"gritty and soulful\" and have been compare to many. He formed Steam Shovel in the Summer of 1993 and named the band after his favorite childrens book by Viginia Lee Burton, \"Mike Mulligan and his Steam Shovel\". \"My mom bought the book for me from a garage sale when I was a boy. Recently, I've contacted the author's children, who are in their 70's, and they were delighted to see what the band's been doing. They also put a copy of \"All My Life\" in the National Library of Congress along side their mother's books\", Mike said.\nIts seems that Mike writes music that is appreciated and enjoyed by all ages. You may catch him performing with the band or solo electric, acoustic 12 string, or National steel, at a Blues Sunday School, an elementary or high school, and then at a venue that night, always sharing the music…\nMike cites his father, \"Big\" Mike, Robert Cray, Tad Robinson, Howling Wolf, Stevie Ray Vaughan, Doyle Bramhall (1 and 2), Stevie Wonder, Al Green, Donny Hathaway Jimi Hendrix, Albert King and Collins.(get the picture?) as his mentors.\nMike formed Steam Shovel in the summer of 1993, and has performed with/opened for: The Fabulous Thunderbirds, Robert Cray, Kenny Wayne Shepherd, Buddy Guy, Al Green, Tower of Power, Sam Lay, W.C. Clark, Lonnie Brooks, Ronnie Baker Brooks, Joe Bonamassa, Chris Duarte, BB King, and was named \"Best Blues Band in Indiana\" in 2002 @ The Slippery Noodle Inn by the Crossroads Blues Society of Indiana!\n🎧 Don’s Tunes is about the music. It’s about the sound. It’s about the real thing.\nMy mission for over 10 years is to  collaborate with & promote lesser known, but extremely talented blues & jazz artists and bring you a selection of tunes with an audiophile sound and real emotion. On my website you can read more about the artists featured on the channel: https://www.donstunes.com/​ \n\nIf you're an artist or label and want to me featured on the channel, Spotify and my website visit: https://www.donstunes.com/getfeatured/​ & write me on don@donstunes.com\nAll copyrights belong to their respective owners. \n\n▶️ Don's Tunes on Spotify https://sptfy.com/donstunesspotify/\n▶️ Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n▶️ #Blues #SlowBlues #BluesRock & Jazz Group: https://goo.gl/72sLfA\n▶️ Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n▶️ Don's Tunes on Twitter: https://twitter.com/DonsTunes",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/5rYBK8tg-xk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/5rYBK8tg-xk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/5rYBK8tg-xk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/5rYBK8tg-xk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/5rYBK8tg-xk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Don's Tunes",
+      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "5rYBK8tg-xk"
+      },
+      "videoOwnerChannelTitle": "Don's Tunes",
+      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "J7aF5kEAJwkJx1PpsCFb0Lrue0U",
+    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkVpZFlSSWMyWWNZ",
+    "snippet": {
+      "publishedAt": "2022-02-07T06:34:05Z",
+      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
+      "title": "Magnum Opus - The Blues In Me",
+      "description": "Lyrics: Sometimes a want to break down and cry\nbecause we're living a lie\nIn a world full of shame\nmoney is the name of the game\nThe loneliest road that I know\nAnd the loneliest road that I know is when you walk alone\nThe blues ain't never gonna die (no no)\n\nTake a walk in my shoes\nand let me play you some midnight blues\nbecause that's all that I've got\nPlease loan me a dime\nwhen life gets hard\nWalking down this empty road\nand i feel like I..\nfeel like I......lose control\n\nhttps://www.donstunes.com/magnum-opus/\nBANDCAMP: https://magnumopusmusic.bandcamp.com/\nMagnum Opus is an independent blues guitarist & singer-songwriter from the Netherlands. known for his creative & deep guitar tone and dark, raw vocals. He is also a multi instrumentalist who takes care of his own production process along the run. He has released more than 25 songs in the last 2 years including “Old Man Blues” and hist latest single ”The Blues In Me”  – a touching slow blues track with some great mixture of influences in tone and musical articulation. A promising young artist with a great future ahead. Minimalist blues with maximum passion!\n\n🎧 Don’s Tunes is about the music. It’s about the sound. It’s about the real thing.\nMy mission for over 10 years is to  collaborate with & promote lesser known, but extremely talented blues & jazz artists and bring you a selection of tunes with an audiophile sound and real emotion. On my website you can read more about the artists featured on the channel: https://www.donstunes.com/​ \n\nIf you're an artist or label and want to me featured on the channel, Spotify and my website visit: https://www.donstunes.com/getfeatured/​ & write me on don@donstunes.com\nAll copyrights belong to their respective owners. \n\n▶️ Don's Tunes on Spotify https://sptfy.com/donstunesspotify/\n▶️ Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n▶️ #Blues #SlowBlues #BluesRock & Jazz Group: https://goo.gl/72sLfA\n▶️ Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n▶️ Don's Tunes on Twitter: https://twitter.com/DonsTunes",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/EidYRIc2YcY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/EidYRIc2YcY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/EidYRIc2YcY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/EidYRIc2YcY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/EidYRIc2YcY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Don's Tunes",
+      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "EidYRIc2YcY"
+      },
+      "videoOwnerChannelTitle": "Don's Tunes",
+      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "vzGtXxNklY0idaBu9WMY7K3bRtU",
+    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkw2MXpWMDlwbjRN",
+    "snippet": {
+      "publishedAt": "2022-02-05T04:59:04Z",
+      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
+      "title": "Bob Jones & The Drive - Blues From A Westwide",
+      "description": "Album: Michael And Me - https://amzn.to/3B0FtT2 Lyrics: \nI'm gonna call my baby\njust it hear the telephone ring\n\nIf she's home, she'll think of me\nbut if she gone\nit don't mean a thing\n\nShe's a big city woman\nShe don't play, she don't play\nno simple games,  you know\nRepeat\n\nShe even gotta\nhang out on the West-Side, yeah\nWhere she don't even\nuse her own name, hmm\nShe'll look out\nher two windows, yeah\n& I bet she sees\ntwo different men, well\nShe'll look out her two windows\nWhat do you think\nshe sees, Dick?\nShe'll see two different men\n\nI bet she'd take\na good card player\nI bet she'll take\na good card player\nand she'll beat him\nhow she'll beat him\nand she'll beat him\nplaying his own game\nplaying his own game\n\nAnd she'll beat him\nat playing his own game\nAnd she don't play\nno simple game\nRepeat\n\nGet him to where\nhe don't know his own name\nAnd she don't even\nuse her own name\nHe won't even look the same\nYeah she'll beat him\nOh baby, pick up the phone\n\nShe's a big city woman\nand she beat him\nplaying his own game\nHe don't even look the same\nTake them cards outta his hand\nLeave him barefoot\nAnd walking in the sand\nand she beat him, I says\nand she beat him, yeah\n\nShe's a big city woman\nShe's a big city woman, why\nShe's gotta hang out\non the West-Side\nRepeat\n\nWhere she don't even\nuse her own name\n\nThanks to Lona Popoki for the lyrics \nBob was born in Hawaii on the island of Oahu. He co-lead his guitar band in high school after switching to guitar from piano which he had studied since age six.\nHis professional career began as lead guitarist and instrumental arranger for We Five. He recorded two albums with them including the hit single “You Were On My Mind”. We Five’s first album and single sold more than two million copies each and has since gone on to become a classic of the folk rock period. Bob was one of the first to use an electric 12 string on recordings. The band appeared on national television numerous times and toured the United States and Canada extensively starting with The Dick Clark Caravan of Stars.\n\nIn Trident Studios playing the Rickenbacker 360/12 with We Five\nSouthern Comfort at Bill Graham’s Fillmore West. Left to right; Steve Funk, John Wilmeth, Ron Stallings, Karl Sevareid, Bob Jones and Fred Burton\nAt the end of We Five Bob found himself in the middle of the hippie revolution in San Francisco. There he founded an innovative horn based R&B band called Southern Comfort. He was lead singer, arranger and drummer for the band which produced one album for Columbia Records.\n\nThe Middle Years\n\nIt was during this period that Bob first met legendary blues guitarist Michael Bloomfield. He recorded five albums with Michael on which he played drums, guitar and sang. They also toured the United States and Canada for ten years including playing the Newport Jazz Festival. Bob is interviewed extensively in a book about these years between 1970 and 1980 called “Michael Bloomfield, If You Love These Blues, An Oral History”.\n\nDuring this period of time Bob also recorded with blues legends Mississippi Fred McDowell, Nick Gravenites, Sam Lay, Harvey Mandel, Otis Rush and Taj Mahal. He also played on two Brewer and Shipley albums.\n\nIn 1986 Bob moved to Los Angeles where he formed Bob Jones and Hard Drive. He toured Finland with this band in 1995.\n\nNow\n\nBob lives in Maui and DJs a radio show on Mana’o Radio 91.5FM and on the web at www.manaoradio.com every Wednesday from 2pm-5pm.\nBob also plays guitar and sings in the Gina Martinelli band. They play every Sunday at Three’s Bar And Grill and every Wednesday at Kahale’s. Both clubs are in Kihei.\nIn addition, Bob and Nils Rosenblad play as an acoustic duo every Thursday night at the Four Seasons Lobby Lounge in Wailea and every Friday night at Captain Jack’s in Lahaina.\nBut his primary project is collaborating with his musical partner Nils Rosenblad on their new band; Bob Jones And The Drive. “Michael And Me”. It is a musical retrospective of the music Bob made with “Mike Bloomfield And Friends” in the ’70s but done in a modern way.\n\n🎧 Don’s Tunes is about the music. It’s about the sound. It’s about the real thing.\nMy mission for over 10 years is to  collaborate with & promote lesser known, but extremely talented blues & jazz artists and bring you a selection of tunes with an audiophile sound and real emotion. On my website you can read more about the artists featured on the channel: https://www.donstunes.com/​ \n\nIf you're an artist or label and want to me featured on the channel, Spotify and my website visit: https://www.donstunes.com/getfeatured/​ & write me on don@donstunes.com\nAll copyrights belong to their respective owners. \n\n▶️ Don's Tunes on Spotify https://sptfy.com/donstunesspotify/\n▶️ Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n▶️ #Blues #SlowBlues #BluesRock & Jazz Group: https://goo.gl/72sLfA\n▶️ Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n▶️ Don's Tunes on Twitter: https://twitter.com/DonsTunes",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/L61zV09pn4M/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/L61zV09pn4M/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/L61zV09pn4M/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/L61zV09pn4M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/L61zV09pn4M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Don's Tunes",
+      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "L61zV09pn4M"
+      },
+      "videoOwnerChannelTitle": "Don's Tunes",
+      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "42bAANmdPYQ6LNEuum8cVWHbrD0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLi1DRklwQl9nbzAw",
     "snippet": {
       "publishedAt": "2022-01-28T05:00:02Z",
@@ -37,7 +178,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 0,
+      "position": 3,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-CFIpB_go00"
@@ -48,7 +189,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dLXFQVUXhL4HDYqhW2WWBjw83vQ",
+    "etag": "-e8Fzp2UHsGpOcs-WShfpCp7fso",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnRMcjdjWTVGTmVZ",
     "snippet": {
       "publishedAt": "2022-01-21T04:27:33Z",
@@ -74,7 +215,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 1,
+      "position": 4,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tLr7cY5FNeY"
@@ -85,7 +226,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-zG6BcjJFX7HJmaNulPFoDkKWrU",
+    "etag": "lg6qnyvEMm5ffnjnl9CnIOWFSgE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlpEU2FKYWFoT3lZ",
     "snippet": {
       "publishedAt": "2022-01-15T06:30:04Z",
@@ -121,7 +262,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 2,
+      "position": 5,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZDSaJaahOyY"
@@ -132,7 +273,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jGfFD31it4w_puig2Oaapq7-0oo",
+    "etag": "dqeBGt-880gnaGmBaaKixKDIQ6A",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmtwUXo3cEhGZjk4",
     "snippet": {
       "publishedAt": "2022-01-07T07:10:04Z",
@@ -168,7 +309,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 3,
+      "position": 6,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kpQz7pHFf98"
@@ -179,7 +320,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UYl5wiuR3YIdeGGdrlaFbkieE1E",
+    "etag": "VToooI8y85GW2N0V8_Jbe1maWZk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmFRMjR3TTV2YUpz",
     "snippet": {
       "publishedAt": "2022-01-01T05:25:15Z",
@@ -215,7 +356,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 4,
+      "position": 7,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aQ24wM5vaJs"
@@ -226,7 +367,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vt2aKMrDRxc8F_OMdltK2IwKs9o",
+    "etag": "5Zlkek7cO9MBQEQ6Etzsde40iXU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnk3Znd4ZXJIbXlF",
     "snippet": {
       "publishedAt": "2021-12-25T04:24:25Z",
@@ -262,7 +403,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 5,
+      "position": 8,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "y7fwxerHmyE"
@@ -273,7 +414,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cnHCxK4FIFuURx6O6awoMoxyDNg",
+    "etag": "tghqllJW97kaOpQ442-SIQI2WWk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlJOVzB3ZE5ad3Nj",
     "snippet": {
       "publishedAt": "2021-12-17T07:57:31Z",
@@ -299,7 +440,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 6,
+      "position": 9,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RNW0wdNZwsc"
@@ -310,7 +451,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XZMCeo2Uk6VjhHX9JxLQxmP352A",
+    "etag": "r2fXsTohfx3b8YQXriC1AJcr97s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk92Y0ZUTFBXQ2lZ",
     "snippet": {
       "publishedAt": "2021-12-10T08:20:55Z",
@@ -336,7 +477,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 7,
+      "position": 10,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OvcFTLPWCiY"
@@ -347,7 +488,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ysBYTaV9_pWy1GMZKE3dWqwlcG8",
+    "etag": "oyldReUBQ8wR4WYR3LRNS53B6z4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjRQRlRJdXhUZ0Nz",
     "snippet": {
       "publishedAt": "2021-12-03T06:59:41Z",
@@ -383,7 +524,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 8,
+      "position": 11,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4PFTIuxTgCs"
@@ -394,7 +535,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Anm0B6RnY1_q00lBRBg86taFvsg",
+    "etag": "NExddLROmDeDTqYDBCT8qwhQ6_8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlBzZ0FIRnZpWWNZ",
     "snippet": {
       "publishedAt": "2021-11-26T13:12:12Z",
@@ -430,7 +571,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 9,
+      "position": 12,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PsgAHFviYcY"
@@ -441,7 +582,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oxArhbdvYd7ongY7P5LPqxfEXvs",
+    "etag": "RlB7-YMw6-SVqchwTQmJLVIvhWw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnJTb014MmlabmtN",
     "snippet": {
       "publishedAt": "2021-11-16T11:23:39Z",
@@ -477,7 +618,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 10,
+      "position": 13,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rSoMx2iZnkM"
@@ -488,7 +629,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i_Ihez64VgujJhxEv-3KlEi6Tpk",
+    "etag": "LuMLt8kjxXfRSS58LcuUyMyR7TI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmtyTzZUVWlsZGMw",
     "snippet": {
       "publishedAt": "2021-11-12T14:18:41Z",
@@ -524,7 +665,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 11,
+      "position": 14,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "krO6TUildc0"
@@ -535,7 +676,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "I0V5KWkbBU5i4yR5UMZ4_OWyTMY",
+    "etag": "proa6xr0IYA6tgb8tJrlP4MDK5E",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkppSXdVcS10UFlj",
     "snippet": {
       "publishedAt": "2021-11-06T05:09:04Z",
@@ -561,7 +702,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 12,
+      "position": 15,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JiIwUq-tPYc"
@@ -572,7 +713,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Q6UCH0iCYxRSTEYUisWK-QxrxSA",
+    "etag": "6Rw9XTfB2QPeUjzhKh7g-cYeGgM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkNtYTB1QjA0b29z",
     "snippet": {
       "publishedAt": "2021-10-30T03:02:43Z",
@@ -608,7 +749,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 13,
+      "position": 16,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Cma0uB04oos"
@@ -619,7 +760,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q6PZGOd1VXuiu5DFhdxvgm5iYd0",
+    "etag": "PAnk9RjHoCDS4_Sbhi6quXsTgmE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLms2MlNhSFgyek1J",
     "snippet": {
       "publishedAt": "2021-10-22T12:26:54Z",
@@ -655,7 +796,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 14,
+      "position": 17,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k62SaHX2zMI"
@@ -666,7 +807,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vtf-HlMGFcTOFtDNfRY9h6U6I28",
+    "etag": "Ieb1SUmG-81eRW8p-ed1zFCVSis",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlozQXo4dlVRek9z",
     "snippet": {
       "publishedAt": "2021-10-15T16:22:27Z",
@@ -702,7 +843,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 15,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Z3Az8vUQzOs"
@@ -713,7 +854,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Zuxbzp2vuyOopqAGtQNap0qY_9s",
+    "etag": "eywjeyN0LCcgFXY3BHLF1h1Tx04",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmZfWEhxdmprUnZz",
     "snippet": {
       "publishedAt": "2021-10-08T03:58:09Z",
@@ -749,7 +890,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 16,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f_XHqvjkRvs"
@@ -760,7 +901,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rTNBDQ3QkVu4GmG4xXrI4sjgYbc",
+    "etag": "ZKgThxfvzs1mLwSaZw6JUDhwIVw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlRuNXlqYk1LSmsw",
     "snippet": {
       "publishedAt": "2021-10-01T03:55:02Z",
@@ -796,7 +937,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 17,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Tn5yjbMKJk0"
@@ -807,7 +948,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mhzMnFgGWpGtb6ff2_LADg1QAjY",
+    "etag": "htTmn8d38rOIYydacYUAofw1h9Q",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkNIN1NHVGhvbTJB",
     "snippet": {
       "publishedAt": "2021-09-25T04:25:11Z",
@@ -843,7 +984,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 18,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CH7SGThom2A"
@@ -854,7 +995,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "77y4dUwEnZaSE3r1vxmdTX_Jzxw",
+    "etag": "cHUwyTl5u13fdIXWFtvQZebnQGg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkd5QXhrWHRNRnRB",
     "snippet": {
       "publishedAt": "2021-09-18T04:21:33Z",
@@ -890,7 +1031,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 19,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GyAxkXtMFtA"
@@ -901,7 +1042,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "peAFWxe6RGXmyZJb494-LDiWztg",
+    "etag": "vB3SAbjmzDd0UpQ41tM-UorDWbE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlpRTUI3ejhZMUpF",
     "snippet": {
       "publishedAt": "2021-09-09T13:40:16Z",
@@ -937,7 +1078,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 20,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZQMB7z8Y1JE"
@@ -948,7 +1089,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h4MJgzPn49DOAipO6t52mx3ebfo",
+    "etag": "q3ZA3V7ag17-q9LpXL-FQaVfxQ8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlR2TGNvd243YjlV",
     "snippet": {
       "publishedAt": "2021-09-03T05:15:38Z",
@@ -984,7 +1125,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 21,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TvLcown7b9U"
@@ -995,7 +1136,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6lJVDc5lxRiKpFIgbTv2BMYHtOM",
+    "etag": "HD1goAfFMbWWA-DgOaMU8ed1AcY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm1zQUJYTTBXeUdJ",
     "snippet": {
       "publishedAt": "2021-08-28T05:56:52Z",
@@ -1021,7 +1162,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 22,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "msABXM0WyGI"
@@ -1032,7 +1173,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i0Y8mkmq_3qp-tVJhbekuPNr7UA",
+    "etag": "nFtyKZZjE71-Ccdcb7yyTsknwwo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmlYOFVkUEU5TlNB",
     "snippet": {
       "publishedAt": "2021-08-21T12:01:44Z",
@@ -1068,7 +1209,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 23,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iX8UdPE9NSA"
@@ -1079,7 +1220,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mTXOhMMWQsNCeCHi7avgkgrUvSY",
+    "etag": "akoBaDtiYzeYHgUuDC4vysuhZX4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmc3ZktZRWlSZkpV",
     "snippet": {
       "publishedAt": "2021-08-13T04:33:14Z",
@@ -1115,7 +1256,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 24,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "g7fKYEiRfJU"
@@ -1126,7 +1267,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HOg6XB22JKY3ctoYw6dE5QfzH9E",
+    "etag": "TGA395fS5GC-KtVO_M5OMDktivg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlRnamg1Ujhkd2I0",
     "snippet": {
       "publishedAt": "2021-08-06T05:05:52Z",
@@ -1162,7 +1303,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 25,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Tgjh5R8dwb4"
@@ -1173,7 +1314,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fc_upEZOuwiiz-HVZiAeUY63P84",
+    "etag": "BCdjwoU7LR6L0rYgwG3waHMqYVU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnZMc282bkFuLXdr",
     "snippet": {
       "publishedAt": "2021-07-31T04:19:07Z",
@@ -1209,7 +1350,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 26,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vLso6nAn-wk"
@@ -1220,7 +1361,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aVHena15H9dnMctLaBZL-ysHutc",
+    "etag": "uQ56RUkzB9S3W78vn405E4a6bJ0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk9fY2pkOHFjSDFB",
     "snippet": {
       "publishedAt": "2021-07-24T04:01:15Z",
@@ -1256,7 +1397,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 27,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O_cjd8qcH1A"
@@ -1267,7 +1408,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "p5OuhNZ37fL8WnP0fHIJA3iidCg",
+    "etag": "wOrK4_df6yXJcndqAZNI_0ewjmY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlNveFZMUkZyTW40",
     "snippet": {
       "publishedAt": "2021-07-16T04:54:35Z",
@@ -1293,7 +1434,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 28,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SoxVLRFrMn4"
@@ -1304,7 +1445,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-EDP04YgWnM0ST5LOf93HolRS4Y",
+    "etag": "GZuG3S0WmqcYs823iordT9YR08A",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjRNY3h3TF9xQVh3",
     "snippet": {
       "publishedAt": "2021-07-09T09:40:10Z",
@@ -1340,7 +1481,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 29,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4McxwL_qAXw"
@@ -1351,7 +1492,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6NKhEKP3VeE26CX-YujCoLAPYqk",
+    "etag": "--2i1s76Pyj9CfFo3_JH3YmnxRo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmtIZjdfVzZIZTFn",
     "snippet": {
       "publishedAt": "2021-07-02T05:24:56Z",
@@ -1387,7 +1528,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 30,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kHf7_W6He1g"
@@ -1398,7 +1539,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WuS9HNUFIeqrxbpSOStLfbXQXFo",
+    "etag": "66jCxM1z09ZcJBGRH6eJs0snr9s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkdNUXYyMU5vQzVj",
     "snippet": {
       "publishedAt": "2021-06-25T05:02:54Z",
@@ -1434,7 +1575,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 31,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GMQv21NoC5c"
@@ -1445,7 +1586,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n1ezg8X2Xu7Hfef1HLponJps1vI",
+    "etag": "mPUXF_6bW4IEmJ3XmVSe0R-fEqQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjZsMjJjWXpMbUVZ",
     "snippet": {
       "publishedAt": "2021-06-18T05:46:26Z",
@@ -1481,7 +1622,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 32,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6l22cYzLmEY"
@@ -1492,7 +1633,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "P_Ih615rml21-Woen3f09Bu1Qsc",
+    "etag": "MbrShKD5cnYtLKyt8vqTOUduj_4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmYtMWFnNGVkOExB",
     "snippet": {
       "publishedAt": "2021-06-07T06:49:25Z",
@@ -1518,7 +1659,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 33,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f-1ag4ed8LA"
@@ -1529,7 +1670,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RyZ9lLAV-wFBCRN8YdfVwPniGTY",
+    "etag": "Wy72MShFxYzuD8DZe5tVTvecLOM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnFpWnp2bnB5dkhR",
     "snippet": {
       "publishedAt": "2021-06-04T04:48:57Z",
@@ -1565,7 +1706,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 34,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qiZzvnpyvHQ"
@@ -1576,7 +1717,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LW-ajE3PEeJq03GfNU1LsLCqDPo",
+    "etag": "_CMfatqC9OKb-IwEEJk5n-t9tcE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlpSZG1GbnJpQlpV",
     "snippet": {
       "publishedAt": "2021-05-28T04:44:21Z",
@@ -1612,7 +1753,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 35,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZRdmFnriBZU"
@@ -1623,7 +1764,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "828ec2poICtMxLAbz7E5ml8yv2Q",
+    "etag": "EEMF-9udiFegsnhdnNKvcg-yFJI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkk3U1lmdW8yVDdZ",
     "snippet": {
       "publishedAt": "2021-05-21T14:24:22Z",
@@ -1659,7 +1800,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 36,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "I7SYfuo2T7Y"
@@ -1670,7 +1811,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rji12WlIEFYHwARU-5ISAIj3jJc",
+    "etag": "UYSlMueER81AMjIolgPft2lsZjc",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLndrbTFtQ181S2hF",
     "snippet": {
       "publishedAt": "2021-05-14T03:46:23Z",
@@ -1706,7 +1847,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 37,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wkm1mC_5KhE"
@@ -1717,7 +1858,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IeWt5IZlX8KkQV7ouA-R6gpf_B0",
+    "etag": "8Wmxq7SKY8rmdWMfcgDNtTnqod4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLms5Sm13Mk1oQlVJ",
     "snippet": {
       "publishedAt": "2021-05-08T03:53:03Z",
@@ -1753,7 +1894,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 38,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k9Jmw2MhBUI"
@@ -1764,7 +1905,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vq25kLOXE_aXqdq0wImggFf8BEs",
+    "etag": "hRerqLzshMiuRaIIoQ8oiier5JI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnZ5RVFxYklhX1lj",
     "snippet": {
       "publishedAt": "2021-05-01T03:37:53Z",
@@ -1800,7 +1941,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 39,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vyEQqbIa_Yc"
@@ -1811,7 +1952,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "82YFXyTeUAX4_89ch90ZOJyfjik",
+    "etag": "imiXwusYsLnZbXzdL0bhRc20STQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk54b0VwWVhzRjhj",
     "snippet": {
       "publishedAt": "2021-04-23T03:45:52Z",
@@ -1847,7 +1988,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 40,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NxoEpYXsF8c"
@@ -1858,7 +1999,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SkVSyCFCUJQhGzRunAM7N0tWpmE",
+    "etag": "2xU_Mp48g17HxbwiwpxQWi0XFq4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnc0RE1UTmNub1VJ",
     "snippet": {
       "publishedAt": "2021-04-17T05:28:32Z",
@@ -1894,7 +2035,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 41,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "w4DMTNcnoUI"
@@ -1905,7 +2046,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yOMsz4hHuK-U3GSsyVgzmYFWCWs",
+    "etag": "Fj-ZqyB1y37TF77Q5DCLCzljPJY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnR3UHdoa1VkUE1V",
     "snippet": {
       "publishedAt": "2021-04-10T05:22:35Z",
@@ -1936,7 +2077,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 42,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "twPwhkUdPMU"
@@ -1947,7 +2088,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TsCwrvmW0_tp6XDi-iK51GDViH4",
+    "etag": "MfwAeQz9bxfBw4vWQ8b4oalttO4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmR1cUVBeW0ycmtn",
     "snippet": {
       "publishedAt": "2021-04-02T05:40:07Z",
@@ -1983,7 +2124,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 43,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "duqEAym2rkg"
@@ -1994,7 +2135,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lQEPePVcAIdZajcUVKCAkesvg_4",
+    "etag": "Uukbi1vbsTHyUY4uS9Lji4uNj2s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlBORWxDZ0xHelhB",
     "snippet": {
       "publishedAt": "2021-03-26T15:23:00Z",
@@ -2030,7 +2171,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 44,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PNElCgLGzXA"
@@ -2041,7 +2182,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8uy4JjzqtIDFAp78bhKYr-1RCNg",
+    "etag": "AqGihXVTdXNvAeyIxwyu0yhY6W4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjNTTGo2cjdVeHIw",
     "snippet": {
       "publishedAt": "2021-03-20T13:31:04Z",
@@ -2077,7 +2218,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 45,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3SLj6r7Uxr0"
@@ -2088,7 +2229,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "W_Q4u4ViaC-5vfN5XxPgeoi_Qs4",
+    "etag": "XOGkW80bkGmv3gbcMwSRBnhjUYE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjZUazMwazE2bW4w",
     "snippet": {
       "publishedAt": "2021-03-12T05:33:13Z",
@@ -2124,7 +2265,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 46,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6Tk30k16mn0"
@@ -2135,7 +2276,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L2MjyFQiXIdZ5wPuD2JmaRT0Ri4",
+    "etag": "uISekRO9ZxKkPxnpf_S3RxyT_DA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnE1NEdueHhMSkln",
     "snippet": {
       "publishedAt": "2021-03-06T05:02:39Z",
@@ -2171,7 +2312,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 47,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q54GnxxLJIg"
@@ -2182,7 +2323,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "btY5dq_hm86oYVh2OPazf4MRcI4",
+    "etag": "hzVmDMLxYC2zDf8tBTxBauUY6VQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmZlSEpTYXdxbUVB",
     "snippet": {
       "publishedAt": "2021-02-26T06:21:12Z",
@@ -2218,7 +2359,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 48,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "feHJSawqmEA"
@@ -2229,7 +2370,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8Po4nAn-PvuRxnCxYMbLmlgKm6o",
+    "etag": "-vvFmxtMIsoRxYUBnYUEwd9-xtU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkRaRUdYRWM5QjlN",
     "snippet": {
       "publishedAt": "2021-02-19T05:26:37Z",
@@ -2265,7 +2406,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 49,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DZEGXEc9B9M"
@@ -2276,7 +2417,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jh06OSfRge3j9HhH5Bes91N-hPQ",
+    "etag": "n9uHQ9Nmg7UMllLJTbPIBEzFJFI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLllKRGJZTXp2alpv",
     "snippet": {
       "publishedAt": "2021-02-13T06:21:25Z",
@@ -2312,7 +2453,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 50,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YJDbYMzvjZo"
@@ -2323,7 +2464,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xsiXjU9ldaIqTVsk4sgGmPSOIa8",
+    "etag": "zoO8P7U5LNExGAHK2AWvT5OlTZs",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm5OYmxPOEZkZ2RZ",
     "snippet": {
       "publishedAt": "2021-02-05T05:35:35Z",
@@ -2359,7 +2500,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 51,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nNblO8FdgdY"
@@ -2370,7 +2511,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4A7lnf8toIGyEt8HN_QXf5O_JRg",
+    "etag": "TxKXpzaQSRhPShnXU_gXxMhSxjE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlFELTZDZW1CclBn",
     "snippet": {
       "publishedAt": "2021-01-29T05:18:24Z",
@@ -2406,7 +2547,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 52,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QD-6CemBrPg"
@@ -2417,7 +2558,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FA7BqnlJtdQatwxjatbG1s2K5Sk",
+    "etag": "NjuK6aRiP0cN7wo3BleJKaMN_vQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnYxTVBuQU9fcWI0",
     "snippet": {
       "publishedAt": "2021-01-22T05:04:34Z",
@@ -2453,7 +2594,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 53,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v1MPnAO_qb4"
@@ -2464,7 +2605,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sg9wWA3lc8aEV2D7wko28axe9QI",
+    "etag": "LkH8MPbrmtewhb2MA3_rJuseqbY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnpIQ3VhVkdmUlYw",
     "snippet": {
       "publishedAt": "2021-01-16T08:03:40Z",
@@ -2500,7 +2641,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 54,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zHCuaVGfRV0"
@@ -2511,7 +2652,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rVVjIQvCRlrLj6qkv2WogXWHPq4",
+    "etag": "GVo_826_dv2Y-HmvCM63Z1gFRTM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjBNalhJV2xkdHlF",
     "snippet": {
       "publishedAt": "2021-01-09T05:40:02Z",
@@ -2547,7 +2688,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 55,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0MjXIWldtyE"
@@ -2558,7 +2699,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7ykNCfBC2zL_0WCYfmGICkz3S0A",
+    "etag": "kFIzFqxXZ4JCbni5tcPf0DDwpK8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkdndlhBSUF5aUtZ",
     "snippet": {
       "publishedAt": "2021-01-03T05:02:58Z",
@@ -2594,7 +2735,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 56,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GgvXAIAyiKY"
@@ -2605,7 +2746,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iLopXTmBqoJd2MDp-bNiEOfz_w4",
+    "etag": "61_rotHWqGoFqaMcIggrX3n6v4Y",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLktMbEh2NWZYQlBn",
     "snippet": {
       "publishedAt": "2020-12-26T04:49:59Z",
@@ -2641,7 +2782,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 57,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KLlHv5fXBPg"
@@ -2652,7 +2793,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VX0FW8bIa3g-fv-qjwab4IBF9Sw",
+    "etag": "-z27V4saUV9Nmvf6xWBtQ08jUC0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjBjaUhtTEZkXzZr",
     "snippet": {
       "publishedAt": "2020-12-19T05:21:38Z",
@@ -2688,7 +2829,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 58,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0ciHmLFd_6k"
@@ -2699,7 +2840,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FQeGhHb4C-xMckyKJN61Qp9kK_g",
+    "etag": "HNs8sqfUkcwQjbg7IwiNclyAAvw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmt6Z1VNYXF6NkNV",
     "snippet": {
       "publishedAt": "2020-12-11T05:52:51Z",
@@ -2735,7 +2876,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 59,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kzgUMaqz6CU"
@@ -2746,7 +2887,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LzFZzYiKLjDGLLtFzUArPXinCZs",
+    "etag": "8pvzOgThvevPwCmidbUQ8yM1MJw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmhJWWRMR0dWRk5j",
     "snippet": {
       "publishedAt": "2020-12-04T06:27:01Z",
@@ -2782,7 +2923,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 60,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hIYdLGGVFNc"
@@ -2793,7 +2934,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Shs2YCsg4CAMmH6zX0ke4y7kW_Q",
+    "etag": "LNp6iQ4ujDhZ7OG96EAnmwnAjLk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLl9IOWFqMl9LM1Q0",
     "snippet": {
       "publishedAt": "2020-11-28T04:52:41Z",
@@ -2829,7 +2970,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 61,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_H9aj2_K3T4"
@@ -2840,7 +2981,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ojHCp3q0V1STElwU4BOlvWizLKs",
+    "etag": "l3vxLN97Wulh1qUazOcPMk4T6WA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm84VkJOMTQyckR3",
     "snippet": {
       "publishedAt": "2020-11-21T05:18:04Z",
@@ -2876,7 +3017,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 62,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o8VBN142rDw"
@@ -2887,7 +3028,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "j0Vftfq1NF5aa5wemx1lb7IbNKk",
+    "etag": "aAoLPFdFHyb-E35zKgUafexP5TM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm9YelVpdDRNUkdR",
     "snippet": {
       "publishedAt": "2020-11-14T05:32:07Z",
@@ -2923,7 +3064,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 63,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oXzUit4MRGQ"
@@ -2934,7 +3075,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WwM4TUF14OYXfNLqs6AMXRZ1OOg",
+    "etag": "ZG5KeXcs1C0DJ8VE020RPN91ev4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmhqb0szejI1ekgw",
     "snippet": {
       "publishedAt": "2020-11-07T04:51:12Z",
@@ -2970,7 +3111,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 64,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hjoK3z25zH0"
@@ -2981,7 +3122,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3dVztcvyNxuTN8X0u2Jkt9R24kE",
+    "etag": "qDwXGPiI3HpEj5IS3NocKGVR_dw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlU3cFhZWVdxczhV",
     "snippet": {
       "publishedAt": "2020-11-01T04:32:08Z",
@@ -3017,7 +3158,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 65,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "U7pXYYWqs8U"
@@ -3028,7 +3169,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "t1YQskA1a47ZhEhB-S55jCGshtA",
+    "etag": "aQ7KqCIyQLA6SznqPQOC6PdPlQ8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLldPcExicVgyLXVr",
     "snippet": {
       "publishedAt": "2020-10-24T04:27:12Z",
@@ -3064,7 +3205,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 66,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WOpLbqX2-uk"
@@ -3075,7 +3216,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L91hTunbSRg0YOovAjifLH_du4A",
+    "etag": "CF8Mjx4z-5Dncsiub9OnJiZWrLY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkE5a0FKa1ZKdDdn",
     "snippet": {
       "publishedAt": "2020-10-17T05:54:19Z",
@@ -3111,7 +3252,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 67,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "A9kAJkVJt7g"
@@ -3122,7 +3263,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VZSE8KZMp37xO3qTw7tUIFjL6Uc",
+    "etag": "Sx0pW0Vce_XKq3zafBj4HfegXp0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjFXLTdKeHlYck9j",
     "snippet": {
       "publishedAt": "2020-10-10T05:09:14Z",
@@ -3158,7 +3299,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 68,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1W-7JxyXrOc"
@@ -3169,7 +3310,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dr4lI1VJlWqzohfkA8CPk00iX1Y",
+    "etag": "AlTaz1R3wDH3uhO-lAHi9EQbzuA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlFKbEdISkZpbDF3",
     "snippet": {
       "publishedAt": "2020-10-03T04:16:27Z",
@@ -3205,7 +3346,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 69,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QJlGHJFil1w"
@@ -3216,7 +3357,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mk3G7L0Og9QqMQKb5-1p7-VamAo",
+    "etag": "67QfST2nRJ32kprlC19J-tiMB0M",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmxFbUtqZkI2T3pR",
     "snippet": {
       "publishedAt": "2020-09-27T04:05:21Z",
@@ -3252,7 +3393,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 70,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lEmKjfB6OzQ"
@@ -3263,7 +3404,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_rZZxDnQuojGHpXD9UcpAvVQS1E",
+    "etag": "fbKrG6ZLf_Y-mpvKDSa4_CjvHK0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkxCLWhEVGVFYkRz",
     "snippet": {
       "publishedAt": "2020-09-20T05:01:48Z",
@@ -3299,7 +3440,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 71,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LB-hDTeEbDs"
@@ -3310,7 +3451,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YY21GjCqcPJfgpQTtFEDB2-7dFo",
+    "etag": "suwFij4G4L4i7zJ3q8CcNG6NsAo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmlhcEQ3aDY1VkpB",
     "snippet": {
       "publishedAt": "2020-09-13T05:09:09Z",
@@ -3346,7 +3487,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 72,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iapD7h65VJA"
@@ -3357,7 +3498,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QHs-cKOgt08DMz2qiTc4-OoPcEM",
+    "etag": "lFTJnS22C989mxMJiG9Yj9fOePY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnc5ZGZ3X2RpOUpj",
     "snippet": {
       "publishedAt": "2020-09-05T07:23:38Z",
@@ -3393,7 +3534,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 73,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "w9dfw_di9Jc"
@@ -3404,7 +3545,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KFybBVkih46hnc5d8jPWj_pZTGM",
+    "etag": "Cm_4mZJQkI4UoAnmcM83SNEGda4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlRYS2RVN01JUGQ4",
     "snippet": {
       "publishedAt": "2020-08-30T07:15:33Z",
@@ -3440,7 +3581,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 74,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TXKdU7MIPd8"
@@ -3451,7 +3592,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3GySvzyk_beABqm0EhgY6B_5ePk",
+    "etag": "cKIxuxI7PDN-wHvQxArpT7pPPvA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjd5RFNmRHF2LV9z",
     "snippet": {
       "publishedAt": "2020-08-19T04:50:56Z",
@@ -3477,7 +3618,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 75,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7yDSfDqv-_s"
@@ -3488,7 +3629,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3IfB7Und_3_bxfzP5pucy4NJcxw",
+    "etag": "YMrXHKu_3Yirl1HuDncorF12YII",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLms5ZWpkTFNFUGRN",
     "snippet": {
       "publishedAt": "2020-08-16T03:21:10Z",
@@ -3524,7 +3665,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 76,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k9ejdLSEPdM"
@@ -3535,7 +3676,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JuIJSbGPP2KiJtAyBquxokPpgEA",
+    "etag": "wMBzG-okgV59vaeAmxaSIb3PVEU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjgyZTctbUgzQm5B",
     "snippet": {
       "publishedAt": "2020-08-09T05:25:29Z",
@@ -3571,7 +3712,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 77,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "82e7-mH3BnA"
@@ -3582,7 +3723,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7HXhMWdtJJ_Mt-Ul7lmbneVYn7E",
+    "etag": "9trzulXZzMmWuoOrkbtxdOPcSwk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjFMbkNiNGhBZE5Z",
     "snippet": {
       "publishedAt": "2020-08-02T03:58:29Z",
@@ -3618,7 +3759,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 78,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1LnCb4hAdNY"
@@ -3629,7 +3770,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U0n2dvhm4fVeUC4C5aOuhdwqOrA",
+    "etag": "oYPYgRSTJioyYcQjk2fY5IrPa5A",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk5aRVNkc2E0a0Ew",
     "snippet": {
       "publishedAt": "2020-07-26T06:01:27Z",
@@ -3665,7 +3806,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 79,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NZESdsa4kA0"
@@ -3676,7 +3817,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "T0tD17hwQqnDARP08dDPDziVHQA",
+    "etag": "yycP3-AzqCGbCBCFziHjHZOXAsY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnlpcGNHY21ucmk0",
     "snippet": {
       "publishedAt": "2020-07-18T04:40:53Z",
@@ -3712,7 +3853,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 80,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yipcGcmnri4"
@@ -3723,7 +3864,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tivFRiw03VMRQzzQWfKiI7SjwNQ",
+    "etag": "L5YICTT4MK8LzRc4_PDa6FgwAfM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjJ1SkYyS1ZsN1dz",
     "snippet": {
       "publishedAt": "2020-07-12T03:51:50Z",
@@ -3754,7 +3895,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 81,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2uJF2KVl7Ws"
@@ -3765,7 +3906,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EnMlq1eNMQgTtvWBAdC9HSJ1xxI",
+    "etag": "r2Zn8_7Xh566eFt8oenlSWt5_wY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjNxaVZvTEloQmpj",
     "snippet": {
       "publishedAt": "2020-07-04T04:13:41Z",
@@ -3801,7 +3942,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 82,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3qiVoLIhBjc"
@@ -3812,7 +3953,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Wj08FI-eXq7VS42FUlcBli5KerU",
+    "etag": "rvICdSueQIcX-iXVAbJBg_Tx-f8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlFRb1pacGVzcjUw",
     "snippet": {
       "publishedAt": "2020-06-28T04:19:28Z",
@@ -3848,7 +3989,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 83,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QQoZZpesr50"
@@ -3859,7 +4000,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bX9azY2-92O-0AqRGcvD0dgz7Ow",
+    "etag": "a3kDnl7q4y6bViF6-YGdbsExu3g",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnFBWnc2UXlMR2dN",
     "snippet": {
       "publishedAt": "2020-06-19T07:39:55Z",
@@ -3895,7 +4036,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 84,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qAZw6QyLGgM"
@@ -3906,7 +4047,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "l7jocXRTS-UOIZTwnWHgNbejBHI",
+    "etag": "1oZr__yIptIBTeIPTtO-KVxr9iY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnpKWFIteVBzeGM0",
     "snippet": {
       "publishedAt": "2020-06-14T04:21:09Z",
@@ -3942,7 +4083,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 85,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zJXR-yPsxc4"
@@ -3953,7 +4094,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yLWC1HiU1vgI32Zod3O0zm9eqQo",
+    "etag": "UMqT9MoWzzuAO62nARVIL4ZYo9o",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmtxMXFxdExURk5Z",
     "snippet": {
       "publishedAt": "2020-06-07T07:20:28Z",
@@ -3989,7 +4130,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 86,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kq1qqtLTFNY"
@@ -4000,7 +4141,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5ZepSPiPB98YQcO4SuHIKWSi_qY",
+    "etag": "WPp4HnvzlBwqh0X9JO3VhSJaSh8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm5iblNMWF9KbTJJ",
     "snippet": {
       "publishedAt": "2020-05-31T06:10:58Z",
@@ -4036,7 +4177,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 87,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nbnSLX_Jm2I"
@@ -4047,7 +4188,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J4X-D2e68afJNgaMlBRBHoVw02I",
+    "etag": "JV1LmnknxYSBgCJbLcmbBNGOV7E",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlFrYnA2WGFIazcw",
     "snippet": {
       "publishedAt": "2020-05-23T07:19:21Z",
@@ -4083,7 +4224,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 88,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Qkbp6XaHk70"
@@ -4094,7 +4235,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xgV8LTacXhQ9uvMgcxqMVlmi-O4",
+    "etag": "hjlbWB4zUQsY-Ekuqba54OEED20",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmJiMVNybmdJdWZR",
     "snippet": {
       "publishedAt": "2020-05-15T04:42:34Z",
@@ -4130,7 +4271,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 89,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bb1SrngIufQ"
@@ -4141,7 +4282,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rSa-guQR2q2cuhq8UM6yUJKxo6o",
+    "etag": "WTC-pI_k4dUwjqu6P_4OvA68vIU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjE5NzhySndCSGF3",
     "snippet": {
       "publishedAt": "2020-05-09T10:56:09Z",
@@ -4177,7 +4318,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 90,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1978rJwBHaw"
@@ -4188,7 +4329,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IhNU8t1sZux2R6oAxZ5W8h9rg_8",
+    "etag": "leMIeSnu3XzWWj7GhP3MV6CHXH0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjBrRzltdTdlLUkw",
     "snippet": {
       "publishedAt": "2020-05-03T05:11:11Z",
@@ -4224,7 +4365,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 91,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0kG9mu7e-I0"
@@ -4235,7 +4376,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AY2nqee1pJ1XlYQIYpnf0Ss61OQ",
+    "etag": "CzuoFbxDZbpittrU1P0aFFefHJQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlFfM3hka2FZUWxF",
     "snippet": {
       "publishedAt": "2020-04-24T05:14:33Z",
@@ -4271,7 +4412,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 92,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Q_3xdkaYQlE"
@@ -4282,7 +4423,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "K2wWaD6-gS7gq-ZghRtn1hTbQN4",
+    "etag": "yXBqwbB4jFC6xwJeu2qKMaTUCR8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmVIOXRPVlppUzFv",
     "snippet": {
       "publishedAt": "2020-04-18T05:11:41Z",
@@ -4318,7 +4459,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 93,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eH9tOVZiS1o"
@@ -4329,7 +4470,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EGYNYGiFa95cQEJrgm2_WqBr2og",
+    "etag": "xwIZuq4Q6iY5JJGBJkLBtpaR1yM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm9MVGVYcmlEemtR",
     "snippet": {
       "publishedAt": "2020-04-11T05:26:33Z",
@@ -4365,7 +4506,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 94,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oLTeXriDzkQ"
@@ -4376,7 +4517,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SxxeBiNqlgyOeFTaOWG4ickQ-UY",
+    "etag": "H8EBG9ojsQXnh7W9ZOLLlVe4A9I",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkhVSl9saGNoNUlB",
     "snippet": {
       "publishedAt": "2020-04-05T05:38:49Z",
@@ -4412,7 +4553,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 95,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HUJ_lhch5IA"
@@ -4423,7 +4564,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BX3UfswqGxaAkvVvAm_F8kP4DrE",
+    "etag": "yMoL2uJPuhVOTA4kb1xoGcwHmy4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm83Rld6N3lCNTNz",
     "snippet": {
       "publishedAt": "2020-03-28T08:44:48Z",
@@ -4459,7 +4600,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 96,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o7FWz7yB53s"
@@ -4470,7 +4611,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8q6nRuK565VSmpIivcBrGpv6D2k",
+    "etag": "R3DSwCHu4FXzEZzpZMc1pM8zVts",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLks0VW92NEpmZ2JB",
     "snippet": {
       "publishedAt": "2020-03-21T06:50:55Z",
@@ -4506,7 +4647,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 97,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "K4Uov4JfgbA"
@@ -4517,7 +4658,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y9SG1Za7TE8EELr3nh5fhQG7x6c",
+    "etag": "Rt1CyDMwge6aLx-1HMNuYl9MVSs",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVWaVdLaE96ajdn",
     "snippet": {
       "publishedAt": "2020-03-14T04:41:41Z",
@@ -4553,7 +4694,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 98,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5ViWKhOzj7g"
@@ -4564,7 +4705,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UpGgkqqOma0T2gb2hWvqboyqaSU",
+    "etag": "-52vk8R15TajPFjLCFK8WN7DDXg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLngxbUcxM1RCQXBr",
     "snippet": {
       "publishedAt": "2020-03-08T06:03:54Z",
@@ -4600,7 +4741,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 99,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x1mG13TBApk"
@@ -4611,7 +4752,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MjgtRFdZOQAFJGkYgbmvSJKe8Bw",
+    "etag": "Z2aIpPntzTiXdK0fwPxhKhxko94",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLllSZmFWam1GaV9R",
     "snippet": {
       "publishedAt": "2020-03-01T05:24:44Z",
@@ -4647,7 +4788,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 100,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YRfaVjmFi_Q"
@@ -4658,7 +4799,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JV1IE4E7vtcrCx8khsFCuD8W-u4",
+    "etag": "8LSLWg8kBn5b6wb3Ai6a38VErrU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnZnZXp2UHVOMWdv",
     "snippet": {
       "publishedAt": "2020-02-23T05:07:14Z",
@@ -4694,7 +4835,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 101,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vgezvPuN1go"
@@ -4705,7 +4846,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1nZjZwKCub4XOlTcVOgkI6VGJOA",
+    "etag": "oriQxDPgIOcnzFVEFJr-g4fgyGQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlVua1NBMndqajlv",
     "snippet": {
       "publishedAt": "2020-02-16T05:12:10Z",
@@ -4736,7 +4877,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 102,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UnkSA2wjj9o"
@@ -4747,7 +4888,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SXq7UTxtFiRI05HC_yfeJMCsYMU",
+    "etag": "wVdiTq9kSLdh6G9Vn-52JT_qtbQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkZhLVY3bU5zcFhn",
     "snippet": {
       "publishedAt": "2020-02-08T04:35:01Z",
@@ -4778,7 +4919,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 103,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fa-V7mNspXg"
@@ -4789,7 +4930,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N1YlLroWs-cUXSnXmmhpkR3DuOQ",
+    "etag": "4dd8omjHKfSFE-XKeVfa_ruBM9U",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmtQS1Zxc193WUww",
     "snippet": {
       "publishedAt": "2020-02-01T10:50:21Z",
@@ -4825,7 +4966,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 104,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kPKVqs_wYL0"
@@ -4836,7 +4977,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9I93M5U9Ku2z_PBh9vxUwFLQfOI",
+    "etag": "XzR4V3sB0bgQFin2HPsswc497n8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLml4M2p1WkpzWEY4",
     "snippet": {
       "publishedAt": "2020-01-26T04:46:54Z",
@@ -4872,7 +5013,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 105,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ix3juZJsXF8"
@@ -4883,7 +5024,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X_W5BcnVIU-tpSepvwndfTZIbGc",
+    "etag": "_JLVX2xpa_i4Xy0pWei9SL5kJSM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmpVbVZCdjFzZXlV",
     "snippet": {
       "publishedAt": "2020-01-19T05:28:13Z",
@@ -4914,7 +5055,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 106,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jUmVBv1seyU"
@@ -4925,7 +5066,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BakujPnoar6n7Rp-q6UCgc6Y6r4",
+    "etag": "wtT1PYDYTnNmxqtwdj7btYL51E4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmdINVJVUDFZSk00",
     "snippet": {
       "publishedAt": "2020-01-12T06:09:38Z",
@@ -4961,7 +5102,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 107,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gH5RUP1YJM4"
@@ -4972,7 +5113,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tJhCy4buUnNmspHqo2355z20Euc",
+    "etag": "0oyOLd09qkXGs1GSf0WGo7YugSo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLllwVmdTR2RTZEkw",
     "snippet": {
       "publishedAt": "2020-01-04T05:29:55Z",
@@ -5003,7 +5144,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 108,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YpVgSGdSdI0"
@@ -5014,7 +5155,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JY8QlKEcW_WAQlLtlCq2cSDFX_4",
+    "etag": "bHendwnmbMzEdc92OldMYHECPaE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnJCZGlfMGJuMS1J",
     "snippet": {
       "publishedAt": "2019-12-28T04:46:39Z",
@@ -5050,7 +5191,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 109,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rBdi_0bn1-I"
@@ -5061,7 +5202,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xwamBzVHpHji1MBeMgDaE6GndIM",
+    "etag": "lo4oBXRt0NuopV8Up9Ris2OB0r0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVPREw1X2RqeUJJ",
     "snippet": {
       "publishedAt": "2019-12-22T07:09:05Z",
@@ -5092,7 +5233,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 110,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5ODL5_djyBI"
@@ -5103,7 +5244,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TvMDv2Nw7monAjd7mWvgtO09st8",
+    "etag": "XE2_RpjwAWB28Cgjq79cJdUonfg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmxXbWNINGhpYWNR",
     "snippet": {
       "publishedAt": "2019-12-13T09:08:55Z",
@@ -5139,7 +5280,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 111,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lWmcH4hiacQ"
@@ -5150,7 +5291,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fYaESrM73NLyJrlKiPQ2waXlqSM",
+    "etag": "7JpXK1_7xaQukM36OXyhzxmEGTc",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlBwNlBINkxNZzRZ",
     "snippet": {
       "publishedAt": "2019-12-07T06:00:13Z",
@@ -5186,7 +5327,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 112,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Pp6PH6LMg4Y"
@@ -5197,7 +5338,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tTujqIFmGFnew6h9CsUNChwZ8dY",
+    "etag": "TWq4-Rb_mtAgTYifTz_UVQV041s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLngxZEJXUnliT3hj",
     "snippet": {
       "publishedAt": "2019-12-01T07:00:29Z",
@@ -5233,7 +5374,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 113,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x1dBWRybOxc"
@@ -5244,7 +5385,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LKAD8is81sg92wBuBimhc3ZfkMc",
+    "etag": "iezeT6GR1Ilarjg35Yw0W0Nf1f0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmxmSVVWSnlYRm9j",
     "snippet": {
       "publishedAt": "2019-11-24T05:55:26Z",
@@ -5280,7 +5421,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 114,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lfIUVJyXFoc"
@@ -5291,7 +5432,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vlRrgd65I37MCB6QKfWn4c8lW5A",
+    "etag": "1mMXq5doH_22Bfjd-B7DLYbGIAE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlZqUXllNkNtNnY4",
     "snippet": {
       "publishedAt": "2019-11-16T06:18:57Z",
@@ -5327,7 +5468,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 115,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VjQye6Cm6v8"
@@ -5338,7 +5479,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "R_PAqpBzkZfZI-cAkM6UupkJTD8",
+    "etag": "GmIgDVjVQHEDEHGqg0ja5AmZa2M",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnBsUHVKOXZGTnRn",
     "snippet": {
       "publishedAt": "2019-11-10T06:09:25Z",
@@ -5374,7 +5515,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 116,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "plPuJ9vFNtg"
@@ -5385,7 +5526,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iyAZnn7rwX70rojNLm2fuMhntXc",
+    "etag": "MjLQx7g2kPWJJ_dRpIDzrOChgmY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLll1ZmQ3dkp5S0hZ",
     "snippet": {
       "publishedAt": "2019-11-03T05:47:03Z",
@@ -5421,7 +5562,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 117,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Yufd7vJyKHY"
@@ -5432,7 +5573,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yJzZW8sP0jQ3JPVKhThn9y_mmVI",
+    "etag": "k944zkJPZPRObDEFt5O7Uphibjg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkxuOHotQktQN3dj",
     "snippet": {
       "publishedAt": "2019-10-26T09:14:17Z",
@@ -5468,7 +5609,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 118,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ln8z-BKP7wc"
@@ -5479,7 +5620,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "e8uNFSg0TXiurNBgKw_D6qRUfdA",
+    "etag": "jgG7fPuQ2Igly-d5Z2SMLPUhvl0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnlMb1lVbGt2enJv",
     "snippet": {
       "publishedAt": "2019-10-20T04:51:50Z",
@@ -5515,7 +5656,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 119,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yLoYUlkvzro"
@@ -5526,7 +5667,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5LJjzfOtehCvMb45-RScRi8Ec6c",
+    "etag": "ZwgtV3jFQtwFZEyUw-wxFcqjduA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkxRLVhTRmRYdTJV",
     "snippet": {
       "publishedAt": "2019-10-13T04:43:21Z",
@@ -5562,7 +5703,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 120,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LQ-XSFdXu2U"
@@ -5573,7 +5714,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Hw5kna7HqDCisgzQiJSJfaPx3is",
+    "etag": "rW7tsxMpmf0b7dQ3Z_GqzY0eLKE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnlFMGx2VmNmLVVV",
     "snippet": {
       "publishedAt": "2019-10-06T04:08:21Z",
@@ -5609,7 +5750,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 121,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yE0lvVcf-UU"
@@ -5620,7 +5761,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wbr7_Pe9U8NGMUuIelf29Kw2yd4",
+    "etag": "gedaBjbYG_vHN5bEbBhFUYSd_aA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmVhYnpfTU9oWWVB",
     "snippet": {
       "publishedAt": "2019-09-29T05:38:47Z",
@@ -5651,7 +5792,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 122,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eabz_MOhYeA"
@@ -5662,7 +5803,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "M5tSE20TrSaFxD7eHZBdARxk6mg",
+    "etag": "BmH-n-25yohMjkZSI5IyH8t1USo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjFlTlNXWjR4MlpV",
     "snippet": {
       "publishedAt": "2019-09-22T06:01:57Z",
@@ -5693,7 +5834,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 123,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1eNSWZ4x2ZU"
@@ -5704,7 +5845,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Y91cXqg8Ut9AOTJRWkmGmD27sQ0",
+    "etag": "6xJUl_EMOZLKBgg7oRke9z4Gjlk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmVIX05lM284WktV",
     "snippet": {
       "publishedAt": "2019-09-13T05:46:04Z",
@@ -5735,7 +5876,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 124,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eH_Ne3o8ZKU"
@@ -5746,7 +5887,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FkM13DYdyyolP-97N88f4ORfoiA",
+    "etag": "bMTfb2ilmHDXeeqh_blbQXTmZPc",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmhGa1hsc1IzTkM4",
     "snippet": {
       "publishedAt": "2019-09-01T05:25:38Z",
@@ -5777,7 +5918,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 125,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hFkXlsR3NC8"
@@ -5788,7 +5929,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bj1j6BVcmilKexZUCj1c5RSelhU",
+    "etag": "K3Nn_QrHTKVPlkOL5T3qyx8KjFk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjJBNmhHNlhnNnpR",
     "snippet": {
       "publishedAt": "2019-09-01T04:39:41Z",
@@ -5819,7 +5960,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 126,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2A6hG6Xg6zQ"
@@ -5830,7 +5971,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NKy418hLMgev5RiI2W4iivSOHWQ",
+    "etag": "m1xSd-NVq9270SKDqxFacGe9-fY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkVJQURJeVZsOTJj",
     "snippet": {
       "publishedAt": "2019-08-25T04:35:26Z",
@@ -5866,7 +6007,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 127,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EIADIyVl92c"
@@ -5877,7 +6018,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hhWR2lGKhmEjvY_8kbuie5SpW4w",
+    "etag": "x1qEUZuzLhtmFrGpTqFx-UIn_6I",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnZtMVVJS01xUXY0",
     "snippet": {
       "publishedAt": "2019-08-15T03:23:29Z",
@@ -5908,7 +6049,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 128,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vm1UIKMqQv4"
@@ -5919,7 +6060,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FMWgzeJN0rkX47UZM0nRjsr0G6U",
+    "etag": "xTlCMx2Lq_dmAjHykdcnXwOkIYw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk9fNW9YcXZ4YUFr",
     "snippet": {
       "publishedAt": "2019-08-04T07:38:17Z",
@@ -5955,7 +6096,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 129,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O_5oXqvxaAk"
@@ -5966,7 +6107,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bqKTA6rQDQFWWrrvW45uyZMXORQ",
+    "etag": "oqrny73gQ-BTGbFKpNldFHLJSkQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnF5NU5fZlZoVkZn",
     "snippet": {
       "publishedAt": "2019-07-28T05:25:05Z",
@@ -5997,7 +6138,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 130,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qy5N_fVhVFg"
@@ -6008,7 +6149,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZZlGrmxxQjihG6fD7YFmliBMj6c",
+    "etag": "JQ4zsSCOr3h58X6z2fjW9nR4N78",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkhGRkMxQk1xczJ3",
     "snippet": {
       "publishedAt": "2019-07-21T05:13:35Z",
@@ -6044,7 +6185,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 131,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HFFC1BMqs2w"
@@ -6055,7 +6196,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ECjFCmBJ4JfJ5mnCikHXOjHIzLQ",
+    "etag": "pbDA_0H4dJhFVZ3qJ_X8vA_IJiA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmxRMElZelNyS2ZR",
     "snippet": {
       "publishedAt": "2019-07-14T06:14:12Z",
@@ -6091,7 +6232,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 132,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lQ0IYzSrKfQ"
@@ -6102,7 +6243,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H1YdhMWNCxoVIzJHW8OpztDakX8",
+    "etag": "Q87_ekyYfpBzVrIjGsN37wWuk7M",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVHLWFkV0lSYXF3",
     "snippet": {
       "publishedAt": "2019-06-30T07:28:20Z",
@@ -6138,7 +6279,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 133,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5G-adWIRaqw"
@@ -6149,7 +6290,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cTWdIHXKkPpDr2iHhnaDEyCXTgM",
+    "etag": "mFCBV-yuzFqcVeFMwoSLEri4_uI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnIzY21YSWJpUHd3",
     "snippet": {
       "publishedAt": "2019-06-30T05:25:43Z",
@@ -6180,7 +6321,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 134,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "r3cmXIbiPww"
@@ -6191,7 +6332,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_cINDVU0A2PpIQJLB3b_13n6m6Q",
+    "etag": "5wOHoVBqE-pHJdaALfbzGaX5_9s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk5uV092clJFdmlJ",
     "snippet": {
       "publishedAt": "2019-06-23T05:07:00Z",
@@ -6227,7 +6368,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 135,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NnWOvrREviI"
@@ -6238,7 +6379,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JgOQd-h2akjaIolg2wESmGgkn-w",
+    "etag": "2mD4dUdvsrMvjeTeqvuJnJQn8Kg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkctTkxtSHNFeFJz",
     "snippet": {
       "publishedAt": "2019-06-14T04:05:08Z",
@@ -6274,7 +6415,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 136,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "G-NLmHsExRs"
@@ -6285,7 +6426,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1iwDk_z0QodnucoDrNAIStcmnck",
+    "etag": "Nzckr7b0ehxyM6Mr-5P2ZMUGe64",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmlvbGpJcWNNQ3NR",
     "snippet": {
       "publishedAt": "2019-06-09T04:40:36Z",
@@ -6316,7 +6457,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 137,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ioljIqcMCsQ"
@@ -6327,7 +6468,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1uoDQ3wuSDEsqZkdE5S3aFRgT0k",
+    "etag": "6W8bFugygnM9s1cLtDTJAABnuMM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmduSFk2bzBJQ1Fz",
     "snippet": {
       "publishedAt": "2019-06-02T04:39:00Z",
@@ -6363,7 +6504,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 138,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gnHY6o0ICQs"
@@ -6374,7 +6515,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3AvSSMq7l8jhirJMr8i_iJ3Az80",
+    "etag": "RstFV5r9cs7mygsUss2kykIDm3g",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjhvZUQ2LTA2ckdF",
     "snippet": {
       "publishedAt": "2019-05-26T04:04:09Z",
@@ -6405,7 +6546,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 139,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8oeD6-06rGE"
@@ -6416,7 +6557,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qtCPmlZo_aZCTPOJ8PzliAETElM",
+    "etag": "_ZUEtbYQcq0LsQjMNj9STJn9zUc",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmdVbV9WQzN2QnQ0",
     "snippet": {
       "publishedAt": "2019-05-19T05:06:55Z",
@@ -6447,7 +6588,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 140,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gUm_VC3vBt4"
@@ -6458,7 +6599,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "21stQvGWyPABjWFqHIA-mfm78c0",
+    "etag": "227njDrLByYYDzndyIyK5589QEA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmlaaFY3WUl1dEpZ",
     "snippet": {
       "publishedAt": "2019-05-12T07:14:04Z",
@@ -6494,7 +6635,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 141,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iZhV7YIutJY"
@@ -6505,7 +6646,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "d0nQP04qx4p50JGvuuZjFfnvNUg",
+    "etag": "NSeQMJATkiNhwAoLgEgM0XDNQR8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlF5QUxOYS1hdG53",
     "snippet": {
       "publishedAt": "2019-05-05T04:28:11Z",
@@ -6541,7 +6682,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 142,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QyALNa-atnw"
@@ -6552,7 +6693,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0etISOtn57hLjsgUBm2QbqS7dz4",
+    "etag": "ABw-by-5p098gylVHbIn4GISP_8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnhMbXI1bWFtVnlF",
     "snippet": {
       "publishedAt": "2019-04-26T02:44:47Z",
@@ -6588,7 +6729,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 143,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xLmr5mamVyE"
@@ -6599,7 +6740,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iR9m79DlSxSCWqquwkY5Vr6NYjg",
+    "etag": "oc8vcJaGnebV-rMrVDpa3s1iHJY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVjamZYSDNhcGRz",
     "snippet": {
       "publishedAt": "2019-04-20T16:19:55Z",
@@ -6635,7 +6776,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 144,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5cjfXH3apds"
@@ -6646,7 +6787,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JtynOJZyBdYbZAMvSXOH45_XMzE",
+    "etag": "TSgQu4fdZeBdcz3Oxc2CTRERZEY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk02TE45THRLd01Z",
     "snippet": {
       "publishedAt": "2019-04-06T04:35:20Z",
@@ -6677,7 +6818,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 145,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "M6LN9LtKwMY"
@@ -6688,7 +6829,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q-5grhdcX0UB8WFVNWhEArZ1e40",
+    "etag": "h3VdFodAtcr1CIWvDeDkc_8H_dM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLktsVmxuZ0hMTXdR",
     "snippet": {
       "publishedAt": "2019-03-30T04:47:56Z",
@@ -6719,7 +6860,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 146,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KlVlngHLMwQ"
@@ -6730,7 +6871,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oh_sCGHEXn3GnvOQRWUZvOgNYTg",
+    "etag": "bmObWPYw8vByqqCgZvligsrESAU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkJGYl9EUzJCZS1J",
     "snippet": {
       "publishedAt": "2019-03-24T05:11:45Z",
@@ -6766,7 +6907,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 147,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BFb_DS2Be-I"
@@ -6777,7 +6918,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oYwDutVgrCH4nV9H1Y718JMESeM",
+    "etag": "bQa4qG-1SgOwqY192pUy24fLnNA",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjNRSTJGN29lZ3Jz",
     "snippet": {
       "publishedAt": "2019-03-17T05:26:39Z",
@@ -6808,7 +6949,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 148,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3QI2F7oegrs"
@@ -6819,7 +6960,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FqbhVhaWf9Q6lU9UYApwzKjrrA0",
+    "etag": "FzzA6GPHbRcLf4VSGxlWyBMzXu4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmpzV3diRFpYb1hB",
     "snippet": {
       "publishedAt": "2019-03-10T05:48:33Z",
@@ -6855,7 +6996,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 149,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jsWwbDZXoXA"
@@ -6866,7 +7007,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CMH3lF37munu9aYmElCJkkzei7o",
+    "etag": "jpP7aSa39HdqKdEa5teeK28fi6Q",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkg2OWhNZFo2RUw4",
     "snippet": {
       "publishedAt": "2019-03-02T06:08:18Z",
@@ -6902,7 +7043,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 150,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H69hMdZ6EL8"
@@ -6913,7 +7054,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vsv6TEo24UreRI__pV2EqJ2vGpU",
+    "etag": "0A-whdliBtrNIo3XWM8qzZUZ0-M",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLllIWGp4MzFwNW84",
     "snippet": {
       "publishedAt": "2019-02-24T04:46:09Z",
@@ -6944,7 +7085,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 151,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YHXjx31p5o8"
@@ -6955,7 +7096,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rRaBnEipLEsm4ufxE2MOnnfbiFM",
+    "etag": "SQVF9RnSxhHzD7szauyowVfrdes",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjVUbmhZX2hZeXVV",
     "snippet": {
       "publishedAt": "2019-02-17T03:41:28Z",
@@ -6991,7 +7132,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 152,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5TnhY_hYyuU"
@@ -7002,7 +7143,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7NMv1ppYA_84a4aGis2XpaJ9d3M",
+    "etag": "vNybBgNpObveIVA1x4H2s2OjTtU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmIwUnFzT1JEWVZV",
     "snippet": {
       "publishedAt": "2019-02-10T09:05:49Z",
@@ -7033,7 +7174,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 153,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "b0RqsORDYVU"
@@ -7044,7 +7185,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sflp1dUbZ7xHWvyg-e9taz2zwgI",
+    "etag": "8ZX-Ru-VSfnPNLUytOCpsZGlEjY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnVfZXdDNkx2OFRF",
     "snippet": {
       "publishedAt": "2019-02-03T04:45:09Z",
@@ -7080,7 +7221,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 154,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u_ewC6Lv8TE"
@@ -7091,7 +7232,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ESAmsp7V5WwlofqklzsLe31EIkg",
+    "etag": "xJPBDy1Wd8cyRSU6VznGvG-odkw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmo1WVdIcEQyOVVF",
     "snippet": {
       "publishedAt": "2019-01-26T05:14:41Z",
@@ -7127,7 +7268,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 155,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "j5YWHpD29UE"
@@ -7138,7 +7279,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-imnh39inQxbSfGjYkXO5PtB8Tc",
+    "etag": "R2YVbWiRRlOh7ShLonutWokBgjw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjRzNFRWSVh3QTZV",
     "snippet": {
       "publishedAt": "2019-01-19T05:48:18Z",
@@ -7174,7 +7315,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 156,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4s4TVIXwA6U"
@@ -7185,7 +7326,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qMgaUQCIxYBKtTeGQPmFirbWQPM",
+    "etag": "_AZ5K8lit4uIOj0ZDgfbPu-pvpg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnk3V0k4QkZpSmFr",
     "snippet": {
       "publishedAt": "2019-01-13T05:44:02Z",
@@ -7221,7 +7362,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 157,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "y7WI8BFiJak"
@@ -7232,7 +7373,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1oyU945ErDz1acUKMkHsq0FFKE0",
+    "etag": "9nStpIaI1oECP3NZ9cw7ZCEjlyw",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmh2MjJQS1NpWHZj",
     "snippet": {
       "publishedAt": "2019-01-05T13:02:20Z",
@@ -7268,7 +7409,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 158,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hv22PKSiXvc"
@@ -7279,7 +7420,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5z_O3gkpspRApwqcFEdl-3AS3Rk",
+    "etag": "f0FaQrtm82EgHBJdF3BoicXVUwo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnNkNmNKUUg0UzJB",
     "snippet": {
       "publishedAt": "2019-01-05T07:17:38Z",
@@ -7315,7 +7456,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 159,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sd6cJQH4S2A"
@@ -7326,7 +7467,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HbwELKOwXDDsAIjRhXcxjPa2Xus",
+    "etag": "Pd2hBoDrFJc3FaqhRr4Nbr7_DMI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkdDR1ZzX2FTWDlJ",
     "snippet": {
       "publishedAt": "2018-12-29T06:39:37Z",
@@ -7362,7 +7503,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 160,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GCGVs_aSX9I"
@@ -7373,7 +7514,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qV4lNaBfxrFex8j27A5SEiza7_k",
+    "etag": "nVfM4yQZwXStXV_4MzX-XWT3ZJc",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmIyZng4cloybEVF",
     "snippet": {
       "publishedAt": "2018-12-23T10:54:33Z",
@@ -7409,7 +7550,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 161,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "b2fx8rZ2lEE"
@@ -7420,7 +7561,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n4iWgA2WA_vYAmtIvhev6przl6U",
+    "etag": "oU61mSwoY3KBBN7OyyYd1UFx1jg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjZneDVpTlRMMHc4",
     "snippet": {
       "publishedAt": "2018-12-16T07:25:39Z",
@@ -7456,7 +7597,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 162,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6gx5iNTL0w8"
@@ -7467,7 +7608,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "akOCNI6gzLu7u9bvDZ3xDcgtknA",
+    "etag": "chplFbuCTLEfgWgv4EWonmV1hAo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmM2UFV1TjFoZkl3",
     "snippet": {
       "publishedAt": "2018-12-12T03:45:14Z",
@@ -7498,7 +7639,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 163,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c6PUuN1hfIw"
@@ -7509,7 +7650,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "j_C_eBmvXWgviwSxHcNYD4Bc_g0",
+    "etag": "ba2IXID5Yie0ZpplYrlEQuTCwjE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlF1SFFmQzAxU0tv",
     "snippet": {
       "publishedAt": "2018-12-09T03:25:46Z",
@@ -7540,7 +7681,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 164,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QuHQfC01SKo"
@@ -7551,7 +7692,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XokGhvX0flwgHlDQH4NEfKvShoU",
+    "etag": "3yZG4vWmCEqrSpSipPs4ZLAVCx8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLll1bDIyXzhwQXdn",
     "snippet": {
       "publishedAt": "2018-12-02T08:26:34Z",
@@ -7577,7 +7718,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 165,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Yul22_8pAwg"
@@ -7588,7 +7729,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ccYn4VEo-kbPZbhnWAxati0h8yk",
+    "etag": "fWgHDjnEZQUJqBMV4luX7cRjNr4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm1zaGNmUjRQQ3FJ",
     "snippet": {
       "publishedAt": "2018-11-23T09:59:44Z",
@@ -7619,7 +7760,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 166,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mshcfR4PCqI"
@@ -7630,7 +7771,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zJONZWTNFBwzz2Ctp2TkUdyrfz4",
+    "etag": "auXneecql8YT2UUL3Jk4r3Dm39E",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjFOMWtfS0hXN2dR",
     "snippet": {
       "publishedAt": "2018-11-11T06:06:02Z",
@@ -7666,7 +7807,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 167,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1N1k_KHW7gQ"
@@ -7677,7 +7818,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WPpnWQT3w8kEwzDhadlAqDsn9i0",
+    "etag": "xzntqFoat1MqgtC62AjkzladgAo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjNEOTFKZl9GLUY0",
     "snippet": {
       "publishedAt": "2018-11-03T05:00:38Z",
@@ -7708,7 +7849,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 168,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3D91Jf_F-F4"
@@ -7719,7 +7860,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H6rqUAPpcNWYYEYKkfeJLQ4KB-Y",
+    "etag": "tmPZ3I2Er8Za_8rhTaHKYE9R37E",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjhvMER4VUtxZEFR",
     "snippet": {
       "publishedAt": "2018-10-28T06:27:20Z",
@@ -7750,7 +7891,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 169,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8o0DxUKqdAQ"
@@ -7761,7 +7902,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Y1x_Z6mzphTJgqjYIv0GVisLcao",
+    "etag": "9SgW2NTdEGYbs58lKqJexFK2AB0",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmhUSU5oaW5BOHNn",
     "snippet": {
       "publishedAt": "2018-10-21T09:23:01Z",
@@ -7797,7 +7938,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 170,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hTINhinA8sg"
@@ -7808,7 +7949,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OExypyVvhHWZ_yeCZ5J9EjNkVtk",
+    "etag": "JnD4zErGHfQ8MWnF2cFn5EWHlq4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnMyS1RzS09YRGhF",
     "snippet": {
       "publishedAt": "2018-10-14T11:48:29Z",
@@ -7834,7 +7975,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 171,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "s2KTsKOXDhE"
@@ -7845,7 +7986,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yaVZfgx2bhvWsm6Xo4i9d1Tig9o",
+    "etag": "kFF9vVkicum6a47UptGqFbPFoTk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk5nX0VRUTVfQkI4",
     "snippet": {
       "publishedAt": "2018-10-07T06:04:41Z",
@@ -7881,7 +8022,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 172,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ng_EQQ5_BB8"
@@ -7892,7 +8033,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h-zHhX6ADx8c4rv0_hlBex6sI5w",
+    "etag": "YK_lBOTbcLfZ5aQRxaAGkaOIBWM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk1zUjNPdHh2TjRJ",
     "snippet": {
       "publishedAt": "2018-09-28T05:36:15Z",
@@ -7928,7 +8069,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 173,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MsR3OtxvN4I"
@@ -7939,7 +8080,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZvHbMnck-sCCGjdrG3AqBC3TbfI",
+    "etag": "renJqKj_hDwe6KT0ZxdkBcBIs7s",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkFCMjBPSVk4WnQ4",
     "snippet": {
       "publishedAt": "2018-09-23T04:59:45Z",
@@ -7970,7 +8111,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 174,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AB20OIY8Zt8"
@@ -7981,7 +8122,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Yw4QlPD4MdfG-hAn5Hf1zJ7XGxg",
+    "etag": "4Ytbg4QeiTBCCcg4BGOGliAt63Y",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnYyeDdwUndSZzdr",
     "snippet": {
       "publishedAt": "2018-09-14T09:11:47Z",
@@ -8017,7 +8158,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 175,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v2x7pRwRg7k"
@@ -8028,7 +8169,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NS3CoidAqBM8inP6zdhMzxOkbfk",
+    "etag": "cLCFCPhlxKBgblv_3j0EI5vIiBs",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlMtdE5PVWtSa09B",
     "snippet": {
       "publishedAt": "2018-09-03T18:29:55Z",
@@ -8064,7 +8205,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 176,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "S-tNOUkRkOA"
@@ -8075,7 +8216,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uf_mAoTGpdFqqATbfzbdnezlahc",
+    "etag": "5dOhp8MWK4fVkwvABmii6tbpO3Q",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjdNTzdrZlBOaS1r",
     "snippet": {
       "publishedAt": "2018-08-31T06:51:27Z",
@@ -8111,7 +8252,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 177,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7MO7kfPNi-k"
@@ -8122,7 +8263,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J0X-qj6xCg_bYIqv_-um4fb1Y5Q",
+    "etag": "Ys7WHbQPACjRF7fKMKHz9l46NBM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnIydzNDTkR2MzFR",
     "snippet": {
       "publishedAt": "2018-08-24T06:10:06Z",
@@ -8158,7 +8299,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 178,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "r2w3CNDv31Q"
@@ -8169,7 +8310,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ljM_ZAS8YK1_9_FRIbBrxYvs7N0",
+    "etag": "e8p-qbqLcS8p2iT7rVQY3vwF5mY",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnRaMmNPUWZKSTZV",
     "snippet": {
       "publishedAt": "2018-08-19T05:06:06Z",
@@ -8200,7 +8341,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 179,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tZ2cOQfJI6U"
@@ -8211,7 +8352,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HU1ksQFhJsfLg6nm4BE260ktuX8",
+    "etag": "rAIzcER7kaXl9KIqD7-i15b5gAE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLk4tS2x1RkI5QThN",
     "snippet": {
       "publishedAt": "2018-07-27T08:56:53Z",
@@ -8242,7 +8383,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 180,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N-KluFB9A8M"
@@ -8253,7 +8394,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "R9NKOerDtc1tUqUbJpgbMLzLb30",
+    "etag": "vUspj7LGMCMwk4Dw19RlRxXx_eM",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm1oYkYzcWY3dGJr",
     "snippet": {
       "publishedAt": "2018-07-27T07:07:36Z",
@@ -8289,7 +8430,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 181,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mhbF3qf7tbk"
@@ -8300,7 +8441,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nOz7yF7insAQQK219l6RNJxk9zY",
+    "etag": "zeITTOkBawlCIosgOMCYl_QnYBI",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLldEb1k0cmdnY0d3",
     "snippet": {
       "publishedAt": "2018-07-27T05:33:08Z",
@@ -8336,7 +8477,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 182,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WDoY4rggcGw"
@@ -8347,7 +8488,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Nvff1C2UVJcwa06iQX1NPOg4OXM",
+    "etag": "6gl3lSKjpRjAhs9k04904BGvxkE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkRveVd0d1FTVEFJ",
     "snippet": {
       "publishedAt": "2018-07-20T09:54:44Z",
@@ -8383,7 +8524,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 183,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DoyWtwQSTAI"
@@ -8394,7 +8535,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vB_FIKOr1NlDjn-CUH7LCOb8o68",
+    "etag": "jtibXSeDZip9ZGYFOt4K-Xn4ods",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkxIb1RVWlhyR0RR",
     "snippet": {
       "publishedAt": "2018-07-06T11:20:48Z",
@@ -8430,7 +8571,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 184,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LHoTUZXrGDQ"
@@ -8441,7 +8582,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9-l3F0jv2-yr-vUpcbd4KoNo_do",
+    "etag": "YcDRKazVHe8wWbUacRaJ9o18FLE",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlVfY2JyZjhlbzBj",
     "snippet": {
       "publishedAt": "2018-06-29T12:49:25Z",
@@ -8472,7 +8613,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 185,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "U_cbrf8eo0c"
@@ -8483,7 +8624,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "21Yk97klbQ8ULMMAejBAd6IFZZ8",
+    "etag": "OMvxP-KnggaBazck-9Iwd_5vjgk",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmJ5V2RMMDZxUnpZ",
     "snippet": {
       "publishedAt": "2018-06-22T06:36:14Z",
@@ -8519,7 +8660,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 186,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "byWdL06qRzY"
@@ -8530,7 +8671,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tQXmKnooWACx1aw9SkuhNFp5NUA",
+    "etag": "8u0XmnPAFKmHBkRzvv5tWfB0AA4",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLm5MSGd4bkdWZUVB",
     "snippet": {
       "publishedAt": "2018-06-17T13:55:32Z",
@@ -8566,7 +8707,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 187,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nLHgxnGVeEA"
@@ -8577,7 +8718,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2052ZlY1vsxbCpvUE7W1kO4ENPc",
+    "etag": "k_XuoDvdfLuLD-2gfFb4nuQzsm8",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLjFUY2h2Y1gzQjc0",
     "snippet": {
       "publishedAt": "2018-06-03T13:07:52Z",
@@ -8613,7 +8754,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 188,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1TchvcX3B74"
@@ -8624,7 +8765,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6zvSk02SYG6AD0HxwLPXjW1iRe4",
+    "etag": "j5ijU5lWx8yAohbwPWpz4wWYhLo",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkV3bzUzOUkyUC1N",
     "snippet": {
       "publishedAt": "2018-05-27T05:48:59Z",
@@ -8655,7 +8796,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 189,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ewo539I2P-M"
@@ -8666,7 +8807,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "B7dTVoiO04HJ0g7Wbmv9075P71o",
+    "etag": "3_HPmgH5roC3o6jlkD9bMCiKXiU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLlNQcUVNTGdLVnI0",
     "snippet": {
       "publishedAt": "2018-05-20T13:34:14Z",
@@ -8702,7 +8843,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 190,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SPqEMLgKVr4"
@@ -8713,7 +8854,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GBUXuxYr6EVyEBrkeojl0StyW3Q",
+    "etag": "9O0LeR7geDVRcp_x4uWSbx7oa5E",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLi1mOFIyZkRjcmNv",
     "snippet": {
       "publishedAt": "2018-05-13T13:47:38Z",
@@ -8744,7 +8885,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 191,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-f8R2fDcrco"
@@ -8755,7 +8896,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "603k6nL9EPaniY44cCBIVOKmkHg",
+    "etag": "kMcgI6Gbs7IQS-NufDTEUb-PO18",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnJhaWJZMVVRQU9n",
     "snippet": {
       "publishedAt": "2018-05-02T04:13:14Z",
@@ -8791,7 +8932,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 192,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "raibY1UQAOg"
@@ -8802,7 +8943,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LiFuNc3nNt3ebu2-xt-tNtBLjWQ",
+    "etag": "1no95O1pZwxL6BE_GHBq2y6h2RQ",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLi1hUm56S0RpSVMw",
     "snippet": {
       "publishedAt": "2018-04-29T13:30:33Z",
@@ -8838,7 +8979,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 193,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-aRnzKDiIS0"
@@ -8849,7 +8990,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "u_BjiOxJZAFBBsjDF2tjIFP9FEU",
+    "etag": "9Dz4k6kelV0kii7RCWj_FkFEqjU",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLkFFVnBvM3N3c0Jn",
     "snippet": {
       "publishedAt": "2018-04-22T13:39:24Z",
@@ -8880,7 +9021,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 194,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AEVpo3swsBg"
@@ -8891,7 +9032,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5pH6Lq8FCeeMboL6PWDlhPFAqOc",
+    "etag": "EuDRPmBvQCANLAMBI56WqwIJWec",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnVudGVvNGRTajc0",
     "snippet": {
       "publishedAt": "2018-04-15T12:55:41Z",
@@ -8922,7 +9063,7 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 195,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "unteo4dSj74"
@@ -8933,7 +9074,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MyQdr3UXI1cgYVFqkqRK39ko6xs",
+    "etag": "saN_rgVlIxTI8mxnXspHbUse-Rg",
     "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmlGdVpfZVlub3k4",
     "snippet": {
       "publishedAt": "2018-04-08T13:05:40Z",
@@ -8964,141 +9105,10 @@
       },
       "channelTitle": "Don's Tunes",
       "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 196,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "iFuZ_eYnoy8"
-      },
-      "videoOwnerChannelTitle": "Don's Tunes",
-      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "yyLOlv9S24XQHNHRQMkhXbMyAw0",
-    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnhuNUZSclJkZUE4",
-    "snippet": {
-      "publishedAt": "2018-04-01T13:04:18Z",
-      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
-      "title": "Cassie Taylor - Spare Some Love",
-      "description": "Album: Out of My Mind, https://cassietaylor.bandcamp.com/, Buy: https://amzn.to/2uG5Vmu\nLyrics:\nBeen feeling mighty down\nSun setting on the day\nMy mind grows weary\nFeel the burning weight\nI once was happy\nI felt no pain\nI had a roof\nTo shelter me from the rain\nWell my coat is torn\nSeems come undone\nMy cup is empty\nCan you spare some love\nI'm down and out\nNot a penny in change\nI should leave this place\nAin't no use in staying\nMy soul is weary\nAnd my heart worn\nAin't slept in days\nNo house and no home\nWell my coat is torn\nSeems come undone\nMy cup is empty\nCan you spare some love\nSo sit down beside me\nSpare a second of your time\nI don't need a penny\nI don't need a dime\nAnd i'll tell you my story\nNot a word of a lie\nIt's a tale of sadness\nAnd a wasted life\nWell my coat is torn\nSeems come undone\nMy cup is empty\nCan you spare some love\n\n\nAt age 26, Cassie Taylor is already a veteran musician. She's spent a decade playing bass and singing on stage and in the studio with her father, modern-day blues innovator Otis Taylor. Now she stakes her own claim as an artist of intelligence, power and soul, drawing on a wide swath of influences – spanning centuries, continents and cultures – to create her own indelible and utterly modern sound.\n\nIf you are an artist and want to be featured on the channel visit my website https://www.donstunes.com/\n\n\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n#Blues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes of Spotify: \nhttp://goo.gl/ENqKEE\nDon's Tunes on Twitter: https://twitter.com/DonsTunes",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/xn5FRrRdeA8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/xn5FRrRdeA8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/xn5FRrRdeA8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/xn5FRrRdeA8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        }
-      },
-      "channelTitle": "Don's Tunes",
-      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 197,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "xn5FRrRdeA8"
-      },
-      "videoOwnerChannelTitle": "Don's Tunes",
-      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "h3M-KKpCLp4Kw9omJxn95eq7pJA",
-    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLnpVczNIMl9OLXZ3",
-    "snippet": {
-      "publishedAt": "2018-03-25T13:56:54Z",
-      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
-      "title": "Long John Hunter - Still Blue",
-      "description": "Don's Tunes on Patreon: https://www.patreon.com/user?u=16109794\nAlbum: Ride With Me, Buy: https://amzn.to/2G2KOzW\nLyrics:\n\nStill blue\nI'm still blue for you \nI'm still blue \nI'm still blue for you\nIf I can't have you in my life\nI'd always be blue for you\nStill red\nMy eyes are still red from cryin'\nStill red\nMy eyes are still red from cryin'\nI know you've told me goodbye\nBut you can't blame a man for tryin'\nStill blue \nI'm still blue for you \nStill blue\nI'm still blue for you\nYou were walking out the door\nMy heart is walking out with you\n\nThanks to  AmyLnnLee \n\nFor much too long, the legend of Long John Hunter was largely a local one, limited to the bordertown region between El Paso, Texas and Juarez, Mexico. That's where the guitarist reigned for 13 years (beginning in 1957) at Juarez's infamous Lobby Bar. Its riotous, often brawling clientele included locals, cowboys, soldiers from nearby Fort Bliss, frat boys, and every sort of troublemaking tourist in between. Hunter kept 'em all entertained with his outrageous showmanship and slashing guitar riffs.\n\nThe Louisiana native got a late start on his musical career. When he was 22 and toiling away in a Beaumont, Texas box factory, he attended a B.B. King show and was instantly transfixed. The next day, he bought a guitar. A year later, he was starring at the same bar that B.B. had headlined. Hunter's 1954 debut single for Don Robey's Houston-based Duke label, \"She Used to Be My Woman\"/\"Crazy Baby,\" preceded his move to El Paso in 1957. Along the way, Phillip Walker and Lonnie Brooks both picked up on his licks. But Hunter's recording output was slim -- a few hot but obscure singles waxed from 1961 to 1963 for the tiny Yucca logo out of Alamogordo, New Mexico (standouts include \"El Paso Rock,\" \"Midnight Stroll,\" and \"Border Town Blues\"). Perhaps he was just too busy -- he held court at the Lobby seven nights a week from sundown to sunup. \n\nPhotos of Norah Jones, B.B. King, Taj Mahal, Dexter Gordon, Sonny Rollins.\n\nIf you are an artist and want to be featured on the channel visit my website https://www.donstunes.com/\n\n\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n#Blues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes of Spotify: \nhttp://goo.gl/ENqKEE\nDon's Tunes on Twitter: https://twitter.com/DonsTunes",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/zUs3H2_N-vw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/zUs3H2_N-vw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/zUs3H2_N-vw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/zUs3H2_N-vw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        }
-      },
-      "channelTitle": "Don's Tunes",
-      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
-      "position": 198,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "zUs3H2_N-vw"
-      },
-      "videoOwnerChannelTitle": "Don's Tunes",
-      "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "2-q116ut2c__-HZI-EydNPfDv10",
-    "id": "VVVZWV9ZTFZXRklfSVo1MUV1Nng5YmdBLmJxUUtFNGtrclVj",
-    "snippet": {
-      "publishedAt": "2018-03-18T14:04:53Z",
-      "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
-      "title": "Buster Benton - Money Is The Name of The Game",
-      "description": "Album: Blues & Trouble  Lyrics: It's a pity \nLow down and dirty shame\nLord its A pity, Low down and dirty shame \nTell me how can a poor man make it \nI say when money is the name of the game\n\nI used to have to a best credit \nEvery place in town \nI sign my name no money down\nThings ain't tough y’all \nAnd old Buster leads on \nNow my name won’t even buy me\nNow my name won’t buy me  \nA piece of bubblegum \nIts a pity\nLow down dirty shame\n\nTell me how can I poor man make it \nI say when money is the name of the game\n\nSo bad baby yeah…\n\nThinking here about the good time\nI know has passed \nIt ain’t the old ravishing me\nBut it got me looking for Game \nIts a pity \nLow down and Dirty shame\n\nOh low baby \n\nTell me how can I poor man make it \nI say when money is the name of the game\n\nI need some baby\nI know oh lord yeah\nWe talking about Crumbs(?)\nDon’t forget about the Fringe(?)\n\nTell me how can I poor make it \nI say when money yeah! is the name of the game \n\nThanks to  Shivang Srivastava\n\nArley \"Buster\" Benton was an American blues guitarist and singer. He played guitar in Willie Dixon's Blues All-Stars.Benton was tenacious, and despite the amputation of parts of both legs in the latter part of his lengthy career, he never stopped playing his own version of Chicago blues.\nBuster Benton was one of those guys who put his body and soul into his music: his emotive vocals and heartfelt guitar lines gave his slow Blues an authentic pain, and his up-tempo music rang with joy. Although he remains a footnote in the bigger picture in the History of the Blues, Buster was the real deal.\n\nDon’s Tunes is about the music. It’s about the sound. It’s about the real thing.\nMy mission for over 10 years is to collaborate with & promote lesser known blues & jazz artists and bring you a selection of tunes with an audiophile sound and real emotion. On my website you can read more about the artists featured on the channel: https://www.donstunes.com/\nIf you're an artist or label and want to me featured on the channel, Spotify and my website visit: https://www.donstunes.com/getfeatured/ & write me on don@donstunes.com\nIf you enjoy my work and want to support me - you can do that here: https://www.patreon.com/donstunes\n\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nDon's Tunes on Spotify: https://goo.gl/ENqKEE\n#Blues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/bqQKE4kkrUc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/bqQKE4kkrUc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/bqQKE4kkrUc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/bqQKE4kkrUc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/bqQKE4kkrUc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Don's Tunes",
-      "playlistId": "UUYY_YLVWFI_IZ51Eu6x9bgA",
       "position": 199,
       "resourceId": {
         "kind": "youtube#video",
-        "videoId": "bqQKE4kkrUc"
+        "videoId": "iFuZ_eYnoy8"
       },
       "videoOwnerChannelTitle": "Don's Tunes",
       "videoOwnerChannelId": "UCYY_YLVWFI_IZ51Eu6x9bgA"

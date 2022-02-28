@@ -157,27 +157,28 @@ hr.ldw{
 
 <div class="conteiner">
  
-<a  id="music01"  onClick="reply_click(); sendUrl('mixmovies');" class="btn first">Mix Search Movies</a>  
-<a  id="movie01"  onClick="reply_click(); sendUrl('movie_trailers');" class="btn first">Movie Trailers</a> 
+<!-- <a  id="movie01"  onClick="reply_click(); sendUrl('copyright');" class="btn first">Copyright Movies</a>   --> 
+<a  id="movie02"  onClick="reply_click(); sendUrl('mixmovies');" class="btn first">YT Mix Search Movies</a>  
+<a  id="movie03"  onClick="reply_click(); sendUrl('movie_trailers');" class="btn first">Movie Trailers</a> 
 <!-- <a  id="movie02"  onClick="reply_click(); sendUrl('movie_clips');" class="btn first">Movie Clips</a>  -->
-<a  id="movie03"  onClick="reply_click(); sendUrl('mojo');" class="btn first">WatchMojo</a> 
-<a  id="movie04"  onClick="reply_click(); sendUrl('movie_central');" class="btn first">Movie Central</a>  
-<a  id="movie05"  onClick="reply_click();sendUrl('popcornflix');" class="btn first">PopcornFlix</a>  
+<a  id="movie04"  onClick="reply_click(); sendUrl('mojo');" class="btn first">WatchMojo</a> 
+<a  id="movie05"  onClick="reply_click(); sendUrl('movie_central');" class="btn first">Movie Central</a>  
+<a  id="movie06"  onClick="reply_click();sendUrl('popcornflix');" class="btn first">PopcornFlix</a>  
 
-<a  id="movie06"  onClick="reply_click();sendUrl('v_movies');" class="btn first">V Movies</a> 
+<a  id="movie07"  onClick="reply_click();sendUrl('v_movies');" class="btn first">V Movies</a> 
 
 
-<a  id="movie07" style="width:420px;margin-right:0px;" onClick="reply_click();sendUrl('retrospective');" class="btn first">Retrospective</a> 
-<a  id="movie08" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('retrospective_lists')" class="btn first" >Lists</a>
+<a  id="movie08" style="width:420px;margin-right:0px;" onClick="reply_click();sendUrl('retrospective');" class="btn first">Retrospective</a> 
+<a  id="movie09" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('retrospective_lists')" class="btn first" >Lists</a>
     
-<a  id="movie09" style="width:420px;margin-right:0px;" onClick="reply_click(); sendUrl('western_movies')" class="btn first">Western Movies</a> 
-<a  id="movie10" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('western_movies_lists')" class="btn first">Lists</a>
+<a  id="movie10" style="width:420px;margin-right:0px;" onClick="reply_click(); sendUrl('western_movies')" class="btn first">Western Movies</a> 
+<a  id="movie11" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('western_movies_lists')" class="btn first">Lists</a>
 
-<a  id="movie11" style="width:420px;margin-right:0px;" onClick="reply_click(); sendUrl('mr_bean')" class="btn first">Mr. Bean</a> 
-<a  id="movie12" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('mr_bean_lists')" class="btn first">Lists</a>
+<a  id="movie12" style="width:420px;margin-right:0px;" onClick="reply_click(); sendUrl('mr_bean')" class="btn first">Mr. Bean</a> 
+<a  id="movie13" style="width:140px;margin-left:0px;"onClick="reply_click(); sendUrl('mr_bean_lists')" class="btn first">Lists</a>
 
-<a  id="movie13"  onClick="reply_click();sendUrl('pink_panther');" class="btn first">Pink Panther</a>
-<a  id="movie14"  onClick="reply_click();sendUrl('warner_kids');" class="btn first">Warner Bros Kids</a> 
+<a  id="movie14"  onClick="reply_click();sendUrl('pink_panther');" class="btn first">Pink Panther</a>
+<a  id="movie15"  onClick="reply_click();sendUrl('warner_kids');" class="btn first">Warner Bros Kids</a> 
 
 
 </div>
@@ -221,10 +222,11 @@ function sendUrl(mode){
          if(mode==="warner_kids")          location.href='./movies/ytmovies?'+pic+'&'+'UC9trsD1jCTXXtN3xIOIU8gg'+'&'+'user';
         
          if(mode==="mojo")                 location.href='./movies/ytmovies?'+pic+'&'+'UCaWd5_7JhbQBe4dknZhsHJg'+'&'+'user';         
-            
-       
-                        
+          
+         if(mode==="copyright")            location.href='./movies/copyright?' + pic;
 
+        // if(mode==="copyright")                 location.href='https://xemovie.co/genres/movies/sci-fi?filter%5Bcountry%5D=US';
+    
 }
 
  

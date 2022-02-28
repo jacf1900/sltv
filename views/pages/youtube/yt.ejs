@@ -62,9 +62,6 @@
 }
 
 
-
-
-
 body{
    
      background: #191c17;
@@ -95,30 +92,44 @@ p{
             left: 33px;
             width: 1192px;
             height: 649px;
-            background: rgba(50, 50, 50, 0.6);
+            background: rgb(0 0 0 / 82%);
             border: 3px solid white;
             border-radius: 8px;
             z-index:10000;
 }
 
 .btn {
-    
-             background:#0b5b5b;
-             border: 3px solid yellowgreen;
-   
-             color: white;
-             border-radius: 12px;
-             padding: 10px 20px;
-             text-align: center;
-             text-decoration: none;
-             display: inline-block;
-             font-size: 22px;
-             cursor:pointer;
-             margin:5px;
-             z-index:1000000000;
+  z-index:10000;  
+  background: DarkSlateGray;
+            border: 3px solid yellowgreen;
+            color: white;
+            border-radius: 12px;
+            padding: 10px 25px;
+            font-size: 27px;
+            cursor: pointer;
+            margin: 5px;
 }
 .btn:hover {
                background:yellowgreen;
+}
+
+.btn2 {
+  padding: 10px;
+  font-size: 19px;
+  z-index:10000;  
+  width: 190px;
+
+	margin: 3px;
+	border-radius: .8em;
+	background-color: #CCC;
+	background-image: linear-gradient(45deg, #CCC, #999);
+	box-shadow: inset -.15em .15em 0 #666,
+				inset .1em -.1em 0 #CCC;
+}
+.btn2:hover {
+               background:yellowgreen;
+               color:white;
+               border-color: yellow;
 }
 .backBut{
       font-family: Charcoal, Charcoal, sans-serif;
@@ -170,7 +181,7 @@ p{
 
             position:fixed;
             top:180px;
-            left:40px;
+            left:32px;
             width:1200px;
             height:460px;
             font-size:20px;
@@ -219,25 +230,25 @@ p{
 
 #sugeBut{
           position:fixed;
-          top:185px;
+          top:165px;
 }
 #userBut{
           position:fixed;
-          top:270px;
+          top:255px;
 }
 
 #tagBut{
           position:fixed;
-          top:355px;
+          top:345px;
 }
 
 #inputBut{
           position:fixed;
-          top:440px;
+          top:435px;
 }
 #groupBut{
           position:fixed;
-          top:540px;
+          top:525px;
 }
 #roomTitle{
             display:none;
@@ -259,7 +270,7 @@ p{
             display:none;
             position:fixed;
             top:220px;
-          
+            height: 70px;
             left: 0;
             right: 0;
             margin-left: auto;
@@ -405,16 +416,23 @@ p{
           margin-left: auto;
           margin-right: auto;
           background:DarkSlateGray;
-          border: 3px solid yellowgreen;
+          border: 3px solid #ccbf1f;
           border-radius:12px;
-          color:#e8f1e4;
+          color:#e5efcc;
           font-size:38px;
+
+
+          
         
 }
 .mainbu:hover{
          background:ForestGreen;
-         border: 3px solid yellow;
+         border: 3px solid ForestGreen;
          color:white;
+
+      
+	border-top: 3px solid #666;
+	border-right: 3px solid #666;
 }
 
 
@@ -513,7 +531,7 @@ p{
           display:none;   
           position:fixed;
           top:580px;
-          left:580px;
+          left:576px;
           font-size:27px;
           width:130px;
           padding:7px;
@@ -704,8 +722,8 @@ function closeRoom()
 }
 // FUNCTION TO RECEIVE AND SET A VIDEO URL
 
-var key;
-      key = sessionStorage.getItem("key");
+
+var   key = sessionStorage.getItem("key");
       console.log("KEY: "+key)
       if(key != 'noRoom')
       {
@@ -820,7 +838,7 @@ function setPage(page){
                                     $("#suggest").show();
                                     $("#submitLists").hide();
               
-                                    $("#infoBut").  css({ top: 290 });
+                                    $("#infoBut").  css({ top: 230 });
                                     $("#tag").      css({ top: 420, left: 210});
                                     $("#submit").   css({ top: 418, left: 650});
                                     $("#suggest").css({ top: 418, left: 860});
@@ -840,10 +858,10 @@ function setPage(page){
                                      $('#sugLists').hide();
                                      $("#infoBut").   css({ "font-size": "27px"});                                   
                                      $('#infoBut').val("submit a valid channel Id ( like 'UCbAlVnKhbGLK78GsSemQXxw' )"); 
-                                     $('#tag').attr("placeholder", "paste here a valid Id");
+                                     $('#tag').attr("placeholder", "    paste a valid channel Id here");
                                      $('#tag').val("");
                                               
-                                     $("#infoBut").  css({ top: 250 });
+                                     $("#infoBut").  css({ top: 230 });
                                      $("#tag").      css({ top: 360, left: 420});
                                      $("#submit").   css({ top: 435, left: 415});
                                      $("#submitLists").   css({ top: 435, left: 655});
@@ -884,8 +902,8 @@ function setPage(page){
                                      $("#roomTitle").  css({ height: 85 });
                                      $("#infoRoom").  css({ top: 305 });
                                      $("#tag1").      css({ top: 380, left: 310});
-                                     $("#submit1").   css({ top: 445, left: 490});
-                                     $("#submit2").   css({ top: 510, left: 545});
+                                     $("#submit1").   css({ top: 445, left: 480});
+                                     $("#submit2").   css({ top: 510, left: 533});
                                     
                                     
                                        step=1;
@@ -1021,7 +1039,7 @@ function submit2(){
                 {
                     $('#tag').val("");
                     $('#tag').attr("placeholder","");
-                    $('#tag').attr("placeholder", "the Id is not valid, try again");
+                    $('#tag').attr("placeholder", "     the Id is not valid, try again");
                 } 
 
 
@@ -1058,7 +1076,7 @@ function addSearchBtns(topic) {
            // console.log("TOPIC: " + topic[i].name);
             var cat=topic[i].name;
                      var but = "butx"+i;
-                     var $button = $("<input type='button' class='btn bt' />");
+                     var $button = $("<input type='button' class='btn2 bt' />");
                      $button.val(cat);
                      $("#topics").append($button);
                      $button.attr('id',but); 

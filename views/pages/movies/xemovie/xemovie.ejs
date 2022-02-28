@@ -315,19 +315,16 @@
 
 <input id="mainBut04" style="left:-810px;top:250px" onclick="getData('adventure',1);" type="button" class="btn mainBut decade" value="Adventure" />
 <input id="mainBut04" style="left:-540px;top:330px" onclick="getData('action',1);" type="button" class="btn mainBut decade" value="Action" />
-<input id="mainBut04" style="left:-270px;top:250px" onclick="getData('1980',1);" type="button" class="btn mainBut decade" value="Crime" />
+<input id="mainBut04" style="left:-270px;top:250px" onclick="getData('scifi',1);" type="button" class="btn mainBut decade" value="Crime" />
 <input id="mainBut04" style="left:-0px;top:330px"   onclick="getData('1990',1);" type="button" class="btn mainBut decade" value="Horror" />
 <input id="mainBut04" style="left:270px;top:250px"  onclick="getData('2000',1);" type="button" class="btn mainBut decade" value="Thriller" />
 <input id="mainBut04" style="left:540px;top:330px"  onclick="getData('2010',1);" type="button" class="btn mainBut decade" value="Drama" />
-<input id="mainBut04" style="left:810px;top:250px"  onclick="getData('2020',1);" type="button" class="btn mainBut decade" value="Sci-fi" />
+<input id="mainBut04" style="left:810px;top:250px"  onclick="getData('scifi',1);" type="button" class="btn mainBut decade" value="Sci-fi" />
 
 
 <!-- <input id="mainBut05" onclick="getData('input');" type="button" class="btn mainBut" value="Submit Video Url" /> -->
 
- 
-
-
-    </div> <!-- CONTAINER END -->
+     </div> <!-- CONTAINER END -->
 
     <!-- OVERPAGE TXT INFO -->
     <input id="title" class="backBut" />
@@ -353,7 +350,7 @@
 <script>
 
    
-var updateFlag = 1;
+var updateFlag = 0;
 
 startSetup();
 
@@ -522,7 +519,7 @@ function getData(mode, page) {
 
 if (mode === "adventure") { postQuery("https://xemovie.co/genres/movies/adventure?filter[country]=US",'adventure'); menu(); }
 if (mode === "action") { postQuery('https://xemovie.co/genres/movies/action?filtercountry=US"','action'); menu(); }
-
+if (mode === "scifi") { postQuery('https://xemovie.co/genres/movies/scifi?filtercountry=US"','action'); menu(); }
 
 
 if (mode === "2010") { postQuery('https://eroticmv.com/category/decades/2010s/', "2010"); menu(); }

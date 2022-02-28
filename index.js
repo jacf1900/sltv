@@ -22,6 +22,7 @@ const Scopit=require('./public/js/scopit');
 const Sl=require('./public/js/sl');
 const EroticMovies=require('./public/js/erotic-movies');
 const XeMovies=require('./public/js/xemovie');
+const ClipGames=require('./public/js/clip-games');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -118,6 +119,11 @@ app.get('/movies/tvytube', function (req, res) {
   res.render('pages/movies/tvytube');
 });
 //////////////////////////////////////////////////////////////////////////
+//OPEN COPYRIGHT MOVIES MENU
+app.get('/movies/copyright', function (req, res) {
+  res.render('pages/movies/copyright');
+});
+//////////////////////////////////////////////////////////////////////////
 //OPEN SCOPIT MENU
 app.get('/scopit/scopit', function (req, res) {
   res.render('pages/scopit/scopit');
@@ -142,6 +148,16 @@ app.get('/browsers', function (req, res) {
 //OPEN GAMES MENU
 app.get('/games-menu', function (req, res) {
   res.render('pages/games-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN CLIP GAMES MENU
+app.get('/games/clip-games/clip-games', function (req, res) {
+  res.render('pages/games/clip-games/clip-games');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN CLIP GAMES TV MENU
+app.get('/games/clip-games/tv-clip-games', function (req, res) {
+  res.render('pages/games/clip-games/tv-clip-games');
 });
 //////////////////////////////////////////////////////////////////////////
 //OPEN XE MOVIES MENU
@@ -645,7 +661,7 @@ app.post('/saveColors', function (req, res) {
     fs.writeFile('./public/bkCount.txt', index, function (err) {
       if (err) throw err;
       console.log('pic index Saved!');
-      //res.end('ok');
+      res.end('ok');
       }); // ENDS FILE WRITE
 
 });
@@ -1047,6 +1063,82 @@ app.post('/getMovieThumb', function (req, res) {
 
 });
 
+
+//////////////////////////////////////////////////////////////////////////////////////
+//// GET CLIP GAMES THUMBS ///////////////////////////////////////////////////////////////
+app.post('/getClipThumb', function (req, res) {
+
+  var videos;  
+  var url=req.body.url;
+  var tile=req.body.txtFile;
+  console.log('UURL: '+ url)
+  var endFlag=0;
+  var videosArray=[];
+
+
+  ClipGames.browse(url, videosArray)
+  .then(info => {
+      
+      videosArray=info;
+
+  ClipGames.browse(url+'?page=1', videosArray)
+      .then(info => {
+
+        videosArray=info;
+  
+
+        
+   const resultTxt=(JSON.stringify(videosArray, null, 2));
+
+   fs.writeFile('./public/games/clip-games/games.txt', resultTxt, function (err) {
+     if (err) throw err;
+     console.log('Clip Games Saved!');
+     res.end('ok');
+     }); // ENDS FILE WRITE 
+
+    });
+  });
+
+});
+
+//////////////////////////////////////////////////////////////////////////////////////
+//// GET CLIP GAMES URL ///////////////////////////////////////////////////////////////
+app.post('/getClipUrl', function (req, res) {
+
+  var videos=req.body.video;
+  var url=req.body.video.url;
+  var title=req.body.video.title;
+  var thumb=req.body.video.thumb;
+  console.log('UURL: '+ url)
+  var endFlag=0;
+  var videosArray=[];
+
+
+  
+  ClipGames.getInfo(url, videosArray)
+  .then(info => {
+      
+    videos.title=title;
+    videos.thumb=thumb;
+    videos.url=info;
+    videos.desc='desc';
+
+
+
+ 
+     
+   const resultTxt=(JSON.stringify(videosArray, null, 2));
+
+   fs.writeFile('./public/games/clip-games/gameUrl.txt', resultTxt, function (err) {
+     if (err) throw err;
+     console.log('Clip Games Saved!');
+     res.end('ok');
+     }); // ENDS FILE WRITE 
+
+  
+  });
+
+});
 //////////////////////////////////////////////////////////////////////////////////////
 //////////////////////////////////////////////////////////////////////////////////////
 
