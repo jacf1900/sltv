@@ -21,7 +21,7 @@ function getDOM(html) {
 
 async function browse(url, videosArray) {
         const html = await getHTML(url);
-    //   console.log("path: " + html);
+       console.log("WEB URL " + url);
        
         const { document } = getDOM(html).window;
      //   console.log("DOM: " + html);
@@ -30,15 +30,7 @@ var image=[]
 var title=[]
 
         var xx = html.split('game-gallerty inn_panel1_box stra_games')[1]
-        //   console.log( "XXXX " + xx )
-         url = xx.split('href="')[1].split('"')[0]
-         console.log( "URL: " + url )
-
-         image = xx.split(' data-src="')[1].split('"')[0]
-         console.log( "IMAGE: " + image )
-    
-         title = xx.split('<h4 class="txt_box">')[1].split('<')[0]
-         console.log( "TITLE: " + title )
+       
 
 var urls=[]
 var images=[]
@@ -46,61 +38,98 @@ var titles=[]
     var i
  
   
-    for(i=0; i<36; i++)
+    for(i=1; i<36; i++)
     {
+        xx = html.split('game-gallerty inn_panel1_box stra_games')[1]
+      
+        try {
         url = xx.split('href="')[i].split('">')[0]
 
              url = xx.split('href="')[i].split('"')[0]
 
              url='https://www.addictinggames.com/' + url
              urls.push(url)
-          //   console.log( "URL: " + url )
-                   
+             console.log( "URL: " + url )
+        }
+           catch(err) {
+            console.log ("ERROR URL"); i=36;return videosArray;
+          }         
     
     }
-
-    for(i=0; i<36; i++)
-    {
-        image = xx.split(' data-src="')[i].split('"')[0]
-        images.push(image)
-       //  console.log( "IMAGE: " + image )
-    }
-
-    for(i=0; i<36; i++)
-    {
-        title = xx.split('<h4 class="txt_box">')[i].split('<')[0]
-        titles.push(title)
-       //  console.log( "IMAGE: " + image )
-    }
-    
-   
-
 
     for(i=1; i<36; i++)
     {
-
-      //  getInfo(urls[i], images[i], titles[i])
+      
+        xx = html.split('game-gallerty inn_panel1_box stra_games')[1]
+      
+        try {
+                image = xx.split(' data-src="')[i].split('"')[0]
+                images.push(image)
+             //   console.log( "IMAGE II: " + i )
+             //   console.log( "IMAGE: " + image )
+        }
+        catch(err) {
+          console.log ("ERROR IMAGE"); i=36; //return videosArray;
+        }
 
      
+        
+      
+    }
+
+    for(i=1; i<36; i++)
+    {
+        xx = html.split('game-gallerty inn_panel1_box stra_games')[1]
+    
+        try {  
+        title = xx.split('<h4 class="txt_box">')[i].split('<')[0]
+        titles.push(title)
+      }
+      catch(err) {
+        console.log ("ERROR TITLE"); i=36;return videosArray;
+      }
+    }
+    
+   console.log("SIZE: " + urls.length);
+
+
+    for(i=1; i<urls.length; i++)
+    {
+
+   
+      const html = await getHTML(urls[i]);
+        
+      const { document } = getDOM(html).window;
+      
+     try{
+
+      var xx = html.split("source: '")[1].split("'")[0]
+    
+      console.log( "XXX: " + xx )
+    
+ 
+      var video= {
+                    'title':titles[i],
+                    'thumb': images[i],
+                    'url':xx,
+                    'desc':'desc'
+                  };
+
+    
+       videosArray.push(video)
+
+
          console.log( "IMAGE: " + images[i] )
          console.log( "URLS: " + urls[i] )
          console.log( "TITLE: " + titles[i] )
          console.log( "----------")
-
-         var video= {
-          'title':titles[i],
-          'thumb': images[i],
-          'url':urls[i],
-          'desc':'desc'
-      
-        };
-
-        videosArray.push(video)
-
-
+               
       }
-      
-      return videosArray
+      catch(err) {
+        console.log ("ERROR HTML");  return videosArray; i=36;
+      }
+    }
+      return videosArray;
      
  }
 //////////////////////////////////////////////////////////////////////////
@@ -113,9 +142,9 @@ var titles=[]
      * @param {string} url Video url
      */
     
-    
+     var videosArray=[]
   
-     async function getInfo(url, videosArray) {
+     async function getInfo(url, image, title) {
         if (!url || typeof url !== "string") throw new Error("URL must be a string.");
         const html = await getHTML(url);
         
@@ -127,8 +156,18 @@ var titles=[]
       
       console.log( "XXX: " + xx )
       
-     return xx;
-             
+   
+        var video= {
+                      'title':title,
+                      'thumb': image,
+                      'url':xx,
+                      'desc':'desc'
+                    };
+
+      
+         videosArray.push(video)
+
+        
 
 } //GETINFO END
 

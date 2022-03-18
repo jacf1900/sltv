@@ -1,110 +1,8 @@
 [
   {
-    "title": "Block Turns Puzzle",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/blockturnspuzzlegame%20copy.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/block-turns-puzzle/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Word Hunt ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/WORDHUNTGAMESCREEN.jpg",
-    "url": "https://content.shockwave.com/content/word-hunt/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Detective Loupe",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/detective-loupe.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/detective-loupe/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Shanghai Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/shanghai-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/shanghai-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Match Zoo",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/match-zoo.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-match/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Fruit Slot Machine ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/fruitslotmachine.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/fruit-slot-machine/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Futoshiki",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/futoshiki.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/futoshiki/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Mahjong Quest ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/mahjong-quest.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/mahjong-quest/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Tri-Memory",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tri-memory.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tri-memory/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Minesweeper Mania",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/minesweepermaniagame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/minesweeper-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Hurdle Run",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/HURDLERUNGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hurdle-run/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Sports Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sports-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sports-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Zoo Trivia",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/zoo-trivia.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-trivia/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Christmas Merge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/christmasmerge_thumbnail.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/christmas-merge/index.html",
-    "desc": "desc"
-  },
-  {
     "title": "Pictoid ",
     "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/pictoidgamescreen.jpg",
     "url": "https://content.shockwave.com/content/pictoid/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Puzzle Pieces ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/puzzliepiecesgame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/puzzle-pieces/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Fams Word Search Classic",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/wor5dsearchclassicgame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/word-search-classic/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Sum Stacks",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sumstacksthegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sum-stacks/index.html",
     "desc": "desc"
   },
   {
@@ -114,171 +12,9 @@
     "desc": "desc"
   },
   {
-    "title": "Colorful Towers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/colorfultwoersgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/colorful-towers/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Find 500 Differences Fam",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/find-500-differences.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/find-500-differences/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Snow Queen 5",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snow-queen-5.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-5/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Chess Mania ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/chess-mania.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/chess-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Spring Grabbers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/spring-grabbers.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/spring-grabbers/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Old School Hangman",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/old-school-hangman.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/old-school-hangman/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "My Brothers Fortune ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/my-brothers-fortune.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/my-brothers-fortune/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "X-jong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/x-jong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/x-jong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Number Sequencer",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/numbersequencenewgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/number-sequence/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Neon Challenge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/neonchallengegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/neon-challenge/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Hello Love",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/hello-love.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hello-love/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Yukon Freecell",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/freecell-yukon.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/yukon-freecell/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Majong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/majong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/majong-neon/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Playground Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/playground-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/playground-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Snow Queen 4",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snowqueen4gamegame.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-4/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cure For The Prince ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/CUREFORTHEPRINCEGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cure-for-the-prince/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Minesweeper Mania",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/minesweepermaniagame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/minesweeper-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Simple Moves",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/simplemovesgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/simple-moves/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Fams Word Search Classic",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/wor5dsearchclassicgame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/word-search-classic/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Playground Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/playground-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/playground-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Sum Stacks",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sumstacksthegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sum-stacks/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Puzzle Pieces ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/puzzliepiecesgame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/puzzle-pieces/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Snow Queen 5",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snow-queen-5.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-5/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Neon Challenge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/neonchallengegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/neon-challenge/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Christmas Merge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/christmasmerge_thumbnail.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/christmas-merge/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Chess Mania ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/chess-mania.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/chess-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Number Sequencer",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/numbersequencenewgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/number-sequence/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Spring Grabbers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/spring-grabbers.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/spring-grabbers/index.html",
+    "title": "Phantomb",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/ag_default_thumb.png",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/phantomb/index.html",
     "desc": "desc"
   },
   {
@@ -288,375 +24,27 @@
     "desc": "desc"
   },
   {
+    "title": "Christmas Merge",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/christmasmerge_thumbnail.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/christmas-merge/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Detective Loupe",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/detective-loupe.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/detective-loupe/index.html",
+    "desc": "desc"
+  },
+  {
     "title": "Old School Hangman",
     "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/old-school-hangman.jpg",
     "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/old-school-hangman/index.html",
     "desc": "desc"
   },
   {
-    "title": "Fruit Slot Machine ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/fruitslotmachine.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/fruit-slot-machine/index.html",
-    "desc": "desc"
-  },
-  {
     "title": "Colorful Towers",
     "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/colorfultwoersgamescreen.jpg",
     "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/colorful-towers/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Match Zoo",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/match-zoo.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-match/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "X-jong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/x-jong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/x-jong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Yukon Freecell",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/freecell-yukon.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/yukon-freecell/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Detective Loupe",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/detective-loupe.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/detective-loupe/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Word Hunt ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/WORDHUNTGAMESCREEN.jpg",
-    "url": "https://content.shockwave.com/content/word-hunt/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Majong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/majong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/majong-neon/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Hello Love",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/hello-love.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hello-love/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Mahjong Quest ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/mahjong-quest.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/mahjong-quest/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Hurdle Run",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/HURDLERUNGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hurdle-run/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Tri-Memory",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tri-memory.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tri-memory/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Shanghai Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/shanghai-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/shanghai-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Zoo Trivia",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/zoo-trivia.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-trivia/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cure For The Prince ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/CUREFORTHEPRINCEGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cure-for-the-prince/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Futoshiki",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/futoshiki.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/futoshiki/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Find 500 Differences Fam",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/find-500-differences.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/find-500-differences/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "My Brothers Fortune ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/my-brothers-fortune.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/my-brothers-fortune/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Snow Queen 4",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snowqueen4gamegame.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-4/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Sports Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sports-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sports-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Pictoid ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/pictoidgamescreen.jpg",
-    "url": "https://content.shockwave.com/content/pictoid/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Devilment",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/devilment_sp.png",
-    "url": "/sites/default/files/flash_games/devilment.swf",
-    "desc": "desc"
-  },
-  {
-    "title": "Magic Divider",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/magicdividergame.jpg",
-    "url": "https://cdn.mathgames.com/content/magic-divider/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Monster Hordes",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/monster-hordes_sp.png",
-    "url": "/sites/default/files/flash_games/monster-hordes_0.swf",
-    "desc": "desc"
-  },
-  {
-    "title": "Stickyman Run",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/Stickyman-Run.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/stickyman-run/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Checkerz Mania",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/checkers-mania.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/checkers-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Tic Tack Toe",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tictactoegame.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tic-tac-toe/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Connect Four",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/cconnect4.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/connect-four/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Yummy Slot Machine",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/YummySlotMachine.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/yummy-slot-machine/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Solitaire TriPeaks Garden",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/solitaire-tripeaks-garden.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/solitaire-tripeaks-garden/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cure For The Prince ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/CUREFORTHEPRINCEGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cure-for-the-prince/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Summon The Hero",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/summon-the-hero_sp.png",
-    "url": "/sites/default/files/flash_games/summon-the-hero.swf",
-    "desc": "desc"
-  },
-  {
-    "title": "Reversi Neon",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/reversireversi.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/reversi/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Reversi Mania",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/reversimaniagame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/reversi-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Battleships Armada",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/battleshipsarmada.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/battle-ships-armada/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Gomoku",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/gokufin.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/gomoku/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Math Commander",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/math-commander.jpg",
-    "url": "https://cdn.mathgames.com/content/math-commander/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Druid Defense",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/druid-defense_sp.png",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/druid-defense/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "The Tower Defense",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/towerdefense.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tower-defense-inlogic/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Checkers Legends",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/checkers-legends.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/checkers-legend/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Civilization Wars: All-Stars",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/civwars.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/civilizations-wars-all-stars/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Mahjong Mania",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/mahjong-mania.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/mahjong-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cursed Treasure 2",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/cursed.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cursed-treasure-2/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cursed Treasure Level Pack ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/cursedtrea.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cursed-treasure-level-pack/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Provinces of Belgium",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/provinces-of-belgium.jpg",
-    "url": "https://www.playgeography.com/games/provinces-of-belgium/?embed",
-    "desc": "desc"
-  },
-  {
-    "title": "Age of Steel",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/age-of-steel_sp.png",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/age-of-steel/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Brave Knights",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/brave-knights_sp.png",
-    "url": "/sites/default/files/flash_games/brave-knights.swf",
-    "desc": "desc"
-  },
-  {
-    "title": "Neon Checkers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/Checkers.JPG",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/checkers/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Domino Battle",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/dominoes-battle.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/domino-battle/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Airport Management 1",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/AirportManagement1.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/airport-management/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Click Battle",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/click-battle_sp.png",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/click-battle/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Litemint.io",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/litemint_1.jpg",
-    "url": "https://litemint.io",
-    "desc": "desc"
-  },
-  {
-    "title": "ZomBlast",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/zomblast_sp.png",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zomblast/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Paris Tripeaks",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tripeaks.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/paris-tripeaks/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Crazy Switch Color",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/crazy-switch-color.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/crazy-switch-color/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Addicting Draughts ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/draughtsaddictinggamescreen.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/draughts/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Cure For The Prince ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/CUREFORTHEPRINCEGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cure-for-the-prince/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Simple Moves",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/simplemovesgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/simple-moves/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Detective Loupe",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/detective-loupe.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/detective-loupe/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Snow Queen 4",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snowqueen4gamegame.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-4/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Mahjong Quest ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/mahjong-quest.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/mahjong-quest/index.html",
     "desc": "desc"
   },
   {
@@ -666,87 +54,9 @@
     "desc": "desc"
   },
   {
-    "title": "Sum Stacks",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sumstacksthegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sum-stacks/index.html",
-    "desc": "desc"
-  },
-  {
     "title": "X-jong",
     "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/x-jong.jpg",
     "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/x-jong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Pictoid ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/pictoidgamescreen.jpg",
-    "url": "https://content.shockwave.com/content/pictoid/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Block Turns Puzzle",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/blockturnspuzzlegame%20copy.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/block-turns-puzzle/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Brain Trainer",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/braintrainergamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/brain-trainer/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Spring Grabbers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/spring-grabbers.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/spring-grabbers/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Futoshiki",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/futoshiki.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/futoshiki/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Neon Challenge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/neonchallengegame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/neon-challenge/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Hello Love",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/hello-love.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hello-love/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Christmas Merge",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/christmasmerge_thumbnail.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/christmas-merge/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Sports Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sports-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sports-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Yukon Freecell",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/freecell-yukon.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/yukon-freecell/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Shanghai Mahjong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/shanghai-mahjong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/shanghai-mahjong/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Puzzle Pieces ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/puzzliepiecesgame.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/puzzle-pieces/index.html",
     "desc": "desc"
   },
   {
@@ -756,63 +66,27 @@
     "desc": "desc"
   },
   {
-    "title": "Fruit Slot Machine ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/fruitslotmachine.png",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/fruit-slot-machine/index.html",
+    "title": "Match The Animal",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/match-the-animal.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/match-the-animal/index.html",
     "desc": "desc"
   },
   {
-    "title": "Colorful Towers",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/colorfultwoersgamescreen.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/colorful-towers/index.html",
+    "title": "Neon Challenge",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/neonchallengegame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/neon-challenge/index.html",
     "desc": "desc"
   },
   {
-    "title": "Match Zoo",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/match-zoo.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-match/index.html",
+    "title": "Swap Sums",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/SWAPSUMSGAME.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/swap-sums/index.html",
     "desc": "desc"
   },
   {
-    "title": "Zoo Trivia",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/zoo-trivia.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/zoo-trivia/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Tripeaks Solitaire",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tripeaks-solitaire.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tripeaks-solitaire/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Chess Mania ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/chess-mania.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/chess-mania/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Find 500 Differences Fam",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/find-500-differences.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/find-500-differences/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Majong",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/majong.jpg",
-    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/majong-neon/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "Word Hunt ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/WORDHUNTGAMESCREEN.jpg",
-    "url": "https://content.shockwave.com/content/word-hunt/index.html",
-    "desc": "desc"
-  },
-  {
-    "title": "My Brothers Fortune ",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/my-brothers-fortune.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/my-brothers-fortune/index.html",
+    "title": "Halloween Tetris ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/halloweentetrisgamescreen.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/halloween-tetris/index.html",
     "desc": "desc"
   },
   {
@@ -822,21 +96,117 @@
     "desc": "desc"
   },
   {
-    "title": "Hurdle Run",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/HURDLERUNGAME.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hurdle-run/index.html",
+    "title": "Hello Winter",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/hello-winter.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/hello-winter/index.html",
     "desc": "desc"
   },
   {
-    "title": "Old School Hangman",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/old-school-hangman.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/old-school-hangman/index.html",
+    "title": "Shanghai Mahjong",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/shanghai-mahjong.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/shanghai-mahjong/index.html",
     "desc": "desc"
   },
   {
-    "title": "Tri-Memory",
-    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/tri-memory.jpg",
-    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/tri-memory/index.html",
+    "title": "Chess Mania ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/chess-mania.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/chess-mania/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Fruit Slot Machine ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/fruitslotmachine.png",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/fruit-slot-machine/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Unstack Balls ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/unstackballsgame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/unstack-balls/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Word Hunt ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/WORDHUNTGAMESCREEN.jpg",
+    "url": "https://content.shockwave.com/content/word-hunt/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Jigsaw Puzzle: Deluxe",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/jigsaw-puzzle-deluxe.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/jigsaw-puzzle-deluxe/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Snow Queen 4",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/snowqueen4gamegame.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/snow-queen-4/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Keyholder ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/keyholdergame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/keyholder/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Mahjong Quest ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/mahjong-quest.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/mahjong-quest/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Yukon Freecell",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/freecell-yukon.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/yukon-freecell/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Sum Stacks",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/sumstacksthegame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/sum-stacks/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Jewels Of The Jungle ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/jewelsofthejungle.png",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/jewels-of-the-jungle/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "My Brothers Fortune ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/my-brothers-fortune.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/my-brothers-fortune/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "WormBird",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/wormbirdgame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/worm-bird/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Spring Grabbers",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/spring-grabbers.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/spring-grabbers/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Cube Rotate ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/cuberotategame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/cube-rotate/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Puzzle Pieces ",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/puzzliepiecesgame.jpg",
+    "url": "https://cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/puzzle-pieces/index.html",
+    "desc": "desc"
+  },
+  {
+    "title": "Majong",
+    "thumb": "https://www.addictinggames.com/sites/default/files/styles/homepage_views_style/public/majong.jpg",
+    "url": "//cdn2.addictinggames.com/addictinggames-content/ag-assets/content-items/html5-games/majong-neon/index.html",
     "desc": "desc"
   }
 ]

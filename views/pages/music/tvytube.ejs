@@ -37,15 +37,15 @@ body{
 #header {
  
     position:fixed;
-    width:1260px;
-    height:650px;
-    top:10px;
-    left: 10px;
+    width:1280px;
+    height:720px;
+    top:0px;
+    left: 0px;
     border-radius: 0px 0px 0px 0px;
     text-align: center;
     font-family: Charcoal, Charcoal, sans-serif;
     font-size: 26px;
-    background:rgba(1, 0, 0, 0.5);
+    background:rgba(1, 0, 0, 0.7);
     color: white;
     z-index:19999;
      visibility: hidden;
@@ -86,22 +86,27 @@ body{
 }
  #menuBut {
     position:fixed;
-    top:440px;
-    left:500px;
-    width:300px;
+    top:490px;
+    left:670px;
+    width:440px;
     background: DarkSlateGray;
     color: white;
 }
+#menuBut:hover {
+ color: white;
+ background: #bd4d82;
+}
 #backBut {
     position:fixed;
-    top:340px;
-    left:500px;
-    width:300px;
+    top:490px;
+    left:150px;
+    width:440px;
     background: DarkSlateGray;
     color: white;
 }
 #backBut:hover {
  color: white;
+ background: #bd4d82;
 }
 #footer{
     position:fixed;
@@ -127,7 +132,7 @@ p{
    
              color: white;
              border-radius: 12px;
-             padding: 7px 20px;
+             padding: 4px 20px;
              text-align: center;
              text-decoration: none;
              display: inline-block;
@@ -157,17 +162,17 @@ p{
 
 #l2{
     position:fixed;
-    top:575px;
+    top:619px;
     left:80px;
-    color:black;
-    background:grey;
+    color:#d0c5c5;
+ 
     padding:5px 10px;
 
 }
 #l3{
     position:fixed;
-    top:485px;
-    left:240px;
+    top:530px;
+    left:280px;
     font-size: 40px;
     color:lime;
     background:transparent;
@@ -193,7 +198,19 @@ p{
    
         
 }
-
+#info{
+        border-radius:10px;
+        border:1px solid #ff4900;
+        padding:2px 10px;
+        color:white;
+        background:#353736;
+        font-size:28px;
+        position:fixed;
+        top:645px;
+        left:36px;
+        width:1180px;
+        height: 43px;
+}
 
 </style> 
 </head>
@@ -213,20 +230,25 @@ p{
   
 <p id="title" class="txt">                             INSTRUCTIONS </p>
 
-<p id="lt1"> ( check the  'Youtube settings button'  for better resolutions, mouse hover right/lower corner ) <p>
-<p id="lt2"> ( on PlayList mode use the foward and back arrow buttons to move on the videos playlist ) <p>   
+<p id="lt1" style="top:85px;left:60px;"> ( check the  'Youtube settings button'  for better resolutions, mouse hover right/lower corner ) <p>
+<p id="lt1" style="top:145px;left:77px;"> ( on PlayList mode use 'Youtube play list button' on right/upper corner to browse the list ) <p>   
+<p id="lt1" style="top:205px;left:100px;"> ( use the 'Refresh button' to get the latest videos, returned videos are limited to 200 ) <p>
+<p id="lt1" style="top:260px;left:122px;"> ( reasons if video dont start, was been removed, have age or country restriction ) <p>
+<p id="lt1" style="top:320px;left:100px;"> ( video play almost sync for all but if someone pause the video the sync view is lost ) <p>
+<p id="lt1" style="top:380px;left:80px;"> ( to have a truly sync view create a room and share the room name with other viewers ) <p>
 
-<p id="l2" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
-<p  id="lt3"> ( click the back button to get the previous menu or the main menu button for the main menu ) <p>
+<div id="info"></div>
+  
+<p id="l2" style="top:621px;left:80px;" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
 
-<p  id="l3" class="txt"> ( click the screen to hide the instruction  ) <p>    
-<p  id="l4" class="txt"> ( click the screen to hide the instruction  ) <p>    
+<p  id="l3" class="txt"> ( click the screen to hide the instructions  ) <p>    
+   
  
   
 
 
-<button   id='menuBut' onclick="location.href = './../';" class="btn">MAIN MENU</button>    
-<button   id='backBut' onclick="goBack()" class="btn">BACK</button>
+<button   id='menuBut' onclick="location.href = './../';" class="btn">Back to Main Menu</button>    
+<button   id='backBut' onclick="goBack()" class="btn">Back to Music Menu</button>
 </div>
 
 
@@ -240,27 +262,17 @@ p{
 
 
    <!-- ***********    SCRIPT START   ******************  --> 
+
     <script>
 
-///////////////////////////////////////////////
-var socket = io();
-   
-   var room="" ;
-  
-  function createroom() {
-      
-      socket.emit('createroom', room);
-      
-      socket.on('createroom', function(createroom){
-          console.log(socket.id +" joined " + room);
-      });
-  }
+/////////////////////////////////////////////////////////////////////////////
+// FUNCION TO GET BACK ON CLICK
+function goBack() {
 
-  //createroom();
+window.open("./ytmusic?"+pic+"&player&"+scroll,"_self");
 
- /////////////////////////////////////////////
-
-
+}      
+/////////////////////////////////////////////////////////
 
 var el1 = document.getElementById('footer');
 el1.onmouseover = function() {
@@ -279,29 +291,6 @@ el.onclick = function() {
 
             document.getElementById('header').style.visibility= "hidden";
 }
-
-      var video_id = ''; // 26 TINES
-      var list_id = '';
-      var start_time=0;
-      var imageIndex;
-
-/////////////////////////////////////////////////////////////////////////////
-// FUNCION TO LOAD THE YOUTUBE API
-      // 2. This code loads the IFrame Player API code asynchronously.
-      var tag = document.createElement('script');
-
-      tag.src = "https://www.youtube.com/iframe_api";
-      var firstScriptTag = document.getElementsByTagName('script')[0];
-      firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
-/////////////////////////////////////////////////////////////////////////////
-// FUNCION TO GET BACK ON CLICK
-function goBack() {
-
-     window.open("./ytmusic?"+pic+"&player&"+scroll,"_self");
-   
-  }
- 
-
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 var queryString = decodeURIComponent(window.location.search); //parsing
@@ -319,12 +308,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       console.log("Id lenght: " + id_length);
        list_id=video_id;
       
-       console.log("NAME: " + roomName)
-  if(roomName != 'noname')
-    {
-      room=roomName;
-      createroom();
-    }
+     
 ////////////////////////////////////////////////////////////////////////////////////
 
 if(id_length >15)
@@ -341,9 +325,7 @@ playerVars={
           fs:0,
           rel:0,
           autoplay:1,
-          listType:"playlist",
-          list: list_id,
-          start:start_time,
+        
         }
    }
    else
@@ -359,96 +341,95 @@ playerVars={
           fs:0,
           rel:0,
           autoplay:1,
-          playlist: video_id,
-          loop: 1,
-          start:start_time,
+        
+          loop: 1
+        
         }
    }
 
 
-   // 2. This code loads the IFrame Player API code asynchronously.
+      // 2. This code loads the IFrame Player API code asynchronously.
       var tag = document.createElement('script');
- 
-          tag.src = "https://www.youtube.com/iframe_api";
-          var firstScriptTag = document.getElementsByTagName('script')[0];
-          firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
- // 3. This function creates an <iframe> (and YouTube player)
- //    after the API code downloads.
- var player;
- var time;
- function onYouTubeIframeAPIReady() {
-          player = new YT.Player('player', {
-            height: '720',
-            width: '1280',
-            videoId: video_id,
-            playerVars,
-            events: {
-              'onReady': onPlayerReady,
-              'onStateChange': onPlayerStateChange
-            }
-          });
+      tag.src = "https://www.youtube.com/iframe_api";
+      var firstScriptTag = document.getElementsByTagName('script')[0];
+      firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
+      // 3. This function creates an <iframe> (and YouTube player)
+      //    after the API code downloads.
+      var player;
+      function onYouTubeIframeAPIReady() {
+        player = new YT.Player('player', {
+          height: '720',
+          width: '1280',
+         // videoId: video_id,
+          playerVars,
+          events: {
+            'onReady': onPlayerReady,
+            'onStateChange': onPlayerStateChange
+          }
+        });
+      }
 
-} // ENDS YOUTUBE FRAME API SETUP
-
- // 4. The API will call this function when the video player is ready.
- function onPlayerReady(event) {
-
-//  socket.emit('toPlay', 0.1 , room);
-//  socket.emit('toPlay', 0.1 , room);
- // event.target.playVideo();
-}
-
-// 5. The API calls this function when the player's state changes.
-//    The function indicates that when playing a video (state=1)
-var done = false;
-var pState=[];
-function onPlayerStateChange(event) {  // 
-
-  
-var rom=0;
-  console.log("STATUS " + event.data);
-  console.log("Vid: " + video_id);
-  console.log("Time: " + time);
-     
-var currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
-
-       if(event.data===1 && rom===1) { 
-          socket.emit('toPlay', currenttime, room);
-        }
-        else if(event.data===1 && rom===0)
-        player.playVideo();
-
-        if(event.data===2 && rom===1) { 
-          socket.emit('toPause', currenttime, room);
-        }
-        else if(event.data===2 && rom===0) 
-        player.pauseVideo();
-
-
-}
-var m=0;
-
-socket.on('Play', function(currenttime){
-
- if(m===0)
-  {
-    player.seekTo(currenttime, true);
-    player.playVideo();
-    m=1;        
-  }   
-});
-
-socket.on('Pause', function(currenttime){
-     
-   player.playVideo();
-   m=0;
-
- });
+      // 4. The API will call this function when the video player is ready.
+      function onPlayerReady(event) {
        
+     if(id_length >15)
+      {
+        event.target.loadPlaylist({
+            'list': list_id,
+            'listType': 'playlist',
+            'index': 0,
+            'startSeconds': 0,
+            'suggestedQuality': 'hd1080'
+        });
+      }
+      if(id_length < 15)
+      {
         
+        event.target.loadVideoById({
+               'videoId': video_id,
+               'startSeconds': 0,
+               'suggestedQuality': 'hd1080'});
+      }
 
+
+  }
+
+      // 5. The API calls this function when the player's state changes.
+      //    The function indicates that when playing a video (state=1),
+      //    the player should play for six seconds and then stop.
+      var done = false;
+      function onPlayerStateChange(event) {
+        if (event.data == YT.PlayerState.PLAYING && !done) {
+        //  setTimeout(stopVideo, 6000);
+          done = true;
+        }
+      }
+      function stopVideo() {
+        player.stopVideo();
+      }
+
+
+
+
+      /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing
+      queryString = queryString.substring(1);
+      var queries = queryString.split("&");
+
+
+       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
+       console.log("VideoId no player: "+video_id);
+   var pic=(queries[1]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
+   var scroll=(queries[2]);
+   var roomName=(queries[3]);
+     
     </script>
   </body>
 </html>
+
+
+
+  

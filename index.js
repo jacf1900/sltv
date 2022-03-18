@@ -42,6 +42,19 @@ app.set('view engine', 'ejs');
 app.get('/', function (req, res) {
     res.render('pages/index');
 });
+
+// OPEN XXX VER ENTRY MENU
+app.get('/xxx-ver-menu', function (req, res) {
+  res.render('pages/xxx-ver-menu');
+});
+// OPEN XXX VER CHECK MENU
+app.get('/xxx-ver-check', function (req, res) {
+  res.render('pages/xxx-ver-check');
+});
+// OPEN XXX VER INDEX MENU
+app.get('/xxx-ver-index', function (req, res) {
+  res.render('pages/xxx-ver-index');
+});
 ////////////////////////////////////////////////////////////////////////////
 // OPEN RADIOS MENU
 app.get('/radios-menu', function (req, res) {
@@ -616,6 +629,7 @@ app.post('/rename', function (req, res) {
 fs.copyFile(from, to, (err) => {
   if (err) throw err;
   console.log(filename + ' was copied to ytube.txt');
+  res.end('ok');
 });
 });
 /////////////////////////////////////////////////////////////
@@ -1070,7 +1084,7 @@ app.post('/getClipThumb', function (req, res) {
 
   var videos;  
   var url=req.body.url;
-  var tile=req.body.txtFile;
+  var txtFile=req.body.txtFile;
   console.log('UURL: '+ url)
   var endFlag=0;
   var videosArray=[];
@@ -1085,20 +1099,45 @@ app.post('/getClipThumb', function (req, res) {
       .then(info => {
 
         videosArray=info;
-  
 
+  ClipGames.browse(url+'?page=2', videosArray)
+      .then(info => {
+  
+        videosArray=info;    
+        
+  ClipGames.browse(url+'?page=3', videosArray)
+        .then(info => {
+    
+          videosArray=info;      
+  
+  ClipGames.browse(url+'?page=4', videosArray)
+          .then(info => {
+      
+            videosArray=info;
+
+  ClipGames.browse(url+'?page=5', videosArray)
+      .then(info => {
+  
+        videosArray=info;
         
    const resultTxt=(JSON.stringify(videosArray, null, 2));
 
+   fs.writeFile('./public/games/clip-games/'+txtFile, resultTxt, function (err) {
+    if (err) throw err;
+    console.log('Clip Games Saved to lists folder');
+  //   res.end('ok');
+  }); // ENDS FILE WRITE   
+
    fs.writeFile('./public/games/clip-games/games.txt', resultTxt, function (err) {
      if (err) throw err;
-     console.log('Clip Games Saved!');
+     console.log('Clip Games games.txt Saved!');
      res.end('ok');
      }); // ENDS FILE WRITE 
 
     });
   });
-
+});});});
+});
 });
 
 //////////////////////////////////////////////////////////////////////////////////////

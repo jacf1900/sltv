@@ -24,8 +24,8 @@ body{
 #errorBut{
         display:none;
         position:fixed;
-        top:420px;
-        left:530px;
+        top:440px;
+        left:440px;
         font-size: 47px;
         color:green;
         background:yellowgreen;
@@ -39,8 +39,8 @@ body{
 #errorMsg{
        display:none;
         position:fixed;
-        top:315px;
-        left:520px;
+        top:345px;
+        left:446px;
         font-size: 47px;
         color:red;
         background:transparent;
@@ -52,8 +52,8 @@ body{
 
 input{
     position:fixed;
-     top:350px;
-     left:510px;
+     top:380px;
+     left:415px;
         font-size: 37px;
         color: green;
         border: 3px solid;
@@ -91,16 +91,23 @@ input:focus{
 #l2{
      position:fixed;
      top:220px;
-     left:90px;
+     left:135px;
+     color:white;
+     font-size:36px;
+}
+#l3{
+     position:fixed;
+     top:280px;
+     left:280px;
      color:white;
      font-size:36px;
 }
 #sub{
      position:fixed;
-     top:315px;
+     top:345px;
      left:320px;
      color:yellow;
-     font-size:38px;
+     font-size:40px;
 }
 
 button {
@@ -138,10 +145,11 @@ img{
 <div id="title" >  ATTENTION TO ADULT CONTENT </div>
 
 <div id="l1" > ( the following pages are for adult viewers only ) </div>
-<div id="l2" > ( enter your password to access or click the Back button to get back ) </div>
+<div id="l2" > ( enter password to access or click the Back button to get back ) </div>
+<div id="l3" > ( check the Tv info notecard for the password ) </div>
 
 <div id="sub" >
-<p>  Password: <input  type="password" id="myPsw" value=""></p>
+<p>   <input  type="password" id="myPsw" value="" ></p>
 </div>
 
 <p id="errorMsg"></p>
@@ -159,6 +167,11 @@ img{
 
 
 <script>
+
+
+var input = document.getElementById('myPsw');
+input.focus();
+input.select();
 
 
 
@@ -181,6 +194,7 @@ function checkPswd() {
   {
      document.getElementById("errorMsg").innerHTML = "Wrong Password !!";
     
+     
      $('#errorBut').show();
      $('#errorMsg').show();
      $('#myPsw').val("");
@@ -190,6 +204,9 @@ function checkPswd() {
 function tryAgain() {
                      $('#errorBut').hide();
                       $('#errorMsg').hide();
+                      var input = document.getElementById('myPsw');
+                     input.focus();
+                     input.select();
 }
   
   
