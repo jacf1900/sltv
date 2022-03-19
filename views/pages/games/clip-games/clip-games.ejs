@@ -328,7 +328,7 @@
 
 
 <input id="mainBut04" style="left:-720px;top:334px"   onclick="getData('card',1);" type="button" class="btn mainBut decade" value="Cards" />
-<input id="mainBut04" style="left:-240px;top:334px"   onclick="getData('multi',1);" type="button" class="btn mainBut decade" value="Multi Player" />
+<input id="mainBut04" style="left:-240px;top:334px"   onclick="getData('educational',1);" type="button" class="btn mainBut decade" value="Educational" />
 <input id="mainBut04" style="left:240px;top:334px"   onclick="getData('arcade',1);" type="button" class="btn mainBut decade" value="Arcade" />
 <input id="mainBut04" style="left:720px;top:334px" onclick="getData('racing',1);" type="button" class="btn mainBut decade" value="Racing" />
 
@@ -341,9 +341,10 @@
 
 <input id="mainBut04" style="left:-720px;top:478px"  onclick="getData('war',1);" type="button" class="btn mainBut decade" value="War" />
 <input id="mainBut04" style="left:-240px;top:478px"  onclick="getData('physics',1);" type="button" class="btn mainBut decade" value="Physics" />
-<input id="mainBut04" style="left:240px;top:478px"  onclick="getData('casino',1);" type="button" class="btn mainBut decade" value="Casino" />
-<input id="mainBut04" style="left:720px;top:478px" onclick="getData('brain',1);" type="button" class="btn mainBut decade" value="Empty" />
+<input id="mainBut04" style="left:240px;top:478px"  onclick="getData('hard',1);" type="button" class="btn mainBut decade" value="Hard" />
+<input id="mainBut04" style="left:720px;top:478px" onclick="getData('avoider',1);" type="button" class="btn mainBut decade" value="Avoider" />
 
+<input id="mainBut04" style="left:0px;top:550px;width:350px;" onclick="getData('mix',1);" type="button" class="btn mainBut decade" value="Random Mix" />
 
 
 <!-- <input id="mainBut05" onclick="getData('input');" type="button" class="btn mainBut" value="Submit Video Url" /> -->
@@ -487,6 +488,34 @@ function getTxt(txtFile, title) {
                 console.log("numVideos: " + videos.length);
 
                 $('#countInfo').val(videos.length + '  games found');
+                
+                if(title==='puzzle') title='Puzzle Games';
+                if(title==='strategy') title='Strategy Games';
+                if(title==='brain') title='Brain Games';
+                if(title==='escape') title='Escape Games';
+               
+                if(title==='car') title='Cars Games';
+                if(title==='motorsports') title='Motorsports Games';
+                if(title==='action') title='Action Games';
+                if(title==='sports') title='Sports Games';
+
+                if(title==='card') title='Cards Games';
+                if(title==='math') title='Educational Games';
+                if(title==='arcade') title='Arcade Games';
+                if(title==='racing') title='Racing Games';
+
+                if(title==='clicker') title='Clicker Games';
+                if(title==='iogames') title='IO Games';
+                if(title==='funny') title='Funny Games';
+                if(title==='flying') title='Flying Games';
+
+                if(title==='war') title='War Games';
+                if(title==='physics') title='Physics Games';
+                if(title==='hard') title='Hard Games';
+                if(title==='avoider') title='Avoider Games';
+
+                if(title==='rand') title='Random Mix Games';
+            
                 $('#title').val(title);
    ///////             
 
@@ -541,7 +570,7 @@ if (mode === "action") { postQuery('https://www.addictinggames.com/action-games/
 if (mode === "sports") { postQuery('https://www.addictinggames.com/sports-games/index.jsp', 'sports'); menu(); }
 
 if (mode === "card") { postQuery('https://www.addictinggames.com/card-games/index.jsp', "card"); menu(); }
-if (mode === "multi") { postQuery('https://secondlife.com/destinations/arts/exhibits', 'Exhibits & Installations'); menu(); }
+if (mode === "educational") { postQuery('https://www.addictinggames.com/tags/html5', 'math'); menu(); }
 if (mode === "arcade") { postQuery('https://www.addictinggames.com/arcade-games/index.jsp', 'arcade'); menu(); }
 if (mode === "racing") { postQuery('https://www.addictinggames.com/tag/racing-games.jsp', "racing"); menu(); }
 
@@ -552,10 +581,14 @@ if (mode === "flying") { postQuery('https://www.addictinggames.com/tag/flying-ga
 
 if (mode === "war") { postQuery('https://www.addictinggames.com/tag/war-games.jsp', 'war'); menu(); }
 if (mode === "physics") { postQuery('https://www.addictinggames.com/tag/physics.jsp', 'physics'); menu(); }
-if (mode === "casino") { postQuery('https://www.addictinggames.com/tag/casino-games.jsp', 'casino'); menu(); }
+if (mode === "hard") { postQuery('https://www.addictinggames.com/tag/hard-games.jsp', 'hard'); menu(); }
+if (mode === "avoider") { postQuery('https://www.addictinggames.com/tag/avoider.jsp', 'avoider'); menu(); }
+
+if (mode === "mix") { postQuery('https://www.addictinggames.com/tag/avoider.jsp', 'rand'); menu(); }
+
 
    }
-    
+
 /////////////////////////////////////////////////
 
 

@@ -325,6 +325,11 @@ playerVars={
           fs:0,
           rel:0,
           autoplay:1,
+          list: list_id,
+          listType: 'playlist',
+          index: 0,
+          startSeconds: 0,
+          suggestedQuality: 'hd1080'
         
         }
    }
@@ -341,12 +346,15 @@ playerVars={
           fs:0,
           rel:0,
           autoplay:1,
-        
-          loop: 1
+          loop: 1,
+          videoId: video_id,
+          startSeconds: 0,
+          suggestedQuality: 'hd1080'
+          
         
         }
    }
-
+   
 
       // 2. This code loads the IFrame Player API code asynchronously.
       var tag = document.createElement('script');
@@ -362,7 +370,7 @@ playerVars={
         player = new YT.Player('player', {
           height: '720',
           width: '1280',
-         // videoId: video_id,
+          videoId: video_id,
           playerVars,
           events: {
             'onReady': onPlayerReady,
@@ -374,27 +382,9 @@ playerVars={
       // 4. The API will call this function when the video player is ready.
       function onPlayerReady(event) {
        
-     if(id_length >15)
-      {
-        event.target.loadPlaylist({
-            'list': list_id,
-            'listType': 'playlist',
-            'index': 0,
-            'startSeconds': 0,
-            'suggestedQuality': 'hd1080'
-        });
-      }
-      if(id_length < 15)
-      {
-        
-        event.target.loadVideoById({
-               'videoId': video_id,
-               'startSeconds': 0,
-               'suggestedQuality': 'hd1080'});
-      }
+        event.target.playVideo();
 
-
-  }
+       }
 
       // 5. The API calls this function when the player's state changes.
       //    The function indicates that when playing a video (state=1),

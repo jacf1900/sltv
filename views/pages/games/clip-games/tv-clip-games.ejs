@@ -1,210 +1,228 @@
 <!DOCTYPE html>
 
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html>
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 
-<title>Tv Clip-Games</title>
+  
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	
+ <style>
 
-<style>
 
 body{
    
-   background: #191c17;
-  
-  
-  width:1280px;
-  font-family: Charcoal, Charcoal, sans-serif;
-  justify-content: center;
-  align-content: center;
-  align-items: center;
-  text-align: center;
+     background: #191c17;
+    
+    
+    width:1280px;
+    font-family: Charcoal, Charcoal, sans-serif;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 .playerDiv {
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  left: 0;
-   z-index:9990;
-   display: block !important;
-   color:black;
- 
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+     z-index:9990;
+     display: block !important;
+     color:black;
+   
 }
-
+  
 #header {
-
-  position:fixed;
-  width:1260px;
-  height:650px;
-  top:10px;
-  left: 10px;
-  border-radius: 0px 0px 0px 0px;
-  text-align: center;
-  font-family: Charcoal, Charcoal, sans-serif;
-  font-size: 26px;
-  background:rgba(1, 0, 0, 0.5);
-  color: white;
-  z-index:19999;
-   visibility: hidden;
-
-
+ 
+    position:fixed;
+    width:1280px;
+    height:720px;
+    top:0px;
+    left: 0px;
+    border-radius: 0px 0px 0px 0px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    background:rgba(1, 0, 0, 0.7);
+    color: white;
+    z-index:19999;
+     visibility: hidden;
+  
+  
 }
 #header3 {
 
-  position:fixed;
-  width:1260px;
-  height:150px;
-  top:80px;
-  left: 10px;
-  border-radius: 0px 0px 0px 25px;
-  text-align: center;
-  font-family: Charcoal, Charcoal, sans-serif;
-  font-size: 26px;
-  z-index:10000002;
-
-
+    position:fixed;
+    width:1260px;
+    height:150px;
+    top:80px;
+    left: 10px;
+    border-radius: 0px 0px 0px 25px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    z-index:10000002;
+  
+  
 }
 #header2 {
+ 
+    position:fixed;
+    width:20px;
+    height:20px;
+    top:8px;
+    left: 1250px;
+    text-align: center;
+    font-family: Charcoal, Charcoal, sans-serif;
+    font-size: 26px;
+    opacity: 0.5;
+    background-image: url(../images/menu.jpg);
+    z-index:100002;
+    cursor: pointer;
+    background:red;
+    border-radius: 20px;
 
-  position:fixed;
-  width:40px;
-  height:40px;
-  top:10px;
-  left: 1230px;
-
-  text-align: center;
-  font-family: Charcoal, Charcoal, sans-serif;
-  font-size: 26px;
- opacity: 0.5;
-
- background-image: url(../images/menu.jpg);
-   z-index:100002;
-  cursor: pointer;
-  visibility: hidden;
-
+  
+  
 }
-#menuBut {
-  position:fixed;
-  top:440px;
-  left:500px;
-  width:300px;
-  background: DarkSlateGray;
-  color: white;
+ #menuBut {
+    position:fixed;
+    top:490px;
+    left:670px;
+    width:440px;
+    background: DarkSlateGray;
+    color: white;
+}
+#menuBut:hover {
+ color: white;
+ background: #bd4d82;
 }
 #backBut {
-  position:fixed;
-  top:340px;
-  left:500px;
-  width:300px;
-  background: DarkSlateGray;
-  color: white;
+    position:fixed;
+    top:490px;
+    left:150px;
+    width:440px;
+    background: DarkSlateGray;
+    color: white;
 }
 #backBut:hover {
-color: white;
+ color: white;
+ background: #bd4d82;
 }
 #footer{
-  position:fixed;
-  width:1030px;
-  height: 60px;
-  top:0px;
-  left:0px;
-  z-index:10000;
+    position:fixed;
+    width:1030px;
+    height: 60px;
+    top:0px;
+    left:0px;
+    z-index:10000;
 }
 
 
 
 p{
-font-size:29px;
-line-height: 1.1;
-
+  font-size:29px;
+  line-height: 1.1;
   
+    
 }
 .btn {
-  
-		   background:#0b5b5b;
-		   border: 3px solid yellowgreen;
- 
-		   color: white;
-		   border-radius: 12px;
-		   padding: 7px 20px;
-		   text-align: center;
-		   text-decoration: none;
-		   display: inline-block;
-		   font-size: 35px;
-		   cursor:pointer;
-		   margin:5px;
-		   z-index:1000000000;
+    
+             background:#0b5b5b;
+             border: 3px solid yellowgreen;
+   
+             color: white;
+             border-radius: 12px;
+             padding: 4px 20px;
+             text-align: center;
+             text-decoration: none;
+             display: inline-block;
+             font-size: 35px;
+             cursor:pointer;
+             margin:5px;
+             z-index:1000000000;
 }
 .btn:hover {
-			 background:yellowgreen;
+               background:yellowgreen;
 }
 #lt1{
-   position:fixed;
-   top:85px;
-   left:60px;
+     position:fixed;
+     top:85px;
+     left:60px;
 }
 #lt2{
-   position:fixed;
-   top:135px;
-	left:67px;
+     position:fixed;
+     top:135px;
+      left:67px;
 }
 #lt3{
-   position:fixed;
-   top:185px;
-	left:50px;
+     position:fixed;
+     top:185px;
+      left:50px;
 }
 
 #l2{
-  position:fixed;
-  top:575px;
-  left:80px;
-  color:black;
-  background:grey;
-  padding:5px 10px;
+    position:fixed;
+    top:619px;
+    left:80px;
+    color:#d0c5c5;
+ 
+    padding:5px 10px;
 
 }
 #l3{
-  position:fixed;
-  top:485px;
-  left:240px;
-  font-size: 40px;
-  color:lime;
-  background:transparent;
-  padding:5px 10px;
+    position:fixed;
+    top:530px;
+    left:280px;
+    font-size: 40px;
+    color:lime;
+    background:transparent;
+    padding:5px 10px;
 
 }
 #l4{
-  position:fixed;
-  top:220px;
-  left:240px;
-  font-size: 40px;
-  color:lime;
-  background:transparent;
-  padding:5px 10px;
+    position:fixed;
+    top:220px;
+    left:240px;
+    font-size: 40px;
+    color:lime;
+    background:transparent;
+    padding:5px 10px;
 
 }
 #title{
-	  position:fixed;
-	  top:0px;
-	  left:500px;
-	  color:yellow;
-	  font-size:40px;
- 
-	  
+        position:fixed;
+        top:0px;
+        left:500px;
+        color:yellow;
+        font-size:40px;
+   
+        
 }
-img{
-    width:0px;
-    height:0px;
+#info{
+        border-radius:10px;
+        border:1px solid #ff4900;
+        padding:2px 10px;
+        color:white;
+        background:#353736;
+        font-size:28px;
+        position:fixed;
+        top:645px;
+        left:36px;
+        width:1180px;
+        height: 43px;
 }
-</style>
 
+</style> 
 </head>
 
+
+
+   <!-- ***********    BODY START   ******************  -->
+ <body> 
+     
 
 <body>
     <div class="playerDiv" >
@@ -212,29 +230,38 @@ img{
         <iframe id="myIframe"  frameborder="0" marginwidth="0" marginheight="0" scrolling="NO" width="1280px" height="720px" autoplay="1"   background= "#191c17"></iframe>
         </div>
 
-<div id="header2" ></div>
-<div id="header" >
-  
-<p id="title" class="txt">                             INSTRUCTIONS </p>
 
-<p id="lt1"> ( check the  'Youtube settings button'  for better resolutions, mouse hover right/lower corner ) <p>
-<p id="lt2"> ( on PlayList mode use the foward and back arrow buttons to move on the videos playlist ) <p>   
-
-<p id="l2" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
-<p  id="lt3"> ( click the back button to get the previous menu or the main menu button for the main menu ) <p>
-
-<p  id="l3" class="txt"> ( click the screen to hide the instruction  ) <p>    
-<p  id="l4" class="txt"> ( click the screen to hide the instruction  ) <p>    
-
-<button   id='menuBut' onclick="location.href = './../../xxx-index';" class="btn">MAIN MENU</button>    
-<button   id='backBut' onclick="goBack()" class="btn">BACK</button>
-</div>
-
-
-<div id="footer" >
-<p> <p>       
-</div>
-
+        <div id="header2" ></div>
+        <div id="header" >
+          
+        <p id="title" class="txt">                             INSTRUCTIONS </p>
+        
+        <p id="lt1" style="top:85px;left:75px;"> ( use 'Show Menu' button to select the games category, use 'Hide Menu' to close menu ) <p>
+        <p id="lt1" style="top:145px;left:125px;"> ( games may take some time to load and not all games are guaranteed to work ) <p>   
+        <p id="lt1" style="top:205px;left:148px;"> ( if a game takes longer to load than the expected time, just try another one ) <p>
+        <p id="lt1" style="top:260px;left:77px;"> ( reasons if game dont start, was been removed, have any kind of error, lag connection ) <p>
+        <p id="lt1" style="top:320px;left:83px;"> ( when playing a game click the red button at right/upper corner to get this page again  ) <p>
+        <p id="lt1" style="top:380px;left:62px;"> ( if the red button dont work means that the game was frozen, turn the tv off and on again ) <p>
+        
+        <div id="info"></div>
+          
+        <p id="l2" style="top:621px;left:80px;" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
+        
+        <p  id="l3" class="txt"> ( click the screen to hide the instructions  ) <p>    
+           
+         
+          
+        
+        
+        <button   id='menuBut' onclick="location.href = './../../';" class="btn">Back to Main Menu</button>    
+        <button   id='backBut' onclick="goBack()" class="btn">Back to Games Menu</button>
+        </div>
+        
+        
+        <div id="footer" >
+        <p> <p>       
+        </div>
+        
 
 
 <script>
@@ -247,11 +274,11 @@ img{
 var el1 = document.getElementById('footer');
 el1.onmouseover = function() {
 
-            document.getElementById('header').style.visibility= "visible";
+         //   document.getElementById('header').style.visibility= "visible";
 }
 
 var el2 = document.getElementById('header2');
-el2.onclick = function() {
+el2.onmouseover = function() {
 
             document.getElementById('header').style.visibility= "visible";
 }
