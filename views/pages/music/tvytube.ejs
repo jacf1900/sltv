@@ -319,7 +319,7 @@ playerVars={
           disablekb : 1,
           controls: 1,
           loop: 1,
-          showinfo: 0,
+          showinfo: 1,
           wmode: 'opaque' ,
           iv_load_policy : '3',
           fs:0,
@@ -340,14 +340,14 @@ playerVars={
           color:'red',
           disablekb : 1,
           controls: 1,
-          showinfo: 0,
+          showinfo: 1,
           wmode: 'opaque' ,
           iv_load_policy : '3',
           fs:0,
           rel:0,
           autoplay:1,
           loop: 1,
-          videoId: video_id,
+          playlist: video_id,
           startSeconds: 0,
           suggestedQuality: 'hd1080'
           
@@ -370,7 +370,7 @@ playerVars={
         player = new YT.Player('player', {
           height: '720',
           width: '1280',
-          videoId: video_id,
+        //  videoId: video_id,
           playerVars,
           events: {
             'onReady': onPlayerReady,
@@ -382,19 +382,16 @@ playerVars={
       // 4. The API will call this function when the video player is ready.
       function onPlayerReady(event) {
        
-        event.target.playVideo();
+     //   event.target.playVideo();
 
          } 
 
       // 5. The API calls this function when the player's state changes.
       //    The function indicates that when playing a video (state=1),
       //    the player should play for six seconds and then stop.
-      var done = false;
+     
       function onPlayerStateChange(event) {
-        if (event.data == YT.PlayerState.PLAYING && !done) {
-        //  setTimeout(stopVideo, 6000);
-          done = true;
-        }
+       
       }
       function stopVideo() {
         player.stopVideo();
