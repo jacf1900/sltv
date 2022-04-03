@@ -718,13 +718,13 @@ function readVids(txt) {
                                    .then(data => {
                                                  //   console.log(data);
                                                      videos = JSON.parse(data);
-                                                   console.log(data[0]);
+                                                   console.log(data);
                                          proc(videos);
                                           
                                          
                                     });
                             ///////////////////////////       
-                                  $.ajax({
+                         /*         $.ajax({
                             type: 'GET',
                             url: './rename.php',
                            async: false,
@@ -737,7 +737,7 @@ function readVids(txt) {
                             },
             
                         });    
-
+                        */
                                      
     }
     
@@ -769,10 +769,11 @@ function proc(videos)
      $.each(videos, function(i, item){
                                         title = item.titl;
                                         desc = item.desc;
-                                        image = item.thumb;
+                                        image = item.imag;
                                         coment=item.comdesc;
                                         link=item.link;
                                         date=item.date;
+                                        console.log("IMA: "+ image)
                                           
                       if(galFlag===0)   title=title.substring(0,44);      
 

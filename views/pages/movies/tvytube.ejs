@@ -347,7 +347,7 @@ playerVars={
           rel:0,
           autoplay:1,
           loop: 1,
-          playlist: video_id,
+       //   playlist: video_id,
           startSeconds: 0,
           suggestedQuality: 'hd1080'
           
@@ -370,7 +370,7 @@ playerVars={
         player = new YT.Player('player', {
           height: '720',
           width: '1280',
-        //  videoId: video_id,
+          videoId: video_id,
           playerVars,
           events: {
             'onReady': onPlayerReady,

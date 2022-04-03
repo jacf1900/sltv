@@ -23,6 +23,7 @@ const Sl=require('./public/js/sl');
 const EroticMovies=require('./public/js/erotic-movies');
 const XeMovies=require('./public/js/xemovie');
 const ClipGames=require('./public/js/clip-games');
+const ArcadeGames=require('./public/js/arcade-games');
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -161,6 +162,16 @@ app.get('/browsers', function (req, res) {
 //OPEN GAMES MENU
 app.get('/games-menu', function (req, res) {
   res.render('pages/games-menu');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN ARCADE GAMES MENU
+app.get('/games/arcade-games/arcade-games', function (req, res) {
+  res.render('pages/games/arcade-games/arcade-games');
+});
+//////////////////////////////////////////////////////////////////////////
+//OPEN ARCADE GAMES TV MENU
+app.get('/games/arcade-games/tv-arcade-games', function (req, res) {
+  res.render('pages/games/arcade-games/tv-arcade-games');
 });
 //////////////////////////////////////////////////////////////////////////
 //OPEN CLIP GAMES MENU
@@ -1181,7 +1192,70 @@ app.post('/getClipUrl', function (req, res) {
 //////////////////////////////////////////////////////////////////////////////////////
 //////////////////////////////////////////////////////////////////////////////////////
 
+//////////////////////////////////////////////////////////////////////////////////////
+//// GET ARCADE GAMES THUMBS ///////////////////////////////////////////////////////////////
+app.post('/getArcadeThumb', function (req, res) {
 
+  var videos;  
+  var url=req.body.url;
+  var txtFile=req.body.txtFile;
+  console.log('UURL: '+ url)
+  var endFlag=0;
+  var videosArray=[];
+ 
+url='https://myemulator.online/neo-geo';
+
+  ArcadeGames.browse(url, videosArray)
+  .then(info => {
+      
+      videosArray=info;
+ 
+  ArcadeGames.browse(url+'/page/2', videosArray)
+      .then(info => {
+  
+        videosArray=info;    
+  
+  ArcadeGames.browse(url+'/page/3', videosArray)
+      .then(info => {
+  
+        videosArray=info;   
+
+  
+  
+        
+   const resultTxt=(JSON.stringify(videosArray, null, 2));
+
+   fs.writeFile('./public/games/arcade-games/'+txtFile, resultTxt, function (err) {
+    if (err) throw err;
+    console.log('Clip Games Saved to lists folder');
+  //   res.end('ok');
+  }); // ENDS FILE WRITE   
+
+   fs.writeFile('./public/games/arcade-games/games.txt', resultTxt, function (err) {
+     if (err) throw err;
+     console.log('Clip Games games.txt Saved!');
+     res.end('ok');
+     }); // ENDS FILE WRITE 
+
+  
+  });
+});
+});
+});
+/////////////////////////
+app.post('/getArcadeRoms', function (req, res) {
+
+  var gameLink=req.body.url;
+  var gameName=req.body.txtFile;
+  console.log("glink: " + gameLink)
+  console.log("gname: " + gameName)
+
+  request(gameLink, {encoding: 'binary'}, function(error, response, body) {
+    fs.writeFile('./public/games/arcade-games/zips/'+gameName, body, 'binary', function (err) {});
+    
+});
+     res.end('ok');
+});
 
 //////////////////////////////////////////////////////////////////////////////////////
 //////////////////////////////////////////////////////////////////////////////////////

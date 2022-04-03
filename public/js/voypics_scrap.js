@@ -134,7 +134,7 @@ function getRedPics(picUrl, callback){
          console.log("pic: " + pic);
            
          const video= {'title':title,
-                       'thumb':pic};
+                       'imag':pic};
         
                        videosArray.push(video);
   

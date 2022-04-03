@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=1280">
+
+    <title>Clip Games Menu</title>
+
+   
+
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+
+
+        <style>
+
+
+            body {
+
+                background: #191c17;
+                width: 1270px;
+                font-family: Charcoal, Charcoal, sans-serif;
+                justify-content: center;
+                align-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            p {
+                justify-content: center;
+                align-content: center;
+                align-items: center;
+                text-align: center;
+                font-size: 46px;
+                left: 0%;
+                opacity: 1.0;
+                color: white;
+                line-height: 200%;
+            }
+
+            #header {
+                display: none;
+                position: fixed;
+                top: 15px;
+                left: 108px;
+                width: 1052px;
+                height: 649px;
+                background: rgb(0 0 0 / 82%);
+                border: 3px solid white;
+                border-radius: 8px;
+                z-index: 10000;
+            }
+
+            .btn {
+
+                background: #0b5b5b;
+                border: 3px solid yellowgreen;
+
+                color: white;
+                border-radius: 12px;
+                padding: 6px 15px;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block;
+                font-size: 22px;
+                cursor: pointer;
+                margin: 5px;
+                z-index: 1000000000;
+            }
+
+            .btn:hover {
+                background: yellowgreen;
+            }
+
+            .backBut {
+                font-family: Charcoal, Charcoal, sans-serif;
+                position: fixed;
+                top: 675px;
+                left: 10px;
+                border: 2px solid white;
+                border-radius: 8px;
+                text-align: center;
+                text-decoration: none;
+                line-height: 30px;
+                font-size: 20px;
+                width: 80px;
+                height: 30px;
+                background: rgba(100, 100, 100, 0.5);
+                color: gold;
+                cursor: pointer;
+            }
+
+            .backBut:hover {
+                background: yellowgreen;
+                color: black;
+            }
+
+            #menu {
+
+                position: fixed;
+                top: 675px;
+                left: 10px;
+                border: 2px solid white;
+                border-radius: 8px;
+                text-align: center;
+                text-decoration: none;
+                line-height: 30px;
+                font-size: 20px;
+                width: 150px;
+                height: 30px;
+                background: rgba(100, 100, 100, 0.5);
+                color: gold;
+                cursor: pointer;
+            }
+
+            #menu:hover {
+                background: yellowgreen;
+                color: black;
+            }
+
+
+
+            #mainBut01 {
+                position: fixed;
+                top: 185px;
+            }
+
+            #mainBut02 {
+                position: fixed;
+                top: 440px;
+            }
+
+            #mainBut03 {
+                position: fixed;
+                top: 320px;
+            }
+
+            #mainBut04 {
+                position: fixed;
+                top: 440px;
+            }
+
+            #mainBut05 {
+                position: fixed;
+                top: 540px;
+            }
+
+
+
+            .mainBut {
+                width: 500px;
+                left: 0;
+                right: 0;
+                margin-left: auto;
+                margin-right: auto;
+                background: DarkSlateGray;
+                border: 3px solid #cde6d2;
+                border-radius: 12px;
+                color: #f0ffe9;
+                font-size: 38px;
+
+            }
+
+            .mainBut:hover {
+                background: ForestGreen;
+                border: 3px solid yellow;
+                color: white;
+            }
+
+
+
+            #conteiner {
+
+                position: fixed;
+                top: 56px;
+                left: 17px;
+                width: 1170px;
+                height: 612px;
+                background: transparent;
+
+                overflow: scroll;
+                overflow-x: hidden;
+            }
+
+            #output {
+
+                position: relative;
+                top: -5px;
+                left: 90px;
+                width: 1230px;
+                height: 500px;
+                background: transparent;
+
+            }
+
+            /* width */
+            ::-webkit-scrollbar {
+                width: 12px;
+            }
+
+            /* Track */
+            ::-webkit-scrollbar-track {
+                box-shadow: inset 0 0 5px grey;
+                border-radius: 10px;
+            }
+
+            /* Handle */
+            ::-webkit-scrollbar-thumb {
+                background: red;
+                border-radius: 10px;
+            }
+
+            /* Handle on hover */
+            ::-webkit-scrollbar-thumb:hover {
+                background: yellowgreen;
+            }
+
+
+            #countInfo {
+                display: none;
+                position: fixed;
+                top: 675px;
+                left: 200px;
+                font-size: 20px;
+                width: 250px;
+                background: rgba(100, 100, 100, 0.5);
+                border: 2px solid white;
+                border-radius: 12px;
+                color: gold;
+                height: 34px;
+            }
+
+            #title {
+                display: none;
+                position: fixed;
+                top: 12px;
+                left: 112px;
+                width: 1038px;
+                color: gold;
+                font-size: 26px;
+                border: 2px solid white;
+                border-radius: 8px;
+                background: rgba(100, 100, 100, 0.5);
+                text-align: center;
+                pointer-events: none;
+
+            }
+
+       
+            .image {
+                display: none;
+
+
+            }
+
+            .image:hover {
+                background: #96cf2252;
+            }
+
+            .thumbs {
+                display: none;
+            }
+
+            .Vtitle {
+                color: white;
+                justify-content: center;
+                align-items: center;
+            }
+            .decade{
+                width: 230px;
+                font-size: 35px;
+                top:480px;
+            }
+
+            .loader {
+  display: none;
+  position: fixed;
+  top: 320px;
+  left: 600px;
+  border: 16px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 16px solid #3498db;
+  width: 80px;
+  height: 80px;
+  -webkit-animation: spin 2s linear infinite; /* Safari */
+  animation: spin 2s linear infinite;
+}
+
+/* Safari */
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+        </style>
+    </head>
+
+<body>
+
+<div id="header">
+
+        <!-- MAIN TITLE -->
+<p style="position:fixed;top:20px;left:430px;font-size:56px;color:gold;margin-top:0px;">Addicting Games</p>
+<p style="position:fixed;top:70px;left:160px;font-size:28px;">the Games on this slideshow are provide by the public Addicting Games feed</p> -->
+
+
+        <!-- MAIN BUTTONS + INFO BUTTONS -->
+
+
+<input id="mainBut04" style="left:-720px;top:190px" onclick="getData('puzzle',1);" type="button" class="btn mainBut decade" value="Puzzle" />
+<input id="mainBut04" style="left:-240px;top:190px" onclick="getData('strategy',1);" type="button" class="btn mainBut decade" value="Strategy" />
+<input id="mainBut04" style="left:240px;top:190px" onclick="getData('brain',1);" type="button" class="btn mainBut decade" value="Brain" />
+<input id="mainBut04" style="left:720px;top:190px" onclick="getData('escape',1);" type="button" class="btn mainBut decade" value="Escape" />
+
+
+<input id="mainBut04" style="left:-720px;top:262px"  onclick="getData('car',1);" type="button" class="btn mainBut decade" value="Cars" />
+<input id="mainBut04" style="left:-240px;top:262px"  onclick="getData('motorsports',1);" type="button" class="btn mainBut decade" value="Motorsports" />
+<input id="mainBut04" style="left:240px;top:262px"  onclick="getData('action',1);" type="button" class="btn mainBut decade" value="Action" />
+<input id="mainBut04" style="left:720px;top:262px" onclick="getData('sports',1);" type="button" class="btn mainBut decade" value="Sports" />
+
+
+<input id="mainBut04" style="left:-720px;top:334px"   onclick="getData('card',1);" type="button" class="btn mainBut decade" value="Cards" />
+<input id="mainBut04" style="left:-240px;top:334px"   onclick="getData('educational',1);" type="button" class="btn mainBut decade" value="Educational" />
+<input id="mainBut04" style="left:240px;top:334px"   onclick="getData('arcade',1);" type="button" class="btn mainBut decade" value="Arcade" />
+<input id="mainBut04" style="left:720px;top:334px" onclick="getData('racing',1);" type="button" class="btn mainBut decade" value="Racing" />
+
+
+<input id="mainBut04" style="left:-720px;top:406px"  onclick="getData('clicker',1);" type="button" class="btn mainBut decade" value="Clicker" />
+<input id="mainBut04" style="left:-240px;top:406px"  onclick="getData('iogames',1);" type="button" class="btn mainBut decade" value="Io Games" />
+<input id="mainBut04" style="left:240px;top:406px"  onclick="getData('funny',1);" type="button" class="btn mainBut decade" value="Funny" />
+<input id="mainBut04" style="left:720px;top:406px" onclick="getData('flying',1);" type="button" class="btn mainBut decade" value="Flying" />
+
+
+<input id="mainBut04" style="left:-720px;top:478px"  onclick="getData('war',1);" type="button" class="btn mainBut decade" value="War" />
+<input id="mainBut04" style="left:-240px;top:478px"  onclick="getData('physics',1);" type="button" class="btn mainBut decade" value="Physics" />
+<input id="mainBut04" style="left:240px;top:478px"  onclick="getData('hard',1);" type="button" class="btn mainBut decade" value="Hard" />
+<input id="mainBut04" style="left:720px;top:478px" onclick="getData('avoider',1);" type="button" class="btn mainBut decade" value="Avoider" />
+
+<input id="mainBut04" style="left:0px;top:550px;width:350px;" onclick="getData('mix',1);" type="button" class="btn mainBut decade" value="Random Mix" />
+
+
+<!-- <input id="mainBut05" onclick="getData('input');" type="button" class="btn mainBut" value="Submit Video Url" /> -->
+
+     </div> <!-- CONTAINER END -->
+
+    <!-- OVERPAGE TXT INFO -->
+    <input id="title" class="backBut" />
+
+
+    <!-- SEARCH AND EXIT BUTTONS -->
+    <div id="menu" style="left:562px;" onclick="menu()" class="backBut ">HIDE MENU</div>
+    <div id="back" style="left:1080px;width:80px;" onclick="back()" class="backBut">BACK</div>
+   
+    <input id="countInfo" type="button" class="backBut" value="videos not found" />
+    <div id="loader" class="loader"></div> 
+
+    <!-- GALLERY DISPLAY DIV DINAMIC -->
+    <div id="conteiner">
+        <div id="output">
+        </div>
+
+        <!-- HTML END -->
+
+
+
+
+<script>
+
+   
+var updateFlag = 1;
+
+startSetup();
+
+function startSetup() {
+       
+                $('#menu').text('HIDE MENU')
+
+                $("#header").show();
+                $('#countInfo').hide();
+                $('#title').hide();
+              
+
+                var title;
+                fetch('./title.txt')
+                    .then(response => response.text())
+                    .then(data => {
+
+                       //  console.log("TITLE " + data);
+                        title = data;
+                        getTxt("games.txt", title);
+                        //  menu();
+                    });
+
+} // STARTUP END
+function back() {
+        window.location.href = './../../..';
+}
+////////////////////////////////////////////////////////////////////////
+function menu() {
+
+if ($("#menu").text() === "HIDE MENU") {
+    $("#menu").text("SHOW MENU");
+    $('#countInfo').show();
+    $('#title').show();
+    $("#header").hide();
+}
+else {
+    $("#menu").text("HIDE MENU");
+    $('#countInfo').hide();
+    $('#title').hide();
+    $("#header").show();
+}
+$("#topics").empty();
+//   clear();
+
+} // MENU END
+
+////////////////////////////////////////////////////////////////////////////
+//// INICIO DA FUNCTION POST //////////////////////////////////////////// 
+
+function postQuery(query,txtFile) {
+
+    if(updateFlag===0)
+        {
+            getTxt(txtFile, txtFile);
+        }
+    else
+    {   
+        sendPost(query,txtFile).then(function (data) {
+            console.log("RESPOSTA: " + data);
+            if (data === "ok") getTxt('games.txt');
+        }).catch(function (err) {
+            // Run this when promise was rejected via reject()
+            console.log(err)
+        }) // end catch
+
+    }
+} // POSTQUERY END
+////////////
+function sendPost(query, txtFile) {
+
+        return new Promise(function (resolve, reject) {
+
+
+                $.ajax({
+                url: '/getArcadeThumb',
+                type: 'POST',
+                data: {
+                    'url': query,
+                    'txtFile':txtFile
+
+                },
+                success: function (data) {
+                    resolve(data) // Resolve promise and go to then()
+                },
+                error: function (err) {
+                    reject(err) // Reject the promise and go to catch()
+                }
+            });
+        });
+
+} // SENDPOST END
+////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////
+
+var videos
+  
+function getTxt(txtFile, title) {
+
+        $('main').empty();
+
+       
+            fetch('./' + txtFile)
+            .then(response => response.text())
+            .then(data => {
+                // console.log(data);
+                 videos = JSON.parse(data);
+                console.log("numVideos: " + videos.length);
+                console.log(videos);
+                $('#countInfo').val(videos.length + '  games found');
+                
+               title='ola'
+            
+                $('#title').val(title);
+   ///////             
+
+
+                var numVideos = videos.length;
+                var i,j;
+                var check,check2,rep;
+                var array=[];
+
+               
+                  $('#countInfo').val(videos.length + '  games found');
+               
+
+
+////////////
+
+
+                proc(videos,"a")
+
+
+            }); //end txt read
+           
+
+} // GET TXT END   
+
+
+////////////////////////////////////////////
+
+function getData(mode, page) {
+
+if (mode === "brain") { postQuery('https://www.addictinggames.com/tag/quiz-games.jsp','brain'); menu(); }
+if (mode === "puzzle") { postQuery('https://www.addictinggames.com/puzzle-games/index.jsp','puzzle'); menu(); }
+if (mode === "strategy") { postQuery('https://www.addictinggames.com/tag/strategy-games.jsp','strategy'); menu(); }
+if (mode === "escape") { postQuery('https://www.addictinggames.com/tag/escape-games.jsp','escape'); menu(); }
+
+if (mode === "car") { postQuery('https://www.addictinggames.com/car-games/index.jsp', "car"); menu(); }
+if (mode === "motorsports") { postQuery('https://www.addictinggames.com/tag/motorsports-games.jsp', "motorsports"); menu(); }
+if (mode === "action") { postQuery('https://www.addictinggames.com/action-games/index.jsp', 'action'); menu(); }
+if (mode === "sports") { postQuery('https://www.addictinggames.com/sports-games/index.jsp', 'sports'); menu(); }
+
+if (mode === "card") { postQuery('https://www.addictinggames.com/card-games/index.jsp', "card"); menu(); }
+if (mode === "educational") { postQuery('https://www.addictinggames.com/tags/html5', 'math'); menu(); }
+if (mode === "arcade") { postQuery('https://www.addictinggames.com/arcade-games/index.jsp', 'arcade'); menu(); }
+if (mode === "racing") { postQuery('https://www.addictinggames.com/tag/racing-games.jsp', "racing"); menu(); }
+
+if (mode === "clicker") { postQuery('https://www.addictinggames.com/clicker-games/index.jsp', 'clicker'); menu(); }
+if (mode === "iogames") { postQuery('https://www.addictinggames.com/io-games', 'iogames'); menu(); }
+if (mode === "funny") { postQuery("https://www.addictinggames.com/funny-games/index.jsp",'funny'); menu(); }
+if (mode === "flying") { postQuery('https://www.addictinggames.com/tag/flying-games.jsp', 'flying'); menu(); }
+
+if (mode === "war") { postQuery('https://www.addictinggames.com/tag/war-games.jsp', 'war'); menu(); }
+if (mode === "physics") { postQuery('https://www.addictinggames.com/tag/physics.jsp', 'physics'); menu(); }
+if (mode === "hard") { postQuery('https://www.addictinggames.com/tag/hard-games.jsp', 'hard'); menu(); }
+if (mode === "avoider") { postQuery('https://www.addictinggames.com/tag/avoider.jsp', 'avoider'); menu(); }
+
+if (mode === "mix") { postQuery('https://www.addictinggames.com/tag/avoider.jsp', 'rand'); menu(); }
+
+
+   }
+
+/////////////////////////////////////////////////
+
+
+
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+var thumb
+var count=0;
+var proc= function(videos, mode) {
+                                  
+                                  $("#output").empty();
+                                
+                                  console.log("numVi: " + videos.length);
+                $.each(videos, function(i, item){                      
+                      
+                    var title = item.title;
+                    var desc = item.desc;
+                    var vid = item.url;
+              titleToPlayer=title;
+                    var thumb = item.thumb;
+    
+    // add thumbs div
+    count ++;
+    var div = document.createElement("div");
+    div.id='id'+count;
+    div.style.position='relative';
+    div.style.float = "left";
+    div.style.display='inline';
+    div.className="thumbs";
+    
+    document.getElementById("output").appendChild(div);
+    //////
+    //add title div
+    title=title
+    var div2 = document.createElement("div");
+    div2.innerHTML=title
+    
+    div2.style.position='absolute';
+    div2.className="Vtitle";
+    div2.style.textAlign= 'center';
+    div2.name=vid;
+    div2.style.background= '#1b171ca3';
+    div2.style.color= 'white';
+     // div2.style.background= 'transparent';
+    //  div2.style.color= 'transparent';
+    div2.style.cursor = "pointer";
+   
+    
+    // add function sendVideo to title div
+    div2.addEventListener("click", function(e) {
+                                 sendVideo (e.target.name, titleToPlayer);
+                    })
+    
+    document.getElementById('id'+count).appendChild(div2);
+    ///////
+    // add main image img
+    var img = document.createElement("img");
+    
+               img.style.width = "190px";
+               div2.style.top= '190px';
+               div2.style.left= '15px';
+               div2.style.width= '180px'; //Title
+               div2.style.height= '36px';
+               div2.style.fontSize='15px';
+               
+    
+    
+    
+                img.style.height = "220px";
+                img.style.margin = "9px 9px";
+                img.style.cursor = "pointer";
+                img.src = thumb ;
+                img.style.border = "2px solid white";
+                img.style.borderRadius= "15px";
+                img.alt=vid;
+                img.className="image";
+               // add function sendVideo to title div  
+                img.addEventListener("click", function(e) {
+                                 sendVideo (e.target.alt, titleToPlayer);
+                    })
+                     
+               document.getElementById('id'+count).appendChild(img); 
+          
+                                                }); //end insert foreach
+                        
+                                                $('.image').show();
+           $('.Vtitle').show();
+    
+         
+    // if call comes from main set scrool to zero e comes from player set scroll to saved scroll
+          // console.log("FROM " + from)
+    
+           if(from==="main") {          
+                         $('#conteiner').scrollTop(0)
+           }
+           if(from==="player") {  
+            console.log("SCROLL " + scroll)        
+                         $('#conteiner').scrollTop(scroll)
+           }
+} //END PROC
+
+    
+         // hover functions, scale and change border color on mouse hover
+$(document).on("mouseenter", ".thumbs", function() {
+        $(this).css('margin','0px'); 
+        $(this).css('transform', 'scale(' + 1.06 + ')');
+        
+        var id=($(this).attr('id'));
+        $(this).children('img').css({ "border": "2px solid greenyellow"});
+    
+    
+        img = document.createElement("img");
+        img.style.position='absolute';
+        img.className="playButton";
+        img.style.textAlign= 'center';
+        img.style.top='53px';
+        img.style.left='81px';
+        img.style.zIndex='1000';
+        img.alt=$(this).children('img').attr('alt');
+        img.style.cursor = "pointer";
+        img.src = './../../../images/playButton.png' ;
+    
+        img.addEventListener("click", function(e) {
+                                 sendVideo (e.target.alt, titleToPlayer);
+                    })
+    
+    
+        document.getElementById(id).append(img); 
+       
+});// MOUSE ENTER END 
+
+
+    // reset values on mouse leave
+$(document).on("mouseleave", ".thumbs", function() {
+        
+       $(this).children('img').css({ "border": "2px solid white"});
+        $(this).css('transform', 'scale(' + 1 + ')');
+        $('.playButton').remove();
+});// MOUSE LEAVE END
+
+
+///////////////////////////////////////////////////////////////////////
+// FUNCTION TO CALL TVYTUBE SENDING VIDEOID, BACKPIC E SCROLL POSITION 
+function sendVideo(vidId, title){
+
+    var scrollPos = ($("#conteiner").scrollTop() );
+    var roomName="teste";
+    window.open("./tv-arcade-games?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+ 
+}
+
+    function more() {
+        $('.b2').hide();
+        $('.menutitle').text('Please select a Topic');
+        $('.menutitle').show();
+        readCat("./txt/catego.txt");
+
+    }
+
+
+    var catego = [];
+
+    function readCat(catList) {
+
+        fetch(catList)
+            .then(response => response.text())
+            .then(data => {
+                //   console.log(JSON.parse(data));
+                addSearchBtns(JSON.parse(data));
+            });
+        $("#buttons").show();
+    }
+
+
+    function addSearchBtns(topic) {
+
+        $("#buttons").empty();
+
+        $("#buttons").html("");
+        for (i = 0; i < topic.length + 1; i++) {
+            var but = "butx" + i;
+            var $button = $("<input type='button' class='btn bt' />");
+            $button.val(topic[i]);
+            $("#buttons").append($button);
+            $button.attr('id', but);
+            $("#buttons").append($button);
+
+        }
+
+        $button.attr('id', "catBack");
+        $button.val("BACK");
+        $("#buttons").append($button);
+
+        $("#buttons").show();
+    }
+    ////////////////////////
+    function rename(txt, title) {
+        $.ajax({
+            type: 'POST',
+            url: '/sl_rename',
+
+            data: {
+                filename: txt,
+                mode: title
+            },
+        });
+    }
+    /////////////////// 
+    var subCat = false;
+
+    $(document).on("click", ".bt", function () {
+
+        if ($(this).hasClass("bt")) {
+            var query = $(this).val();
+
+            if (query === "Music") { readCat("./txt/music.txt"); subCat = true; }
+          
+
+            //console.log(query);
+            // console.log(subCat);
+            if (query === "BACK" && subCat === false) { menuShow(); }
+            if (query === "BACK" && subCat === true) { subCat = false; readCat("./txt/catego.txt"); }
+
+
+        }
+    });
+
+
+   /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
+
+      document.body.style.backgroundImage = "url("+pic+")";
+     
+console.log("PIC: " + pic);
+console.log("FROM: " + from);
+console.log("SCROOL: " + scroll);
+
+
+/////////////////////////////////////////////////////////////////////////////////
+</script>
+
+
+
+</body>
+
+</html>
