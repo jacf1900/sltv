@@ -384,8 +384,21 @@
 
 
 <script>
+/////////////////////////
+ //// Retrieve
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
-   
+////////////////////////   
+function back() {
+        window.location.href = './../?'+return_url;
+}
+/////////////////////////////
     var updateFlag=0;
 
     startSetup();
@@ -414,9 +427,7 @@ function startSetup() {
         });
 
 }
-function back() {
-        window.location.href = './../';
-}
+
 function menu() {
 
         if($('#menu').text()==="HIDE MENU")
@@ -848,22 +859,7 @@ if (query === "Wilderness") { postQuery('https://secondlife.com/destinations/wil
     });
 
 
-    /////////////////////////////////////////////////////////////////////////////////
-    // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-    var queryString = decodeURIComponent(window.location.search); //parsing 
-    queryString = queryString.substring(1);
-    var queries = queryString.split("&");
-
-    //var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-
-    // Store
-    //       sessionStorage.setItem("pic", pic);
-    // Retrieve
-    var pic = sessionStorage.getItem("pic");
-    console.log(pic);
-
-
-    document.body.style.backgroundImage = "url(" + pic + ")";
+   
 </script>
 
 

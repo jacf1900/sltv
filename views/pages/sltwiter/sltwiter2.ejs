@@ -195,17 +195,19 @@ hr.ldw{
 <a id="text"  style="left:1023px;top:580px;" >to access the links</a>
 
 <a id="back" style="left:1000px;" onclick="location.href = 'https://twitter.com/secondlife';" class="btn" >Twitter</a>
-<a id="back" style="left:1130px;" onclick="location.href = './../';" class="btn" >BACK</a>
+<a id="back" style="left:1130px;" onclick="location.href = './../?' + return_url" class="btn" >BACK</a>
 
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+  //// Retrieve
+         
+  var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
        
 /////////////////////////////////////////////
 

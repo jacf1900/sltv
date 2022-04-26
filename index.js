@@ -25,6 +25,9 @@ const XeMovies=require('./public/js/xemovie');
 const ClipGames=require('./public/js/clip-games');
 const ArcadeGames=require('./public/js/arcade-games');
 
+const Check=require('./public/js/check');
+
+
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
 
@@ -57,9 +60,14 @@ app.get('/xxx-ver-index', function (req, res) {
   res.render('pages/xxx-ver-index');
 });
 ////////////////////////////////////////////////////////////////////////////
+// SETTINGS MENU
+app.get('/settings', function (req, res) {
+  res.render('pages/settings');
+});
+////////////////////////////////////////////////////////////////////////////
 // OPEN RADIOS MENU
 app.get('/radios-menu', function (req, res) {
-   res.render('pages/radios-menu');
+  res.render('pages/radios-menu');
 });
 // OPEN SL RADIOS MENU
 app.get('/radios/sl-radio', function (req, res) {
@@ -1258,6 +1266,18 @@ app.post('/getArcadeRoms', function (req, res) {
 });
 
 //////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////
+app.post('/check_hash', function (req, res) {
+
+  var hash=req.body.hash;
+ 
+  console.log("hash: " + hash)
+
+    var z=Check.check(hash);
+
+console.log(z);
+     res.end(z);
+});
 //////////////////////////////////////////////////////////////////////////////////////
 
 
@@ -1307,5 +1327,36 @@ console.log('client connected id: ' + socket.id);
   
 });
 
+
+app.post('/start', function (req, res) {
+
+  var hash=req.body.message;
+  console.log('client connected id: '+ hash);
+  res.render('pages/radios-menu');
+});
+
+app.post('/check', function (req, res) {
+
+
+  var status=req.body.status;
+  
+  console.log('Lock Status: '+ status);
+
+
+  request(status, function (error, response, html) {
+
+
+    if (!error && response.statusCode == 200) {
+          
+       
+      console.log('htm: ' + html);
+        res.end('ok')        
+       
+      }
+      else
+      res.end('bad')   
+    });
+ 
+});
 
 server.listen(PORT, () => console.log(`Listening on ${ PORT }`));

@@ -396,10 +396,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 </div>
 
 
-
 <div id="main" onmouseenter="resetScroll();">
-
-
             
             <a id="main2"  onClick="reply_click();  sendUrl('radios');"   class="btn" >RADIOS</a>         
             <a id="main3"  onClick="reply_click();  sendUrl('music');"    class="btn" >MUSIC</a>
@@ -414,7 +411,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
        <!--     <a id="main11" onClick="reply_click();  sendUrl('arcade');"     class="btn" >ARCADE GAMES</a>  -->
             <a id="main12" onClick="reply_click();  sendUrl('games');"     class="btn" >HTML GAMES</a>
       
-     
+    <!-- <div id="user">aa</div> -->
  
  <div id="vers" class="clock" style="color:transparent; position:fixed;top:540px;left:1100px;z-index:100000;">WebTv v3.8</div>
  
@@ -489,11 +486,142 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 
 <script>
 
+
+
+
+//////////////////////////////////////////////
+
+
+
+/////////////////
+
+
+function post(url, post_data){
+           
+         
+           console.log("POST URL: " + url);
+
+           functABC(url, post_data).then(function(data) {
+   // Run this when your request was successful
+          console.log("RESPOSTA: " + data);
+           if(data==="ok") valid();
+           else invalid();
+      
+        }).catch(function(err) {
+   // Run this when promise was rejected via reject()
+            console.log(err)
+        })
+          
+}
+////////////
+function functABC(url_check, post_data) {
+  
+  return new Promise(function(resolve, reject) {
+  
+    $.ajax({
+      
+      type: 'POST',
+      url: '/check',
+      data: {
+             'status'  : url_check
+            },
+      success: function(data) {
+        resolve(data) // Resolve promise and go to then()
+      },
+      error: function(err) {
+        reject(err) // Reject the promise and go to catch()
+      }
+    });
+  });
+}
+/////////////////////////////////////////////
 ///////////////////////////////////////////////
+function valid()
+{
+    console.log("VALID URL")
+    sessionStorage.setItem("url1", url1);
+    sessionStorage.setItem("url2", url2);
+    sessionStorage.setItem("status", "valid");
+}
+function invalid()
+{
+    sessionStorage.setItem("status", "invalid");
+    location.href = 'https:\\www.google.com'
+}
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+      var check_tv="";
+      var url1 = (queries[0]);
+      var url2 = (queries[1]);
+      console.log("url1 from url: " + url1);
+      console.log("url2 from url: " + url2);
+      
+      sessionStorage.clear();
+      
+      check_tv= url1+".agni.secondlife.io:"+url2+"?check";
+      
+      post(check_tv, "")
+           
+      
+      $("#user").text(check_tv)
+      
+      
+
+      console.log("TV_URL: " + check_tv);
+           
+    
 
 
- /////////////////////////////////////////////
+         //  checkHash(password)
+     
+//////
+/*
+function checkHash(hash){
+           
+         
+           console.log("HASH TO POST: " + hash);
 
+           functABC(hash).then(function(data) {
+   // Run this when your request was successful
+           console.log("RESPOSTA: " + data);
+           if(data==="valid") valid();
+           else invalid();
+      
+        }).catch(function(err) {
+   // Run this when promise was rejected via reject()
+            console.log(err)
+        })
+          
+}
+////////////
+function functABC(hash) {
+  
+   return new Promise(function(resolve, reject) {
+   
+     $.ajax({
+       url: '/check_hash',
+       type: 'POST',
+       data: {
+          'hash'  : hash
+         
+          },
+       success: function(data) {
+         resolve(data) // Resolve promise and go to then()
+       },
+       error: function(err) {
+         reject(err) // Reject the promise and go to catch()
+       }
+     });
+   });
+ }
+ */
+/////////////////////////////////////////////
+
+
+////////////////////////////////////////////////////////////////////////////////////////////
 
 $("#main16").mouseenter(function(){
     // console.log("inside");
@@ -525,25 +653,26 @@ $("#dw").mouseleave(function(){
 function sendUrl(mode){
                         console.log(mode);
       
-       if(mode==="radios")   location.href = './radios-menu?' + tcolor.pic + '&main&0';
-       if(mode==="music")    location.href = './music-menu?' + tcolor.pic + '&main&0';
-       if(mode==="movies")   location.href = './movies-menu?' + tcolor.pic + '&main&0';
-       if(mode==="sl")       location.href = './sl/details?' + tcolor.pic + '&main&0';
-       if(mode==="youtube")  location.href = './youtube/yt?' + tcolor.pic + '&main&0';
-       if(mode==="flickr")   location.href = './flickr?' + tcolor.pic + '&main&0';
-       if(mode==="users")    location.href = './php/set/slide_check?' + tcolor.pic + '&main&0'; 
-       if(mode==="browsers") location.href = './browsers?' + tcolor.pic + '&main&0';
-       if(mode==="xxx")      location.href = './xxx-check?' + tcolor.pic + '&main&0';
-       if(mode==="arcade")   location.href = './games/arcade-games/arcade-games?' + tcolor.pic + '&main&0';
-       if(mode==="games")    location.href = './games-menu?' + tcolor.pic + '&main&0';
-       if(mode==="clip")     location.href = './games/clip-games/clip-games?' + tcolor.pic + '&main&0';
+      // if(mode==="radios")   {ip_send();}
+
+      if(mode==="radios")   location.href = './radios-menu?main&0';
+       if(mode==="music")    location.href = './music-menu?main&0';
+       if(mode==="movies")   location.href = './movies-menu?main&0';
+       if(mode==="sl")       location.href = './sl/details?main&0';
+       if(mode==="youtube")  location.href = './youtube/yt?main&0';
+       if(mode==="users")    location.href = './php/set/slide_check?main&0'; 
+       if(mode==="browsers") location.href = './browsers?main&0';
+       if(mode==="xxx")      location.href = './xxx-check?main&0';
+       if(mode==="arcade")   location.href = './games/arcade-games/arcade-games?main&0';
+       if(mode==="games")    location.href = './games-menu?main&0';
+       if(mode==="clip")     location.href = './games/clip-games/clip-games?main&0';
      
       
-       if(mode==="twitter")   location.href = './sltwiter/sltwiter?' + tcolor.pic;
-       if(mode==="scopit")   location.href = './scopit/scopit?' + tcolor.pic;
-       if(mode==="help")   location.href = './help?' + tcolor.pic;
+       if(mode==="twitter")   location.href = './sltwiter/sltwiter?main&0';
+       if(mode==="scopit")   location.href = './scopit/scopit?main&0';
+       if(mode==="help")   location.href = './help?main&0';
 
-       if(mode==="share")   location.href = './share-menu?' + tcolor.pic;
+       if(mode==="share")   location.href = './share-menu?main&0';
      
        
        

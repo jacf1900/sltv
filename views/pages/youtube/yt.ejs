@@ -683,7 +683,7 @@ function startSetup() {
     $('#title').hide();
     $("#header").show();
 
-    readVids("ytube.txt","");
+     readVids("ytube.txt","");
 
 }
 ////////////////////////////////////////////////////////////////////////
@@ -710,7 +710,7 @@ function menu(){
 ///////////////////////////////////////////////////////////////////////
 function back()
 {
-       window.open("./../", "_self");
+       window.open("./../?"+return_url, "_self");
 }
 
 function closeRoom()
@@ -780,7 +780,7 @@ function sendVideo(vidId){
 
 var scrollPos = ($("#conteiner").scrollTop() );
 
-window.open("./tvytube?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+roomName, "_self");
 console.log(vidId)
  
 }
@@ -1479,16 +1479,23 @@ function rename(txt, mode){
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
     
-      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
-      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
+    
+      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-      document.body.style.backgroundImage = "url("+pic+")";
      
-console.log("PIC: " + pic);
+
 console.log("FROM: " + from);
 console.log("SCROOL: " + scroll);
 
+ //// Retrieve
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
         const categorias=[

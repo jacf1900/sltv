@@ -238,8 +238,17 @@
          <script>
      
 function goBack() {
-                       window.location.href = './../'; 
+                       window.location.href = './../?' + return_url; 
 }
+//// Retrieve
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+
 
 function pageTop(){
                         $('#main').animate({scrollTop: '0px'}, 2000);
@@ -635,22 +644,7 @@ function proc(videos)
                                        });
 }
 
- /////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-      var queryString = decodeURIComponent(window.location.search); //parsing 
-      queryString = queryString.substring(1); 
-      var queries = queryString.split("&"); 
-    
-      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-       
-       // Store
-        //  sessionStorage.setItem("pic", pic);
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-        // console.log(pic);
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";      
  ///////////////////////////////////////////////////////////////////////////////
 
  const colorChange = () => {

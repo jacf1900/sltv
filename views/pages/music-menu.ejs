@@ -188,52 +188,115 @@ hr.ldw{
 
 
 
-<a id="back" onclick="location.href = './';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './?'+ return_url" class="btn" >Back to Main Menu</a>
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
+  //// Retrieve
+         
+  var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+      
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+         check_tv= url1+".agni.secondlife.io:"+url2+"?check";
+      
+         post(check_tv, "")
        
+  /////////////////
+
+
+function post(url, post_data){
+           
+         
+           console.log("POST URL: " + url);
+
+           functABC(url, post_data).then(function(data) {
+   // Run this when your request was successful
+          console.log("RESPOSTA: " + data);
+           if(data==="ok") valid();
+           else invalid();
+      
+        }).catch(function(err) {
+   // Run this when promise was rejected via reject()
+            console.log(err)
+        })
+          
+}
+////////////
+function functABC(url_check, post_data) {
+  
+  return new Promise(function(resolve, reject) {
+  
+    $.ajax({
+      
+      type: 'POST',
+      url: '/check',
+      data: {
+             'status'  : url_check
+            },
+      success: function(data) {
+        resolve(data) // Resolve promise and go to then()
+      },
+      error: function(err) {
+        reject(err) // Reject the promise and go to catch()
+      }
+    });
+  });
+}
+///////////////////////////////////////////////
+function valid()
+{
+    console.log("VALID URL")
+    sessionStorage.setItem("url1", url1);
+    sessionStorage.setItem("url2", url2);
+    sessionStorage.setItem("status", "valid");
+}
+function invalid()
+{
+    sessionStorage.setItem("status", "invalid");
+    location.href = 'https:\\www.google.com'
+}
+/////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////     
        
  ///////////////////////////////////
  
 function sendUrl(mode){
          
-         if(mode==="concerts")     location.href='./music/ytmusic?'+pic+'&'+'concerts'+'&'+'mix';
+         if(mode==="concerts")     location.href='./music/ytmusic?concerts&mix';
 
-         if(mode==="full")         location.href='./music/ytmusic?'+pic+'&'+'UCXynnXkWjVqGgZo02vCfl9g'+'&'+'user';
+         if(mode==="full")         location.href='./music/ytmusic?UCXynnXkWjVqGgZo02vCfl9g'+'&'+'user';
          
-         if(mode==="blues")        location.href='./music/ytmusic?'+pic+'&'+'UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'user';
-         if(mode==="blues_list")   location.href='./music/ytmusic?'+pic+'&'+'UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'list';
+         if(mode==="blues")        location.href='./music/ytmusic?UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'user';
+         if(mode==="blues_list")   location.href='./music/ytmusic?UCYY_YLVWFI_IZ51Eu6x9bgA'+'&'+'list';
          
-         if(mode==="jazz")         location.href='./music/ytmusic?'+pic+'&'+'UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'user';
-         if(mode==="jazz_list")    location.href='./music/ytmusic?'+pic+'&'+'UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'list';
+         if(mode==="jazz")         location.href='./music/ytmusic?UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'user';
+         if(mode==="jazz_list")    location.href='./music/ytmusic?UCNJFXYXkXt_P8bJUxb21MpA'+'&'+'list';
          
-         if(mode==="classic")      location.href='./music/ytmusic?'+pic+'&'+'UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'user';
-         if(mode==="classic_list") location.href='./music/ytmusic?'+pic+'&'+'UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'list';
+         if(mode==="classic")      location.href='./music/ytmusic?UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'user';
+         if(mode==="classic_list") location.href='./music/ytmusic?UC68KnvCZ-nJzmmuSu_tKASA'+'&'+'list';
          
-         if(mode==="relax")        location.href='./music/ytmusic?'+pic+'&'+'UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'user';
-         if(mode==="relax_list")   location.href='./music/ytmusic?'+pic+'&'+'UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'list';
+         if(mode==="relax")        location.href='./music/ytmusic?UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'user';
+         if(mode==="relax_list")   location.href='./music/ytmusic?UCjzHeG1KWoonmf9d5KBvSiw'+'&'+'list';
          
-         if(mode==="slowrock")     location.href='./music/ytmusic?'+pic+'&'+'UC3CX2e-ej3wsG_nA4r4uykg'+'&'+'user';         
+         if(mode==="slowrock")     location.href='./music/ytmusic?UC3CX2e-ej3wsG_nA4r4uykg'+'&'+'user';         
             
-         if(mode==="love")         location.href='./music/ytmusic?'+pic+'&'+'UChR6kXdFtHNPNkIc5S17B2w'+'&'+'user';
+         if(mode==="love")         location.href='./music/ytmusic?UChR6kXdFtHNPNkIc5S17B2w'+'&'+'user';
          
-         if(mode==="rap")          location.href='./music/ytmusic?'+pic+'&'+'UCMu5gPmKp5av0QCAajKTMhw'+'&'+'user';
+         if(mode==="rap")          location.href='./music/ytmusic?UCMu5gPmKp5av0QCAajKTMhw'+'&'+'user';
 
-         if(mode==="pmb")          location.href='./music/ytmusic?'+pic+'&'+'UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'user';
-         if(mode==="pmb_list")     location.href='./music/ytmusic?'+pic+'&'+'UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'list';
+         if(mode==="pmb")          location.href='./music/ytmusic?UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'user';
+         if(mode==="pmb_list")     location.href='./music/ytmusic?UCFm4zM6-08kb9abXDk4fxXQ'+'&'+'list';
        
-         if(mode==="boiler")       location.href='./music/ytmusic?'+pic+'&'+'UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'user';
-         if(mode==="boiler_list")  location.href='./music/ytmusic?'+pic+'&'+'UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'list';
+         if(mode==="boiler")       location.href='./music/ytmusic?UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'user';
+         if(mode==="boiler_list")  location.href='./music/ytmusic?UCGBpxWJr9FNOcFYA5GkKrMg'+'&'+'list';
 
-         if(mode==="majestic")     location.href='./music/ytmusic?'+pic+'&'+'UCXIyz409s7bNWVcM-vjfdVA'+'&'+'user';
-         if(mode==="majestic_list")location.href='./music/ytmusic?'+pic+'&'+'UCXIyz409s7bNWVcM-vjfdVA'+'&'+'list';
+         if(mode==="majestic")     location.href='./music/ytmusic?UCXIyz409s7bNWVcM-vjfdVA'+'&'+'user';
+         if(mode==="majestic_list")location.href='./music/ytmusic?UCXIyz409s7bNWVcM-vjfdVA'+'&'+'list';
          
         
 }

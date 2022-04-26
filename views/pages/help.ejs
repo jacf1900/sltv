@@ -100,12 +100,20 @@ color:black;
   <p style="color:#251c18;font-size:27px;position:fixed;top:530px;left:32px"> ( this tv does not have any content on it, all the media is broadcast directly from the original sites ) <p>
 <p style="color:#251c18;font-size:25px;position:fixed;top:562px;left:80px"> ( content is based on Internet Video Links, they can be changed, updated or deleted at any time ) <p>
 
-<button id='aa' style="position:fixed;top:650px;left:550px"" onclick="location.href = './'" class="btn" >BACK</button>
+  <button id='aa' style="position:fixed;top:650px;left:350px"" onclick="location.href = './settings?'+return_url" class="btn" >SETTINGS</button>  
+<button id='aa' style="position:fixed;top:650px;left:550px"" onclick="location.href = './?'+return_url" class="btn" >BACK</button>
 
 </div>
 
 <script>
-
+ //// Retrieve
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 </script>
 
 

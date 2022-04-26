@@ -172,16 +172,18 @@ hr.ldw{
 </div>
 
 
-<a id="back" onclick="location.href = './';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './?'+return_url;" class="btn" >Back to Main Menu</a>
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-        // console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+  //// Retrieve
+         
+  var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
        
 /////////////////////////////////////////////
 

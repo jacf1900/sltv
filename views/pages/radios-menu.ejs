@@ -153,40 +153,39 @@ hr.ldw{
    <p id='title' >Radios Menu</p> 
 </div>
 
-
-
 <div class="conteiner">
-  
-
             
   <a  id="SlRadios"   onClick="sendUrl('sl')" class="btn first">Second Life Radios</a>  
   <a  id="WoRadios"   onClick="sendUrl('inter')" class="btn first">World Radios</a>  
-      
-     
- 
   
+  <a id="back" onClick="sendUrl('back')" class="btn" >Back to Main Menu</a>
 
-<a id="back" onClick="sendUrl('back')" class="btn" >Back to Main Menu</a>
+</div>
+
+</body>
+
 
 
 <script>
 
-
-
 //////////////////////////////////////////////////////////////
+
 function sendUrl(mode){
 
-  console.log("mode "+mode);
-       if(mode==="sl")       location.href = './radios/sl-radio' 
-       if(mode==="inter")    location.href = './radios/inter-radio' 
-       if(mode==="back")     location.href = './' 
+         if(mode==="sl")       location.href = './radios/sl-radio' 
+         if(mode==="inter")    location.href = './radios/inter-radio' 
+         if(mode==="back")     location.href = './?'+return_url 
 }
-  // Retrieve
+ //// Retrieve
+         
          var pic = sessionStorage.getItem("pic");
-         console.log(pic);
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+        
        
 /////////////////////////////////////////////
 

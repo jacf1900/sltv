@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<link href="./styles/menu_index.css" rel="stylesheet">
+
+
+<style>
+
+body{
+       background-image: url('https://images.wallpaperscraft.com/image/single/cyclist_minimalism_sky_128078_1280x720.jpg');
+     // background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,52,55,1) 0.1%, rgba(0,14,50,1) 90.2% );
+} 
+
+#main_header{
+              font: 400 1.6em 'Fira Sans', sans-serif;
+              line-height: 50%;
+              color:orange;
+}
+
+ 
+p{
+  font-size:33px;
+  margin: 25px;
+ // color:orange;
+}
+
+.conteiner1 {
+ position: fixed;
+  top: 120px;
+  left: 50px;
+  height: 520px;
+  width: 280px;
+  border: 2px solid #ffa260;
+}
+.conteiner2 {
+ position: fixed;
+  top: 120px;
+  left: 365px;
+  height: 520px;
+  width: 280px;
+  border-left: 2px solid #ffa260;
+  border-top: 2px solid #ffa260;
+  border-bottom: 2px solid #ffa260;
+}
+.conteiner3 {
+ position: fixed;
+  top: 120px;
+  left: 635px;
+  height: 520px;
+  width: 280px;
+  border-right: 2px solid #ffa260;
+  border-top: 2px solid #ffa260;
+  border-bottom: 2px solid #ffa260;
+}
+.conteiner4 {
+ position: fixed;
+  top: 120px;
+  left:950px;
+  height: 565px;
+  width: 280px;
+  border: 2px solid #ffa260;
+}
+.conteiner1 a {
+  display: block;
+  font-size: 25px;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 5px;
+}
+.conteiner2 a {
+  display: block;
+  font-size: 25px;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 5px;
+}
+.conteiner3 a {
+  display: block;
+  font-size: 25px;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 5px;
+}
+.conteiner4 a {
+  display: block;
+  font-size: 25px;
+  border: 2px solid #ffa260;
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  padding: 5px;
+}
+
+#back{
+position: fixed;
+top: 655px;
+left:550px;
+cursor: pointer;
+border: 2px solid white;
+border-radius:12px;
+background: transparent;
+padding: 1px 40px 1px 40px;
+color:yellow;
+font-size: 35px;
+}
+#back:hover{
+  background: rgb(235, 114, 114);
+  color: black;
+}  
+
+
+
+.btn:hover,
+.btn:focus {
+  animation: btn 1s;
+  box-shadow: 0 0 0 2em rgba(255, 255, 255, 0);
+  background-color: rgb(49, 121, 49);
+  color: yellow;
+}
+
+@keyframes btn {
+  0% {
+    box-shadow: 0 0 0 0 var(--hover);
+  }
+}
+
+
+.btn {
+cursor:pointer;
+  --color: white;
+  --hover: #e5ff60;
+}
+#hide{
+        position:fixed;
+        top:680px;
+        left:1050px;
+       // z-index:10000000;
+         background: #191c17;
+         color: #191c17;
+    }
+
+#di a{
+   // position:fixed;
+    display:inline;
+    padding:0px;
+     text-align: auto;
+     margin-left:0px;
+      margin-top:5px;
+        border: 2px solid #ffa260;
+        color:white;
+}
+
+#scr1 a{
+     position:fixed;
+     text-decoration: none;
+     top:476px;
+     left:1180px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#scr2 a{
+     position:fixed;
+     text-decoration: none;
+     top:476px;
+     left:961px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+
+#web1 a{
+     position:fixed;
+     text-decoration: none;
+     top:529px;
+     left:1180px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#web2 a{
+     position:fixed;
+     text-decoration: none;
+     top:529px;
+     left:961px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#zom1 a{
+     position:fixed;
+     text-decoration: none;
+     top:423px;
+     left:1180px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#zom2 a{
+     position:fixed;
+     text-decoration: none;
+     top:423px;
+     left:961px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#nav1 a{
+     position:fixed;
+     text-decoration: none;
+     top:370px;
+     left:1180px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#nav2 a{
+     position:fixed;
+     text-decoration: none;
+     top:370px;
+     left:961px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#bp1 a{
+     position:fixed;
+     text-decoration: none;
+     top:582px;
+     left:1180px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#bp2 a{
+     position:fixed;
+     text-decoration: none;
+     top:582px;
+     left:961px;
+      border: 2px solid #ffa260;
+      color:white;
+      z-index:100;
+}
+#msg{
+     position:fixed;
+     text-decoration: none;
+     top:65px;
+     left:10px;
+      color:golden;
+      z-index:100;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+  <h1 id='main_header'>WebTV -<code> </code>- Settings Menu</h1>
+</div>
+<div id="msg">
+<p style="position:fixed; top:55px;color:yellow; font-size:21px;"> if settings stop to work means that your connection to the settings server was lost, please turn the TV off and on again to reconnect</p>
+</div>                       
+
+<div id="scr1">
+<a  onclick="hide_scr('UP')" class="btn">>></a>
+</div>    
+<div id="scr2">
+<a  onclick="hide_scr('DW')" class="btn"><<</a>
+</div>    
+<div id="web1">
+<a  onclick="hide_web('UP')" class="btn">>></a>
+</div>    
+<div id="web2">
+<a  onclick="hide_web('DW')" class="btn"><<</a>
+</div>    
+
+<div id="zom1">
+<a  onclick="cmd('ZOM_OFF:ON')" class="btn">>></a>
+</div>    
+<div id="zom2">
+<a  onclick="cmd('ZOM_OFF:OFF')" class="btn"><<</a>
+</div>    
+
+<div id="nav1">
+<a  onclick="cmd('NAV_OFF:ON')" class="btn">>></a>
+</div>    
+
+<div id="nav2">
+<a  onclick="cmd('NAV_OFF:OFF')" class="btn"><<</a>
+</div>  
+
+<div id="bp1">
+<a  onclick="background('UP')" class="btn">>></a>
+</div>    
+<div id="bp2">
+<a  onclick="background('DW')" class="btn"><<</a>
+</div>    
+
+  
+  <div class="conteiner1">
+  <p> Frame Textures </p>
+ 
+<a  onclick="texture('14c859c9-b22a-d4b0-2ee5-f17b6edacd70')" class="btn">Texture 1</a>
+<a  onclick="texture('5b76a72b-fcbb-83e5-6fe2-7cbb3d128601')" class="btn">Texture 2</a> 
+<a  onclick="texture('23d2f974-8e1a-8c32-f7e3-4f1f18117c50')" class="btn">Texture 3</a>
+<a  onclick="texture('33a30f78-0f71-b4dc-243c-c45a29dd0348')" class="btn">Texture 4</a>   
+<a  onclick="texture('dca8b93b-ee7e-cea0-346f-1e78257c9828')" class="btn">Texture 5</a>
+<a  onclick="texture('c3743161-f03a-9015-b614-f3fe0dc5aaa3')" class="btn">Texture 6</a>   
+<a  onclick="texture('1f0495f2-0251-7ad9-a40f-11f5270f634f')" class="btn">Texture 7</a>
+<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 8</a>
+</div>
+
+<div class="conteiner2">
+  <p>Aspect Ratio </p>
+<a  onclick="ratio('RESIZE')" class="btn">---  RESIZE  +++</a>
+<a  >----</a>
+<a  onclick="ratio('4_3')" class="btn">4/3   oldTV</a>
+<a  onclick="ratio('3_2')" class="btn">3/2   35mmFilme</a>
+<a  onclick="ratio('16_10')" class="btn">16/10   wideScreenEU</a>
+<a  onclick="ratio('16_9')" class="btn">16/9   fullHDmovies</a>
+<a  onclick="ratio('18_9')" class="btn">1.85/1   wideSreenUS</a>
+<a  onclick="ratio('21_9')" class="btn">21/9   cinemaScope</a>
+
+
+
+</div>
+
+<div class="conteiner3">
+  <p> Sizes / Resize </p>
+
+<a  onclick="ratio('RESIZE')" class="btn">---  RESIZE  +++</a>
+<a  >----</a>
+<a  onclick="ratio('1_1')" class="btn">1/1  square</a>
+<a  onclick="ratio('2_3')" class="btn">2/3  portrait1</a>
+<a  onclick="ratio('4_5')" class="btn">4/5  portrait2</a>
+<a  onclick="ratio('10_16')" class="btn">10/16   portrait3</a>
+<a  onclick="ratio('9_16')" class="btn">9/16  phone</a>
+<a  onclick="ratio('A4')" class="btn">A4  page</a>
+
+
+
+</div>
+<div class="conteiner4">
+  <p> Mode </p>
+  
+<a  onclick="cmd('WALL')" class="btn">WALL</a>
+<a  onclick="cmd('STAND')" class="btn">STAND</a>
+<a  >----</a>
+<a   >NAV BUTTON</a>
+<a   >AUTO ZOOM</a>
+<a   >SCR ALPHA</a>
+<a   >WEB ALPHA</a>
+<a   >BACK PICT</a>
+<a  onclick="ratio('RESET')" class="btn">RESET</a>
+
+
+</div>  
+
+<p id="demo"></p>
+
+<a id="back"  onclick=" location.href = './?'+return_url "   class="btn" >BACK</a>
+
+  
+
+<script>
+      
+      //// Retrieve
+         
+      var pic = sessionStorage.getItem("pic");
+       //  document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+         
+         var tv_url= url1+".agni.secondlife.io:"+url2;
+
+/////////////////////////////////////////////////////////////////////////////////
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// FUNÇAO PARA MUDAR OS RATIOS   //////////////////////////////////////////////////////////
+ function ratio(value)
+{
+       var x=  tv_url+'?set_cmd:'+value;
+   
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: { 
+
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// FUNÇAO PARA MUDAR AS TEXTURAS   //////////////////////////////////////////////////////////
+ function texture(uuid)
+{
+       var x=  tv_url+'?texture:'+uuid;
+   
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: { 
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// FUNÇAO PARA mandar comandos   //////////////////////////////////////////////////////////
+ function cmd(value)
+{
+       var x=  tv_url+'?'+value;
+   
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: { 
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// FUNÇAO PARA WEB ALPHA   //////////////////////////////////////////////////////////
+  var value=0.5;
+ function hide_web( alpha)
+{
+    
+     if(alpha=="UP" && value < 1)
+     {
+       value=value + 0.1;  
+     }
+     if(alpha=="DW" && value > 0.2)
+     {
+       value=value - 0.1;  
+     }
+     
+
+       var x=  tv_url+'?WEB_OFF:'+value;
+   
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: { 
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+// FUNÇAO PARA SCR ALPHA   //////////////////////////////////////////////////////////
+  var value1=0.5;
+ function hide_scr(alpha)
+{
+    
+     if(alpha=="UP" && value1 < 1)
+     {
+       value1=value1 + 0.1;  
+     }
+     if(alpha=="DW" && value1 > 0.1)
+     {
+       value1=value1 - 0.1;  
+     }
+     
+
+       var x=  tv_url+'?SCR_OFF:'+value1;
+   
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: { 
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// LE OS UUIDS DO FICHEIRO DE TEXTO uuids.txt PARA O ARRAY PICS, CALCULA TAMANHO, ESCOLHE XPICS ALEATORIOS ///////////////////////////    
+var pics_len;
+var pics = new Array();
+    $.get('./php/set/backgrounds.txt', function(data){
+            pics = data.split('\n');
+            console.log(pics);
+            pics_len=pics.length; 
+            console.log("tamanho" + pics_len);    
+           
+           if(mode=="pic_up") {pic_index=list_id;background("UP");}
+          //  var result = sample(100, pics); // le 100 pics random
+         //   console.log(result); 
+         //   pics=result;
+           // pics_len=100;
+           // pics_bck=pics;
+        });
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// FUNÇAO PARA ENVIAR TEXTURA PARA O SCREEN1  RECEBE O INDEX E UUID DA TEXTURA  /////////////////////////////////////////////
+   var pic_index=0;
+   var uuid;
+  function background(dir)
+{
+            if(dir=="UP")
+            {                
+                if(pic_index >= pics_len-1) pic_index=0;
+                 uuid=pics[pic_index];
+                 pic_index ++;
+            }
+            else
+            {
+                 pic_index --;
+                 if(pic_index < 0) pic_index=pics_len-2;
+                 uuid=pics[pic_index];
+            }
+
+
+
+
+            var x=  tv_url +'?slidetx:'+uuid;
+
+    
+$.ajax({
+    url: x,
+    headers: {
+        'Content-Type': 'application/x-www-form-urlencoded'
+    },
+    type: "GET", /* or type:"GET" or type:"PUT" */
+    dataType: "json",
+    data: {
+      
+    },
+    success: function (result) {
+        console.log(result);
+    },
+    error: function () {
+        console.log("error");
+    }
+});
+}
+
+</script>
+
+
+
+</body>
+</html>

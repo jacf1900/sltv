@@ -195,7 +195,7 @@ a{
 
 <div id="info">after select a external page use the left button to get back to the Tv menu or turn the Tv off and on again</div>
 
-<a id="back" onclick="location.href = './';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './?' + return_url" class="btn" >Back to Main Menu</a>
 
 </div>
 
@@ -207,12 +207,14 @@ function clearSub()
       $("#tag").val("");
 }
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+  //// Retrieve
+         
+  var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
  
  /////////////////////////////////////////////
 

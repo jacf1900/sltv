@@ -177,7 +177,7 @@ input.select();
 
 function back(){
     
-         location.href = "./";
+         location.href = "./?"+return_url;
       
 }
 
@@ -230,16 +230,14 @@ pswd.parentElement.onsubmit = function () {
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
     
-       var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      
-       // Store
-          sessionStorage.setItem("pic", pic);
-  // Retrieve
-         pic = sessionStorage.getItem("pic");
-         console.log("BACKPIC: " + pic);
+      //// Retrieve
+         
+      var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
         
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
         
 ///////////////////////////////////////////////////////////////////////////////        
 const colorChange = () => {

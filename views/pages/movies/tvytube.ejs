@@ -269,9 +269,11 @@ p{
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
 
-window.open("./ytmovies?"+pic+"&player&"+scroll,"_self");
+window.open("./ytmovies?player&"+scroll,"_self");
 
 }      
+
+
 /////////////////////////////////////////////////////////
 
 var el1 = document.getElementById('footer');
@@ -297,12 +299,11 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       queryString = queryString.substring(1);
       var queries = queryString.split("&");
 
-
-       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
-       console.log("VideoId no player: "+video_id);
-   var pic=(queries[1]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
-   var scroll=(queries[2]);
-   var roomName=(queries[3]);
+     var video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
+     var scroll=(queries[1]);
+     var roomName=(queries[2]);
+     
+     console.log("SCROLL: " + scroll);
      
       var id_length=video_id.length;
       console.log("Id lenght: " + id_length);
@@ -402,19 +403,6 @@ playerVars={
 
 
 
-
-      /////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-var queryString = decodeURIComponent(window.location.search); //parsing
-      queryString = queryString.substring(1);
-      var queries = queryString.split("&");
-
-
-       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
-       console.log("VideoId no player: "+video_id);
-   var pic=(queries[1]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
-   var scroll=(queries[2]);
-   var roomName=(queries[3]);
      
     </script>
   </body>

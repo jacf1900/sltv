@@ -276,7 +276,7 @@ function refresh(){
 
 function getBack()
 {
-       window.open("./../music-menu", "_self");
+       window.open("./../music-menu?"+return_url, "_self");
 }
 
 /////////////////////////////////////////////////////////////
@@ -346,7 +346,7 @@ var proc= function(videos, mode) {
                             //  $("#output").hide();
                               
 
-              console.log(videos);
+            //  console.log(videos);
            //    console.log(videos [0].snippet.channelTitle);
 
            //   var items=videos.items;
@@ -522,7 +522,7 @@ function sendVideo(vidId){
 
     var scrollPos = ($("#conteiner").scrollTop() );
 var roomName="teste";
-    window.open("./tvytube?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+    window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+roomName, "_self");
     console.log(vidId)
      
 }
@@ -598,7 +598,7 @@ readVids("./ytube.txt","");
                  //   console.log(data);
                  
                     var videos = JSON.parse(data);
-                    console.log(videos);                 
+                  //  console.log(videos);                 
                     var numVideos = videos.length;
                     console.log("Numvideos: " + numVideos);
        
@@ -659,13 +659,11 @@ function rename(txt, mode){
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
     
-      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
-      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
-
-      document.body.style.backgroundImage = "url("+pic+")";
      
-console.log("PIC: " + pic);
+      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
+
+  
 console.log("FROM: " + from);
 console.log("SCROOL: " + scroll);
 
@@ -675,8 +673,17 @@ console.log("SCROOL: " + scroll);
        if(scroll==='user') {updateFlag=0;get_Svideos(from);}
        if(scroll==='list') {updateFlag=0;get_Slists(from);}
      
+//// Retrieve
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+       
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
-
+        
 /////////////////////////////////////////////////////////////////////////////////
 
 

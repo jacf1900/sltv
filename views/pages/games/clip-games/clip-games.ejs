@@ -401,7 +401,7 @@ function startSetup() {
 
 } // STARTUP END
 function back() {
-        window.location.href = './../../..';
+        window.location.href = './../../../?'+return_url;
 }
 ////////////////////////////////////////////////////////////////////////
 function menu() {
@@ -840,12 +840,20 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
       var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
 
-      document.body.style.backgroundImage = "url("+pic+")";
+ 
      
 console.log("PIC: " + pic);
 console.log("FROM: " + from);
 console.log("SCROOL: " + scroll);
 
+ //// Retrieve
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
 </script>

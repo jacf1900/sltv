@@ -184,44 +184,102 @@ hr.ldw{
 </div>
 
 
-<a id="back" onclick="location.href = './';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './?'+return_url;" class="btn" >Back to Main Menu</a>
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
+  //// Retrieve
+         
+  var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+         check_tv= url1+".agni.secondlife.io:"+url2+"?check";
+      
+      post(check_tv, "")
+    
+/////////////////
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+
+function post(url, post_data){
+        
+      
+        console.log("POST URL: " + url);
+
+        functABC(url, post_data).then(function(data) {
+// Run this when your request was successful
+       console.log("RESPOSTA: " + data);
+        if(data==="ok") valid();
+        else invalid();
+   
+     }).catch(function(err) {
+// Run this when promise was rejected via reject()
+         console.log(err)
+     })
        
-       
+}
+////////////
+function functABC(url_check, post_data) {
+
+return new Promise(function(resolve, reject) {
+
+ $.ajax({
+   
+   type: 'POST',
+   url: '/check',
+   data: {
+          'status'  : url_check
+         },
+   success: function(data) {
+     resolve(data) // Resolve promise and go to then()
+   },
+   error: function(err) {
+     reject(err) // Reject the promise and go to catch()
+   }
+ });
+});
+}
+///////////////////////////////////////////////
+function valid()
+{
+ console.log("VALID URL")
+ sessionStorage.setItem("url1", url1);
+ sessionStorage.setItem("url2", url2);
+ sessionStorage.setItem("status", "valid");
+}
+function invalid()
+{
+ sessionStorage.setItem("status", "invalid");
+ location.href = 'https:\\www.google.com'
+}      
  ///////////////////////////////////
  
 function sendUrl(mode){
          
-        if(mode==="mixmovies")             location.href='./movies/ytmovies?'+pic+'&'+'mixmovies'+'&'+'mix';
+        if(mode==="mixmovies")             location.href='./movies/ytmovies?mixmovies'+'&'+'mix';
         
-        if(mode==="movie_trailers")        location.href='./movies/ytmovies?'+pic+'&'+'UCi8e0iOVk1fEOogdfu4YgfA'+'&'+'user';
-         if(mode==="movie_clips")          location.href='./movies/ytmovies?'+pic+'&'+'UC3gNmTGu-TTbFPpfSs5kNkg'+'&'+'user';
-         if(mode==="movie_central")        location.href='./movies/ytmovies?'+pic+'&'+'UCGBzBkV-MinlBvHBzZawfLQ'+'&'+'user';
-         if(mode==="popcornflix")          location.href='./movies/ytmovies?'+pic+'&'+'UCVFYikepF-avelvuIaQ_lHA'+'&'+'user';
-         if(mode==="v_movies")             location.href='./movies/ytmovies?'+pic+'&'+'UCPPPrnT5080hPMxK1N4QSjA'+'&'+'user';
+        if(mode==="movie_trailers")        location.href='./movies/ytmovies?UCi8e0iOVk1fEOogdfu4YgfA'+'&'+'user';
+         if(mode==="movie_clips")          location.href='./movies/ytmovies?UC3gNmTGu-TTbFPpfSs5kNkg'+'&'+'user';
+         if(mode==="movie_central")        location.href='./movies/ytmovies?UCGBzBkV-MinlBvHBzZawfLQ'+'&'+'user';
+         if(mode==="popcornflix")          location.href='./movies/ytmovies?UCVFYikepF-avelvuIaQ_lHA'+'&'+'user';
+         if(mode==="v_movies")             location.href='./movies/ytmovies?UCPPPrnT5080hPMxK1N4QSjA'+'&'+'user';
                 
-         if(mode==="retrospective")        location.href='./movies/ytmovies?'+pic+'&'+'UCibOdW_Yj0-pj5SQGZxZIgA'+'&'+'user';
-         if(mode==="retrospective_lists")  location.href='./movies/ytmovies?'+pic+'&'+'UCibOdW_Yj0-pj5SQGZxZIgA'+'&'+'list';
+         if(mode==="retrospective")        location.href='./movies/ytmovies?UCibOdW_Yj0-pj5SQGZxZIgA'+'&'+'user';
+         if(mode==="retrospective_lists")  location.href='./movies/ytmovies?UCibOdW_Yj0-pj5SQGZxZIgA'+'&'+'list';
          
-         if(mode==="western_movies")       location.href='./movies/ytmovies?'+pic+'&'+'UCyJYCQ6WaEMhdZAuPo799bA'+'&'+'user';
-         if(mode==="western_movies_lists") location.href='./movies/ytmovies?'+pic+'&'+'UCyJYCQ6WaEMhdZAuPo799bA'+'&'+'list';
+         if(mode==="western_movies")       location.href='./movies/ytmovies?UCyJYCQ6WaEMhdZAuPo799bA'+'&'+'user';
+         if(mode==="western_movies_lists") location.href='./movies/ytmovies?UCyJYCQ6WaEMhdZAuPo799bA'+'&'+'list';
          
-         if(mode==="mr_bean")              location.href='./movies/ytmovies?'+pic+'&'+'UCkAGrHCLFmlK3H2kd6isipg'+'&'+'user';
-         if(mode==="mr_bean_lists")        location.href='./movies/ytmovies?'+pic+'&'+'UCkAGrHCLFmlK3H2kd6isipg'+'&'+'list';
+         if(mode==="mr_bean")              location.href='./movies/ytmovies?UCkAGrHCLFmlK3H2kd6isipg'+'&'+'user';
+         if(mode==="mr_bean_lists")        location.href='./movies/ytmovies?UCkAGrHCLFmlK3H2kd6isipg'+'&'+'list';
          
-         if(mode==="pink_panther")         location.href='./movies/ytmovies?'+pic+'&'+'UCFeUyPY6W8qX8w2o6oSiRmw'+'&'+'user';  
+         if(mode==="pink_panther")         location.href='./movies/ytmovies?UCFeUyPY6W8qX8w2o6oSiRmw'+'&'+'user';  
 
-         if(mode==="warner_kids")          location.href='./movies/ytmovies?'+pic+'&'+'UC9trsD1jCTXXtN3xIOIU8gg'+'&'+'user';
+         if(mode==="warner_kids")          location.href='./movies/ytmovies?UC9trsD1jCTXXtN3xIOIU8gg'+'&'+'user';
         
-         if(mode==="mojo")                 location.href='./movies/ytmovies?'+pic+'&'+'UCaWd5_7JhbQBe4dknZhsHJg'+'&'+'user';         
+         if(mode==="mojo")                 location.href='./movies/ytmovies?UCaWd5_7JhbQBe4dknZhsHJg'+'&'+'user';         
           
          if(mode==="copyright")            location.href='./movies/copyright?' + pic;
 
