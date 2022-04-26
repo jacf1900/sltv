@@ -129,7 +129,7 @@ hr.ldw{
 #title{
        display:inline-block;
        width:600px;
-       color: transparent;
+       color: black;
        border: 4px solid;
        border-radius:12px;
        border-color:transparent;
@@ -413,6 +413,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
       
     <!-- <div id="user">aa</div> -->
  
+ 
  <div id="vers" class="clock" style="color:transparent; position:fixed;top:540px;left:1100px;z-index:100000;">WebTv v3.8</div>
  
  <div id="date" class="clock frame" style="color:transparent;position:fixed;top:540px;left:1100px;z-index:100000;"></div>
@@ -495,10 +496,8 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 
 /////////////////
 
-
 function post(url, post_data){
-           
-         
+                    
            console.log("POST URL: " + url);
 
            functABC(url, post_data).then(function(data) {
@@ -981,7 +980,7 @@ const main = () => {
     
 };
 
-document.addEventListener('DOMContentLoaded', main);
+   //document.addEventListener('DOMContentLoaded', main);
 
 
 /////////////////////////////////////////////////////////////////////////

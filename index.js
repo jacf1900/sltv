@@ -1327,7 +1327,7 @@ console.log('client connected id: ' + socket.id);
   
 });
 
-
+////////////////////////////////////////////////////
 app.post('/start', function (req, res) {
 
   var hash=req.body.message;
@@ -1335,28 +1335,24 @@ app.post('/start', function (req, res) {
   res.render('pages/radios-menu');
 });
 
+//////////////////////////////////////////////////
 app.post('/check', function (req, res) {
 
-
   var status=req.body.status;
-  
   console.log('Lock Status: '+ status);
-
 
   request(status, function (error, response, html) {
 
-
     if (!error && response.statusCode == 200) {
-          
-       
+  
       console.log('htm: ' + html);
         res.end('ok')        
        
       }
       else
       res.end('bad')   
-    });
+    });// request end
  
-});
+});// post end
 
 server.listen(PORT, () => console.log(`Listening on ${ PORT }`));

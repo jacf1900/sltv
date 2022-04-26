@@ -389,30 +389,62 @@ cursor:pointer;
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
+function valid()
+{
+
+}
+function invalid()
+{
+  
+}
+/////////////////
+
+function post(url){
+                    
+                    console.log("POST URL: " + url);
+         
+                    functABC(url).then(function(data) {
+            
+                   console.log("RESPOSTA: " + data);
+                    if(data==="ok") valid();
+                    else invalid();
+               
+                 }).catch(function(err) {
+            // Run this when promise was rejected via reject()
+                     console.log(err)
+                 })
+                   
+         }
+         ////////////
+ function functABC(url_check) {
+           
+           return new Promise(function(resolve, reject) {
+           
+             $.ajax({
+               
+               type: 'POST',
+               url: '/check',
+               data: {
+                      'status'  : url_check
+                     },
+               success: function(data) {
+                 resolve(data) // Resolve promise and go to then()
+               },
+               error: function(err) {
+                 reject(err) // Reject the promise and go to catch()
+               }
+             });
+           });
+         }
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // FUNÇAO PARA MUDAR OS RATIOS   //////////////////////////////////////////////////////////
  function ratio(value)
 {
        var x=  tv_url+'?set_cmd:'+value;
-   
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: { 
 
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+       post(x);
+  
 }
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -421,22 +453,7 @@ $.ajax({
 {
        var x=  tv_url+'?texture:'+uuid;
    
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: { 
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+       post(x);
 }
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // FUNÇAO PARA mandar comandos   //////////////////////////////////////////////////////////
@@ -444,22 +461,7 @@ $.ajax({
 {
        var x=  tv_url+'?'+value;
    
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: { 
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+       post(x);
 }
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
