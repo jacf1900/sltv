@@ -4,6 +4,7 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./js/myScripts.js"></script>
 
 </head>
 
@@ -180,6 +181,9 @@ hr.ldw{
 <a  id="movie14"  onClick="reply_click();sendUrl('pink_panther');" class="btn first">Pink Panther</a>
 <a  id="movie15"  onClick="reply_click();sendUrl('warner_kids');" class="btn first">Warner Bros Kids</a> 
 
+<a  id="movie15"  onClick="reply_click();sendUrl('hivid');" class="btn first">HIVID</a> 
+<a  id="movie15"  onClick="reply_click();sendUrl('xcontrol');" class="btn first">XCONTROL</a> 
+
 
 </div>
 
@@ -188,73 +192,42 @@ hr.ldw{
 
 <script>
 
-  //// Retrieve
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
-  var pic = sessionStorage.getItem("pic");
+var pic = sessionStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
          var url1 = sessionStorage.getItem("url1");
          var url2 = sessionStorage.getItem("url2");
          var return_url=url1+"&"+url2
-         check_tv= url1+".agni.secondlife.io:"+url2+"?check";
-      
-      post(check_tv, "")
+
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
     
-/////////////////
-
-
-function post(url, post_data){
-        
+      var url1 = (queries[0]);
+      var url2 = (queries[1]);
+     // console.log("INDEX URL1: " + url1);
+     // console.log("INDEX URL2: " + url2);
       
-        console.log("POST URL: " + url);
+      var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
+      
+      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
 
-        functABC(url, post_data).then(function(data) {
-// Run this when your request was successful
-       console.log("RESPOSTA: " + data);
-        if(data==="ok") valid();
-        else invalid();
-   
-     }).catch(function(err) {
-// Run this when promise was rejected via reject()
-         console.log(err)
-     })
+      // CLEAR URL ///
+      var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
+      ///////////////
+    
+     // console.log("TV-URL: " + check_tv);
        
-}
-////////////
-function functABC(url_check, post_data) {
-
-return new Promise(function(resolve, reject) {
-
- $.ajax({
-   
-   type: 'POST',
-   url: '/check',
-   data: {
-          'status'  : url_check
-         },
-   success: function(data) {
-     resolve(data) // Resolve promise and go to then()
-   },
-   error: function(err) {
-     reject(err) // Reject the promise and go to catch()
-   }
- });
-});
-}
-///////////////////////////////////////////////
-function valid()
-{
- console.log("VALID URL")
- sessionStorage.setItem("url1", url1);
- sessionStorage.setItem("url2", url2);
- sessionStorage.setItem("status", "valid");
-}
-function invalid()
-{
- sessionStorage.setItem("status", "invalid");
- location.href = 'https:\\www.google.com'
-}      
- ///////////////////////////////////
+/////////////////////////////////////////////
  
 function sendUrl(mode){
          
@@ -284,8 +257,9 @@ function sendUrl(mode){
          if(mode==="copyright")            location.href='./movies/copyright?' + pic;
 
         // if(mode==="copyright")                 location.href='https://xemovie.co/genres/movies/sci-fi?filter%5Bcountry%5D=US';
-    
-}
+        if(mode==="hivid")            location.href='https:\\hivid.xyz/menu.php?auth=6e0d9eb4-08d7-4116-938d-e9310389db8f&uuid=cd06cfd6-08df-43dc-8a49-69291b595965';
+        if(mode==="xcontrol")            location.href='http:\\www.deadlyblogger.com/roku';
+      }
 
  
  const colorChange = () => {

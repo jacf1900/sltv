@@ -5,6 +5,7 @@
 
   
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <script src="./../js/myScripts.js"></script>
 
  <style>
 
@@ -247,7 +248,7 @@ p{
   
 
 
-<button   id='menuBut' onclick="location.href = './../';" class="btn">Back to Main Menu</button>    
+<button   id='menuBut' onclick="location.href = './../?'+return_url;" class="btn">Back to Main Menu</button>    
 <button   id='backBut' onclick="goBack()" class="btn">Back to Movies Menu</button>
 </div>
 
@@ -269,7 +270,10 @@ p{
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
 
-window.open("./ytmovies?player&"+scroll,"_self");
+  var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
+  post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
+
+  window.open("./ytmovies?player&"+scroll,"_self");
 
 }      
 
@@ -302,8 +306,23 @@ var queryString = decodeURIComponent(window.location.search); //parsing
      var video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
      var scroll=(queries[1]);
      var roomName=(queries[2]);
-     
-     console.log("SCROLL: " + scroll);
+    
+     //// Retrieve
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+
+       // CLEAR URL ///
+       var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
+      ///////////////
      
       var id_length=video_id.length;
       console.log("Id lenght: " + id_length);

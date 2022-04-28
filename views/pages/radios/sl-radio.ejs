@@ -4,6 +4,7 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./../js/myScripts.js"></script>
 
 </head>
 
@@ -198,17 +199,45 @@ hr.ldw{
 </div>
 
 
-<a id="back" onclick="location.href = './../radios-menu';" class="btn" >Back to Radios Menu</a>
+<a id="back" onclick="location.href = './../radios-menu?' + return_url;" class="btn" >Back to Radios Menu</a>
 
 <script>
 
-  // Retrieve
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
          var pic = sessionStorage.getItem("pic");
-         console.log(pic);
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var url1 = (queries[0]);
+      var url2 = (queries[1]);
+     // console.log("INDEX URL1: " + url1);
+     // console.log("INDEX URL2: " + url2);
+      
+      var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
+      
+      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
+
+      // CLEAR URL ///
+      var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
+      ///////////////
+    
+     // console.log("TV-URL: " + check_tv);
        
+/////////////////////////////////////////////       
        
 /////////////////////////////////////////////
 

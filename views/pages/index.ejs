@@ -7,6 +7,10 @@
 <title>Main Menu Page</title>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/md5.js"></script>
+
+    <script src="./js/myScripts.js"></script>
 	
 
 <style>
@@ -488,93 +492,45 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 <script>
 
 
-
-
-//////////////////////////////////////////////
-
-
-
-/////////////////
-
-function post(url, post_data){
-                    
-           console.log("POST URL: " + url);
-
-           functABC(url, post_data).then(function(data) {
-   // Run this when your request was successful
-          console.log("RESPOSTA: " + data);
-           if(data==="ok") valid();
-           else invalid();
-      
-        }).catch(function(err) {
-   // Run this when promise was rejected via reject()
-            console.log(err)
-        })
-          
-}
-////////////
-function functABC(url_check, post_data) {
-  
-  return new Promise(function(resolve, reject) {
-  
-    $.ajax({
-      
-      type: 'POST',
-      url: '/check',
-      data: {
-             'status'  : url_check
-            },
-      success: function(data) {
-        resolve(data) // Resolve promise and go to then()
-      },
-      error: function(err) {
-        reject(err) // Reject the promise and go to catch()
-      }
-    });
-  });
-}
-/////////////////////////////////////////////
-///////////////////////////////////////////////
-function valid()
-{
-    console.log("VALID URL")
-    sessionStorage.setItem("url1", url1);
-    sessionStorage.setItem("url2", url2);
-    sessionStorage.setItem("status", "valid");
-}
-function invalid()
-{
-    sessionStorage.setItem("status", "invalid");
-    location.href = 'https:\\www.google.com'
-}
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-var queryString = decodeURIComponent(window.location.search); //parsing 
+
+      var queryString = decodeURIComponent(window.location.search); //parsing 
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
-      var check_tv="";
+    
       var url1 = (queries[0]);
       var url2 = (queries[1]);
-      console.log("url1 from url: " + url1);
-      console.log("url2 from url: " + url2);
+      console.log("INDEX URL1: " + url1);
+      console.log("INDEX URL2: " + url2);
       
       sessionStorage.clear();
       
-      check_tv= url1+".agni.secondlife.io:"+url2+"?check";
+      var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
       
-      post(check_tv, "")
-           
+      var return_url=url1+"&"+url2
       
-      $("#user").text(check_tv)
-      
-      
+      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
 
-      console.log("TV_URL: " + check_tv);
+      // CLEAR URL ///
+      var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
+      ///////////////
+    
+      console.log("TV-URL: " + check_tv);
+
+
+
+
+///////////////////////////////////////////////////
            
     
 
 
-         //  checkHash(password)
+    
      
 //////
 /*
@@ -654,24 +610,24 @@ function sendUrl(mode){
       
       // if(mode==="radios")   {ip_send();}
 
-      if(mode==="radios")   location.href = './radios-menu?main&0';
-       if(mode==="music")    location.href = './music-menu?main&0';
-       if(mode==="movies")   location.href = './movies-menu?main&0';
-       if(mode==="sl")       location.href = './sl/details?main&0';
+      if(mode==="radios")   location.href = './radios-menu?' + return_url;
+       if(mode==="music")    location.href = './music-menu?' + return_url;
+       if(mode==="movies")   location.href = './movies-menu?' + return_url;
+       if(mode==="sl")       location.href = './sl/details';
        if(mode==="youtube")  location.href = './youtube/yt?main&0';
-       if(mode==="users")    location.href = './php/set/slide_check?main&0'; 
-       if(mode==="browsers") location.href = './browsers?main&0';
-       if(mode==="xxx")      location.href = './xxx-check?main&0';
+       if(mode==="flickr")    location.href = './flickr'; 
+       if(mode==="browsers") location.href = './browsers';
+       if(mode==="xxx")      location.href = './xxx-check';
        if(mode==="arcade")   location.href = './games/arcade-games/arcade-games?main&0';
-       if(mode==="games")    location.href = './games-menu?main&0';
+       if(mode==="games")    location.href = './games-menu';
        if(mode==="clip")     location.href = './games/clip-games/clip-games?main&0';
      
       
-       if(mode==="twitter")   location.href = './sltwiter/sltwiter?main&0';
-       if(mode==="scopit")   location.href = './scopit/scopit?main&0';
-       if(mode==="help")   location.href = './help?main&0';
+       if(mode==="twitter")   location.href = './sltwiter/sltwiter';
+       if(mode==="scopit")   location.href = './scopit/scopit';
+       if(mode==="help")   location.href = './help';
 
-       if(mode==="share")   location.href = './share-menu?main&0';
+       if(mode==="share")   location.href = './share-menu';
      
        
        

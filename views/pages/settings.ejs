@@ -10,7 +10,7 @@
 <style>
 
 body{
-       background-image: url('https://images.wallpaperscraft.com/image/single/cyclist_minimalism_sky_128078_1280x720.jpg');
+       background-image: url('https://www.zastavki.com/pictures/1280x720/2014/Backgrounds_Black_wallpaper_with_red_abstraction_078603_26.jpg');
      // background-image: radial-gradient( circle farthest-corner at 10% 20%,  rgba(0,52,55,1) 0.1%, rgba(0,14,50,1) 90.2% );
 } 
 
@@ -381,6 +381,13 @@ cursor:pointer;
          var url1 = sessionStorage.getItem("url1");
          var url2 = sessionStorage.getItem("url2");
          var return_url=url1+"&"+url2
+
+         // CLEAR URL ///
+       var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
          
          var tv_url= url1+".agni.secondlife.io:"+url2;
 
@@ -482,22 +489,7 @@ function post(url){
 
        var x=  tv_url+'?WEB_OFF:'+value;
    
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: { 
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+       post(x);
 }
 // FUNÇAO PARA SCR ALPHA   //////////////////////////////////////////////////////////
   var value1=0.5;
@@ -516,22 +508,7 @@ $.ajax({
 
        var x=  tv_url+'?SCR_OFF:'+value1;
    
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: { 
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+       post(x);
 }
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // LE OS UUIDS DO FICHEIRO DE TEXTO uuids.txt PARA O ARRAY PICS, CALCULA TAMANHO, ESCOLHE XPICS ALEATORIOS ///////////////////////////    
@@ -576,23 +553,7 @@ var pics = new Array();
             var x=  tv_url +'?slidetx:'+uuid;
 
     
-$.ajax({
-    url: x,
-    headers: {
-        'Content-Type': 'application/x-www-form-urlencoded'
-    },
-    type: "GET", /* or type:"GET" or type:"PUT" */
-    dataType: "json",
-    data: {
-      
-    },
-    success: function (result) {
-        console.log(result);
-    },
-    error: function () {
-        console.log("error");
-    }
-});
+            post(x);
 }
 
 </script>

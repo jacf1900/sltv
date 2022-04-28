@@ -98,7 +98,16 @@ cursor:pointer;
 
     <script type="text/javascript" src="https://hosted.muses.org/mrp.js"></script>
     <script type="text/javascript">
-      
+    //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+    var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2  
+         
+     
     /////////////////////////////////////////////////////////////////////////////////
     // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
       var queryString = decodeURIComponent(window.location.search); //parsing 
@@ -108,7 +117,13 @@ cursor:pointer;
         
       var url_link=(queries[0]); // GET THE RADIO LINK FROM THE URL
       var station_name=(queries[1]); // GET THE RADIO NAME FROM THE URL
-  
+
+        // CLEAR URL ///
+        var uri = window.location.toString();
+      if (uri.indexOf("?") > 0) {
+         var clean_uri = uri.substring(0, uri.indexOf("?"));
+         window.history.replaceState({}, document.title, clean_uri);
+      }
   
     MRP.insert({
     'url':url_link,
@@ -133,7 +148,7 @@ cursor:pointer;
        
        <script>
 function goBack() {
-                       window.location.href = './sl-radio'; 
+                       window.location.href = './sl-radio?' + return_url; 
 }
 
      $('#title').html(station_name);
@@ -141,12 +156,6 @@ function goBack() {
      
 
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
        
        
       
