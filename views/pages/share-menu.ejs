@@ -4,6 +4,8 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./js/myScripts.js"></script>
+
 
 </head>
 
@@ -243,7 +245,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                           //     console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -254,7 +256,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-              // console.log(backPic);                 
+                           
                                            mode="text";
                                            colorChange();
                                            
@@ -283,23 +285,15 @@ function readIndex(){
 });
  }  
    
-   function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
 </script>
 
 </body>

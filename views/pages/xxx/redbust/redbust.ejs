@@ -363,7 +363,35 @@ img{
       
 
          <script>
-
+ /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+ //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2    
+       
+////////////////////////////////////////////////////////////////////////////////     
+function goBack() {
+                       window.location.href = './../../xxx-index?'+return_url; 
+}
+////////////////////////////////////////////////////////////////////////////////  
+function pageTop(){
+                        $('#main').animate({scrollTop: '0px'}, 2000);
+}
+////////////////////////////////////////////////////////////////////////////////  
+function pageBot(){
+                        $('#main').animate({scrollTop: 50000}, 2000);
+}
+////////////////////////////////////////////////////////////////////////////////  
+////////////////////////////////////////////////////////////////////////////////            
 
 function size1(){
                    galFlag=2;
@@ -473,20 +501,7 @@ function addSearchBtns(topic) {
 
 
 
-////////////////////////////////////////////////////////////////////////////////     
-function goBack() {
-                       window.location.href = './../../xxx-index'; 
-}
-////////////////////////////////////////////////////////////////////////////////  
-function pageTop(){
-                        $('#main').animate({scrollTop: '0px'}, 2000);
-}
-////////////////////////////////////////////////////////////////////////////////  
-function pageBot(){
-                        $('#main').animate({scrollTop: 50000}, 2000);
-}
-////////////////////////////////////////////////////////////////////////////////  
-////////////////////////////////////////////////////////////////////////////////  
+
 
 function readGallery(url){
                     
@@ -718,7 +733,7 @@ function readVids(txt) {
                                    .then(data => {
                                                  //   console.log(data);
                                                      videos = JSON.parse(data);
-                                                   console.log(data);
+                                                  // console.log(data);
                                          proc(videos);
                                           
                                          
@@ -773,7 +788,7 @@ function proc(videos)
                                         coment=item.comdesc;
                                         link=item.link;
                                         date=item.date;
-                                        console.log("IMA: "+ image)
+                                      
                                           
                       if(galFlag===0)   title=title.substring(0,44);      
 
@@ -830,22 +845,7 @@ function proc(videos)
                                      $('a').hide();
 }
 
- /////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-      var queryString = decodeURIComponent(window.location.search); //parsing 
-      queryString = queryString.substring(1); 
-      var queries = queryString.split("&"); 
-    
-      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-       
-       // Store
-        //  sessionStorage.setItem("pic", pic);
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
 
- 
-        document.body.style.backgroundImage = "url("+pic+")";      
  ///////////////////////////////////////////////////////////////////////////////
 
  const colorChange = () => {
@@ -862,11 +862,7 @@ function proc(videos)
                      
   }
    
-    console.log(`${getHSL()} `);
-    
-    
-   
-    
+  
    
 };
 
@@ -889,7 +885,7 @@ function readIndex(){
                          fetch('./../../colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                             //   console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -900,7 +896,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-               console.log(backPic);                 
+                          
                                            mode="text";
                                            colorChange();
                                            

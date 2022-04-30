@@ -4,6 +4,8 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./../js/myScripts.js"></script>
+
 
 
 
@@ -182,21 +184,49 @@ hr.ldw{
 
 function sendUrl(mode){
          
-         if(mode==="xvideos")     location.href='./xvid/xvid?'+backPic+'&'+'main'+'&'+'A';
-         if(mode==="eporner")     location.href='./xxx/eporner/eporner?'+backPic+'&'+'main'+'&'+'A';
-         if(mode==="eroticMovies")     location.href='./xxx/eroticMovies/erotic-movies?'+backPic+'&'+'main'+'&'+'A';
+         if(mode==="xvideos")     location.href='./xvid/xvid?main'+'&'+'A';
+         if(mode==="eporner")     location.href='./xxx/eporner/eporner?main'+'&'+'A';
+         if(mode==="eroticMovies")     location.href='./xxx/eroticMovies/erotic-movies?main'+'&'+'A';
          if(mode==="xeMovies")     location.href='./movies/xemovie/xemovie?'+backPic+'&'+'main'+'&'+'A';
 }
 
 function back(){
     
-       location.href = "./";
+       location.href = "./?"+return_url;
        
   }
 
+ //// Retrieve
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
+///////////////////////////////////////////////////////////////////////////////  
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
-///////////////////////////////////////////////////////////////////////////////               
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var url1 = (queries[0]);
+      var url2 = (queries[1]);
+   //   console.log("INDEX URL1: " + url1);
+   //   console.log("INDEX URL2: " + url2);
+      
+          
+      var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
+      
+      var return_url=url1+"&"+url2
+      
+      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
+
+      clear_url();
+               
 /////////////////////////////////////////////
 
 const colorChange = () => {
@@ -224,7 +254,7 @@ const getHSL = () => {
 };
  ///////////////////////////////////////////////////////////////
  
- readIndex();
+readIndex();
 
 var backPic;
 var hue;
@@ -235,12 +265,9 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                              //  console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
-                                             
-                                     
-           
-                                     
+                                       
                                           
                                        backPic=((data.pic));
                                            hue =   data.text_hue;
@@ -277,26 +304,15 @@ function readIndex(){
 });
  }         
 
-   function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }          
-      
- 
- 
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
 </script>
 
 </body>

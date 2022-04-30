@@ -159,33 +159,33 @@ hr.ldw{
 <div class="conteiner">
   
  
-<a  id="music01"  onClick="reply_click(); sendUrl('concerts');" class="btn">Live Concerts</a>  
-<a  id="music02"  onClick="reply_click();sendUrl('full');" class="btn first">Full Albuns</a>  
+<a  id="music01" onClick="reply_click(); sendUrl('concerts');" class="btn">Live Concerts</a>  
+<a  id="music02" onClick="reply_click(); sendUrl('full');" class="btn first">Full Albuns</a>  
 
-<a  id="music03" style="width:454px;margin-right:0px;" onClick="reply_click();sendUrl('blues');" class="btn first">Blues</a> 
-<a  id="music04" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('blues_list')" class="btn first" >Lists</a>
+<a  id="music03" onClick="reply_click(); sendUrl('blues');" style="width:454px;margin-right:0px;" class="btn first">Blues</a> 
+<a  id="music04" onClick="reply_click(); sendUrl('blues_list')" style="width:120px;margin-left:0px;" class="btn first" >Lists</a>
 
-<a  id="music05" style="width:454px;margin-right:0px;" onClick="reply_click();sendUrl('jazz');" class="btn first">Jazz</a> 
-<a  id="music06" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('jazz_list')" class="btn first" >Lists</a>
+<a  id="music05" onClick="reply_click(); sendUrl('jazz');" style="width:454px;margin-right:0px;" class="btn first">Jazz</a> 
+<a  id="music06" onClick="reply_click(); sendUrl('jazz_list')" style="width:120px;margin-left:0px;" class="btn first" >Lists</a>
     
-<a  id="music07" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('classic')" class="btn first">Classic Music</a> 
-<a  id="music08" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('classic_list')" class="btn first">Lists</a>
+<a  id="music07" onClick="reply_click(); sendUrl('classic')" style="width:454px;margin-right:0px;" class="btn first">Classic Music</a> 
+<a  id="music08" onClick="reply_click(); sendUrl('classic_list')" style="width:120px;margin-left:0px;" class="btn first">Lists</a>
 
-<a  id="music09" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('relax')" class="btn first">Relax Music</a> 
-<a  id="music10" style="width:120px;margin-left:0px;"onClick="reply_click(); sendUrl('relax_list')" class="btn first">Lists</a>
+<a  id="music09" onClick="reply_click(); sendUrl('relax')" style="width:454px;margin-right:0px;" class="btn first">Relax Music</a> 
+<a  id="music10" onClick="reply_click(); sendUrl('relax_list')" style="width:120px;margin-left:0px;" class="btn first">Lists</a>
 
-<a  id="music11"  onClick="reply_click();sendUrl('love');" class="btn first">Love Songs</a> 
-<a  id="music12"  onClick="reply_click();sendUrl('slowrock');" class="btn first">Slow Rock</a> 
-<a  id="music13"  onClick="reply_click();sendUrl('rap');" class="btn first">RAP Fight</a> 
+<a  id="music11" onClick="reply_click();sendUrl('love');" class="btn first">Love Songs</a> 
+<a  id="music12" onClick="reply_click();sendUrl('slowrock');" class="btn first">Slow Rock</a> 
+<a  id="music13" onClick="reply_click();sendUrl('rap');" class="btn first">RAP Fight</a> 
 
-<a  id="music14" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('pmb')" class="btn first">PMB Music</a> 
-<a  id="music15" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('pmb_list')" class="btn first">Lists</a>
+<a  id="music14" onClick="reply_click(); sendUrl('pmb')" style="width:454px;margin-right:0px;" class="btn first">PMB Music</a> 
+<a  id="music15" onClick="reply_click(); sendUrl('pmb_list')" style="width:120px;margin-left:0px;" class="btn first">Lists</a>
 
-<a  id="music16" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('boiler')" class="btn first">Boiler Room</a> 
-<a  id="music17" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('boiler_list')" class="btn first">Lists</a>
+<a  id="music16" onClick="reply_click(); sendUrl('boiler')" style="width:454px;margin-right:0px;" class="btn first">Boiler Room</a> 
+<a  id="music17" onClick="reply_click(); sendUrl('boiler_list')" style="width:120px;margin-left:0px;" class="btn first">Lists</a>
 
-<a  id="music18" style="width:454px;margin-right:0px;" onClick="reply_click(); sendUrl('majestic')" class="btn first">Majestic Casual</a> 
-<a  id="music19" style="width:120px;margin-left:0px;" onClick="reply_click(); sendUrl('majestic_list')" class="btn first">Lists</a>
+<a  id="music18" onClick="reply_click(); sendUrl('majestic')" style="width:454px;margin-right:0px;" class="btn first">Majestic Casual</a> 
+<a  id="music19" onClick="reply_click(); sendUrl('majestic_list')" style="width:120px;margin-left:0px;" class="btn first">Lists</a>
 
 
 
@@ -304,7 +304,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                              //  console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -315,7 +315,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-               console.log(backPic);                 
+                            
                                            mode="text";
                                            colorChange();
                                            
@@ -344,23 +344,15 @@ function readIndex(){
 });
  }  
    
-   function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
 </script>
 
 </body>

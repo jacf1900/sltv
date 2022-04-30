@@ -395,27 +395,24 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 <body >
 
 
-<div>
-   <p id='title' >MAIN MENU</p> 
-</div>
+<div><p id='title' >MAIN MENU</p></div>
 
 
 <div id="main" onmouseenter="resetScroll();">
             
-            <a id="main2"  onClick="reply_click();  sendUrl('radios');"   class="btn" >RADIOS</a>         
-            <a id="main3"  onClick="reply_click();  sendUrl('music');"    class="btn" >MUSIC</a>
-            <a id="main4"  onClick="reply_click();  sendUrl('movies');"   class="btn" >MOVIES</a>
-            <a id="main6"  onClick="reply_click();  sendUrl('youtube');"  class="btn" >YOUTUBE</a>
-            <a id="main5"  onClick="reply_click();  sendUrl('sl');"       class="btn" >SECOND LIFE</a>
-            <a id="main7"  onClick="reply_click();  sendUrl('flickr');"   class="btn" >FLICKR</a>
-            <a id="main9"  onClick="reply_click();  sendUrl('browsers');" class="btn" >BROWSERS</a>
-            <a id="main10" onClick="reply_click();  sendUrl('xxx');"      class="btn" >XXX</a>
-            <a id="main1"  onClick="reply_click();  sendUrl('share');"    class="btn" >PARTY SHARE</a>
-            <a id="main8"  onClick="reply_click();  sendUrl('clip');"     class="btn" >CLIP GAMES</a> 
-       <!--     <a id="main11" onClick="reply_click();  sendUrl('arcade');"     class="btn" >ARCADE GAMES</a>  -->
-            <a id="main12" onClick="reply_click();  sendUrl('games');"     class="btn" >HTML GAMES</a>
+        <a id="main01" onClick="reply_click();  sendUrl('radios');"   class="btn" >RADIOS</a>         
+        <a id="main02" onClick="reply_click();  sendUrl('music');"    class="btn" >MUSIC</a>
+        <a id="main03" onClick="reply_click();  sendUrl('movies');"   class="btn" >MOVIES</a>
+        <a id="main04" onClick="reply_click();  sendUrl('youtube');"  class="btn" >YOUTUBE</a>
+        <a id="main05" onClick="reply_click();  sendUrl('sl');"       class="btn" >SECOND LIFE</a>
+        <a id="main06" onClick="reply_click();  sendUrl('flickr');"   class="btn" >FLICKR</a>
+        <a id="main07" onClick="reply_click();  sendUrl('browsers');" class="btn" >BROWSERS</a>
+        <a id="main08" onClick="reply_click();  sendUrl('xxx');"      class="btn" >XXX</a>
+        <a id="main09" onClick="reply_click();  sendUrl('share');"    class="btn" >PARTY SHARE</a>
+        <a id="main10" onClick="reply_click();  sendUrl('clip');"     class="btn" >CLIP GAMES</a> 
+        <a id="main11" onClick="reply_click();  sendUrl('games');"    class="btn" >HTML GAMES</a>
       
-    <!-- <div id="user">aa</div> -->
+     <!--   <a id="main11" onClick="reply_click();  sendUrl('arcade');"     class="btn" >ARCADE GAMES</a>  -->
  
  
  <div id="vers" class="clock" style="color:transparent; position:fixed;top:540px;left:1100px;z-index:100000;">WebTv v3.8</div>
@@ -432,11 +429,11 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
   
 <div id="footer" >
 
-            <a id="main13" style="width:250px;"onClick="reply_click(); sendUrl('twitter');"  class="btn ft" >SL Twitter News</a> 
-            <a id="main14" style="width:250px;"onClick="reply_click(); sendUrl('scopit');"  class="btn ft" >Group Gifts</a>    
-            <a id="main15" style="width:250px;"onClick="reply_click(); sendUrl('help');"  class="btn ft" >Setup / Help</a>
+        <a id="main16" style="width:250px;" onClick="reply_click(); sendUrl('twitter');"  class="btn ft" >SL Twitter News</a> 
+        <a id="main17" style="width:250px;" onClick="reply_click(); sendUrl('scopit');"  class="btn ft" >Group Gifts</a>    
+        <a id="main18" style="width:250px;" onClick="reply_click(); sendUrl('help');"  class="btn ft" >Setup / Help</a>
             
-            <a id="main16" style="width:250px;"onclick="reload()" class="btn ft" >Set Background</a> 
+        <a id="main19" style="width:250px;"onclick="reload()" class="btn ft" >Set Background</a> 
 
             <div id="up" onclick= "reload('dw')" class="btn ft" >dw</div> 
             <div id="dw" onclick= "reload('up')" class="btn ft" >up</div> 
@@ -501,8 +498,8 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
     
       var url1 = (queries[0]);
       var url2 = (queries[1]);
-      console.log("INDEX URL1: " + url1);
-      console.log("INDEX URL2: " + url2);
+     // console.log("INDEX URL1: " + url1);
+     // console.log("INDEX URL2: " + url2);
       
       sessionStorage.clear();
       
@@ -520,67 +517,26 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
       }
       ///////////////
     
-      console.log("TV-URL: " + check_tv);
+     // console.log("TV-URL: " + check_tv);
 
 
 
 
-///////////////////////////////////////////////////
-           
-    
-
-
-    
-     
-//////
-/*
-function checkHash(hash){
-           
-         
-           console.log("HASH TO POST: " + hash);
-
-           functABC(hash).then(function(data) {
-   // Run this when your request was successful
-           console.log("RESPOSTA: " + data);
-           if(data==="valid") valid();
-           else invalid();
-      
-        }).catch(function(err) {
-   // Run this when promise was rejected via reject()
-            console.log(err)
-        })
-          
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
 }
-////////////
-function functABC(hash) {
-  
-   return new Promise(function(resolve, reject) {
-   
-     $.ajax({
-       url: '/check_hash',
-       type: 'POST',
-       data: {
-          'hash'  : hash
-         
-          },
-       success: function(data) {
-         resolve(data) // Resolve promise and go to then()
-       },
-       error: function(err) {
-         reject(err) // Reject the promise and go to catch()
-       }
-     });
-   });
- }
- */
-/////////////////////////////////////////////
-
 
 ////////////////////////////////////////////////////////////////////////////////////////////
 
-$("#main16").mouseenter(function(){
+$("#main19").mouseenter(function(){
     // console.log("inside");
-     $("#main16").css("visibility", "hidden");
+     $("#main19").css("visibility", "hidden");
      $("#up").css("visibility", "visible");
      $("#dw").css("visibility", "visible");
   
@@ -588,13 +544,13 @@ $("#main16").mouseenter(function(){
 });
 $("#up").mouseleave(function(){
    //  console.log("inside");
-     $("#main16").css("visibility", "visible");
+     $("#main19").css("visibility", "visible");
      $("#up").css("visibility", "hidden");
      $("#dw").css("visibility", "hidden");
 });
 $("#dw").mouseleave(function(){
      console.log("inside");
-     $("#main16").css("visibility", "visible");
+     $("#main19").css("visibility", "visible");
      $("#up").css("visibility", "hidden");
      $("#dw").css("visibility", "hidden");
 });
@@ -610,24 +566,24 @@ function sendUrl(mode){
       
       // if(mode==="radios")   {ip_send();}
 
-      if(mode==="radios")   location.href = './radios-menu?' + return_url;
+       if(mode==="radios")   location.href = './radios-menu?' + return_url;
        if(mode==="music")    location.href = './music-menu?' + return_url;
        if(mode==="movies")   location.href = './movies-menu?' + return_url;
        if(mode==="sl")       location.href = './sl/details';
        if(mode==="youtube")  location.href = './youtube/yt?main&0';
-       if(mode==="flickr")    location.href = './flickr'; 
+       if(mode==="flickr")   location.href = './flickr'; 
        if(mode==="browsers") location.href = './browsers';
        if(mode==="xxx")      location.href = './xxx-check';
-       if(mode==="arcade")   location.href = './games/arcade-games/arcade-games?main&0';
-       if(mode==="games")    location.href = './games-menu';
+       if(mode==="share")    location.href = './share-menu';
        if(mode==="clip")     location.href = './games/clip-games/clip-games?main&0';
-     
-      
-       if(mode==="twitter")   location.href = './sltwiter/sltwiter';
-       if(mode==="scopit")   location.href = './scopit/scopit';
-       if(mode==="help")   location.href = './help';
+       if(mode==="games")    location.href = './games-menu';
+       if(mode==="arcade")   location.href = './games/arcade-games/arcade-games?main&0';
 
-       if(mode==="share")   location.href = './share-menu';
+       if(mode==="twitter")  location.href = './sltwiter/sltwiter';
+       if(mode==="scopit")   location.href = './scopit/scopit';
+       if(mode==="help")     location.href = './help';
+
+       
      
        
        
@@ -637,29 +593,6 @@ function sendUrl(mode){
        
 
 }
-// SEND CLICK COUNTER ///////////////////////////////////////////////////////////////////////
-function reply_click(){
-
-    /*
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        
-                         }
-                         });
-    */                     
- }
-
-
 
 
 // SAVE THE COLOR OPTIONS ///////////////////////////////////////////////////////////////////
@@ -936,9 +869,7 @@ const main = () => {
     
 };
 
-   //document.addEventListener('DOMContentLoaded', main);
-
-
+  
 /////////////////////////////////////////////////////////////////////////
 
 
@@ -1094,7 +1025,7 @@ function load(){
                   fetch('./array.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                             //   console.log(JSON.parse(data));
                                                  dat=(JSON.parse(data));
                                                  
                                                   sessionStorage.setItem("pic", backPic);

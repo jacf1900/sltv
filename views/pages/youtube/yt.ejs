@@ -7,6 +7,7 @@
 
 <title>Youtube Menu</title>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="./../js/myScripts.js"></script>
 
 	
 	
@@ -1483,14 +1484,16 @@ function rename(txt, mode){
       var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
       var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-     
+     clear_url();
 
-console.log("FROM: " + from);
-console.log("SCROOL: " + scroll);
+      console.log("FROM: " + from);
+      console.log("SCROOL: " + scroll);
+
+
 
  //// Retrieve
          
- var pic = sessionStorage.getItem("pic");
+         var pic = sessionStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
          var url1 = sessionStorage.getItem("url1");

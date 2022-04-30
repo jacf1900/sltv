@@ -15,7 +15,7 @@ body{
 } 
 
 #main_header{
-              font: 400 1.6em 'Fira Sans', sans-serif;
+              font: 400 3.0em 'Fira Sans', sans-serif;
               line-height: 50%;
               color:orange;
 }
@@ -64,12 +64,12 @@ p{
   border: 2px solid #ffa260;
 }
 .conteiner1 a {
-  display: block;
-  font-size: 25px;
+  display: inline-block;
+  font-size: 23px;
   border: 2px solid #ffa260;
   color: white;
   text-decoration: none;
-  margin: 10px;
+  margin: 5px;
   padding: 5px;
 }
 .conteiner2 a {
@@ -267,7 +267,7 @@ cursor:pointer;
   <h1 id='main_header'>WebTV -<code> </code>- Settings Menu</h1>
 </div>
 <div id="msg">
-<p style="position:fixed; top:55px;color:yellow; font-size:21px;"> if settings stop to work means that your connection to the settings server was lost, please turn the TV off and on again to reconnect</p>
+<p style="position:fixed; top:55px;left:200px;color:yellow; font-size:21px;"> on screen settings are to working, please click the right frame button to get a sl Hud</p>
 </div>                       
 
 <div id="scr1">
@@ -309,14 +309,21 @@ cursor:pointer;
   <div class="conteiner1">
   <p> Frame Textures </p>
  
-<a  onclick="texture('14c859c9-b22a-d4b0-2ee5-f17b6edacd70')" class="btn">Texture 1</a>
-<a  onclick="texture('5b76a72b-fcbb-83e5-6fe2-7cbb3d128601')" class="btn">Texture 2</a> 
-<a  onclick="texture('23d2f974-8e1a-8c32-f7e3-4f1f18117c50')" class="btn">Texture 3</a>
-<a  onclick="texture('33a30f78-0f71-b4dc-243c-c45a29dd0348')" class="btn">Texture 4</a>   
-<a  onclick="texture('dca8b93b-ee7e-cea0-346f-1e78257c9828')" class="btn">Texture 5</a>
-<a  onclick="texture('c3743161-f03a-9015-b614-f3fe0dc5aaa3')" class="btn">Texture 6</a>   
-<a  onclick="texture('1f0495f2-0251-7ad9-a40f-11f5270f634f')" class="btn">Texture 7</a>
-<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 8</a>
+<a  onclick="texture('14c859c9-b22a-d4b0-2ee5-f17b6edacd70')" class="btn">Texture 01</a>
+<a  onclick="texture('5b76a72b-fcbb-83e5-6fe2-7cbb3d128601')" class="btn">Texture 02</a> 
+<a  onclick="texture('23d2f974-8e1a-8c32-f7e3-4f1f18117c50')" class="btn">Texture 03</a>
+<a  onclick="texture('33a30f78-0f71-b4dc-243c-c45a29dd0348')" class="btn">Texture 04</a>   
+<a  onclick="texture('dca8b93b-ee7e-cea0-346f-1e78257c9828')" class="btn">Texture 05</a>
+<a  onclick="texture('c3743161-f03a-9015-b614-f3fe0dc5aaa3')" class="btn">Texture 06</a>   
+<a  onclick="texture('1f0495f2-0251-7ad9-a40f-11f5270f634f')" class="btn">Texture 07</a>
+<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 08</a>
+<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 09</a>
+<a  onclick="texture('1f0495f2-0251-7ad9-a40f-11f5270f634f')" class="btn">Texture 10</a>
+<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 11</a>
+<a  onclick="texture('6498276f-afae-6ae2-1af8-a2e6a616cdd0')" class="btn">Texture 12</a>
+
+
+
 </div>
 
 <div class="conteiner2">
@@ -514,7 +521,7 @@ function post(url){
 // LE OS UUIDS DO FICHEIRO DE TEXTO uuids.txt PARA O ARRAY PICS, CALCULA TAMANHO, ESCOLHE XPICS ALEATORIOS ///////////////////////////    
 var pics_len;
 var pics = new Array();
-    $.get('./php/set/backgrounds.txt', function(data){
+    $.get('./pic_uuids.txt', function(data){
             pics = data.split('\n');
             console.log(pics);
             pics_len=pics.length; 
@@ -548,10 +555,7 @@ var pics = new Array();
             }
 
 
-
-
             var x=  tv_url +'?slidetx:'+uuid;
-
     
             post(x);
 }

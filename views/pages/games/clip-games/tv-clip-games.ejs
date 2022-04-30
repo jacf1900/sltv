@@ -5,6 +5,7 @@
 
   
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <script src="./../../js/myScripts.js"></script>
 
  <style>
 
@@ -253,7 +254,7 @@ p{
           
         
         
-        <button   id='menuBut' onclick="location.href = './../../';" class="btn">Back to Main Menu</button>    
+        <button   id='menuBut' onclick="location.href = './../../?'+return_url;" class="btn">Back to Main Menu</button>    
         <button   id='backBut' onclick="goBack()" class="btn">Back to Games Menu</button>
         </div>
         
@@ -277,21 +278,23 @@ el1.onmouseover = function() {
          //   document.getElementById('header').style.visibility= "visible";
 }
 
-var el2 = document.getElementById('header2');
-el2.onmouseover = function() {
-    goBack();
+
+var el = document.getElementById('header2');
+el.onclick = function() {
+
             document.getElementById('header').style.visibility= "visible";
 }
 
-var el = document.getElementById('header');
-el.onclick = function() {
-
-            document.getElementById('header').style.visibility= "hidden";
-}
 
 
-
-
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2  
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 var queryString = decodeURIComponent(window.location.search); //parsing
@@ -309,6 +312,8 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       console.log("Id lenght: " + id_length);
        list_id=video_id;
       
+       clear_url();
+
        console.log("NAME: " + roomName)
   if(roomName != 'noname')
     {
@@ -319,7 +324,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 /////////////////////////////////////////////////////////////////////////////
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
-                     window.open("./clip-games?"+pic+"&player&"+scroll,"_self");
+                     window.open("./clip-games?player&"+scroll,"_self");
 }
 
        

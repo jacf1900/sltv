@@ -156,8 +156,8 @@ hr.ldw{
 
 <div class="conteiner">
             
-  <a  id="SlRadios"   onClick="sendUrl('sl')" class="btn first">Second Life Radios</a>  
-  <a  id="WoRadios"   onClick="sendUrl('inter')" class="btn first">World Radios</a>  
+  <a  id="SlRadios"   onClick="reply_click(); sendUrl('sl')" class="btn first">Second Life Radios</a>  
+  <a  id="WoRadios"   onClick="reply_click(); sendUrl('inter')" class="btn first">World Radios</a>  
   
   <a id="back" onClick="sendUrl('back')" class="btn" >Back to Main Menu</a>
 
@@ -251,7 +251,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                               // console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -262,7 +262,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-               console.log(backPic);                 
+                          
                                            mode="text";
                                            colorChange();
                                            
@@ -291,23 +291,15 @@ function readIndex(){
 });
  }         
       
- function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
     
 </script>
 

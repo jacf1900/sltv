@@ -212,7 +212,7 @@ const getHSL = () => {
 };
  ///////////////////////////////////////////////////////////////
  
- readIndex();
+readIndex();
 
 var backPic;
 var hue;
@@ -223,12 +223,9 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                             //   console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
-                                     
-           
-                                     
                                           
                                        backPic=((data.pic));
                                            hue =   data.text_hue;
@@ -263,23 +260,15 @@ function readIndex(){
 });
  }         
       
- function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
     
 </script>
 

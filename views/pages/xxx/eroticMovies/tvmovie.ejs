@@ -2,6 +2,7 @@
 
 <head>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<script src="./../../js/myScripts.js"></script>
 
 <script>if(!window.xv){window.xv={};}window.xv.conf={};</script>
 
@@ -238,7 +239,7 @@ img{
 <p  id="l3" class="txt"> ( click the screen to hide the instruction  ) <p>    
 <p  id="l4" class="txt"> ( click the screen to hide the instruction  ) <p>    
 
-<button   id='menuBut' onclick="location.href = './../../xxx-index';" class="btn">MAIN MENU</button>    
+<button   id='menuBut' onclick="location.href = './../../xxx-index?'+return_url;" class="btn">MAIN MENU</button>    
 <button   id='backBut' onclick="goBack()" class="btn">BACK</button>
 </div>
 
@@ -276,6 +277,14 @@ el.onclick = function() {
 
 
 
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
@@ -285,16 +294,17 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 
 
        video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
-       console.log("VideoId no player: "+video_id);
+     //  console.log("VideoId no player: "+video_id);
    var pic=(queries[3]);  // GET THE LIST ID FROM THE URL   WWW//....?VIDEO_ID&VIDEO_LIST
-   var scroll=(queries[4]);
-   var roomName=(queries[5]);
+   var scroll=(queries[3]);
+   var roomName=(queries[4]);
      
-      var id_length=video_id.length;
-      console.log("SCROLL: " + scroll);
+       clear_url()  
+     // console.log("SCROLL: " + scroll);
        list_id=video_id;
       
-       console.log("NAME: " + roomName)
+          
+      // console.log("NAME: " + roomName)
   if(roomName != 'noname')
     {
       room=roomName;
@@ -304,7 +314,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 /////////////////////////////////////////////////////////////////////////////
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
-                     window.open("./erotic-movies?"+pic+"&player&"+scroll,"_self");
+                     window.open("./erotic-movies?player&"+scroll,"_self");
 }
 
        

@@ -184,16 +184,16 @@ hr.ldw{
     <a  id="slrad19"  onClick="reply_click()" href='./sl_radio_player?http://heartbeatz.fm:8008/;&Hypnotic Romance'class="btn first">Hypnotic Romance</a>  
     <a  id="slrad20"  onClick="reply_click()" href='./sl_radio_player?http://steampunk.radioriel.org&Galerie des Machines'class="btn first">Galerie des Machines</a>  
   
-    <a  id="slrad31"  onClick="reply_click()" href='./sl_radio_player?http://quartz.virtualradio.co.za:8004/stream&End of Days Club'class="btn first">End of Days Club</a>  
-    <a  id="slrad32"  onClick="reply_click()" href='./sl_radio_player?http://144.217.49.251/stream1&Rocca Sorrentina'class="btn first">Rocca Sorrentina</a>  
-    <a  id="slrad33"  onClick="reply_click()" href='./sl_radio_player?http://88.198.70.10:8001/;&Amara'class="btn first">Amara</a>  
-    <a  id="slrad34"  onClick="reply_click()" href='./sl_radio_player?http://pstnet5.shoutcastnet.com:50180/stream&Waterfalls'class="btn first">Waterfalls</a>  
-    <a  id="slrad35"  onClick="reply_click()" href='./sl_radio_player?http://185.33.22.15:11025&Tag Dance Club'class="btn first">Tag Dance Club</a>  
-    <a  id="slrad36"  onClick="reply_click()" href='./sl_radio_player?https://whmsonic.playerfullhd.com/9986/stream&TANGO with NOTTOO'class="btn first">TANGO with NOTTOO</a>  
-    <a  id="slrad37"  onClick="reply_click()" href='./sl_radio_player?http://199.180.75.118:80/stream&Grand Canyon 'class="btn first">Grand Canyon South</a>  
-    <a  id="slrad38"  onClick="reply_click()" href='./sl_radio_player?http://199.180.72.2:8015/stream& West Egg 'class="btn first"> West Egg</a>  
-    <a  id="slrad39"  onClick="reply_click()" href='./sl_radio_player?http://mandara.sakura.ne.jp/Tempura-simstream77779.mp3&Japan tempura 'class="btn first">Japan tempura</a>  
-    <a  id="slrad40"  onClick="reply_click()" href='./sl_radio_player?https://streamingp.shoutcast.com/hotmixradio-golds-128.mp3&Old French 'class="btn first">Old French</a>  
+    <a  id="slrad21"  onClick="reply_click()" href='./sl_radio_player?http://quartz.virtualradio.co.za:8004/stream&End of Days Club'class="btn first">End of Days Club</a>  
+    <a  id="slrad22"  onClick="reply_click()" href='./sl_radio_player?http://144.217.49.251/stream1&Rocca Sorrentina'class="btn first">Rocca Sorrentina</a>  
+    <a  id="slrad23"  onClick="reply_click()" href='./sl_radio_player?http://88.198.70.10:8001/;&Amara'class="btn first">Amara</a>  
+    <a  id="slrad24"  onClick="reply_click()" href='./sl_radio_player?http://pstnet5.shoutcastnet.com:50180/stream&Waterfalls'class="btn first">Waterfalls</a>  
+    <a  id="slrad25"  onClick="reply_click()" href='./sl_radio_player?http://185.33.22.15:11025&Tag Dance Club'class="btn first">Tag Dance Club</a>  
+    <a  id="slrad26"  onClick="reply_click()" href='./sl_radio_player?https://whmsonic.playerfullhd.com/9986/stream&TANGO with NOTTOO'class="btn first">TANGO with NOTTOO</a>  
+    <a  id="slrad27"  onClick="reply_click()" href='./sl_radio_player?http://199.180.75.118:80/stream&Grand Canyon 'class="btn first">Grand Canyon South</a>  
+    <a  id="slrad28"  onClick="reply_click()" href='./sl_radio_player?http://199.180.72.2:8015/stream& West Egg 'class="btn first"> West Egg</a>  
+    <a  id="slrad29"  onClick="reply_click()" href='./sl_radio_player?http://mandara.sakura.ne.jp/Tempura-simstream77779.mp3&Japan tempura 'class="btn first">Japan tempura</a>  
+    <a  id="slrad30"  onClick="reply_click()" href='./sl_radio_player?https://streamingp.shoutcast.com/hotmixradio-golds-128.mp3&Old French 'class="btn first">Old French</a>  
 
   
 </div>
@@ -278,7 +278,7 @@ function readIndex(){
                          fetch('./../colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                             //   console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -318,24 +318,15 @@ function readIndex(){
 });
  }         
 
- function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }           
- 
+ ///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
     
 </script>
 

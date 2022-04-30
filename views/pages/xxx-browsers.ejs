@@ -4,7 +4,7 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-<script type="text/javascript" src="./../scripts/myScript.js"></script>
+<script src="./js/myScripts.js"></script>
 </head>
 
 <style>
@@ -53,7 +53,7 @@ body{
         left:315px;
         width:600px;
         padding: 5px;
-        font: 400 1.15em 'Fira Sans', sans-serif;
+        font: 400 1.5em 'Fira Sans', sans-serif;
         cursor:pointer;
        
 }
@@ -204,7 +204,7 @@ img{
 
 <div id="info">after select a external page use the left button to get back to the Tv menu or turn the Tv off and on again</div>
 
-<a id="back" onclick="location.href = './xxx-index';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './xxx-index?'+return_url;" class="btn" >Back to XXX Menu</a>
 
 </div>
 
@@ -212,12 +212,20 @@ img{
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
+ /////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+ //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2    
  
  /////////////////////////////////////////////
 
@@ -267,7 +275,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                            //    console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -278,7 +286,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-               console.log(backPic);                 
+                           
                                            mode="text";
                                            colorChange();
                                            
@@ -309,23 +317,16 @@ function readIndex(){
 });
  }         
 
- function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }     
+ 
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}   
  
        
       

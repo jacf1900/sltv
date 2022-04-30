@@ -7,6 +7,7 @@
 <title>Eporner Menu</title>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="./../../js/myScripts.js"></script>
 	
 
 <style>
@@ -539,24 +540,27 @@ var pageArray=[];
 var dataArray=[];
 var keyApi ='AIzaSyBheJJ58YA7kplGUG3dRg0BZNTW0oM_epI';  // youtube api Key
 
+
+///////////////////////////////////////////////////////////////////////////////////////
+//// Retrieve
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 var queryString = decodeURIComponent(window.location.search); //parsing 
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
     
-      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
-      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
+      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-      var ur="url("+pic+")";
-      console.log(ur)
-      document.body.style.backgroundImage = "url("+pic+")";
-      
-     
-console.log("PIC: " + pic);
-console.log("FROM: " + from);
-console.log("SCROOL: " + scroll);
+      clear_url();
 
        if(scroll != 'user' && scroll !='list') updateFlag=0;
        if(scroll === 'mix') {updateFlag=0;get_Svideos('concerts');}
@@ -567,7 +571,7 @@ console.log("SCROOL: " + scroll);
 // MENU BUTTON GET BACK TO INDEX2.HTML
 function back()
 {
-       window.open("./../../xxx-index", "_self");
+       window.open("./../../xxx-index?"+return_url, "_self");
 }
 
 //////////////////////////
@@ -758,7 +762,7 @@ var proc= function(data, title) {
                         saveTitle(title,numVideos);
                        $('#countInfo').val(numVideos + ' videos found');
            
-                console.log(videos);
+              //  console.log(videos);
               
     
                 $.each(videos, function(i, item){
@@ -1000,12 +1004,12 @@ function readVids(mode) {
                                         proc(videos);
                                     });
 }
-function saveTitle(data,numVideos){  console.log("TITTTTT:" + data)
+function saveTitle(title,numVideos){  
                           $.ajax({
                           type: 'POST',
                           url: '/saveEpornerTitle',
                           data: {
-                                    data:data,
+                                    data:title,
                                     num:numVideos
                                 },
                           });

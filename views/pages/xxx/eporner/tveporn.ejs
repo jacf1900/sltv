@@ -231,7 +231,7 @@ img{
 <p  id="l3" class="txt"> ( click the screen to hide the instruction  ) <p>    
 <p  id="l4" class="txt"> ( click the screen to hide the instruction  ) <p>    
 
-<button   id='menuBut' onclick="location.href = './../../xxx-index';" class="btn">MAIN MENU</button>    
+<button   id='menuBut' onclick="location.href = './../../xxx-index?'+return_url;" class="btn">MAIN MENU</button>    
 <button   id='backBut' onclick="goBack()" class="btn">BACK</button>
 </div>
 
@@ -244,7 +244,14 @@ img{
 
 <script>
 
-
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 
  /////////////////////////////////////////////
 
@@ -297,7 +304,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 /////////////////////////////////////////////////////////////////////////////
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
-                     window.open("./eporner?"+pic+"&player&"+scroll,"_self");
+                     window.open("./eporner?player&"+scroll,"_self");
 }
 
        

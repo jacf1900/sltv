@@ -172,7 +172,7 @@ hr.ldw{
     <a  id="radioIN04"  onClick="reply_click()" href='./br'class="btn first">Brasil Radios</a>  
   <!--  <a  id="radioIN05"  onClick="reply_click()" href='./uk'class="btn first">England Radios</a>  -->
     <a  id="radioIN06"  onClick="reply_click()" href='./fr'class="btn first">France Radios</a>  
-    <a  id="radioIN71"  onClick="reply_click()" href='./it'class="btn first">Italian Radios</a>  
+    <a  id="radioIN07"  onClick="reply_click()" href='./it'class="btn first">Italian Radios</a>  
     <a  id="radioIN08"  onClick="reply_click()" href='./mr'class="btn first">Marroc Radios</a>  
     <a  id="radioIN09"  onClick="reply_click()" href=''class="btn first">---</a>  
     <a  id="radioIN10"  onClick="reply_click()" href=''class="btn first">---</a>  
@@ -259,7 +259,7 @@ function readIndex(){
                          fetch('./../colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                              //  console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -299,23 +299,15 @@ function readIndex(){
 });       
  }
 
- function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }   
+ ///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
 </script>
 
 </body>

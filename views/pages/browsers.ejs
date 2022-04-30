@@ -275,7 +275,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                             //   console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -286,7 +286,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-               console.log(backPic);                 
+                           
                                            mode="text";
                                            colorChange();
                                            

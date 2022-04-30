@@ -1328,14 +1328,33 @@ console.log('client connected id: ' + socket.id);
 });
 
 ////////////////////////////////////////////////////
-app.post('/start', function (req, res) {
+// FUNCTION TO SEND CLICKS  ///////////////////
+app.post('/click_send', function (req, res) {
 
-  var hash=req.body.message;
-  console.log('client connected id: '+ hash);
-  res.render('pages/radios-menu');
-});
+  var db_url=req.body.db_url;
+  var title=req.body.title
+  var id=req.body.id
+
+  db_url=db_url+"?title="+title+"&id="+id
+  console.log('DB URL: '+ db_url);
+
+  request(db_url, function (error, response, html) {
+
+    if (!error && response.statusCode == 200) {
+  
+      console.log('htm: ' + html);
+        res.end('ok')        
+       
+      }
+      else
+      res.end('bad')   
+    });// request end
+ 
+});// post end
+
 
 //////////////////////////////////////////////////
+// FUNCTION TO CHECK THE TV URL  ///////////////////
 app.post('/check', function (req, res) {
 
   var status=req.body.status;
@@ -1354,5 +1373,5 @@ app.post('/check', function (req, res) {
     });// request end
  
 });// post end
-
+///////////////////////////////////////////////////////////////////////
 server.listen(PORT, () => console.log(`Listening on ${ PORT }`));

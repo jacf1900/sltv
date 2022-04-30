@@ -389,19 +389,19 @@
 
                             </div>
                       
-                         <button id='bback'onclick="location.href = './inter-radio';" class="btn" >BACK</button>
+                       <button id='bback'onclick="location.href = './inter-radio?'+return_url;" class="btn" >BACK</button>
             </main>
             
             <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-         console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
-       
-       
+  //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+ var pic = sessionStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = sessionStorage.getItem("url1");
+         var url2 = sessionStorage.getItem("url2");
+         var return_url=url1+"&"+url2
       
  
     
