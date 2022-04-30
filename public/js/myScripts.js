@@ -44,9 +44,9 @@ error: function(err) {
 function valid()
 {
 console.log("VALID URL")
-sessionStorage.setItem("url1", url1);
-sessionStorage.setItem("url2", url2);
-sessionStorage.setItem("status", "valid");
+localStorage.setItem("url1", url1);
+localStorage.setItem("url2", url2);
+localStorage.setItem("status", "valid");
 
 }
 function invalid()
