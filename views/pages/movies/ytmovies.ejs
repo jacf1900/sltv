@@ -7,6 +7,8 @@
 
 <title>Movies Menu</title>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="./../js/myScripts.js"></script>
+  
 
 	
 	
@@ -309,9 +311,9 @@ function get_Svideos(query){
                      
                      if(updateFlag===0){
                          id=query
-                         console.log("IDflag0: " + id)
+                    //     console.log("IDflag0: " + id)
                          txt="./txt/"+id+".txt";
-                         console.log("TXTflag0: " + txt)
+                     //    console.log("TXTflag0: " + txt)
                          readVids(txt,"user");   
                         }   
                         if(updateFlag===1){
@@ -344,7 +346,7 @@ var proc= function(videos, mode) {
                                   
                               $("#output").empty();
           
-                              console.log(videos);
+                            //  console.log(videos);
 
 
           
@@ -461,7 +463,7 @@ if( m1>0 && m2==0 && m3==0) { m1--;img.style.width = "285px";x=0;
 
      
 // if call comes from main set scrool to zero e comes from player set scroll to saved scroll
-console.log("FROM " + from)
+
 
        if(from==="main") {          
                      $('#conteiner').scrollTop(0)
@@ -598,9 +600,9 @@ readVids("./ytube.txt","");
                  //   console.log(data);
                  
                     var videos = JSON.parse(data);
-                    console.log(videos);                 
+                  //  console.log(videos);                 
                     var numVideos = videos.length;
-                    console.log("Numvideos: " + numVideos);
+                  //  console.log("Numvideos: " + numVideos);
        
                  //   videos=videos.items;
        
@@ -613,12 +615,11 @@ readVids("./ytube.txt","");
                  var channelTitle="mix selection"
                  else   
                  channelTitle= videos[0].snippet.channelTitle;
-                    console.log("CHANNEL TITLE: " + channelTitle);
-
+                 
 
             
             
- console.log("MODO: " + mode);
+
 
                      if(mode==="user") $('#infodw').val(numVideos + " videos found");
                      if(mode==="list") $('#infodw').val(numVideos + " lists found");
@@ -628,7 +629,7 @@ readVids("./ytube.txt","");
                      $('#title').show();
            
                
-                     console.log("TXT:" + txt.substring(1));   
+                
                 rename(txt.substring(1),mode);
                 
                 if(mode==="user") { $('#title').val( "Videos of channel:  " + channelTitle);proc(videos, "user");}
@@ -663,32 +664,29 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
       var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-  
-console.log("FROM: " + from);
-console.log("SCROOL: " + scroll);
+      check_browser();
+      clear_url();
+      //console.log("FROM: " + from);
+      //console.log("SCROOL: " + scroll);
 
        if(scroll != 'user' && scroll !='list') updateFlag=0;
-       if(scroll === 'mix') {updateFlag=0;get_Svideos('full concerts');}
+       if(scroll === 'mix') {updateFlag=0;get_Svideos('full+movies+english+-hindi');}
       
        if(scroll==='user') {updateFlag=0;get_Svideos(from);}
        if(scroll==='list') {updateFlag=0;get_Slists(from);}
      
 //// Retrieve
-         
-var pic = sessionStorage.getItem("pic");
+
+     readColors('./../colors.txt');
+
+     var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
 
-          // CLEAR URL ///
-      var uri = window.location.toString();
-      if (uri.indexOf("?") > 0) {
-         var clean_uri = uri.substring(0, uri.indexOf("?"));
-         window.history.replaceState({}, document.title, clean_uri);
-      }
-      ///////////////
+       
 
 /////////////////////////////////////////////////////////////////////////////////
 

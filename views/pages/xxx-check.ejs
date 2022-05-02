@@ -4,6 +4,7 @@
 <head>
 
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <script src="./js/myScripts.js"></script>
 
  <style>
  
@@ -231,12 +232,12 @@ pswd.parentElement.onsubmit = function () {
       var queries = queryString.split("&"); 
     
       //// Retrieve
-         
-      var pic = sessionStorage.getItem("pic");
+      check_browser();
+      var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
         
 ///////////////////////////////////////////////////////////////////////////////        

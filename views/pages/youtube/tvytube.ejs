@@ -330,11 +330,11 @@ function goBack() {
 
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
-var pic = sessionStorage.getItem("pic");
+var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2  
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
@@ -346,13 +346,14 @@ var queryString = decodeURIComponent(window.location.search); //parsing
        video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
       // console.log("VideoId no player: "+video_id);
   
-   var scroll=(queries[1]);
-   var roomName=(queries[2]);
+      var scroll=(queries[1]);
+      var roomName=(queries[2]);
      
       var id_length=video_id.length;
      // console.log("Id lenght: " + id_length);
        list_id=video_id;
       
+       check_browser();
        clear_url();
      //  console.log("ROOM NAME: " + roomName)
   if(roomName != 'noRoom')

@@ -567,15 +567,15 @@ var keyApi ='AIzaSyBheJJ58YA7kplGUG3dRg0BZNTW0oM_epI';  // youtube api Key
 var apii;
 
 
-///////////////////////////////////////////////////////////////////////////////////////
-//// Retrieve
-         
-var pic = sessionStorage.getItem("pic");
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         check_browser();
+         var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
+ //////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 var queryString = decodeURIComponent(window.location.search); //parsing 

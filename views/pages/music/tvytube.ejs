@@ -5,6 +5,7 @@
 
   
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+      <script src="./../js/myScripts.js"></script>
 
  <style>
 
@@ -299,22 +300,18 @@ var queryString = decodeURIComponent(window.location.search); //parsing
      var scroll=(queries[1]);
      var roomName=(queries[2]);
      
-    
+     check_browser();
+     clear_url();
      //// Retrieve
          
-var pic = sessionStorage.getItem("pic");
+     var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
 
-  // CLEAR URL ///
-  var uri = window.location.toString();
-      if (uri.indexOf("?") > 0) {
-         var clean_uri = uri.substring(0, uri.indexOf("?"));
-         window.history.replaceState({}, document.title, clean_uri);
-      }
+ 
       ///////////////
 
       var id_length=video_id.length;

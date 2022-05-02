@@ -147,8 +147,7 @@ hr.ldw{
 
 
 
-<body >
-
+<body>
 
 <div>
    <p id='title' >Radios Menu</p> 
@@ -179,17 +178,19 @@ function sendUrl(mode){
 }
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
-         var pic = sessionStorage.getItem("pic");
+         readColors('./colors.txt');
+
+         var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
-var queryString = decodeURIComponent(window.location.search); //parsing 
+  var queryString = decodeURIComponent(window.location.search); //parsing 
       queryString = queryString.substring(1); 
       var queries = queryString.split("&"); 
     
@@ -197,99 +198,14 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var url2 = (queries[1]);
      // console.log("INDEX URL1: " + url1);
      // console.log("INDEX URL2: " + url2);
+     
+      clear_url();
       
       var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
       
+      check_browser();
       post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
 
-      // CLEAR URL ///
-      var uri = window.location.toString();
-      if (uri.indexOf("?") > 0) {
-         var clean_uri = uri.substring(0, uri.indexOf("?"));
-         window.history.replaceState({}, document.title, clean_uri);
-      }
-      ///////////////
-    
-     // console.log("TV-URL: " + check_tv);
-       
-/////////////////////////////////////////////
-
-const colorChange = () => {
-
-    const swatch = document.querySelectorAll('.btn');
-  
-   for (var i=0; i < swatch.length; i++) {
-    
-    if(mode==="title") document.getElementById('title').style.color = getHSL();
-    if(mode==="text") swatch[i].style.color = getHSL();
-    if(mode==="border") swatch[i].style.borderColor = getHSL();
-    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
-  
-   
-                     
-  }
-   
-       
-};
-
-/// F4
-const getHSL = () => {
-
-
-    return `hsl(${hue}, ${sat}%, ${light}%)`;
-};
- ///////////////////////////////////////////////////////////////
- 
- readIndex();
-
-var backPic;
-var hue;
-var sat;
-var light;
-var mode;
-function readIndex(){
-                         fetch('./colors.txt')
-                                .then(response => response.text())
-                                .then(data => {
-                                               // console.log(JSON.parse(data));
-                                                 data=(JSON.parse(data));
-                                             
-                                     
-           
-                                     
-                                          
-                                       backPic=((data.pic));
-                                           hue =   data.text_hue;
-                                           sat =   data.text_sat;
-                                           light = data.text_light;
-                          
-                                           mode="text";
-                                           colorChange();
-                                           
-                                        backPic=((data.pic));
-                                           hue =   data.border_hue;
-                                           sat =   data.border_sat;
-                                           light = data.border_light;
-                                           
-                                           mode="border";
-                                           colorChange();
-                                           
-                                       backPic=((data.pic));
-                                           hue =   data.title_hue;
-                                           sat =   data.title_sat;
-                                           light = data.title_light;
-                                           mode="title";
-                                           colorChange(); 
-                                           
-                                        backPic=((data.pic));
-                                           hue =   data.frame_hue;
-                                           sat =   data.frame_sat;
-                                           light = data.frame_light;
-                                           mode="frame";
-                                           colorChange();   
-                                           
-});
- }         
       
 ///////////////////////////////////////////////////////////////////////////////
 // SEND CLICK COUNTER /////////////////////////////////////////////////////////

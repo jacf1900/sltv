@@ -219,12 +219,12 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var queries = queryString.split("&"); 
     
  //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
-         
- var pic = sessionStorage.getItem("pic");
+ check_browser();
+ var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2    
  
  /////////////////////////////////////////////

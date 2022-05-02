@@ -7,6 +7,7 @@
 
 <title>Music Menu</title>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="./../js/myScripts.js"></script>
 
 	
 	
@@ -663,9 +664,11 @@ function rename(txt, mode){
       var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
       var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-  
-console.log("FROM: " + from);
-console.log("SCROOL: " + scroll);
+      check_browser();
+      clear_url();
+
+   // console.log("FROM: " + from);
+   // console.log("SCROOL: " + scroll);
 
        if(scroll != 'user' && scroll !='list') updateFlag=0;
        if(scroll === 'mix') {updateFlag=0;get_Svideos('full concerts');}
@@ -675,21 +678,16 @@ console.log("SCROOL: " + scroll);
      
 //// Retrieve
          
-var pic = sessionStorage.getItem("pic");
-         document.body.style.backgroundImage = "url("+pic+")";
-        
-       
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
-         var return_url=url1+"&"+url2
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+readColors('./../colors.txt');
 
-          // CLEAR URL ///
-      var uri = window.location.toString();
-      if (uri.indexOf("?") > 0) {
-         var clean_uri = uri.substring(0, uri.indexOf("?"));
-         window.history.replaceState({}, document.title, clean_uri);
-      }
-      ///////////////
+var pic = localStorage.getItem("pic");
+document.body.style.backgroundImage = "url("+pic+")";
+
+var url1 = localStorage.getItem("url1");
+var url2 = localStorage.getItem("url2");
+var return_url=url1+"&"+url2
 
         
 /////////////////////////////////////////////////////////////////////////////////

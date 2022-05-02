@@ -358,14 +358,15 @@ function back() {
                 window.location.href = './../../xxx-index?'+return_url;
 }
 ///////////////////////////////////////////////////////////////////////////////////////
-//// Retrieve
-         
-var pic = sessionStorage.getItem("pic");
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+check_browser();
+         var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
+ //////////////////////////////////////////////////////////////////////////////
 
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
@@ -378,7 +379,8 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 
        // console.log("FROM: " + from);
      //   console.log("SCROOL: " + scroll);
-         clear_url()
+        
+        clear_url()
 
 /////////////////////////////////////////////////////////////////////////////////
 

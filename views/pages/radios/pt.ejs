@@ -4,6 +4,9 @@
         <meta charset="UTF-8">
      
      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+     <script src="./../js/myScripts.js"></script>
+
+
     <meta name="viewport" content="width=1280">
     
         <link rel="stylesheet" href="./../styles/radios.css">
@@ -79,8 +82,8 @@
    
     <body>
         
-        <div id='header'>
-            <h1>Live radios from Portugal</h1>
+        <div id='title'>
+            Live radios from Portugal
         </div>          
                     
         <div class="radio-section" id="content-area">
@@ -409,34 +412,18 @@
 
  //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
- var pic = sessionStorage.getItem("pic");
+         readColors('./../colors.txt');
+
+         var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
         
+         check_browser();
         
-        
-        sessionStorage.setItem("border","yellow");
-        
-        
-        
-        $('li.item-3 span').css('border-color',sessionStorage.getItem("border"));
-        
-    
-      $('li').click(function(){
-      
-        var pos=(this);
-        
-      //  pos=pos+" span";
-        
-        
-        console.log(pos);
-        
-         $(pos).css('border-color','chocolate');
-        
-}); 
+ 
  
     
 </script>

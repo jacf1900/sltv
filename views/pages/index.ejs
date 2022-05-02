@@ -24,7 +24,8 @@ body{
         align-content: center;
         align-items: center;
         text-align: center;
-        margin:0px
+        margin:0px;
+        color:white;
 }
 
 
@@ -411,10 +412,11 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
         <a id="main09" onClick="reply_click();  sendUrl('share');"    class="btn" >PARTY SHARE</a>
         <a id="main10" onClick="reply_click();  sendUrl('clip');"     class="btn" >CLIP GAMES</a> 
         <a id="main11" onClick="reply_click();  sendUrl('games');"    class="btn" >HTML GAMES</a>
-      
+       
      <!--   <a id="main11" onClick="reply_click();  sendUrl('arcade');"     class="btn" >ARCADE GAMES</a>  -->
  
- 
+     
+
  <div id="vers" class="clock" style="color:transparent; position:fixed;top:540px;left:1100px;z-index:100000;">WebTv v3.8</div>
  
  <div id="date" class="clock frame" style="color:transparent;position:fixed;top:540px;left:1100px;z-index:100000;"></div>
@@ -441,7 +443,8 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
         <!--    <a id="main20" style="width:250px;"onclick="reply_click(); $('.colorpicker').toggle();" class="btn ft" >Set colors</a> -->
             <a id="main17" style="width:250px;"onclick="reply_click(); clockToggle()" class="btn ft" >Clock on/off</a> 
          <!--   <a id="main18" style="width:250px;"onclick="reply_click(); myFunction()" class="btn ft" >empty</a> -->
- 
+
+
  <!--
    <div class="demo-1">
 <h3 style="font-size:20px;">we are cleaning and updating some of the Tv content, some problems may be found during the process, we will try get it done soon</h3>
@@ -482,13 +485,15 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
       
       </span>
       </div>
- 
+          
   
 
 
 <script>
 
 
+ 
+readIndex();
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
@@ -501,13 +506,14 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
      // console.log("INDEX URL1: " + url1);
      // console.log("INDEX URL2: " + url2);
       
-      sessionStorage.clear();
+      localStorage.clear();
       
       var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
       
-      var return_url=url1+"&"+url2
+      var return_url=url1+"&"+url2;
       
-      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
+      check_browser();
+      post(check_tv, "");  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
 
       // CLEAR URL ///
       var uri = window.location.toString();
@@ -931,7 +937,7 @@ function readTxt(){
 }// readTxt() END
 
 
-readIndex();
+
 
 
 function readIndex(){
@@ -979,7 +985,7 @@ function readIndex(){
                                 
                                    document.body.style.backgroundImage = "url("+backPic+")";
       
-                                   sessionStorage.setItem("pic", backPic);
+                                   localStorage.setItem("pic", backPic);
                                    
                      
                   
@@ -1106,8 +1112,8 @@ function reload(dir){
                                 
                                         
     
-                                   sessionStorage.setItem("pic", backPic);
-                                   var backPi = sessionStorage.getItem("pic");
+                                   localStorage.setItem("pic", backPic);
+                                   var backPi = localStorage.getItem("pic");
                                    document.body.style.backgroundImage = "url("+backPi+")";
                                    
                      

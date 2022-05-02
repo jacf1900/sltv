@@ -656,6 +656,33 @@ var mode;
 var roomName="noRoom";
 
 clear();           // makes aclear at starup
+
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+    
+      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
+
+      check_browser(); 
+      clear_url();
+
+      console.log("FROM: " + from);
+      console.log("SCROOL: " + scroll);
+
+
+
+ //// Retrieve
+         
+         var pic = localStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
+         var return_url=url1+"&"+url2
 // RESETS THE SEARCH VIEW /////////////////////////////////////////////
 function clear(){
                     $('#infoBut').hide();          // hide info txt
@@ -725,7 +752,7 @@ function closeRoom()
 
 
 var   key = sessionStorage.getItem("key");
-      console.log("KEY: "+key)
+    //  console.log("KEY: "+key)
       if(key != 'noRoom')
       {
         roomName=key;
@@ -1071,7 +1098,7 @@ function addSearchBtns(topic) {
 
         $('#topics').empty();
 
-        console.log("SIZE: " + topic.length);
+       // console.log("SIZE: " + topic.length);
               
           for (i = 0; i < topic.length; i++) {
            // console.log("TOPIC: " + topic[i].name);
@@ -1171,7 +1198,7 @@ var proc= function(videos, mode) {
                             //  $("#output").hide();
                               
 
-              console.log(videos);
+            //  console.log(videos);
            //    console.log(videos [0].snippet.channelTitle);
 
            //   var items=videos.items;
@@ -1279,6 +1306,8 @@ if( m1>0 && m2==0 && m3==0) { m1--;img.style.width = "285px";x=0;
            document.getElementById('id'+count).appendChild(img); 
           
 
+
+
             });
 
        $('.image').show();
@@ -1286,25 +1315,9 @@ if( m1>0 && m2==0 && m3==0) { m1--;img.style.width = "285px";x=0;
 
      
 // if call comes from main set scrool to zero e comes from player set scroll to saved scroll
-console.log("FROM " + from)
 
-       if(from==="main") {          
-                     $('#conteiner').scrollTop(0)
-                     $("#header").show();
-       }
-       if(from==="load") {          
-                     $('#conteiner').scrollTop(0)
-                     $('#menu').text("SHOW MENU");
-                     $("#header").hide();
-                     $("#topics").empty()
-       }
-       if(from==="player") {  
-        console.log("SCROLL " + scroll)        
-                     $('#conteiner').scrollTop(scroll);
-                     $('#menu').text("SHOW MENU");
-                     $("#header").hide();
-                     $("#topics").empty();
-       }
+   
+
     
  
       };
@@ -1428,12 +1441,12 @@ function readVids(txt, mode) {
                  //   console.log(data);
                  
                     var videos = JSON.parse(data);
-                    console.log(videos);                 
+                  //  console.log(videos);                 
                     var numVideos = videos.length;
-                    console.log("Numvideos: " + numVideos);
+                  //  console.log("Numvideos: " + numVideos);
        
                     var channelTitle= videos[0].snippet.channelTitle;
-                    console.log("CHANNEL TITLE: " + channelTitle);
+                   // console.log("CHANNEL TITLE: " + channelTitle);
 
             if(videos[0].kind === "youtube#playlistItem")  mode="user";                  
             if(videos[0].kind === "youtube#playlist")  mode="list";
@@ -1451,14 +1464,30 @@ function readVids(txt, mode) {
            // menu();
            
                
-            console.log("TXT:" + txt.substring(1));   
+          //  console.log("TXT:" + txt.substring(1));   
             rename(txt,mode);
                 
             if(mode==="user") { $('#title').val( "Videos of channel:  " + channelTitle);proc(videos, "user");}
             if(mode==="list") { $('#title').val( "Playlists of channel:  " + channelTitle);proc(videos, "list");}
             if(mode==="tags") { $('#title').val( "Mix Videos Selection");proc(videos, "tags");}
                 
-            
+            if(from==="main") {          
+                     $('#conteiner').scrollTop(0)
+                     $("#header").show();
+       }
+       if(from==="load") {          
+                     $('#conteiner').scrollTop(0)
+                     $('#menu').text("SHOW MENU");
+                     $("#header").hide();
+                     $("#topics").empty()
+       }
+       if(from==="player") {  
+        console.log("SCROLL " + scroll)        
+                     $('#conteiner').scrollTop(scroll);
+                     $('#menu').text("SHOW MENU");
+                     $("#header").hide();
+                     $("#topics").empty();
+       }
             });
 }
 
@@ -1474,31 +1503,7 @@ function rename(txt, mode){
                         });
 }
 
-/////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-      var queryString = decodeURIComponent(window.location.search); //parsing 
-      queryString = queryString.substring(1); 
-      var queries = queryString.split("&"); 
-    
-    
-      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
-     clear_url();
-
-      console.log("FROM: " + from);
-      console.log("SCROOL: " + scroll);
-
-
-
- //// Retrieve
-         
-         var pic = sessionStorage.getItem("pic");
-         document.body.style.backgroundImage = "url("+pic+")";
-        
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
-         var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
         const categorias=[

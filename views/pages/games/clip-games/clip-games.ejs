@@ -13,6 +13,7 @@
 
 
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="./../../js/myScripts.js"></script>
 
 
 
@@ -840,18 +841,19 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
       var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
- 
+       check_browser();
+       clear_url();
 
-console.log("FROM: " + from);
-console.log("SCROOL: " + scroll);
+        //console.log("FROM: " + from);
+        //console.log("SCROOL: " + scroll);
 
  //// Retrieve
          
- var pic = sessionStorage.getItem("pic");
+ var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
-         var url1 = sessionStorage.getItem("url1");
-         var url2 = sessionStorage.getItem("url2");
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
 
 /////////////////////////////////////////////////////////////////////////////////
