@@ -102,8 +102,8 @@ cursor:pointer;
 
 
 
-    <script type="text/javascript" src="https://hosted.muses.org/mrp.js"></script>
-    <script type="text/javascript">
+    <script type="text/javascript" src="./../js/mpr.js"></script>
+    <script>
     //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
          readColors('./../colors.txt');
@@ -130,6 +130,8 @@ cursor:pointer;
         check_browser();
         clear_url();
   
+console.log("LINK URL: "+url_link)
+
     MRP.insert({
     'url':url_link,
     'codec':'mp3',
