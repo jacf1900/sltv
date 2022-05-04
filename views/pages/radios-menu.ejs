@@ -154,7 +154,7 @@ hr.ldw{
 </div>
 
 <div class="conteiner">
-            
+  <a  id="TopRadios"   onClick="reply_click(); sendUrl('top')" class="btn first">Top Radio Stations</a>         
   <a  id="SlRadios"   onClick="reply_click(); sendUrl('sl')" class="btn first">Second Life Radios</a>  
   <a  id="WoRadios"   onClick="reply_click(); sendUrl('inter')" class="btn first">World Radios</a>  
   
@@ -171,9 +171,11 @@ hr.ldw{
 //////////////////////////////////////////////////////////////
 
 function sendUrl(mode){
-
+       
+         if(mode==="top")       location.href = './radios/top-radio?'+return_url
          if(mode==="sl")       location.href = './radios/sl-radio?'+return_url 
          if(mode==="inter")    location.href = './radios/inter-radio?'+return_url 
+       
          if(mode==="back")     location.href = './?'+return_url 
 }
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////

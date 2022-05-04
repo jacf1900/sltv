@@ -6,6 +6,7 @@
   
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
       <script src="./../js/myScripts.js"></script>
+    
 
  <style>
 
@@ -200,6 +201,7 @@ p{
         
 }
 #info{
+        display:block;
         border-radius:10px;
         border:1px solid #ff4900;
         padding:2px 10px;
@@ -207,7 +209,7 @@ p{
         background:#353736;
         font-size:28px;
         position:fixed;
-        top:645px;
+        top:245px;
         left:36px;
         width:1180px;
         height: 43px;
@@ -238,7 +240,7 @@ p{
 <p id="lt1" style="top:320px;left:100px;"> ( video play almost sync for all but if someone pause the video the sync view is lost ) <p>
 <p id="lt1" style="top:380px;left:80px;"> ( to have a truly sync view create a room and share the room name with other viewers ) <p>
 
-<div id="info"></div>
+<div id="info">info teste</div>
   
 <p id="l2" style="top:621px;left:80px;" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
 
@@ -267,20 +269,28 @@ p{
     <script>
 
 ///////////////////////////////////////////////
-var socket = io();
-   
+var socket = io.connect();
+var rom;
+var time;
 
-   var room = Math.floor(Math.random() * 10000);
-   console.log("random room"+room);
-  
+  // var room = Math.floor(Math.random() * 10000);
+  // console.log("random room"+room);
+  var count=0;
   function createroom() {
-      
+
+      room=url2
+
       socket.emit('createroom', room);
-      
-     
+
+     count++;
+      document.getElementById('info').style.visibility= "visible";
+
+
+      $('#info').text(room +" "+ count) ;
+        
   }
 
-  //createroom();
+  
 
  /////////////////////////////////////////////
 
@@ -325,7 +335,7 @@ function goBack() {
    
   }
  
-  var rom;
+
  
 
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
@@ -342,6 +352,8 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       queryString = queryString.substring(1);
       var queries = queryString.split("&");
 
+      rom=1;
+      createroom();
 
        video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
       // console.log("VideoId no player: "+video_id);
@@ -356,18 +368,21 @@ var queryString = decodeURIComponent(window.location.search); //parsing
        check_browser();
        clear_url();
      //  console.log("ROOM NAME: " + roomName)
+/*
   if(roomName != 'noRoom')
     {
       room=roomName;
-      createroom();
       rom=1;
+      createroom();
+     
       
     }
     else
     {
-       createroom();
+      // createroom();
        rom=0;
     }
+    */
 ////////////////////////////////////////////////////////////////////////////////////
 
 if(id_length >15)
@@ -454,15 +469,27 @@ playerVars={
  function onPlayerStateChange(event) {  // 
 
             
+        var currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+     
 
             console.log("STATUS " + event.data);
+            console.log("Room Name"+roomName);
             console.log("Vid: " + video_id);
-            console.log("Time: " + time);
+            console.log("Time: " + currenttime);
+            console.log("LocalTime: " + localStorage.getItem("time"));
                
-        var currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+       
    
                  if(event.data===1 && rom===1) { 
+               //   io.in(room).emit(
                     socket.emit('toPlay', currenttime, room);
+/*
+                    setTimeout(myFunction, 3000)
+                    function myFunction() {
+                                            socket.emit('toPause', currenttime, room);
+                                          }
+                                          */
+
                   }
                   else if(event.data===1 && rom===0)
                   player.playVideo();
@@ -488,8 +515,8 @@ playerVars={
       });
          
       socket.on('Pause', function(currenttime){
-               
-             player.playVideo();
+          //   player.seekTo(currenttime, true);  
+             player.pauseVideo();
              m=0;
 
            });

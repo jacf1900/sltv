@@ -69,6 +69,10 @@ app.get('/settings', function (req, res) {
 app.get('/radios-menu', function (req, res) {
   res.render('pages/radios-menu');
 });
+// OPEN TOP RADIOS MENU
+app.get('/radios/top-radio', function (req, res) {
+  res.render('pages/radios/top-radio');
+});
 // OPEN SL RADIOS MENU
 app.get('/radios/sl-radio', function (req, res) {
    res.render('pages/radios/sl-radio');
@@ -1280,14 +1284,15 @@ console.log(z);
 });
 //////////////////////////////////////////////////////////////////////////////////////
 
-
+var count=0;
 io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){
     socket.join(createroom);
     room = createroom;
-   console.log(socket.id +" joined " + createroom);
-   // console.log('a user connected');
+    console.log(socket.id +" joined " + createroom);
+    count++;
+    console.log(' users connected:' + count);
     var name="ze";
    // console.log(user.addUser(
    //   { id: socket.id, name, room }));
@@ -1295,7 +1300,7 @@ io.on('connection', function(socket){
   });
  
 socket.on('status', function(status){
-  io.emit('status', status);
+  io.in(room).emit('status', status);
   console.log(status);
 });
 
@@ -1320,12 +1325,19 @@ socket.on('open', function(data){
 socket.on('disconnect', function () {
   io.emit('user disconnected');
   console.log('a user disconnected')
+  count--;
+  console.log(' users connected:' + count);
 });
 ID = socket.id;
 console.log('client connected id: ' + socket.id);
 
+function users()
+{
+  return count;
+}
+
   
-});
+});//END IO
 
 ////////////////////////////////////////////////////
 // FUNCTION TO SEND CLICKS  ///////////////////
