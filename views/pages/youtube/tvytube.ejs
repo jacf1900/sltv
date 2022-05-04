@@ -240,7 +240,7 @@ p{
 <p id="lt1" style="top:320px;left:100px;"> ( video play almost sync for all but if someone pause the video the sync view is lost ) <p>
 <p id="lt1" style="top:380px;left:80px;"> ( to have a truly sync view create a room and share the room name with other viewers ) <p>
 
-<!-- <div id="info">info teste</div>-->
+<div id="info">info teste</div>
   
 <p id="l2" style="top:621px;left:80px;" class="txt"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) <p>
 
@@ -283,10 +283,10 @@ var time;
       socket.emit('createroom', room);
 
      count++;
-   //   document.getElementById('info').style.visibility= "visible";
+      document.getElementById('info').style.visibility= "hidden";
 
 
-   //   $('#info').text(room +" "+ count) ;
+      $('#info').text(room +" "+ count) ;
         
   }
 

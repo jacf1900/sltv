@@ -1289,10 +1289,11 @@ io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){
     socket.join(createroom);
-    room = createroom;
+   // room = createroom;
     console.log(socket.id +" joined " + createroom);
     count++;
     console.log(' users connected:' + count);
+    //console.log(' room:' + room);
     var name="ze";
    // console.log(user.addUser(
    //   { id: socket.id, name, room }));
@@ -1308,13 +1309,13 @@ socket.on('currenttim', function(currenttim){
   io.in(room).emit('currenttim', currenttim);
   console.log("TIME: "+currenttim);
 });
-socket.on('toPause', function(currenttime){
+socket.on('toPause', function(currenttime, room){
   io.in(room).emit('Pause', currenttime);
-  console.log("TIME to Pause: "+currenttime);
+  console.log("TIME to Pause: "+currenttime + "Room: " + room);
 });
-socket.on('toPlay', function(currenttime){
+socket.on('toPlay', function(currenttime, room){
   io.in(room).emit('Play', currenttime);
-  console.log("TIME to Play: "+currenttime);
+  console.log("TIME to Play: "+currenttime+ "Room: " + room);
 });
 socket.on('open', function(data){
   io.in(room).emit('openpage', data);
