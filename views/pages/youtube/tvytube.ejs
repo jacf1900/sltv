@@ -498,16 +498,7 @@ playerVars={
                  
  } // end player changes
 
- const myTimeout = setTimeout(sync(currenttime), 1000);
-
- function sync(currenttime)
- {
-                  
-                    //  currenttime = player.getCurrentTime();
-                    m=0
-                    socket.emit('toPause', currenttime, room);
- }
-
+ 
  
       socket.on('Play', function(currenttime){
 
@@ -521,7 +512,7 @@ playerVars={
          
       socket.on('Pause', function(currenttime){
              //player.seekTo(currenttime, true);  
-             player.pauseVideo();
+             player.pauseVideo()
              m=0;
 
            });
