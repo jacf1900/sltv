@@ -466,10 +466,13 @@ playerVars={
  //    The function indicates that when playing a video (state=1)
  var done = false;
  var pState=[];
+ var m=0;
+ var currenttime
+
  function onPlayerStateChange(event) {  // 
 
             
-        var currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+        currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
      
 
             console.log("STATUS " + event.data);
@@ -478,31 +481,33 @@ playerVars={
             console.log("Time: " + currenttime);
             console.log("LocalTime: " + localStorage.getItem("time"));
                
-       
+          
    
                  if(event.data===1 && rom===1) { 
-               //   io.in(room).emit(
+                   
+                    currenttime = player.getCurrentTime();
                     socket.emit('toPlay', currenttime, room);
-/*
-                    setTimeout(myFunction, 3000)
-                    function myFunction() {
-                                            socket.emit('toPause', currenttime, room);
-                                          }
-                                          */
-
+              
                   }
-                  else if(event.data===1 && rom===0)
-                  player.playVideo();
-
-                  if(event.data===2 && rom===1) { 
+               
+                if(event.data===2 && rom===1) { 
+                    currenttime = player.getCurrentTime();
                     socket.emit('toPause', currenttime, room);
                   }
-                  else if(event.data===2 && rom===0) 
-                  player.pauseVideo();
-          
-         
+
+                 
+ } // end player changes
+
+ const myTimeout = setTimeout(sync(currenttime), 1000);
+
+ function sync(currenttime)
+ {
+                  
+                    //  currenttime = player.getCurrentTime();
+                    m=0
+                    socket.emit('toPause', currenttime, room);
  }
- var m=0;
+
  
       socket.on('Play', function(currenttime){
 
@@ -515,7 +520,7 @@ playerVars={
       });
          
       socket.on('Pause', function(currenttime){
-          //   player.seekTo(currenttime, true);  
+             //player.seekTo(currenttime, true);  
              player.pauseVideo();
              m=0;
 
