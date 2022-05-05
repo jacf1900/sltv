@@ -460,6 +460,7 @@ playerVars={
  function onPlayerReady(event) {
 
                     currenttime = player.getCurrentTime();
+                    socket.emit('toPause', currenttime, room);
                     socket.emit('toPlay', currenttime, room);
  }
 
