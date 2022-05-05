@@ -1295,6 +1295,7 @@ io.on('connection', function(socket){
     console.log(' users connected:' + count);
     //console.log(' room:' + room);
     var name="ze";
+    socket.emit('getTime');
    // console.log(user.addUser(
    //   { id: socket.id, name, room }));
 
@@ -1305,9 +1306,9 @@ socket.on('status', function(status){
   console.log(status);
 });
 
-socket.on('currenttim', function(currenttim){
-  io.in(room).emit('currenttim', currenttim);
-  console.log("TIME: "+currenttim);
+socket.on('ready', function(room){
+ // io.in(room).emit('currenttim', currenttim);
+  console.log("READY");
 });
 socket.on('toPause', function(currenttime, room){
   io.in(room).emit('Pause', currenttime);
