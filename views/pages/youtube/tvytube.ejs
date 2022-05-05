@@ -461,7 +461,7 @@ playerVars={
 
                     currenttime = player.getCurrentTime();
                     socket.emit('toPause', currenttime, room);
-                    m=1;
+                    m=0;
                     socket.emit('toPlay', currenttime, room);
  }
 
