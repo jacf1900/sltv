@@ -460,9 +460,9 @@ playerVars={
  function onPlayerReady(event) {
 
                     currenttime = player.getCurrentTime();
-                    socket.emit('toPause', currenttime, room);
-                    m=0;
                     socket.emit('toPlay', currenttime, room);
+                    //m=0;
+                    socket.emit('toPause', currenttime, room);
  }
 
  // 5. The API calls this function when the player's state changes.
