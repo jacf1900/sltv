@@ -459,7 +459,7 @@ playerVars={
  // 4. The API will call this function when the video player is ready.
  function onPlayerReady(event) {
 
-      //  event.target.playVideo();
+       const myTimeout = setTimeout(sync(currenttime), 5000);
  }
 
  // 5. The API calls this function when the player's state changes.
@@ -499,6 +499,15 @@ playerVars={
  } // end player changes
 
  
+
+ function sync(currenttime)
+ {
+                  
+                    //  currenttime = player.getCurrentTime();
+                    m=0
+                    socket.emit('toPause', currenttime, room);
+ }
+
  
       socket.on('Play', function(currenttime){
 
