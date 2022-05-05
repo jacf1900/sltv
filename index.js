@@ -1306,9 +1306,12 @@ socket.on('status', function(status){
   console.log(status);
 });
 
-socket.on('ready', function(room){
- // io.in(room).emit('currenttim', currenttim);
-  console.log("READY");
+socket.on('ready', function(currenttim, room){
+ 
+  if(currenttim===0)
+  io.in(room).emit('Play', currenttim);
+  // io.in(room).emit('currenttim', currenttim);
+  console.log("READY: "+ currenttim);
 });
 socket.on('toPause', function(currenttime, room){
   io.in(room).emit('Pause', currenttime);

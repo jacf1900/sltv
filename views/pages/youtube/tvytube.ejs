@@ -462,9 +462,8 @@ playerVars={
  // 4. The API will call this function when the video player is ready.
  function onPlayerReady(event) {
 
-             socket.emit('ready', room);
-             currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
-             console.log("OnReadyTime: " + currenttime);
+            currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+            socket.emit('ready', currenttime, room);
                     
               
  }
