@@ -7,10 +7,8 @@
 <title>Main Menu Page</title>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/core.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/md5.js"></script>
-
     <script src="./js/myScripts.js"></script>
+    <script src="./socket.io/socket.io.js"></script>
 	
 
 <style>
@@ -426,6 +424,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 </div>
 
 
+
  <hr id="l1" class="ldw clock" >
  <hr id="l2" class="ldw" >
   
@@ -492,7 +491,7 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 <script>
 
 
- 
+///////////////////////////////////////////////////////////////////////////////// 
 readIndex();
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
@@ -505,7 +504,9 @@ readIndex();
       var url2 = (queries[1]);
      // console.log("INDEX URL1: " + url1);
      // console.log("INDEX URL2: " + url2);
+    
       
+  
       localStorage.clear();
       
       var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
@@ -679,8 +680,7 @@ function textColor(){
             
                       colorChange();
                        
-                      
-                       
+                 
 }
 function borderColor(){
  
@@ -903,12 +903,6 @@ function getdate(){
              setTimeout(function(){getdate()}, 500);
 }
 
-     
-
-
-
-
-
 
 
 function resetScroll(){
@@ -935,8 +929,6 @@ function readTxt(){
                                 });
                                            
 }// readTxt() END
-
-
 
 
 
@@ -1062,9 +1054,7 @@ function reload(dir){
                      if(dir=="dw") count--;
                    
                    
-                   
                      data=dat[count];
-                     
                      
                      
                      
@@ -1131,9 +1121,8 @@ function reload(dir){
                          
 } 
 
+
 </script>
-
-
 
 </body>
 </html>

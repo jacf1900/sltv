@@ -248,6 +248,7 @@ p{
    
  
   
+  <img style="width: 90%; height: 90%; margin-top: 2%; margin-left: 5%"/>
 
 
 <button   id='menuBut' onclick="location.href = './../?'+return_url;" class="btn">Back to Main Menu</button>    
@@ -268,7 +269,7 @@ p{
    <!-- ***********    SCRIPT START   ******************  --> 
     <script>
 
-///////////////////////////////////////////////
+
 var socket = io.connect();
 var rom;
 var time;
@@ -278,7 +279,7 @@ var time;
   var count=0;
   function createroom() {
 
-      room=url2
+      room='url2';
 
       socket.emit('createroom', room);
 
@@ -288,14 +289,47 @@ var time;
 
       $('#info').text(room +" "+ count) ;
 
-                 //   currenttime = player.getCurrentTime();
-                 socket.emit('getTime');
-        
+                       
   }
+//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+         
+var pic = localStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
+         var return_url=url1+"&"+url2 
+         rom=1;
+         createroom(); 
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
+var video_id = ''; // 26 TINES
+      var list_id = '';
+      var start_time=0;
+      var imageIndex;
+
+var queryString = decodeURIComponent(window.location.search); //parsing
+      queryString = queryString.substring(1);
+      var queries = queryString.split("&");
+
+      
+
+       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
+       console.log("VideoId no player: "+video_id);
   
+      var scroll=(queries[1]);
+      var roomName=(queries[2]);
+     
+      var id_length=video_id.length;
+     // console.log("Id lenght: " + id_length);
+       list_id=video_id;
+      
+       check_browser();
+       clear_url();
+ 
 
- /////////////////////////////////////////////
+/////////////////////////////////////////////
 
 
 
@@ -317,10 +351,7 @@ el.onclick = function() {
             document.getElementById('header').style.visibility= "hidden";
 }
 
-      var video_id = ''; // 26 TINES
-      var list_id = '';
-      var start_time=0;
-      var imageIndex;
+  
 
 /////////////////////////////////////////////////////////////////////////////
 // FUNCION TO LOAD THE YOUTUBE API
@@ -330,6 +361,7 @@ el.onclick = function() {
       tag.src = "https://www.youtube.com/iframe_api";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
 /////////////////////////////////////////////////////////////////////////////
 // FUNCION TO GET BACK ON CLICK
 function goBack() {
@@ -338,54 +370,6 @@ function goBack() {
    
   }
  
-
- 
-
-//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
-         
-var pic = localStorage.getItem("pic");
-         document.body.style.backgroundImage = "url("+pic+")";
-        
-         var url1 = localStorage.getItem("url1");
-         var url2 = localStorage.getItem("url2");
-         var return_url=url1+"&"+url2  
-/////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-var queryString = decodeURIComponent(window.location.search); //parsing
-      queryString = queryString.substring(1);
-      var queries = queryString.split("&");
-
-      rom=1;
-      createroom();
-
-       video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
-      // console.log("VideoId no player: "+video_id);
-  
-      var scroll=(queries[1]);
-      var roomName=(queries[2]);
-     
-      var id_length=video_id.length;
-     // console.log("Id lenght: " + id_length);
-       list_id=video_id;
-      
-       check_browser();
-       clear_url();
-     //  console.log("ROOM NAME: " + roomName)
-/*
-  if(roomName != 'noRoom')
-    {
-      room=roomName;
-      rom=1;
-      createroom();
-     
-      
-    }
-    else
-    {
-      // createroom();
-       rom=0;
-    }
-    */
 ////////////////////////////////////////////////////////////////////////////////////
 
 if(id_length >15)
@@ -424,7 +408,7 @@ playerVars={
           rel:0,
           autoplay:0,
           loop: 1,
-        //  playlist: video_id,
+          playlist: video_id,
           startSeconds: 0,
           suggestedQuality: 'hd1080'
           
@@ -445,7 +429,7 @@ playerVars={
  var player;
  var time;
  function onYouTubeIframeAPIReady() {
-          player = new YT.Player('player', {
+            player = new YT.Player('player', {
             height: '720',
             width: '1280',
             videoId: video_id,
@@ -457,15 +441,19 @@ playerVars={
           });
 
 
+       
+
 } // ENDS YOUTUBE FRAME API SETUP
+   
+            setInterval( sync, 1000);
+
 
  // 4. The API will call this function when the video player is ready.
  function onPlayerReady(event) {
 
             currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
             socket.emit('ready', currenttime, room);
-                    
-              
+                
  }
 
  // 5. The API calls this function when the player's state changes.
@@ -487,34 +475,37 @@ playerVars={
             console.log("Time: " + currenttime);
             console.log("LocalTime: " + localStorage.getItem("time"));
                
-           
-   
+        
+                 if(event.data===0 && rom===1) { 
+                    
+                    io.in(room).emit('timeReset', room);
+
+                 }
+  
                  if(event.data===1 && rom===1) { 
-                   
-                 
+                              
                     currenttime = player.getCurrentTime();
                     socket.emit('toPlay', currenttime, room);
-
-                
               
                   }
                
                 if(event.data===2 && rom===1) { 
+
                     currenttime = player.getCurrentTime();
                     socket.emit('toPause', currenttime, room);
+
                   }
 
                  
  } // end player changes
 
  
+  
 
- function sync(currenttime)
+ function sync()
  {
-                  
-                    //  currenttime = player.getCurrentTime();
-                    m=0
-                    socket.emit('toPause', currenttime, room);
+                 
+                  console.log("REP TIME"+ currenttime)
  }
 
  
@@ -534,15 +525,17 @@ playerVars={
              m=0;
 
            });
-       /*
-           socket.on('getTime', function(currenttime){
+           
+           socket.on('screen-data', function(data){
 
-
-            currenttime = player.getCurrentTime();
-            console.log("CURRTIME: "+ currenttime);
+            data = JSON.parse(data);
+        console.log("receiemit");
+        var room = data.room;
+        var imgStr = data.image;
+        console.log(room);
+        socket.broadcast.to(room).emit('screen-data', imgStr);
 
 });
-     */   
 
     </script>
   </body>

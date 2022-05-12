@@ -8,6 +8,8 @@ var path = require('path');
 const server = http.createServer(app);
 const { Server } = require("socket.io");
 const io = new Server(server);
+const screenshot = require('screenshot-desktop');
+const { v4: uuidv4 } = require('uuid');
 
 const PORT = process.env.PORT || 3000;
 
@@ -1285,6 +1287,8 @@ console.log(z);
 //////////////////////////////////////////////////////////////////////////////////////
 
 var count=0;
+var playTime=0;
+
 io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){
@@ -1293,14 +1297,36 @@ io.on('connection', function(socket){
     console.log(socket.id +" joined " + createroom);
     count++;
     console.log(' users connected:' + count);
-    //console.log(' room:' + room);
-    var name="ze";
+  
     socket.emit('getTime');
-   // console.log(user.addUser(
-   //   { id: socket.id, name, room }));
-
-  });
+  
  
+  });
+
+  socket.on('share', function(status){
+   
+    var uuid = uuidv4();
+    socket.emit("join-message", uuid);
+    uuid="url2"
+    console.log(' inside share room' + uuid);
+ 
+ var interval = setInterval(function() {
+       screenshot().then((img) => {
+       var imgStr = new Buffer.from(img).toString('base64');
+     
+         var obj = {};
+         obj.room = uuid;
+         obj.image = imgStr;
+
+
+       socket.broadcast.to("url2").emit("screen-data", imgStr);
+   })
+   
+}, 200)
+
+
+  }); 
+ ////  
 socket.on('status', function(status){
   io.in(room).emit('status', status);
   console.log(status);
@@ -1308,10 +1334,14 @@ socket.on('status', function(status){
 
 socket.on('ready', function(currenttim, room){
  
-  if(currenttim===0)
-  io.in(room).emit('Play', currenttim);
+  //playTime=currenttim;
+  console.log("READY: "+ playTime);
+
+  if(currenttim!=playTime)
+  io.in(room).emit('Play', playTime);
+
   // io.in(room).emit('currenttim', currenttim);
-  console.log("READY: "+ currenttim);
+  
 });
 socket.on('toPause', function(currenttime, room){
   io.in(room).emit('Pause', currenttime);
@@ -1319,8 +1349,17 @@ socket.on('toPause', function(currenttime, room){
 });
 socket.on('toPlay', function(currenttime, room){
   io.in(room).emit('Play', currenttime);
+  playTime=currenttime;
+  console.log("PLAY TIME: "+ playTime);
   console.log("TIME to Play: "+currenttime+ "Room: " + room);
 });
+
+
+socket.on('timeReset', function( room){
+  io.in(room).emit('Play', 0);
+  console.log("TIME to Pause: "+currenttime + "Room: " + room);
+});
+
 socket.on('open', function(data){
   io.in(room).emit('openpage', data);
   console.log("DATA: "+data);
@@ -1335,11 +1374,6 @@ socket.on('disconnect', function () {
 });
 ID = socket.id;
 console.log('client connected id: ' + socket.id);
-
-function users()
-{
-  return count;
-}
 
   
 });//END IO
@@ -1390,5 +1424,22 @@ app.post('/check', function (req, res) {
     });// request end
  
 });// post end
+///////////////////////////////////////////////////////////////////
+app.get('/desk', function (req, res) {
+    
+        var interval = setInterval(function() {
+          screenshot().then((img) => {
+              var imgStr = new Buffer.from(img).toString('base64');
+
+              var obj = {};
+              obj.room = "room";
+              obj.image = imgStr;
+console.log("inside desk");
+              socket.emit("data", JSON.stringify(obj));
+          })
+        }, 100)
+
+
+});
 ///////////////////////////////////////////////////////////////////////
 server.listen(PORT, () => console.log(`Listening on ${ PORT }`));

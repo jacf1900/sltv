@@ -4,6 +4,8 @@
 
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./js/myScripts.js"></script>
+
 
 </head>
 
@@ -179,17 +181,20 @@ hr.ldw{
 
 </div>
 
-<a id="back" onclick="location.href = './';" class="btn" >Back to Main Menu</a>
+<a id="back" onclick="location.href = './?'+return_url;" class="btn" >Back to Main Menu</a>
 
 <script>
 
-  // Retrieve
-         var pic = sessionStorage.getItem("pic");
-       //  console.log(pic);
-
- 
-        document.body.style.backgroundImage = "url("+pic+")";
-       
+  //// Retrieve
+    
+     check_browser();
+   
+     var pic = localStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+         var url1 = localStorage.getItem("url1");
+         var url2 = localStorage.getItem("url2");
+         var return_url=url1+"&"+url2
        
  ///////////////////////////////////
  
@@ -242,7 +247,7 @@ function readIndex(){
                          fetch('./colors.txt')
                                 .then(response => response.text())
                                 .then(data => {
-                                                console.log(JSON.parse(data));
+                                           //     console.log(JSON.parse(data));
                                                  data=(JSON.parse(data));
                                              
                                      
@@ -253,7 +258,7 @@ function readIndex(){
                                            hue =   data.text_hue;
                                            sat =   data.text_sat;
                                            light = data.text_light;
-              // console.log(backPic);                 
+                           
                                            mode="text";
                                            colorChange();
                                            
@@ -282,23 +287,15 @@ function readIndex(){
 });
  }  
    
-   function reply_click(){
-                         var a=(event.srcElement.id);
-                         console.log(a);
-                         var title = document.getElementById(a).textContent;
-                         console.log (title);
-
-
-                         $.ajax({
-                         type:"POST",
-                         url:"http://format.atwebpages.com/php/contador.php",
-                         data:"id=" + a + "&title=" + title,
-                         dataType:"json",
-                         success: function(data) {
-                        // $('.result').append('<ul class="list-group"></ul>');
-                         }
-                         });
- }
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
 </script>
 
 </body>
