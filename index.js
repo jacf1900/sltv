@@ -1305,7 +1305,7 @@ io.on('connection', function(socket){
 
   socket.on('share', function(status){
    
-    var uuid = uuidv4();
+  //  var uuid = uuidv4();
     socket.emit("join-message", uuid);
     uuid="url2"
     console.log(' inside share room' + uuid);
@@ -1314,12 +1314,10 @@ io.on('connection', function(socket){
        screenshot().then((img) => {
        var imgStr = new Buffer.from(img).toString('base64');
      
-         var obj = {};
-         obj.room = uuid;
-         obj.image = imgStr;
+       
 
 
-       socket.broadcast.to("url2").emit("screen-data", imgStr);
+       socket.broadcast.to(uuid).emit("screen-data", imgStr);
    })
    
 }, 200)
