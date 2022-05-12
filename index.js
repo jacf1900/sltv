@@ -1310,20 +1310,18 @@ io.on('connection', function(socket){
     socket.emit("join-message", uuid);
    
     console.log(' inside share room' + uuid);
- /*
+ 
  var interval = setInterval(function() {
    
   screenshot().then((img) => {
        var imgStr = new Buffer.from(img).toString('base64');
      
-       
-
 
        socket.broadcast.to(uuid).emit("screen-data", imgStr);
    })
    
 }, 200)
-*/
+
 
   }); 
  ////  
