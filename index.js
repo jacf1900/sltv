@@ -1304,10 +1304,11 @@ io.on('connection', function(socket){
   });
 
   socket.on('share', function(status){
-   
+  
+    uuid="url2"
   //  var uuid = uuidv4();
     socket.emit("join-message", uuid);
-    uuid="url2"
+   
     console.log(' inside share room' + uuid);
  
  var interval = setInterval(function() {
