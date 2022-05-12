@@ -1312,7 +1312,8 @@ io.on('connection', function(socket){
     console.log(' inside share room' + uuid);
  
  var interval = setInterval(function() {
-       screenshot().then((img) => {
+  /*  
+  screenshot().then((img) => {
        var imgStr = new Buffer.from(img).toString('base64');
      
        
@@ -1322,7 +1323,7 @@ io.on('connection', function(socket){
    })
    
 }, 200)
-
+*/
 
   }); 
  ////  
