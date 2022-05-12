@@ -1286,7 +1286,7 @@ console.log(z);
 });
 //////////////////////////////////////////////////////////////////////////////////////
 
-var count=0;
+var count=1;
 var playTime=0;
 
 io.on('connection', function(socket){
