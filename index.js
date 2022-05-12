@@ -1310,7 +1310,7 @@ io.on('connection', function(socket){
     socket.emit("join-message", uuid);
    
     console.log(' inside share room' + uuid);
- 
+ /*
  var interval = setInterval(function() {
    
   screenshot().then((img) => {
@@ -1321,7 +1321,7 @@ io.on('connection', function(socket){
    })
    
 }, 200)
-
+*/
 
   }); 
  ////  
