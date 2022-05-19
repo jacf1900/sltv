@@ -1302,7 +1302,7 @@ io.on('connection', function(socket){
   
  
   });
-
+/////////////////////////////////////////////////////////////
   socket.on('share', function(status){
   
     uuid="url2"
@@ -1313,18 +1313,16 @@ io.on('connection', function(socket){
  
  var interval = setInterval(function() {
    
-  screenshot().then((img) => {
+       screenshot().then((img) => {
        var imgStr = new Buffer.from(img).toString('base64');
      
-
        socket.broadcast.to(uuid).emit("screen-data", imgStr);
    })
    
 }, 200)
 
-
-  }); 
- ////  
+}); 
+//////////////////////////////////////////////////////////////  
 socket.on('status', function(status){
   io.in(room).emit('status', status);
   console.log(status);
