@@ -1,7 +1,803 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "Tak_-FJQCF1lFHseJPBeYin7knw",
+    "etag": "Esal0piHwf1_3nD8vevsaQQpRQ4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjVOdExUUm1jS21j",
+    "snippet": {
+      "publishedAt": "2022-05-19T13:55:39Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Dameeeela | Boiler Room Naarm: Umami",
+      "description": "Dameeeela – live from Umami in Naarm (Melbourne).\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "5NtLTRmcKmc"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "EspCm5yxvqIf7A-YL3-4Cu9xpL0",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtIVDBINGFTeHhj",
+    "snippet": {
+      "publishedAt": "2022-05-19T12:57:29Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "dj pgz | Boiler Room Naarm: Umami",
+      "description": "dj pgz – live from Umami in Naarm (Melbourne).\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/kHT0H4aSxxc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/kHT0H4aSxxc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/kHT0H4aSxxc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/kHT0H4aSxxc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/kHT0H4aSxxc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "kHT0H4aSxxc"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "sRqwlXgjSI2VZiBbMIbVn2sZuRI",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnROLU8yekp5WU1j",
+    "snippet": {
+      "publishedAt": "2022-05-19T12:03:16Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Mirasia | Boiler Room Naarm: Umami",
+      "description": "Mirasia – live from Umami in Naarm (Melbourne).\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/tN-O2zJyYMc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/tN-O2zJyYMc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/tN-O2zJyYMc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "tN-O2zJyYMc"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "k1uQ9sxYIeF_qE5EOOpFA3Q1HzY",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmdwY3N2ajQxM2ZB",
+    "snippet": {
+      "publishedAt": "2022-05-19T11:05:46Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "SAL b2b Stev Zar | Boiler Room Naarm: Umami",
+      "description": "Sal b2b Stev Zar – live from Umami in Naarm (Melbourne).\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/gpcsvj413fA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/gpcsvj413fA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/gpcsvj413fA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/gpcsvj413fA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/gpcsvj413fA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 3,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "gpcsvj413fA"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "wAORBWgelT13EimiSTQkNusOSmo",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkZyMHpkYzN0bGtn",
+    "snippet": {
+      "publishedAt": "2022-05-19T10:03:01Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Soju Gang | Boiler Room Naarm: Umami",
+      "description": "Soju Gang – live from Umami in Naarm (Melbourne).\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Fr0zdc3tlkg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Fr0zdc3tlkg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Fr0zdc3tlkg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Fr0zdc3tlkg"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "hohrnqdBLEftGNCv17wbugezM_w",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkxrTVFSMkItYm9z",
+    "snippet": {
+      "publishedAt": "2022-05-18T14:40:20Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Bristol",
+      "description": "Finally! CC:Disco is back next Saturday – live from our open-air dance in Bristol. \n\nShe’s joined by family icons Bradley Zero & Mall Grab – alongside rising stars Elkka, Gabrielle Kwarteng, Tarzsa & O’Flynn. \n\nLast tickets to be found here: https://blrrm.tv/bristol22",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 5,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "LkMQR2B-bos"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "ljD_EfT98bTMqbX7diAm-tgeBdc",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkFuNlpvaU1GWTgw",
+    "snippet": {
+      "publishedAt": "2022-05-13T23:24:54Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Zakes Bantwini | Boiler Room Contemporary Scenes: Cape Town",
+      "description": "Zakes Bantwini — live from Contemporary Scenes: Cape Town\n\nBoiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 6,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "An6ZoiMFY80"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Rqqi44RSRx6i4D9OrHHm6PnEsO4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlJEZlJWcWluZXZr",
+    "snippet": {
+      "publishedAt": "2022-05-13T20:52:14Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "K.Keed (live) | Boiler Room Contemporary Scenes: Cape Town",
+      "description": "K.Keed — live from Contemporary Scenes: Cape Town \n\nBoiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/RDfRVqinevk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/RDfRVqinevk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/RDfRVqinevk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/RDfRVqinevk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/RDfRVqinevk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 7,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "RDfRVqinevk"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "FGhusyJmgeZerE9bPrWqgstZHN4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmdjUlh5T19VMThj",
+    "snippet": {
+      "publishedAt": "2022-05-13T20:22:17Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "International Pantsula & Insertcoinz | Boiler Room Contemporary Scenes: Cape Town",
+      "description": "International Pantsula & Insertcoinz — live from Contemporary Scenes: Cape Town \n\nBoiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/gcRXyO_U18c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/gcRXyO_U18c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/gcRXyO_U18c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/gcRXyO_U18c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/gcRXyO_U18c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 8,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "gcRXyO_U18c"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "JqcP-_OGaXG2__ToBMOVkMrGaW4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkc2dW9HbFlQaGhZ",
+    "snippet": {
+      "publishedAt": "2022-05-13T19:20:24Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Fizz & Shai-A | Boiler Room Contemporary Scenes: Cape Town",
+      "description": "Fizz & Shai-A  — live from Contemporary Scenes: Cape Town \n\nBoiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/G6uoGlYPhhY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/G6uoGlYPhhY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/G6uoGlYPhhY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/G6uoGlYPhhY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/G6uoGlYPhhY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 9,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "G6uoGlYPhhY"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "JYhvPfFZv9MWrn-IfXt_m2-1dJc",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLng2Z3kyTTZZTF9J",
+    "snippet": {
+      "publishedAt": "2022-05-13T18:22:37Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Cody Losper | Boiler Room Contemporary Scenes: Cape Town",
+      "description": "Cody Losper — live from Contemporary Scenes: Cape Town \n\nBoiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/x6gy2M6YL_I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/x6gy2M6YL_I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/x6gy2M6YL_I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/x6gy2M6YL_I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/x6gy2M6YL_I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 10,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "x6gy2M6YL_I"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "XD8f0ukQLX66vr0r7EMXV7jUhV8",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjhyLUR2M3NsT0dN",
+    "snippet": {
+      "publishedAt": "2022-05-06T00:26:09Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "DJ Louda | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "DJ Louda – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 11,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "8r-Dv3slOGM"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "zWAN4yKfur7lWkvgqyyA9_rMraY",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmVVcUtScndMOS1r",
+    "snippet": {
+      "publishedAt": "2022-05-05T23:21:54Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Aveiro Djess | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "Aveiro Djess – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/eUqKRrwL9-k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/eUqKRrwL9-k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/eUqKRrwL9-k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 12,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "eUqKRrwL9-k"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "-gdJQZjTpmYielh_lQY-MIB7W-8",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmg4MnBRNkVsem4w",
+    "snippet": {
+      "publishedAt": "2022-05-05T22:52:25Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Kameni | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "Kameni – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/h82pQ6Elzn0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/h82pQ6Elzn0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/h82pQ6Elzn0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/h82pQ6Elzn0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/h82pQ6Elzn0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 13,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "h82pQ6Elzn0"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Z-pAK3oyUnBGowtt3PbcYA7yCYk",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkpVX2dFdlFSSVFz",
+    "snippet": {
+      "publishedAt": "2022-05-05T22:25:01Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "DJ Cyrius Black | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "DJ Cyrius Black – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/JU_gEvQRIQs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/JU_gEvQRIQs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/JU_gEvQRIQs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/JU_gEvQRIQs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/JU_gEvQRIQs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 14,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "JU_gEvQRIQs"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "lKnrp7pPPBt4qoh3a9F5G12kOF4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjNZeklMYmxOWTZj",
+    "snippet": {
+      "publishedAt": "2022-05-05T21:27:29Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Happy | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "Happy – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/3YzILblNY6c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/3YzILblNY6c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/3YzILblNY6c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/3YzILblNY6c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/3YzILblNY6c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 15,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "3YzILblNY6c"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "XJSxC1RPYf2oAHIpURF82-KhAzw",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlpGZXE5VlFFclI0",
+    "snippet": {
+      "publishedAt": "2022-05-05T21:02:29Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Z Tra | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "Z Tra – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ZFeq9VQErR4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ZFeq9VQErR4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ZFeq9VQErR4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 16,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "ZFeq9VQErR4"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "NePFyemTIbFkthpiAkea4vLQZJ4",
+    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlJRMjFYczVBc19Z",
+    "snippet": {
+      "publishedAt": "2022-05-05T20:34:17Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "DJ Chingjong | Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "DJ Chingjong – live from True Music Studios Yaoundé in Cameroon.\n\nThis month, Boiler Room was due to broadcast from Kyiv but we are instead now diverting our efforts to urgently raise funds to help refugees fleeing Ukraine. Donations made via this broadcast will go directly to International Rescue Committee, who are providing emergency aid and assistance to those displaced by the war.⁠ Support, if you can.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/RQ21Xs5As_Y/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/RQ21Xs5As_Y/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/RQ21Xs5As_Y/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/RQ21Xs5As_Y/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/RQ21Xs5As_Y/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
+      "position": 17,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "RQ21Xs5As_Y"
+      },
+      "videoOwnerChannelTitle": "Boiler Room",
+      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "obiQQIaSvMWmF53WAAmIAn7amYs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1HbjIxVW56MzdN",
     "snippet": {
       "publishedAt": "2022-04-28T16:34:00Z",
@@ -37,7 +833,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 0,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-Gn21Unz37M"
@@ -48,7 +844,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mgWTC-yHCX-_gDRNU1k7qghVgZs",
+    "etag": "ZDn3raCHw0MZGzOuHMUt7HbrhzU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjk0NHNPcWNDb1BR",
     "snippet": {
       "publishedAt": "2022-04-20T12:37:46Z",
@@ -84,7 +880,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 1,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "944sOqcCoPQ"
@@ -95,7 +891,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OAE6_2lET1sgq6DClseDKr9wz3E",
+    "etag": "QhIeEySRWSQ-Fvy8K21AU9zxQeg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjMycUxaMllIMnYw",
     "snippet": {
       "publishedAt": "2022-04-14T21:43:47Z",
@@ -131,7 +927,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 2,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "32qLZ2YH2v0"
@@ -142,7 +938,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MFSlsc_HcEEl8sdLCpnB4KZ_pTM",
+    "etag": "59-Fky2anLO6ae1WVhXd200zHPU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmczb080d21DdmNZ",
     "snippet": {
       "publishedAt": "2022-04-14T20:51:13Z",
@@ -178,7 +974,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 3,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "g3oO4wmCvcY"
@@ -189,7 +985,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zTHkH2tykgRhmP2rNIUwB4fE7Bo",
+    "etag": "jBYFFsNmXtZuahwjfMwsm7erpKA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLktvaGJIUWxMdFZ3",
     "snippet": {
       "publishedAt": "2022-04-14T20:32:08Z",
@@ -225,7 +1021,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 4,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KohbHQlLtVw"
@@ -236,7 +1032,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6yLa1zabCV7VNaxVPZ2AaiOeJoY",
+    "etag": "ef0aaHQN-Q-a0JPnZENyd1H8R8k",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmdCLXllRjV2dThj",
     "snippet": {
       "publishedAt": "2022-04-14T19:47:32Z",
@@ -272,7 +1068,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 5,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gB-yeF5vu8c"
@@ -283,7 +1079,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_aKBBb46Kc4noKEmfD8D-LxM5YU",
+    "etag": "djkRi72zcvFp8w1JxPQhall8HE4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm9WS3RFeXhjMEx3",
     "snippet": {
       "publishedAt": "2022-04-14T19:14:22Z",
@@ -319,7 +1115,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 6,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oVKtEyxc0Lw"
@@ -330,7 +1126,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "s2xEjsSJMZLOo5ETaEtzWoGLHIQ",
+    "etag": "kLElrSM8do9JOQO7WuGlTYfgQlE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmZQaWRoSnY3R0ZN",
     "snippet": {
       "publishedAt": "2022-04-14T18:58:12Z",
@@ -366,7 +1162,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 7,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fPidhJv7GFM"
@@ -377,7 +1173,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rzSC6FZrjgS8AJiE65YC5lAM0yU",
+    "etag": "BtMwsQ5UlqZOwZnQQxhFcQBXRcQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmZTUEVBSGZiVUlv",
     "snippet": {
       "publishedAt": "2022-04-12T11:25:28Z",
@@ -413,7 +1209,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 8,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fSPEAHfbUIo"
@@ -424,7 +1220,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YgmVc_iZZkmIlKJlaz28VJIqME8",
+    "etag": "-dXVhFnd65qT4YjzVTXm_f_oKxA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlNhOVVoYVVlUG04",
     "snippet": {
       "publishedAt": "2022-04-08T14:56:28Z",
@@ -460,7 +1256,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 9,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Sa9UhaUePm8"
@@ -471,7 +1267,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MHpQxISOFB7eooURXk41pBb5Kow",
+    "etag": "K-P6pdD4-z2EgWKpNJrYHpt4Ip0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjBnc0l3SEF5SzNv",
     "snippet": {
       "publishedAt": "2022-04-08T11:52:29Z",
@@ -507,7 +1303,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 10,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0gsIwHAyK3o"
@@ -518,7 +1314,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zdwtWQcy3n4gyP-hYz-fItH0XiQ",
+    "etag": "NylB6p4oNGhuJJctg2vG1Y5ndy4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnNKc0JkOFU3M1lF",
     "snippet": {
       "publishedAt": "2022-04-08T11:44:45Z",
@@ -554,7 +1350,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 11,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sJsBd8U73YE"
@@ -565,7 +1361,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bizUoVNPicgYV2cLu19VzkkTMhg",
+    "etag": "V9fjdedsAaI1Lt42rB1XO871WJg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLll2aTBBbE1Tdl9V",
     "snippet": {
       "publishedAt": "2022-04-08T11:41:51Z",
@@ -601,7 +1397,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 12,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Yvi0AlMSv_U"
@@ -612,7 +1408,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1jsEAysrkndEM_53Uzv9Lzx83Vs",
+    "etag": "f3lCaFFUgCPG6K_OlUJbJiEZQBw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLl80NTZXcHU5UzN3",
     "snippet": {
       "publishedAt": "2022-04-08T11:39:39Z",
@@ -648,7 +1444,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 13,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_456Wpu9S3w"
@@ -659,7 +1455,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xLSK_IjWMNslLIPG2YdUu4AjYhs",
+    "etag": "AGpdlbScd1NxJK7EsImFHV3j7Ow",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlpUzRycTlQaFJJ",
     "snippet": {
       "publishedAt": "2022-04-07T23:42:04Z",
@@ -695,7 +1491,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 14,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yiS4rq9PhRI"
@@ -706,7 +1502,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wJWsRK4tBDg6Hv19qKp-4WucvK8",
+    "etag": "YteVdVldsZkAjKQTh2ujYqIZk4g",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkdHV3dyWHE3ckI0",
     "snippet": {
       "publishedAt": "2022-04-06T14:55:07Z",
@@ -737,7 +1533,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 15,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GGWwrXq7rB4"
@@ -748,7 +1544,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xup4RYMjHSbHsNDTHVsCFnDP0_E",
+    "etag": "TllA-7mA7LM1Nl7ty6UdTPjifjI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkp4aFcxN1FOcFJJ",
     "snippet": {
       "publishedAt": "2022-03-24T23:28:20Z",
@@ -784,7 +1580,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 16,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JxhW17QNpRI"
@@ -795,7 +1591,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "z3E81UNPTu_lGwwyDmD1BjKqm6o",
+    "etag": "QQP1oywLpTJ8bDzkNa2fLyOMzw0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm1nb3N3NWN5dnpN",
     "snippet": {
       "publishedAt": "2022-03-24T23:15:24Z",
@@ -831,7 +1627,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 17,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mgosw5cyvzM"
@@ -842,7 +1638,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xNukYG1Ce5X-vJJEz8UFb1QlRb0",
+    "etag": "FmPwhtw7JhTjL6Fdoo2PeSxIYBU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlpQT3VIQVpQNEV3",
     "snippet": {
       "publishedAt": "2022-03-24T22:04:38Z",
@@ -878,7 +1674,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 18,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZPOuHAZP4Ew"
@@ -889,7 +1685,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "s56Q9gu3Pbxpi_OBL5f2huDzR_s",
+    "etag": "C24j_-di3mLMaZELaXo8iamYygI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmprRVFFZGh4N3JZ",
     "snippet": {
       "publishedAt": "2022-03-24T21:01:20Z",
@@ -925,7 +1721,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 19,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jkEQEdhx7rY"
@@ -936,7 +1732,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RQkXUJBvmFfLV8VGxFdT4z9_Uvg",
+    "etag": "In6GwN2xl-4_vZvHzIjzhawhkys",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjRJRXFCZnZYbFN3",
     "snippet": {
       "publishedAt": "2022-03-24T20:14:53Z",
@@ -972,7 +1768,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 20,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4IEqBfvXlSw"
@@ -983,7 +1779,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mkl7fi3vYFpUmgwa4sPDZcSbEH0",
+    "etag": "2XAKe7ynYbYEUD7QQXrNlSIoM1A",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1ya0x1RTVPbzlr",
     "snippet": {
       "publishedAt": "2022-03-18T04:06:28Z",
@@ -1019,7 +1815,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 21,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-rkLuE5Oo9k"
@@ -1030,7 +1826,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lewQIKWxDYBIUfynOI7Iz3LsyUg",
+    "etag": "uhq2lNG4cqbqYprWlk0sKLlbTnk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkktUFE4XzFFSXlv",
     "snippet": {
       "publishedAt": "2022-03-18T02:33:46Z",
@@ -1066,7 +1862,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 22,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "I-PQ8_1EIyo"
@@ -1077,7 +1873,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6yzyPE7tTZ0YtkZ8OnbqgAzlRnk",
+    "etag": "PgKccAaygyEYWfbqKRy-NSb1JXg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkYyZHJ0RFMwUUJB",
     "snippet": {
       "publishedAt": "2022-03-18T02:12:08Z",
@@ -1113,7 +1909,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 23,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F2drtDS0QBA"
@@ -1124,7 +1920,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "37ZSe_JAtggzc0LGaQiPOu4_zD8",
+    "etag": "3YaNkpJEo1D7CCjtmHLWgQEMp18",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlZTWC0zeTNHOXVz",
     "snippet": {
       "publishedAt": "2022-03-18T00:50:55Z",
@@ -1160,7 +1956,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 24,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VSX-3y3G9us"
@@ -1171,7 +1967,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZiGYet43ZV6JapevfD4T6Sl_Fe0",
+    "etag": "q6OTr03zO2-kRRScY2MEYMokGEU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnFMNjNxNzJGbmpJ",
     "snippet": {
       "publishedAt": "2022-03-17T11:52:32Z",
@@ -1207,7 +2003,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 25,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qL63q72FnjI"
@@ -1218,7 +2014,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gki8KQC_WRYXZ0R44XvHZd02p2w",
+    "etag": "RrE5OiStqEngzqKUafARLnMSaW4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlZQT3pvN1VuVVlz",
     "snippet": {
       "publishedAt": "2022-03-17T11:52:26Z",
@@ -1254,7 +2050,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 26,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VPOzo7UnUYs"
@@ -1265,7 +2061,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "f2bczAlrcSHlHJXQXzqEmxRvCbc",
+    "etag": "ajJipcTJu41txb8fGbedVHnch6g",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlk0TkpIS0VqbzhB",
     "snippet": {
       "publishedAt": "2022-03-17T11:52:23Z",
@@ -1301,7 +2097,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 27,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Y4NJHKEjo8A"
@@ -1312,7 +2108,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vNaBT9w0oFShPKDmBiGZbisK-js",
+    "etag": "0Kki_BpPB9z512Dpk_PJF5n9yH4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLl9CVUMxTzVMYUpz",
     "snippet": {
       "publishedAt": "2022-03-17T11:52:19Z",
@@ -1348,7 +2144,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 28,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_BUC1O5LaJs"
@@ -1359,7 +2155,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SLsU4bJJzf9G68K3PSxF7jeUKcw",
+    "etag": "H16antniCg0nxkzS089gIfURaUw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlsSjdrbXFjdUFF",
     "snippet": {
       "publishedAt": "2022-03-17T11:52:16Z",
@@ -1395,7 +2191,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 29,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ylJ7kmqcuAE"
@@ -1406,7 +2202,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mAhNFz-wVQxnMAUAQmjC3NqOWCg",
+    "etag": "gQwSnJeubNlkMIeXxE96-LSDhKY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkhOdURVYXY2OEFZ",
     "snippet": {
       "publishedAt": "2022-03-17T11:51:49Z",
@@ -1442,7 +2238,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 30,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HNuDUav68AY"
@@ -1453,7 +2249,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uguR9iTPqEqPQxjtZGgq-JZ62vw",
+    "etag": "RbDWPPGZQ5JIalHoVFxO_Nru1xI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnFzV2V1cVlEYm9N",
     "snippet": {
       "publishedAt": "2022-03-17T11:51:45Z",
@@ -1489,7 +2285,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 31,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qsWeuqYDboM"
@@ -1500,7 +2296,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iuNjo1eCa8UfjBkGrgGZAMAaYT8",
+    "etag": "UKrmni0AU7hQWQNCYmCn1SQAQUU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjRpM0lINTFxQkFn",
     "snippet": {
       "publishedAt": "2022-03-17T11:51:42Z",
@@ -1536,7 +2332,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 32,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4i3IH51qBAg"
@@ -1547,7 +2343,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6B0K9_ngrEOU7k8g4-Acl3SehYU",
+    "etag": "XRDSLojXgeZkZGhuEiMBAmyrNKQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlY4Z05MU2ItYk5B",
     "snippet": {
       "publishedAt": "2022-03-17T11:51:37Z",
@@ -1583,7 +2379,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 33,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "V8gNLSb-bNA"
@@ -1594,7 +2390,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cFe_BLodrEG2oBGBhrUgQ8rncio",
+    "etag": "Kez8Qjxvrq911r0Qjb_JF42QBu8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnl1TlB4WDg1Q25V",
     "snippet": {
       "publishedAt": "2022-03-14T12:31:26Z",
@@ -1630,7 +2426,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 34,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yuNPxX85CnU"
@@ -1641,7 +2437,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7PKremK0KBYxMw2VbxVQbQ20XN4",
+    "etag": "kNWGa8VX2wSggljHx1hMtb9U9qI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtlQkR0NDZ4S1RB",
     "snippet": {
       "publishedAt": "2022-03-14T12:27:03Z",
@@ -1677,7 +2473,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 35,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "keBDt46xKTA"
@@ -1688,7 +2484,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nOMgqbvl_80g47SVKAZi_1TcHSE",
+    "etag": "5NLBrb-rdRL_zwsrVyaWcR-qFSw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjRWUHZndnVRazBj",
     "snippet": {
       "publishedAt": "2022-03-14T12:23:40Z",
@@ -1724,7 +2520,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 36,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4VPvgvuQk0c"
@@ -1735,7 +2531,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QzChN66CuZKK44L7PvwzaSn5jhw",
+    "etag": "e8SlMCt4g7hsFMXVpCSrn1VVj0U",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnRpWGFWX0hGbkFv",
     "snippet": {
       "publishedAt": "2022-03-10T00:56:49Z",
@@ -1771,7 +2567,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 37,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tiXaV_HFnAo"
@@ -1782,7 +2578,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PTFcnSBU4Phup7xCcOqC72QQnQA",
+    "etag": "FbTN5cXO570IhduK0LRprwZf-18",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1qUndFTXVDRkNR",
     "snippet": {
       "publishedAt": "2022-03-09T23:56:50Z",
@@ -1818,7 +2614,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 38,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-jRwEMuCFCQ"
@@ -1829,7 +2625,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "z24vNgbONY4oQ18M3qHVcsn2sOw",
+    "etag": "ScwRwR_bdzE7A2aBEp9mKjMWyPE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkttRFo3SDczWnVj",
     "snippet": {
       "publishedAt": "2022-03-09T21:17:32Z",
@@ -1865,7 +2661,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 39,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KmDZ7H73Zuc"
@@ -1876,7 +2672,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3MCoqzemCp65dHFk2mpmrSQurQo",
+    "etag": "YJdpPiBhAYwNmdo40fjQil2VRfg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLklHeWVkQ1VZWXNB",
     "snippet": {
       "publishedAt": "2022-03-09T16:47:01Z",
@@ -1912,7 +2708,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 40,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IGyedCUYYsA"
@@ -1923,7 +2719,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xlPBZSVcmMMSushi__e8bF8WunM",
+    "etag": "VDW2fTtwk1z91YJl6bRg-zcKdwk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjd6Z1BNaXB3NWpR",
     "snippet": {
       "publishedAt": "2022-03-09T15:28:31Z",
@@ -1959,7 +2755,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 41,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7zgPMipw5jQ"
@@ -1970,7 +2766,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "p-74t4BCrppJAGyep5_NiRtBMf0",
+    "etag": "ZI6u0ukk-Qgs7l9ziI9c1PHynYY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkNyVWcwQlNHTjRn",
     "snippet": {
       "publishedAt": "2022-03-09T15:07:59Z",
@@ -2006,7 +2802,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 42,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CrUg0BSGN4g"
@@ -2017,7 +2813,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AN1CGQqjedFd4EbUpHsgMQGxmHk",
+    "etag": "tx0XxsLCDINawxj3GN5eAGe9VmM",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlVd0ZhYXl6ZXJN",
     "snippet": {
       "publishedAt": "2022-03-09T14:24:51Z",
@@ -2053,7 +2849,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 43,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yUwFaayzerM"
@@ -2064,7 +2860,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YK0Ld5bgFDufgf2toJ7fMC4c4P8",
+    "etag": "Ck3RJVLqvaAx_PFQpfCKQ4-jy68",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlowQjR6MjUyYkpZ",
     "snippet": {
       "publishedAt": "2022-03-03T22:20:53Z",
@@ -2100,7 +2896,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 44,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Z0B4z252bJY"
@@ -2111,7 +2907,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-VOcLbGZRmfpPlE9dRLXGTjgewA",
+    "etag": "7T5fajPyrh6J_E1S34Cqd5o0UEU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjN3YVNzUHlhV3Nv",
     "snippet": {
       "publishedAt": "2022-03-03T21:10:42Z",
@@ -2147,7 +2943,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 45,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3waSsPyaWso"
@@ -2158,7 +2954,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GVhjYwIYXRwdr3VbdUYIRI19jAU",
+    "etag": "TVrcS-a5913nDeY22YPJReVbOwY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnZqczM2b3FHTFBB",
     "snippet": {
       "publishedAt": "2022-03-03T21:06:15Z",
@@ -2194,7 +2990,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 46,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vjs36oqGLPA"
@@ -2205,7 +3001,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1soheuVjZQZtJWCMl9_k7FtZ4K4",
+    "etag": "I3HtPTr2V4iwse8X4vi3RjwfQL4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLktVak1LLW9fcU5Z",
     "snippet": {
       "publishedAt": "2022-03-03T19:45:51Z",
@@ -2241,7 +3037,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 47,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KUjMK-o_qNY"
@@ -2252,7 +3048,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zUSnMv_3-lYG2am9eZSOflpH2jE",
+    "etag": "ZRwaBSxEpkj8WWQldX5MryU32Ts",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLklsaE1vdFpPS21v",
     "snippet": {
       "publishedAt": "2022-03-03T19:33:18Z",
@@ -2288,7 +3084,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 48,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IlhMotZOKmo"
@@ -2299,7 +3095,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LnbX1GvX-l45rHztL165SDTm9sc",
+    "etag": "XlhQm1XikWgialSem0PvQySPLK0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1MNmN3S2lzZ1Fr",
     "snippet": {
       "publishedAt": "2022-03-03T18:14:20Z",
@@ -2335,7 +3131,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 49,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-L6cwKisgQk"
@@ -2346,7 +3142,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ld-SYlbfCzYA0Mk090dAQpRr4yo",
+    "etag": "dbTIy75byMSBOh0OQaSbXykz_qU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnJ3bHNPVUd1WE9J",
     "snippet": {
       "publishedAt": "2022-02-26T08:10:31Z",
@@ -2382,7 +3178,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 50,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rwlsOUGuXOI"
@@ -2393,7 +3189,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XzCsMiW5C9er84DLzbi1Zx31h0Q",
+    "etag": "MprNoU-Cj7K1DsvbN87HjKDagm4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlGbVBCMkp4V0dZ",
     "snippet": {
       "publishedAt": "2022-02-24T22:08:53Z",
@@ -2429,7 +3225,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 51,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yFmPB2JxWGY"
@@ -2440,7 +3236,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QVfbtFdPdGnfFecpGdVBugp73_k",
+    "etag": "4xryunW137g3CWhjexyaezKjNuk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLklIUlhiOV83bGhV",
     "snippet": {
       "publishedAt": "2022-02-24T21:03:08Z",
@@ -2476,7 +3272,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 52,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IHRXb9_7lhU"
@@ -2487,7 +3283,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "C-Iu_ZldaIO-BQ200gPN9HqQr3w",
+    "etag": "WfgrsqFnM-h1zSQ8yN0ixhcyGLk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9WcTd3QnNKVlZR",
     "snippet": {
       "publishedAt": "2022-02-24T20:17:17Z",
@@ -2523,7 +3319,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 53,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OVq7wBsJVVQ"
@@ -2534,7 +3330,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "My26J0Deoopqvp_JmYT4h5lf9LY",
+    "etag": "_A4t69QHzOVDLkxSMgNRZ7jFGFA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlZUMWE3d2hxaEM0",
     "snippet": {
       "publishedAt": "2022-02-24T19:44:50Z",
@@ -2570,7 +3366,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 54,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VT1a7whqhC4"
@@ -2581,7 +3377,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J9H4BDPPYcvdv5YGhkfuF2iShiY",
+    "etag": "05RUc3fu_TiRWhP5FFLciJwG9fI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm5yX0VMelF5MmdB",
     "snippet": {
       "publishedAt": "2022-02-24T18:40:14Z",
@@ -2617,7 +3413,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 55,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nr_ELzQy2gA"
@@ -2628,7 +3424,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pCmnGKri4g8GFfDhMTs3gvrACQw",
+    "etag": "ThpVRtO1QelDiAFh7OSDYkgMr5U",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkh4Rk10c2U0YmJ3",
     "snippet": {
       "publishedAt": "2022-02-24T18:21:41Z",
@@ -2664,7 +3460,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 56,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HxFMtse4bbw"
@@ -2675,7 +3471,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "G_FN1_xVcQXpIu44-9L8LD2Vt5w",
+    "etag": "qVxnSA2nbo9JxKVQ0YpsWXrjRaU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtNYjRrdkRPNEdj",
     "snippet": {
       "publishedAt": "2022-02-23T15:14:31Z",
@@ -2711,7 +3507,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 57,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kMb4kvDO4Gc"
@@ -2722,7 +3518,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2hnXOPt7oJkKm8vKSrFyThaVO-o",
+    "etag": "mr6U-kJBWdLfJFHcUTUJq7dYbac",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9Ub2NmU2RldGVj",
     "snippet": {
       "publishedAt": "2022-02-23T10:58:51Z",
@@ -2748,7 +3544,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 58,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OTocfSdetec"
@@ -2759,7 +3555,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ASJfyM2CpfupYtiYOGB0f_QqW9M",
+    "etag": "OA8dw1YnEMFAViPcH5a2hTfLb6E",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk5fbzltQWh4a3cw",
     "snippet": {
       "publishedAt": "2022-02-03T01:19:55Z",
@@ -2795,7 +3591,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 59,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N_o9mAhxkw0"
@@ -2806,7 +3602,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "k2E09Eq-6mwDyZ6mTZYKuQy42FA",
+    "etag": "LmU-XTmNQomY8RDzcS-TYWlqafc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkpKVHAyYUJpcHFr",
     "snippet": {
       "publishedAt": "2022-02-03T00:22:37Z",
@@ -2842,7 +3638,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 60,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JJTp2aBipqk"
@@ -2853,7 +3649,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L65Mupu3BB8BSYQB8bSgDuCTU5w",
+    "etag": "suJq9c71A4SREFVGNKa9Ng9ZSz0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlpHeFNYY2haTmZv",
     "snippet": {
       "publishedAt": "2022-02-03T00:10:14Z",
@@ -2889,7 +3685,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 61,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZGxSXchZNfo"
@@ -2900,7 +3696,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YwqpbelP8mi3CJux_L2ixt4ZRho",
+    "etag": "m-_9Q1Hy8toaT9CFHBmynyuZ8Os",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlVzcWFiWm5BODA4",
     "snippet": {
       "publishedAt": "2022-02-02T23:13:14Z",
@@ -2936,7 +3732,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 62,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UsqabZnA808"
@@ -2947,7 +3743,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "o_kogddGJcNZmfPD9jAha_Fk8I8",
+    "etag": "1fVaWPak6az2wemeYHatx6QZ70c",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlNZUVYyeFNnOElF",
     "snippet": {
       "publishedAt": "2022-01-29T15:36:21Z",
@@ -2983,7 +3779,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 63,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SYQV2xSg8IE"
@@ -2994,7 +3790,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zF9QeKph3_l4NHnBusXr_EOcyNQ",
+    "etag": "Vt3h3e-e-iW8cZf1jrZWdfl32Rs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmV2QzkwaV9GLWZ3",
     "snippet": {
       "publishedAt": "2022-01-27T23:07:37Z",
@@ -3030,7 +3826,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 64,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "evC90i_F-fw"
@@ -3041,7 +3837,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "e9FliOmxoFFnWLGDU5bL9_1xOW4",
+    "etag": "1UdUb_zthBAl_cHllFuDwVre400",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjVUUE1aU1h3MFFZ",
     "snippet": {
       "publishedAt": "2022-01-27T22:11:28Z",
@@ -3077,7 +3873,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 65,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5TPMZSXw0QY"
@@ -3088,7 +3884,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PhPe7P5-u6yDjASvs9WrDEtofEY",
+    "etag": "9h6mqRGK1DNtMDo3hnXIZZuFKsg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkxSQzJQSnJoNHc0",
     "snippet": {
       "publishedAt": "2022-01-27T21:19:47Z",
@@ -3124,7 +3920,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 66,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LRC2PJrh4w4"
@@ -3135,7 +3931,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bk7jaB8xZuh6znj6tgh3adA6Shc",
+    "etag": "qsl_WLXBFwf4FlDjJ13XyVjCf4E",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnpRZlpZVW1jbFRr",
     "snippet": {
       "publishedAt": "2022-01-27T20:09:02Z",
@@ -3171,7 +3967,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 67,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zQfZYUmclTk"
@@ -3182,7 +3978,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UByRKzScgTQELXLnWQM02t9pat0",
+    "etag": "B-jFJwP_ZcWSKs-57ZSCGZdyPX0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi0zYmhnSm9WVzN3",
     "snippet": {
       "publishedAt": "2022-01-27T19:05:03Z",
@@ -3218,7 +4014,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 68,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-3bhgJoVW3w"
@@ -3229,7 +4025,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PL3rXPOLuxXQybj2HZED0rAoV3Q",
+    "etag": "tUB0eAxEC3wjzRgOdyuvB8h1PTU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnQ4c2w0OGdLaDBz",
     "snippet": {
       "publishedAt": "2022-01-27T03:08:20Z",
@@ -3265,7 +4061,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 69,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "t8sl48gKh0s"
@@ -3276,7 +4072,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AoIG52YdE1qvCQY9CfHLZkP4ua4",
+    "etag": "DNj_Qtdxx-IyQUW-E5GI88lWUgM",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlhnckFmZGhBa1ow",
     "snippet": {
       "publishedAt": "2022-01-27T02:00:10Z",
@@ -3312,7 +4108,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 70,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XgrAfdhAkZ0"
@@ -3323,7 +4119,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "euKt9KV4fecFMHabkLJO90TFCTs",
+    "etag": "QB4HO1vk3wHe_UvtI708C-zxKNQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjFPeGZJbmxzOFEw",
     "snippet": {
       "publishedAt": "2022-01-27T01:03:22Z",
@@ -3359,7 +4155,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 71,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1OxfInls8Q0"
@@ -3370,7 +4166,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "W3b6M2vgNBCRGx68K20GGQLYhpE",
+    "etag": "d-DXMxAOvVD2tcrzsy5L6vcG8NU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlFEa0EyU0VWdkJN",
     "snippet": {
       "publishedAt": "2022-01-27T00:08:55Z",
@@ -3406,7 +4202,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 72,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QDkA2SEVvBM"
@@ -3417,7 +4213,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YBJ1rXcmnBmogfcFQkNAgVOqYw4",
+    "etag": "A_ddovlFNG4f7JQr4rFbS4z3Q1U",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtJQTN5SU83eFRZ",
     "snippet": {
       "publishedAt": "2022-01-26T23:21:43Z",
@@ -3453,7 +4249,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 73,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kIA3yIO7xTY"
@@ -3464,7 +4260,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oZjxlVVBc5u4ifuxFj5u8FHEPdE",
+    "etag": "tThh8mILYfOidV5vioEENrnZtwU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLl8wUG9aUUtOajdJ",
     "snippet": {
       "publishedAt": "2022-01-26T14:16:53Z",
@@ -3500,7 +4296,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 74,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_0PoZQKNj7I"
@@ -3511,7 +4307,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5B6Q13fsxsMxMpYWw3wbV-f1Uvk",
+    "etag": "P-kBsNGxTfgKDErvL8DCUMDp1sU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnduWXdIbDJFOGJR",
     "snippet": {
       "publishedAt": "2022-01-20T23:09:37Z",
@@ -3547,7 +4343,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 75,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wnYwHl2E8bQ"
@@ -3558,7 +4354,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aletsBXa0z3brLl1j2zE1cvMoM4",
+    "etag": "dFKpu5fAV5yakYwVrSYonePtwn4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkQ0RnpSTk9lMzhv",
     "snippet": {
       "publishedAt": "2022-01-20T22:17:41Z",
@@ -3594,7 +4390,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 76,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D4FzRNOe38o"
@@ -3605,7 +4401,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pUckHl6yDVDDQ8VUEYxv58Kj53k",
+    "etag": "rogwFgzvoN-nerKV7oZqil4KHkg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmxNWVhhTFJOSjhZ",
     "snippet": {
       "publishedAt": "2022-01-20T21:42:18Z",
@@ -3641,7 +4437,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 77,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lMYXaLRNJ8Y"
@@ -3652,7 +4448,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h4ncONlAmBHrSnukwwWdgN_0-M8",
+    "etag": "g1iyklp1lUdb49i7fTjkQp1xCWs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLllwWGE4aE0tcUtZ",
     "snippet": {
       "publishedAt": "2022-01-20T21:18:08Z",
@@ -3688,7 +4484,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 78,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YpXa8hM-qKY"
@@ -3699,7 +4495,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Rm789qd1j693ol71hgwmCv-qiN8",
+    "etag": "2wzY-0O-V6nqyWHckjGuFLdKJjs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlBab2hGVXB0bmZZ",
     "snippet": {
       "publishedAt": "2022-01-20T21:14:14Z",
@@ -3735,7 +4531,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 79,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PZohFUptnfY"
@@ -3746,7 +4542,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wlGo3y1j1WXKYFEuCPcU7j5UcXQ",
+    "etag": "7wtK0DhZo3q1rxEAUEZeO08uIl4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlRHR2Z0Sy1adVVj",
     "snippet": {
       "publishedAt": "2022-01-20T20:08:46Z",
@@ -3782,7 +4578,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 80,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TGGftK-ZuUc"
@@ -3793,7 +4589,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N2tkBlKtYElajIoYkeFN9pu4CK4",
+    "etag": "AKM-oqBY76n0g0C3oWbXGNZXJug",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjdlRXRReHdFekRr",
     "snippet": {
       "publishedAt": "2022-01-19T22:39:10Z",
@@ -3829,7 +4625,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 81,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7eEtQxwEzDk"
@@ -3840,7 +4636,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CW-1tFVlSxkG8-WmKOSTajZotWo",
+    "etag": "ensTkBtXalMICpdFvqjfsOvAtYQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjA2ejJRU1h5ZE5J",
     "snippet": {
       "publishedAt": "2022-01-19T21:27:11Z",
@@ -3876,7 +4672,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 82,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "06z2QSXydNI"
@@ -3887,7 +4683,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fslXz_boZWHMsIcLF2dVA1Eo9d4",
+    "etag": "laQqG8rtfdXr93BerLu7-sOAw_Q",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmhzcHF6MlJjNGQw",
     "snippet": {
       "publishedAt": "2022-01-19T20:14:35Z",
@@ -3923,7 +4719,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 83,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hspqz2Rc4d0"
@@ -3934,7 +4730,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qdJLaF6faIyVW-27sliQm6Ud5VE",
+    "etag": "4ETmmMWW4kKpPUnbK_WI1M1hPYc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkp4TzRTVUR2bzYw",
     "snippet": {
       "publishedAt": "2022-01-19T19:51:27Z",
@@ -3970,7 +4766,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 84,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JxO4SUDvo60"
@@ -3981,7 +4777,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CSa8REvSzXLT-vx809Db56CK6yE",
+    "etag": "oStDTDS50V3d22ZI2XFOdfoADmk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmpnbFRPTExoZ3pz",
     "snippet": {
       "publishedAt": "2022-01-19T18:51:22Z",
@@ -4017,7 +4813,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 85,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jglTOLLhgzs"
@@ -4028,7 +4824,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "629C3eQRV1YbuP3ReV1i4BdWxaQ",
+    "etag": "Y-bDzX0bwrqix3c-wF-_sSfy2JE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLllyQXJ5NXduODh3",
     "snippet": {
       "publishedAt": "2022-01-19T13:45:01Z",
@@ -4054,7 +4850,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 86,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YrAry5wn88w"
@@ -4065,7 +4861,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hx-_O-wo2vjN-k6JwDX_GemIIks",
+    "etag": "WSCtUGg1dscI4LRalz1BP15-id8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlheWQwUXNHQUJn",
     "snippet": {
       "publishedAt": "2022-01-17T01:05:56Z",
@@ -4101,7 +4897,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 87,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yayd0QsGABg"
@@ -4112,7 +4908,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QEzgNkgAmFdAme7kWd-tsjm_KFk",
+    "etag": "oE6K0qV-cehmg3tYxc7HGyzx_F0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm1JM2JBM2NqNkxz",
     "snippet": {
       "publishedAt": "2022-01-17T00:09:43Z",
@@ -4148,7 +4944,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 88,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mI3bA3cj6Ls"
@@ -4159,7 +4955,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mpvCOq1gp676vcTXInwqTMD2wYM",
+    "etag": "iOKSwG8eL6JzGG-8Am6JA6brPHk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmhlak5jT2pWQ0FV",
     "snippet": {
       "publishedAt": "2022-01-16T23:17:51Z",
@@ -4195,7 +4991,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 89,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hejNcOjVCAU"
@@ -4206,7 +5002,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hltxnGro371rgZZ7Vj3DG0DIodE",
+    "etag": "sj-qto9HwfWKOExWADSNtlOFNLE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmYzMi1rYTg0VWlj",
     "snippet": {
       "publishedAt": "2022-01-16T22:09:22Z",
@@ -4242,7 +5038,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 90,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f32-ka84Uic"
@@ -4253,7 +5049,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ai_nau5-I2FoGZnl4PKTDYXa1BI",
+    "etag": "ztfyQUS59b968TeMkjRkzx3wdqY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkNfWk9XYk81RHNF",
     "snippet": {
       "publishedAt": "2022-01-13T16:06:23Z",
@@ -4289,7 +5085,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 91,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "C_ZOWbO5DsE"
@@ -4300,13 +5096,13 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HxCGaHntVkhVmikcg6u8bbw-4x4",
+    "etag": "IUqwi6bB_LVEEkh1mToFqdbQ3-U",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9XUFNYOEZlTU84",
     "snippet": {
       "publishedAt": "2022-01-13T15:18:00Z",
       "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
       "title": "CC:DISCO! | Boiler Room Bali",
-      "description": "DJ, radio host, curator, label head and party promoter, it's the inimitable CC:DISCO!\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
+      "description": "DJ, radio host, curator, label head and party promoter, it's the inimitable CC:DISCO!\n\nCC:Disco plays Boiler Room Bristol this May. Tickets via https://blrrm.tv/bristol22\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/OWPSX8FeMO8/default.jpg",
@@ -4336,7 +5132,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 92,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OWPSX8FeMO8"
@@ -4347,7 +5143,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oJ2XSWaEJ0oPHRb4iyV-f9I6AiQ",
+    "etag": "JHpmvIwKfTt9bdaqI3KGerG1gA4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnJEMjhZTEE2WkZn",
     "snippet": {
       "publishedAt": "2022-01-13T14:08:00Z",
@@ -4383,7 +5179,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 93,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rD28YLA6ZFg"
@@ -4394,7 +5190,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Yvn_UnErZ2i2FWomrMOVhqVvolw",
+    "etag": "y71Trv8rs1cFE64_yWUyrlhLz2s",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkhISVpzXzJYQ2w0",
     "snippet": {
       "publishedAt": "2022-01-13T13:06:05Z",
@@ -4430,7 +5226,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 94,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HHIZs_2XCl4"
@@ -4441,7 +5237,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "44p85AgnbEKHx-by4Xen_TbECHM",
+    "etag": "jWOdnKMG4IKuZJjp8_v6NB6DSks",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlHU1k5MlhCYUNN",
     "snippet": {
       "publishedAt": "2021-12-17T12:45:08Z",
@@ -4467,7 +5263,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 95,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yGSY92XBaCM"
@@ -4478,7 +5274,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "igGff7DdYld22pj2pkEAd9fkccM",
+    "etag": "49c9UXI9iJ75-6mm95Z_8t5yv8Y",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlQzWVdWMU1pallB",
     "snippet": {
       "publishedAt": "2021-12-16T19:00:12Z",
@@ -4514,7 +5310,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 96,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "T3YWV1MijYA"
@@ -4525,7 +5321,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tHaGH2oszXG-zugcIwj_cDTUOok",
+    "etag": "U6dgj0J8iV-RAdkJxEo2Ubq3pUI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm9sTlg3R3FDOFpZ",
     "snippet": {
       "publishedAt": "2021-12-12T23:06:26Z",
@@ -4561,7 +5357,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 97,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "olNX7GqC8ZY"
@@ -4572,7 +5368,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aBVMsmJEQ0iacm04N4w7b-mTHck",
+    "etag": "73bBhLeFY9oai_eWfK7v0jSrMw8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9mU3pET2dCS0hJ",
     "snippet": {
       "publishedAt": "2021-12-12T22:20:24Z",
@@ -4608,7 +5404,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 98,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OfSzDOgBKHI"
@@ -4619,7 +5415,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qbH4VcghwYxknE2BPwilvKLd66M",
+    "etag": "oCeuW_DJsRaxIh5dMURm8eVbngE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnpOV2ZoY2E2X3pn",
     "snippet": {
       "publishedAt": "2021-12-12T21:06:23Z",
@@ -4655,7 +5451,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 99,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zNWfhca6_zg"
@@ -4666,7 +5462,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qyaeWag6Og_maPPW0BAK5LUnd28",
+    "etag": "bikM0q141w3_g0vDWsVy_UYmTeg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkpoQ05ZMDBMTmZZ",
     "snippet": {
       "publishedAt": "2021-12-12T20:37:25Z",
@@ -4702,7 +5498,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 100,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JhCNY00LNfY"
@@ -4713,7 +5509,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SMU4_VwqyrTlLWZHFi1NbEI-so8",
+    "etag": "W5y0O4A4lHtYzrEqKe0b372xzC0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnE5ZWVJQ1pwbGRv",
     "snippet": {
       "publishedAt": "2021-12-12T20:14:25Z",
@@ -4749,7 +5545,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 101,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q9eeICZpldo"
@@ -4760,7 +5556,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "c6cbEP5CHDrI3mZ2P89MKzMKtds",
+    "etag": "baPP6qyZK5nVCPla-ZrrjTo9yuw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjJBMHNPbHo5TlZv",
     "snippet": {
       "publishedAt": "2021-12-10T10:54:59Z",
@@ -4796,7 +5592,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 102,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2A0sOlz9NVo"
@@ -4807,7 +5603,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BVGQOmX11OoTn0yoa4ioJD80Plc",
+    "etag": "K20xxPjlQB0twQwt5ezjwBzyzVk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnpQYjhONXExZ2pN",
     "snippet": {
       "publishedAt": "2021-12-09T21:37:11Z",
@@ -4843,7 +5639,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 103,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zPb8N5q1gjM"
@@ -4854,7 +5650,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yA9cQCLSedLVXsg-vI4i1mQxMfA",
+    "etag": "UipWuOXushoErlawO_4gg39YC_U",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnlmMHZXcExVcFQ0",
     "snippet": {
       "publishedAt": "2021-12-09T20:43:00Z",
@@ -4890,7 +5686,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 104,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yf0vWpLUpT4"
@@ -4901,7 +5697,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7up3WWeUlgiAF4x0sdqGSQXq69U",
+    "etag": "WyBFH7hLp_sfdUNvWaMB-N-CHzA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlBZbGliNkRmWnZ3",
     "snippet": {
       "publishedAt": "2021-12-09T20:12:31Z",
@@ -4937,7 +5733,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 105,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PYlib6DfZvw"
@@ -4948,7 +5744,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5wmoIw5ZcyWlby_mQSMQ26a9XiM",
+    "etag": "VWoYbttBylce_NZYWQbhK7FPCsY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmQyc1MxYjVieE00",
     "snippet": {
       "publishedAt": "2021-12-09T19:53:56Z",
@@ -4984,7 +5780,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 106,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "d2sS1b5bxM4"
@@ -4995,7 +5791,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-uV52zqOO3L0dPtyWT2XztkIur4",
+    "etag": "tEexfNNnBb9ySlXFXy0e_FombcU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkp2eVZCekh4ZW1B",
     "snippet": {
       "publishedAt": "2021-12-09T19:10:25Z",
@@ -5031,7 +5827,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 107,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JvyVBzHxemA"
@@ -5042,7 +5838,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KBeA-QCt6UaVdQWOjgkNm3WbnFw",
+    "etag": "2IWaJCIfM0YW2psQyDWGmn9hNLU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjllYnJnQTVCMzVN",
     "snippet": {
       "publishedAt": "2021-12-09T18:43:52Z",
@@ -5078,7 +5874,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 108,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9ebrgA5B35M"
@@ -5089,7 +5885,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9mUQ0vhJs8kJJRqC5d6L0KE4J90",
+    "etag": "TPRIviNKTurKNrFuhVN0nsWY36k",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlhTNWFvRFYtQUlj",
     "snippet": {
       "publishedAt": "2021-12-09T18:26:08Z",
@@ -5125,7 +5921,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 109,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XS5aoDV-AIc"
@@ -5136,7 +5932,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h5o2yyMJusuT-BDEgPX4HjY4fBU",
+    "etag": "mdbtrWQi6FemKSQOKZl4d6fqZok",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnJscElDNUlhU3Vj",
     "snippet": {
       "publishedAt": "2021-12-09T17:39:06Z",
@@ -5172,7 +5968,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 110,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rlpIC5IaSuc"
@@ -5183,7 +5979,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BJnIjICz_oDdD4NV5HST24K5uo0",
+    "etag": "nZiGZvG5iUpNGrZPgHaL0etkq64",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmNrSC1rZVRqem9V",
     "snippet": {
       "publishedAt": "2021-12-09T16:51:41Z",
@@ -5219,7 +6015,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 111,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ckH-keTjzoU"
@@ -5230,7 +6026,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iXlxRsupqt2GfcfBavXTvx-x1ZI",
+    "etag": "k2Os3o_DWmfKK7tpoOCkeAc_5LE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkI3YzVOQ2Zwdkdv",
     "snippet": {
       "publishedAt": "2021-12-09T16:44:00Z",
@@ -5266,7 +6062,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 112,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B7c5NCfpvGo"
@@ -5277,7 +6073,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1NtvMNUDIVkiRlswi4Eu3fY-pnE",
+    "etag": "7Uttmrf04Vhtgd9g617aeNb8ZPo",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmxBQldTenJkbTh3",
     "snippet": {
       "publishedAt": "2021-12-09T00:05:21Z",
@@ -5313,7 +6109,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 113,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lABWSzrdm8w"
@@ -5324,7 +6120,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QXJS7913MAVkf2ioWda6ULmu3jA",
+    "etag": "qY2hEARU6N34yoyJ5cyyx-I0B7M",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnJQUlNJaXpRNnQw",
     "snippet": {
       "publishedAt": "2021-12-08T23:04:49Z",
@@ -5360,7 +6156,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 114,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rPRSIizQ6t0"
@@ -5371,7 +6167,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bQDLp3PdAsuQ7DNZTjYc8o6_j58",
+    "etag": "ib12tUxJpWysuDwKJfFx47l2WF0",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlhGNTVLSnNNYzJj",
     "snippet": {
       "publishedAt": "2021-12-08T17:12:52Z",
@@ -5407,7 +6203,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 115,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XF55KJsMc2c"
@@ -5418,7 +6214,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mky0Uz06PP_MZPEUgGKdQKfXNWs",
+    "etag": "u4nE6rPfFxumYnXlGvxqU4dCPCQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm93b0M3TDFLOFdN",
     "snippet": {
       "publishedAt": "2021-12-06T04:09:36Z",
@@ -5454,7 +6250,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 116,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "owoC7L1K8WM"
@@ -5465,7 +6261,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SC6zcNA2b8gjlr5K_CYjxN_Qw2Q",
+    "etag": "fzziEcC2w9guuSjxfOZPP158ars",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlZaX1hrazJqOVFJ",
     "snippet": {
       "publishedAt": "2021-12-06T03:08:05Z",
@@ -5501,7 +6297,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 117,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VZ_Xkk2j9QI"
@@ -5512,7 +6308,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2HIbq52Zha-hI57hgepKJDrLSko",
+    "etag": "IasBmjvAuiPZ5e7Or3VZRi5Xj7M",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnQwVUl5X3ZyQ0xZ",
     "snippet": {
       "publishedAt": "2021-12-06T02:06:09Z",
@@ -5548,7 +6344,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 118,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "t0UIy_vrCLY"
@@ -5559,7 +6355,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FLew-LKOcXIWbeINEeEORe3L9yI",
+    "etag": "oUF_OYrxSJT4LDnjHjnlLq2wqGo",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk5HTXNUM1RNd25Z",
     "snippet": {
       "publishedAt": "2021-12-06T01:09:38Z",
@@ -5595,7 +6391,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 119,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NGMsT3TMwnY"
@@ -5606,7 +6402,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8-Gqp6OT5LmKS_8AWueI3NTk2cw",
+    "etag": "pUuN2Y2YwaytTvhvLf3hJXVkJGU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjhhWmpMbU9reFZj",
     "snippet": {
       "publishedAt": "2021-12-06T00:08:17Z",
@@ -5642,7 +6438,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 120,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8aZjLmOkxVc"
@@ -5653,7 +6449,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MFPLu1DkV9bQy0oNSpGWhY6h2WM",
+    "etag": "GqEONJYYAWQ4Mr-82xfOBAjfUNc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmowdG84Y2EzQTRZ",
     "snippet": {
       "publishedAt": "2021-12-05T21:18:30Z",
@@ -5689,7 +6485,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 121,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "j0to8ca3A4Y"
@@ -5700,7 +6496,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i4--PpzEyhrLW3U-AjvFjdcY73M",
+    "etag": "L5C3iLGBjVqbXNt8lExKV9w-9js",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk55TWlNczYtRVNR",
     "snippet": {
       "publishedAt": "2021-12-05T21:18:25Z",
@@ -5736,7 +6532,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 122,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NyMiMs6-ESQ"
@@ -5747,7 +6543,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5BfmVN6f74H7tZC-SzBpbOqEC4Y",
+    "etag": "O8TBBH2jB79Czb11B-dJhnhE-hw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm83bFlGNzYyVnUw",
     "snippet": {
       "publishedAt": "2021-12-05T21:18:16Z",
@@ -5783,7 +6579,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 123,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o7lYF762Vu0"
@@ -5794,7 +6590,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xzw8Bb29j732g4C8e-AOc1EGgOQ",
+    "etag": "ail4YdFXZYxC0auVuk4FPhnlYXU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkhndjlJMnBXNFRr",
     "snippet": {
       "publishedAt": "2021-12-04T21:30:49Z",
@@ -5830,7 +6626,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 124,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Hgv9I2pW4Tk"
@@ -5841,7 +6637,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bklkCO1m6Qg-foEc8LtU3vzJXh0",
+    "etag": "1azuIuOqIEoUY2IIX7JpowIG8NY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkY2bURpS0g3ajQ0",
     "snippet": {
       "publishedAt": "2021-12-04T21:28:08Z",
@@ -5877,7 +6673,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 125,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F6mDiKH7j44"
@@ -5888,7 +6684,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MgR0KZ3chZE1QrCQ1m9CZ9iZj04",
+    "etag": "YnC5vEyoD3bmJQzt4FfW52UD040",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1ZTUctbVlLSjZv",
     "snippet": {
       "publishedAt": "2021-12-04T19:10:30Z",
@@ -5924,7 +6720,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 126,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-YMG-mYKJ6o"
@@ -5935,7 +6731,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4-SRmMmcpxALHAgizZ5Ere3HLkU",
+    "etag": "zUhCwOVN2exhIf42HW8100_KAfI",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmRBQjRLMjA0bkww",
     "snippet": {
       "publishedAt": "2021-12-04T18:04:43Z",
@@ -5971,7 +6767,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 127,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dAB4K204nL0"
@@ -5982,7 +6778,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XE1J8BHcIndtujPPtxAAvkYx91c",
+    "etag": "ZCq3qtzL3OP0ZouR9d7M7zZqjcs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLldEcVVmRVZEbWxj",
     "snippet": {
       "publishedAt": "2021-12-04T17:07:47Z",
@@ -6018,7 +6814,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 128,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WDqUfEVDmlc"
@@ -6029,7 +6825,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6NUhYqMt_HQ7Q_VEtc0n7yOERis",
+    "etag": "I6h1D9HoG55C94fDcb8eKHFucQk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjM5WC0tb0xGSG9v",
     "snippet": {
       "publishedAt": "2021-12-04T16:08:42Z",
@@ -6065,7 +6861,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 129,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "39X--oLFHoo"
@@ -6076,7 +6872,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N2u5yNfTrHP-3spoMy9KZjGI2fQ",
+    "etag": "Zwb2wopHa8Eq9cVb0rvE2pe3rWA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtWMy1aeXdqTXZR",
     "snippet": {
       "publishedAt": "2021-12-02T22:12:52Z",
@@ -6112,7 +6908,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 130,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kV3-ZywjMvQ"
@@ -6123,7 +6919,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kNMtkVPkAWMgl6kXj9AawIoZIYc",
+    "etag": "a_7ZSXl0XX0wXw9-1IIBoaMhWhU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjhVVXVRQ0JMRU1B",
     "snippet": {
       "publishedAt": "2021-12-02T21:41:36Z",
@@ -6159,7 +6955,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 131,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8UUuQCBLEMA"
@@ -6170,7 +6966,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bg4f0Rit29ZNt4xgvm2EFL-z3zc",
+    "etag": "c76hBU0ZSCyycYPZX9fmgfaoUkQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlBHQk1KOFBnRmRN",
     "snippet": {
       "publishedAt": "2021-12-02T20:57:58Z",
@@ -6206,7 +7002,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 132,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PGBMJ8PgFdM"
@@ -6217,7 +7013,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gQydpGob4xsg5gmRlVHPhvUbeDg",
+    "etag": "Xh-7ZAX5In0rKhgAAp-6Xmtw798",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlAzdHo5VUxYNGh3",
     "snippet": {
       "publishedAt": "2021-12-02T19:35:39Z",
@@ -6253,7 +7049,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 133,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "P3tz9ULX4hw"
@@ -6264,7 +7060,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uP9EyEDXxx4ZkiGx8g2oz1aC5Ug",
+    "etag": "CEbtX6BPBIpwya0pGWA1nf5zngc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlBsQmw5QkRNSEJB",
     "snippet": {
       "publishedAt": "2021-12-02T18:44:53Z",
@@ -6300,7 +7096,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 134,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PlBl9BDMHBA"
@@ -6311,7 +7107,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YHV1vIKiyL4lu1iItp-QS952POA",
+    "etag": "ClTDEVsZiIAGlkywyO9mFWo7LbY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmlxb2l3Z3ZUc0w4",
     "snippet": {
       "publishedAt": "2021-12-02T17:54:58Z",
@@ -6347,7 +7143,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 135,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iqoiwgvTsL8"
@@ -6358,7 +7154,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4g9ScWvQ65G7fU9uMXO7bDBjc-w",
+    "etag": "fg8ath0QUCAeqBIDA1XZOfIAoEQ",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkw2UmJPQ2NfN1Zz",
     "snippet": {
       "publishedAt": "2021-12-01T23:41:05Z",
@@ -6394,7 +7190,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 136,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "L6RbOCc_7Vs"
@@ -6405,7 +7201,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cV-DkMqha_3OX9FCUe0XshWTDQ0",
+    "etag": "z72aWYZoEpl67ViUT4IIJCZtUIc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjFDTHdqMm5Xbmpj",
     "snippet": {
       "publishedAt": "2021-12-01T22:34:59Z",
@@ -6441,7 +7237,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 137,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1CLwj2nWnjc"
@@ -6452,7 +7248,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MlW6yhmrvXZ0CdI1rdDQ6ZXTf2Q",
+    "etag": "ZYOyjI9wOjcaH-svu8vsvntb-D4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLl9hQ214LThzZTdj",
     "snippet": {
       "publishedAt": "2021-12-01T21:26:13Z",
@@ -6488,7 +7284,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 138,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_aCmx-8se7c"
@@ -6499,7 +7295,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2CIYFxM6dPY9Ismbkx3NBrYTdbU",
+    "etag": "PCAewJG9c94F1LMb_EWZ7WWsVUk",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkZsX1dMMHlUbm4w",
     "snippet": {
       "publishedAt": "2021-12-01T20:37:57Z",
@@ -6535,7 +7331,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 139,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fl_WL0yTnn0"
@@ -6546,7 +7342,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SZodGaJbd7zmw7uYUpgIns60ogY",
+    "etag": "uZX9qpu6POZx73YiiDoIPYOisWo",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmlEUlFMbkFicW9F",
     "snippet": {
       "publishedAt": "2021-12-01T19:27:35Z",
@@ -6582,7 +7378,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 140,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iDRQLnAbqoE"
@@ -6593,7 +7389,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nWjoV2uRVfcgoXV4-F2JAdpZWr0",
+    "etag": "_pDtwGuF0a_7rUrp9K_Jlg4wsko",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnh6dklxSkhwMmJR",
     "snippet": {
       "publishedAt": "2021-11-30T14:22:51Z",
@@ -6629,7 +7425,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 141,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xzvIqJHp2bQ"
@@ -6640,7 +7436,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3a48hEWlBAW9hga_odCAr9hJMU0",
+    "etag": "KdG4tdv1aYXUk3OT13Hs-JJqKIU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmQ3ajEtckQ5dFlJ",
     "snippet": {
       "publishedAt": "2021-11-29T22:08:17Z",
@@ -6676,7 +7472,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 142,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "d7j1-rD9tYI"
@@ -6687,7 +7483,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "O0aKm8YmlKqSUu3iALB704A2Q8g",
+    "etag": "0eMTqdlsKA_JAzE1OJtKXw-mwEM",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjJiYnNqSlNCLTJj",
     "snippet": {
       "publishedAt": "2021-11-29T21:03:25Z",
@@ -6713,7 +7509,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 143,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2bbsjJSB-2c"
@@ -6724,7 +7520,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hGBhq55YzJjqUJ9ZMm4JOELG9IA",
+    "etag": "2sh5-9q5KuV-AaVp4pj2a_9jhOg",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkFwenRva2czYXRZ",
     "snippet": {
       "publishedAt": "2021-11-29T20:03:47Z",
@@ -6760,7 +7556,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 144,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Apztokg3atY"
@@ -6771,7 +7567,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Xr-Zg38V4gDBOGLbfvobwU3Zkks",
+    "etag": "hdA3imE3kMj2bzkzrgLE5hpz6Y4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLi1DS2hNbW9vZVBN",
     "snippet": {
       "publishedAt": "2021-11-29T19:18:46Z",
@@ -6807,7 +7603,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 145,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-CKhMmooePM"
@@ -6818,7 +7614,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0aBeGdyefLVhFu1xVy-QKFojDzM",
+    "etag": "55SyXeFS4cs92WFKAZC-WaScl8w",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkFRX0lOdVVHRHVB",
     "snippet": {
       "publishedAt": "2021-11-29T18:37:23Z",
@@ -6854,7 +7650,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 146,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AQ_INuUGDuA"
@@ -6865,7 +7661,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XUIixDydZ-LFs-FMyfgJgg1tw3w",
+    "etag": "EBpDXIx2eFBnx7i12B3xltDiW9A",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkp1QWR1MnJGZS1F",
     "snippet": {
       "publishedAt": "2021-11-29T17:50:17Z",
@@ -6901,7 +7697,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 147,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JuAdu2rFe-E"
@@ -6912,7 +7708,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ONBbgg-m0YTJJbIWBH4LeWk65Ks",
+    "etag": "xW-StD3X2K7ipasjblwf4JnVvQM",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnpZR1JteE95ZkVR",
     "snippet": {
       "publishedAt": "2021-11-29T17:08:08Z",
@@ -6948,7 +7744,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 148,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zYGRmxOyfEQ"
@@ -6959,7 +7755,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "I1OfpKKYsdTDG-IS3wmt3b7Gkmc",
+    "etag": "sz60V0TD_cu_SgGttu37ci_z__k",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLngxNnNXNWZnNzg4",
     "snippet": {
       "publishedAt": "2021-11-29T10:55:30Z",
@@ -6995,7 +7791,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 149,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x16sW5fg788"
@@ -7006,7 +7802,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3wG3eMk50s_co8KN7Wb9FyErKBQ",
+    "etag": "-ErkImU5TxnyURjFxbcMoMaoctA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmlpb2RQa09WVGhN",
     "snippet": {
       "publishedAt": "2021-11-28T05:30:41Z",
@@ -7042,7 +7838,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 150,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iiodPkOVThM"
@@ -7053,7 +7849,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jTd3Apjg_9MUVX7ao3L89FUBraA",
+    "etag": "lnNWQc9X_wdHdk4_qLCb_HaJpmc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLldHdlZLcmtmenpF",
     "snippet": {
       "publishedAt": "2021-11-28T04:30:47Z",
@@ -7089,7 +7885,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 151,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WGvVKrkfzzE"
@@ -7100,7 +7896,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "DeQgwHPEF7IpJuX5mRP6lVwFOkU",
+    "etag": "k794TFSU9WMNMD6unBaCOzO9pEU",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmF4ZDhiVGlZV3c0",
     "snippet": {
       "publishedAt": "2021-11-28T01:11:03Z",
@@ -7136,7 +7932,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 152,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "axd8bTiYWw4"
@@ -7147,7 +7943,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ysfq8zWLIZ2zvtfb7SrxJ7npk7A",
+    "etag": "Z7IuoWTjn6lGft6I8Yn6yGdWMbA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmwybjU3cGhDUlpZ",
     "snippet": {
       "publishedAt": "2021-11-27T22:30:54Z",
@@ -7183,7 +7979,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 153,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "l2n57phCRZY"
@@ -7194,7 +7990,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OzFKpWO_WW8h1usaxOr-z02sXtA",
+    "etag": "Q7dPcqg-qpZZ6zh6WwlzTFUvJ04",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmk4QW02N1hHcUxV",
     "snippet": {
       "publishedAt": "2021-11-27T20:53:56Z",
@@ -7230,7 +8026,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 154,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "i8Am67XGqLU"
@@ -7241,7 +8037,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LFi_Mxcj5OsMcz3Wedg63KVUHrY",
+    "etag": "rZEG3sZchYir3FTF6cV4EeCsHRw",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnE2WFdPaUMxMnhZ",
     "snippet": {
       "publishedAt": "2021-11-27T19:49:53Z",
@@ -7277,7 +8073,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 155,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q6XWOiC12xY"
@@ -7288,7 +8084,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KGKcs6rpZL09k__x69onlQPv4GM",
+    "etag": "Ckxw-LHn9iJ-TH7jmYd57mf93wY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmtqUnRJQVBLampr",
     "snippet": {
       "publishedAt": "2021-11-27T19:33:08Z",
@@ -7324,7 +8120,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 156,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kjRtIAPKjjk"
@@ -7335,7 +8131,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y-6Z29B9d1m-sOKYMv4An0qkwJ8",
+    "etag": "prPymW-OQzt0RKgy8KefUN5vj04",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm5QeEZBTmdRT0o4",
     "snippet": {
       "publishedAt": "2021-11-27T18:33:06Z",
@@ -7371,7 +8167,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 157,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nPxFANgQOJ8"
@@ -7382,7 +8178,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U5B6O8q4sDf5VlAGzLfrt7SKABU",
+    "etag": "yan3vhVor9_pNxLEUAmpN7NEHtc",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9ZNURCVDdrYkpB",
     "snippet": {
       "publishedAt": "2021-11-27T17:45:52Z",
@@ -7418,7 +8214,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 158,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OY5DBT7kbJA"
@@ -7429,7 +8225,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "faP4qJkTniIsE4E4l-hmE_T_Z0Y",
+    "etag": "nh0yehtiVbn9x8caI8e2gYIoL2E",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkpkbVBzZkI0TnlV",
     "snippet": {
       "publishedAt": "2021-11-27T05:18:21Z",
@@ -7465,7 +8261,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 159,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JdmPsfB4NyU"
@@ -7476,7 +8272,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "d6scEZnSQhC3z84T8bU6-wPfwl8",
+    "etag": "UwhNUe9d01BvdGlacJ3--OGt70E",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlpvTXFKaHBPQURB",
     "snippet": {
       "publishedAt": "2021-11-27T03:22:42Z",
@@ -7512,7 +8308,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 160,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZoMqJhpOADA"
@@ -7523,7 +8319,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Lp7n6wA5bfSjUqQVGh7F4nLW0gQ",
+    "etag": "fCoT63ruBVxJ7RxyScP8nw-q4Us",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlZPb2hZTUUyXzhJ",
     "snippet": {
       "publishedAt": "2021-11-27T02:32:37Z",
@@ -7559,7 +8355,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 161,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VOohYME2_8I"
@@ -7570,7 +8366,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "itzKVlJSDEKAQeEGnqCUL3FB_E8",
+    "etag": "qKGj06sXz574-I10CBix2ahhca4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk9XcF8yVkxYNzZn",
     "snippet": {
       "publishedAt": "2021-11-27T01:25:56Z",
@@ -7606,7 +8402,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 162,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OWp_2VLX76g"
@@ -7617,7 +8413,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5_7vKJYa1W18MfyUnyHdp9yuzRk",
+    "etag": "iJqI-ERMOxKhycNmPc6afTbV8z8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkVoWjlUM3l3WGtz",
     "snippet": {
       "publishedAt": "2021-11-26T23:27:56Z",
@@ -7653,7 +8449,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 163,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EhZ9T3ywXks"
@@ -7664,7 +8460,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "V-JZ1hExygsSoOjJCHSyqw0Gr98",
+    "etag": "1KhQosGiT9pbLBKG9G2NQPqYPRA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmdvTndvU0kzR2Zn",
     "snippet": {
       "publishedAt": "2021-11-26T22:20:12Z",
@@ -7700,7 +8496,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 164,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "goNwoSI3Gfg"
@@ -7711,7 +8507,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "c4cAeN9sHubVbd7QKL_B4uwEU6o",
+    "etag": "8iJYzW0YhfM8KFlGQxV-OnbJy6k",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjVINjV3bXM3VzY0",
     "snippet": {
       "publishedAt": "2021-11-26T21:36:43Z",
@@ -7747,7 +8543,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 165,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5H65wms7W64"
@@ -7758,7 +8554,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zHUfrhLoGOdlO5BbOYk5XvDGqP8",
+    "etag": "FKugx3xvz1Doh5Ff-tAtNs9I-9w",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkpnRVFFUTU0Ylgw",
     "snippet": {
       "publishedAt": "2021-11-23T19:00:11Z",
@@ -7794,7 +8590,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 166,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JgEQEQ54bX0"
@@ -7805,7 +8601,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "laP9bt0Yu6_YsSk8qE0UrG9yxDI",
+    "etag": "BgvMzjZK6gLu69cxzHe74NpxXz8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkRnbW03TGs5NmFJ",
     "snippet": {
       "publishedAt": "2021-11-21T05:13:18Z",
@@ -7841,7 +8637,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 167,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Dgmm7Lk96aI"
@@ -7852,7 +8648,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YlOtd4moARAi3iJRSD-xxsdeB9Y",
+    "etag": "Nz34xZcOqjE-Av0ZUVpquIHk_xA",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjZ0cVFJTTR6Wi1v",
     "snippet": {
       "publishedAt": "2021-11-21T04:11:40Z",
@@ -7888,7 +8684,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 168,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6tqQIM4zZ-o"
@@ -7899,7 +8695,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Hmz85vPnUnFxDEEC8rcpXOSSij4",
+    "etag": "aTsuGRRY9A2j-znh-PcTrV6n-oM",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkRyU3J5UlpYUHNv",
     "snippet": {
       "publishedAt": "2021-11-21T03:12:36Z",
@@ -7935,7 +8731,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 169,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DrSryRZXPso"
@@ -7946,7 +8742,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "INTrPibVijxD5trM2RCrKVmer0I",
+    "etag": "pGNFj50uhrBb6rPC8Un0E6_q554",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmVPUTdYamliRmZB",
     "snippet": {
       "publishedAt": "2021-11-21T02:15:53Z",
@@ -7982,7 +8778,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 170,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eOQ7XjibFfA"
@@ -7993,7 +8789,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_BkBb3ejk2hWCss0Ohm0Rz5vHJ4",
+    "etag": "iAmKc1vvcYFt5w15H7kKi4B4tKs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlBxM1JDSlJ0X3dN",
     "snippet": {
       "publishedAt": "2021-11-21T01:08:49Z",
@@ -8029,7 +8825,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 171,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Pq3RCJRt_wM"
@@ -8040,7 +8836,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OEtCt3iPWIkvMiSToB-ftPHELT8",
+    "etag": "C97VIJ_oVu2an2R9CoUEPeKn40I",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkNacklsdDdhdVlv",
     "snippet": {
       "publishedAt": "2021-11-20T00:07:48Z",
@@ -8076,7 +8872,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 172,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CZrIlt7auYo"
@@ -8087,7 +8883,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lNTL27Kmw67FR7BBR2aegpSe-6s",
+    "etag": "PhCOUc8vEOAfQTMOtfYRb0iHe1k",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLk41QVB2eVYzcDVj",
     "snippet": {
       "publishedAt": "2021-11-19T23:10:16Z",
@@ -8123,7 +8919,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 173,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N5APvyV3p5c"
@@ -8134,7 +8930,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9z3__0FhMzr6XQShH_i0RAMFGgs",
+    "etag": "2xeVHLM3kGXkPoTrw3N7hZKxtA4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLlN4OHVLSFh5TDdN",
     "snippet": {
       "publishedAt": "2021-11-18T22:04:01Z",
@@ -8170,7 +8966,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 174,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Sx8uKHXyL7M"
@@ -8181,7 +8977,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nAQAS4gP-173caC9ErIf6Zo6JIE",
+    "etag": "-LKCnnPNDM4AeVp-umt3c6PpLN8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkZsczduNVduMVlj",
     "snippet": {
       "publishedAt": "2021-11-18T21:04:20Z",
@@ -8217,7 +9013,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 175,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fls7n5Wn1Yc"
@@ -8228,7 +9024,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EHUTb6N28oBPPjIKFFhwpyu1UcU",
+    "etag": "z0YJZheWr1dsTPi8ht_7DNtpBA4",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmYxLXVKdXJTeVI4",
     "snippet": {
       "publishedAt": "2021-11-17T23:13:07Z",
@@ -8264,7 +9060,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 176,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f1-uJurSyR8"
@@ -8275,7 +9071,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rdyzH5UEPlmQHbk-6sxZn9M1HrA",
+    "etag": "OK8fyf6jBevKfC0nWrZDcLMlRQE",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmRlRXhqMUh3WlVZ",
     "snippet": {
       "publishedAt": "2021-11-17T22:13:47Z",
@@ -8311,7 +9107,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 177,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "deExj1HwZUY"
@@ -8322,7 +9118,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BzTs7D-0RSTSFfiQjE0WeO6hA1U",
+    "etag": "lZrnHJWuT96Mwl35qxnj2Kx5j-8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjNKM0FCSENHelhV",
     "snippet": {
       "publishedAt": "2021-11-17T20:09:03Z",
@@ -8358,7 +9154,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 178,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3J3ABHCGzXU"
@@ -8369,7 +9165,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JItFOeVdd0r6WoXyzMIxUQ_lNoI",
+    "etag": "iwm5yy0IbjKykKD6fyQRuagrJXs",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmgyVXd1UXh5Qkdj",
     "snippet": {
       "publishedAt": "2021-11-13T02:44:19Z",
@@ -8405,7 +9201,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 179,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "h2UwuQxyBGc"
@@ -8416,7 +9212,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AHbrisPNeCzk7glre_pL5JCRIOk",
+    "etag": "Ym0taKZeMCf88YyhHKS37hljEmY",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkNwZ09CQzYtN0lN",
     "snippet": {
       "publishedAt": "2021-11-13T01:42:50Z",
@@ -8452,7 +9248,7 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 180,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CpgOBC6-7IM"
@@ -8463,7 +9259,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D4b3wjeqCA_I231V7FVXV7xp4Js",
+    "etag": "fRVfPjCj9k9dADAchBI6_oCZpu8",
     "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkRYUG1wTm5YbjY4",
     "snippet": {
       "publishedAt": "2021-11-13T00:38:34Z",
@@ -8499,856 +9295,10 @@
       },
       "channelTitle": "Boiler Room",
       "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 181,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "DXPmpNnXn68"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "aJjlTsBMyKRiythhxG-tH-twVH4",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnJLZm1PNi1VQldN",
-    "snippet": {
-      "publishedAt": "2021-11-12T23:40:42Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Ali & Edin | Boiler Room: Belgrade at Drugstore",
-      "description": "Ali & Edin – live from Drugstore in Belgrade.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/rKfmO6-UBWM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/rKfmO6-UBWM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/rKfmO6-UBWM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/rKfmO6-UBWM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/rKfmO6-UBWM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 182,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "rKfmO6-UBWM"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "ueQL_Vn9oOz-RfpzePFQdS_Hx_Y",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmh3NGMwTlc5YmNJ",
-    "snippet": {
-      "publishedAt": "2021-11-11T19:08:22Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "E.T. | Boiler Room Contemporary Scenes: Almaty",
-      "description": "Closing out our Almaty broadcast, it's Mobilesuburb founder E.T. - supported by Miller. \n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/hw4c0NW9bcI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/hw4c0NW9bcI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/hw4c0NW9bcI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/hw4c0NW9bcI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/hw4c0NW9bcI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 183,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "hw4c0NW9bcI"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "iYGQs5Wyw1aEjmjh0AgM0NV5cJo",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnFtcThiekZ6d3hr",
-    "snippet": {
-      "publishedAt": "2021-11-11T18:00:21Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Nazira | Boiler Room Contemporary Scenes: Almaty",
-      "description": "ZVUK founder, Room 4 Resistance resident and Almaty's fiercest: it's Nazira back on our screens - supported by Miller.  \n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/qmq8bzFzwxk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/qmq8bzFzwxk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/qmq8bzFzwxk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/qmq8bzFzwxk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/qmq8bzFzwxk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 184,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "qmq8bzFzwxk"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "MvvzZjy4AZX-5w83zpb-EFeactI",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkZWZFB2eUU1Wkhn",
-    "snippet": {
-      "publishedAt": "2021-11-11T17:02:43Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Edige & KOKONJA | Boiler Room Contemporary Scenes: Almaty",
-      "description": "Up next on our Almaty broadcast, Edige & KOKONJA bring their transcendental sound - supported by Miller.  \n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YTUp next on our Almaty broadcast, Edige & KOKONJA bring their transcendental sound - supported by Miller.",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/FVdPvyE5ZHg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/FVdPvyE5ZHg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/FVdPvyE5ZHg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/FVdPvyE5ZHg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/FVdPvyE5ZHg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 185,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "FVdPvyE5ZHg"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "9HNm4DfI_ukzYMnPo5-c8GuWPEA",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjJuMFJoN3NSaFhB",
-    "snippet": {
-      "publishedAt": "2021-11-11T16:15:34Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Acell | Boiler Room Contemporary Scenes: Almaty",
-      "description": "BULT club founder and Almaty's patron saint of alternative techno Acell coming in from Contemporary Scenes Almaty - supported by Miller. \n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/2n0Rh7sRhXA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/2n0Rh7sRhXA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/2n0Rh7sRhXA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/2n0Rh7sRhXA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/2n0Rh7sRhXA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 186,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "2n0Rh7sRhXA"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "VJRCitkAit-4jsvvbZVWR_Prv44",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLm1mcDY1aDF0VmEw",
-    "snippet": {
-      "publishedAt": "2021-11-11T15:10:01Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "DJ AKI | Boiler Room Contemporary Scenes: Almaty",
-      "description": "We're touching down in Almaty for the opening of vol. 2 of our Contemporary Scenes series, exploring subcultures around the world. DJ AKI gets the night started - supported by Miller. \n\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/mfp65h1tVa0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/mfp65h1tVa0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/mfp65h1tVa0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/mfp65h1tVa0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/mfp65h1tVa0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 187,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "mfp65h1tVa0"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "GQfN4dW8q9C0QtXVpJJjsYDipJE",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLncxQmxha1dwNFZZ",
-    "snippet": {
-      "publishedAt": "2021-11-10T22:39:41Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Jordss | Taya Francis pres. Big Tings | Boiler Room Nottingham: Unlock Your City",
-      "description": "Jordss – live from Taya Francis' Big Tings in Nottingham.\n\n► Made possible thanks https://blrrm.tv/unlock\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/w1BlakWp4VY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/w1BlakWp4VY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/w1BlakWp4VY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/w1BlakWp4VY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/w1BlakWp4VY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 188,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "w1BlakWp4VY"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "cbetpGELLnb-qghEYGLN2siBJbw",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnA3VG5ELUgxa01B",
-    "snippet": {
-      "publishedAt": "2021-11-10T21:40:04Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Shivani Day | Taya Francis pres. Big Tings | Boiler Room Nottingham: Unlock Your City",
-      "description": "East Midlands' own Shivani Day coming up on Unlock Your City Nottingham, curated by Taya Francis.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Made possible thanks https://blrrm.tv/unlock\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/p7TnD-H1kMA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/p7TnD-H1kMA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/p7TnD-H1kMA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/p7TnD-H1kMA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/p7TnD-H1kMA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 189,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "p7TnD-H1kMA"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "8GTWxxlGCPR6qCobTzYTExGczYA",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLndvSV9sNktCc2s4",
-    "snippet": {
-      "publishedAt": "2021-11-10T20:40:27Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Chef Dee | Taya Francis pres. Big Tings | Boiler Room Nottingham: Unlock Your City",
-      "description": "Coming up on Taya Francis pres. Unlock Your City, it's Nottingham native & Lostboys member, Chef Dee.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Made possible thanks https://blrrm.tv/unlock\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/woI_l6KBsk8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/woI_l6KBsk8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/woI_l6KBsk8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/woI_l6KBsk8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/woI_l6KBsk8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 190,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "woI_l6KBsk8"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "1xPNXGU2jlBlfPhH4NM8S9l3vbU",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjB4WTV2NlJXUU8w",
-    "snippet": {
-      "publishedAt": "2021-11-10T19:48:55Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Cesta | Taya Francis pres. Big Tings | Boiler Room Nottingham: Unlock Your City",
-      "description": "Taya Francis pres. Big Tings: for the next stop on Unlock Your City, our three-part series curated by emerging UK fashion designers, Taya Francis, whose label Knit & Ting fuses traditional British knitwear styles with Jamaican bootleg and DIY culture, takes you on a night out in Nottingham. First up: stylist, DJ & Cloakroom Archive founder Cesta.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n► Made possible thanks https://blrrm.tv/unlock\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/0xY5v6RWQO0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/0xY5v6RWQO0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/0xY5v6RWQO0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/0xY5v6RWQO0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/0xY5v6RWQO0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 191,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "0xY5v6RWQO0"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "33IorHELfSRCo9sH5WnFoRp6Njg",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkcwVTRUVnJjbWdJ",
-    "snippet": {
-      "publishedAt": "2021-11-09T10:00:50Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Vivendi Sound | Boiler Room Festival London 2021 | Mowalola",
-      "description": "We're broadcasting from the Mowalola stage at BR Festival London. First up, Vivendi Sound, hosted by Mowalola and Feyi - supported by Absolut.\n\n►  Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n►  Shop Boiler Room clothing: https://blrrm.tv/shop\n►  Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/G0U4TVrcmgI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/G0U4TVrcmgI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/G0U4TVrcmgI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/G0U4TVrcmgI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/G0U4TVrcmgI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 192,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "G0U4TVrcmgI"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Y3dLyAS8qArNj5iAR6R6HuZXfRg",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmpuSFAzakRIcnRF",
-    "snippet": {
-      "publishedAt": "2021-11-08T17:55:39Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Jamz Supernova B2B Sam Interface | Boiler Room Festival London 2021",
-      "description": "Next up: Jamz Supernova B2B Sam Interface coming to you from BR Festival London Day 3 -supported by Absolut.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/jnHP3jDHrtE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/jnHP3jDHrtE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/jnHP3jDHrtE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/jnHP3jDHrtE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/jnHP3jDHrtE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 193,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "jnHP3jDHrtE"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "fAkSi8Y6gF0OYnAVQd9IAL0glfA",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLllHZGFiMEFmNXdz",
-    "snippet": {
-      "publishedAt": "2021-11-07T22:39:50Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "DJ Working Class | Boiler Room Berlin: Limitrofe TV",
-      "description": "DJ Working Class – live from Berlin with Limitrofe TV.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/YGdab0Af5ws/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/YGdab0Af5ws/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/YGdab0Af5ws/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/YGdab0Af5ws/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/YGdab0Af5ws/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 194,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "YGdab0Af5ws"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "3nNItCALlGjFd-DlWk2asks3shg",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLno2VkdfY0hwbzdZ",
-    "snippet": {
-      "publishedAt": "2021-11-07T20:10:38Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Alada | Boiler Room Berlin: Limitrofe TV",
-      "description": "Alada – live from Berlin with Limitrofe TV.\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/z6VG_cHpo7Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/z6VG_cHpo7Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/z6VG_cHpo7Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/z6VG_cHpo7Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/z6VG_cHpo7Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 195,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "z6VG_cHpo7Y"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "sZ-DqtT17QAIq1sJbaD_oXrJDq0",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLnpINmRZZzlVVUJN",
-    "snippet": {
-      "publishedAt": "2021-11-06T04:40:56Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Félicie | Boiler Room x Le Bikini: Toulouse",
-      "description": "Closing tonight's Le Bikini showcase is one of the key players in Paris' underground scene, Félicie.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/zH6dYg9UUBM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/zH6dYg9UUBM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/zH6dYg9UUBM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/zH6dYg9UUBM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/zH6dYg9UUBM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 196,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "zH6dYg9UUBM"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "7Bm1Ki8LRhkCjo1Qurfy9fduvDo",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLjZpUzFtQ2xudDRZ",
-    "snippet": {
-      "publishedAt": "2021-11-06T02:40:22Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Elise Massoni | Boiler Room x Le Bikini: Toulouse",
-      "description": "Live for the next 60 at Le Bikini is genre-bending selector Elise Massoni.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/6iS1mClnt4Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/6iS1mClnt4Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/6iS1mClnt4Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/6iS1mClnt4Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/6iS1mClnt4Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 197,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "6iS1mClnt4Y"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "YZNEXn-BO5BQmf5c69XGyKxuGqk",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLmZfVC1JNy1oLUlZ",
-    "snippet": {
-      "publishedAt": "2021-11-06T01:35:11Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Arabian Panther | Boiler Room x Le Bikini: Toulouse",
-      "description": "Lock in for a power hour from French/Lebanese local favourite Arabian Panther.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/f_T-I7-h-IY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/f_T-I7-h-IY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/f_T-I7-h-IY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/f_T-I7-h-IY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/f_T-I7-h-IY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
-      "position": 198,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "f_T-I7-h-IY"
-      },
-      "videoOwnerChannelTitle": "Boiler Room",
-      "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Q3Ac_T_Y7Y-oN1aGDrcpsv0YK_U",
-    "id": "VVVHQnB4V0pyOUZOT2NGWUE1R2tLck1nLkRmbTNJV1pSUXZN",
-    "snippet": {
-      "publishedAt": "2021-11-06T00:31:57Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Jan Loup | Boiler Room x Le Bikini: Toulouse",
-      "description": "First up tonight is the self-described digger of transcendental, multi-temporal bangers, Jan Loup.\n\nThis event is compliant with local CV-19 safety restrictions.\n\n\n► Listen to Boiler Room’s archive on Apple Music: https://apple.co/BoilerRoom\n► Shop Boiler Room clothing: https://blrrm.tv/shop\n► Subscribe to Boiler Room: https://blrrm.tv/YT",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/Dfm3IWZRQvM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/Dfm3IWZRQvM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/Dfm3IWZRQvM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/Dfm3IWZRQvM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/Dfm3IWZRQvM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "playlistId": "UUGBpxWJr9FNOcFYA5GkKrMg",
       "position": 199,
       "resourceId": {
         "kind": "youtube#video",
-        "videoId": "Dfm3IWZRQvM"
+        "videoId": "DXPmpNnXn68"
       },
       "videoOwnerChannelTitle": "Boiler Room",
       "videoOwnerChannelId": "UCGBpxWJr9FNOcFYA5GkKrMg"
