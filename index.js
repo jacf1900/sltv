@@ -1319,7 +1319,7 @@ io.on('connection', function(socket){
        socket.broadcast.to(uuid).emit("screen-data", imgStr);
    })
    
-}, 200)
+}, 1000)
 
 }); 
 //////////////////////////////////////////////////////////////  
