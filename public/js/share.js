@@ -21,7 +21,7 @@ function startShare()
             obj.image = imgStr;
             console.log(' inside loop')
 
-            socket.emit(uuid).emit("screen-data", JSON.stringify(obj));
+            socket.emit("screen-data", JSON.stringify(obj));
       })
       
   }, 1000)
