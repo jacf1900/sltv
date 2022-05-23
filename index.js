@@ -29,6 +29,8 @@ const ArcadeGames=require('./public/js/arcade-games');
 
 const Check=require('./public/js/check');
 
+const Share=require('./public/js/share');
+
 
 //app.use(bodyParser.urlencoded({extended:true}));
 //app.use(bodyParser.json());
@@ -1307,21 +1309,22 @@ io.on('connection', function(socket){
   
     uuid="url2"
   //  var uuid = uuidv4();
-    socket.emit("join-message", uuid);
+  
    
     console.log(' inside share room' + uuid);
  
- var interval = setInterval(function() {
-   
-       screenshot().then((img) => {
-       var imgStr = new Buffer.from(img).toString('base64');
-     
-       socket.broadcast.to(uuid).emit("screen-data", imgStr);
-   })
-   
-}, 1000)
+    Share.startShare();
 
 }); 
+socket.on("screen-data", function(data) {
+  data = JSON.parse(data);
+
+  var room = data.room;
+  var imgStr = data.image;
+  console.log("sending: "+room);
+
+  socket.broadcast.to(room).emit('screen-data', imgStr);
+})
 //////////////////////////////////////////////////////////////  
 socket.on('status', function(status){
   io.in(room).emit('status', status);
