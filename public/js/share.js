@@ -1,7 +1,8 @@
 const { v4: uuidv4 } = require('uuid');
 const screenshot = require('screenshot-desktop');
 
-var socket = require('socket.io-client')('http://127.0.0.1:3000');
+
+var socket = require('socket.io-client');
 
 function startShare()
 {

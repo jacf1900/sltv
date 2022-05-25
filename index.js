@@ -50,7 +50,9 @@ app.set('view engine', 'ejs');
 app.get('/', function (req, res) {
     res.render('pages/index');
 });
-
+app.get('/display', function (req, res) {
+  res.render('pages/display');
+});
 // OPEN XXX VER ENTRY MENU
 app.get('/xxx-ver-menu', function (req, res) {
   res.render('pages/xxx-ver-menu');
