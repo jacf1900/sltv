@@ -5,8 +5,7 @@
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 <script src="./js/myScripts.js"></script>
-<script src="./socket.io/socket.io.js"></script>
-<script src="./js/share.js"></script>
+
 
 </head>
 
@@ -160,54 +159,32 @@ hr.ldw{
 
 
 
-<body>
+<body >
+
+
+<div>
+   <p id='title' >Party Share Apps</p> 
+</div>
 
 
 
+<div class="conteiner">
+
+<a  id="share1"  onClick="reply_click(); sendUrl('kosmi');"      class="btn">Kosmi</a> 
+<a  id="share2"  onClick="reply_click(); sendUrl('twoseven');"   class="btn">TwoSeven</a>
+<a  id="share3"  onClick="reply_click(); sendUrl('plex');"       class="btn">Plex VR</a>
+<a  id="share4"  onClick="reply_click(); sendUrl('scener');"     class="btn">Scener</a>
+<a  id="share5"  onClick="reply_click(); sendUrl('metastream');" class="btn">Metastream</a> 
+
+ <div id="info"  type="button"  class="btn" value="btn">not used to party share apps? search google for more info, this apps allows you to create a public or private room where you can share for example your netflix stream and watch a movie with a friend, have a video chat using your web cam and mic, share your computer screen, play online multiplayer games and a lot more ...  Call your friends and try it !! </div>
 
 
-  <img id="image" style="width: 1280px; height:710px;" />
+</div>
 
-
-
-
-
-</html>
-</body >
+<a id="back" onclick="location.href = './?'+return_url;" class="btn" >Back to Main Menu</a>
 
 <script>
 
-var socket = io.connect();
-var rom;
-var time;
-
-  // var room = Math.floor(Math.random() * 10000);
-  // console.log("random room"+room);
-  var count=0;
-  function createroom() {
-
-      room='url2';
-
-      socket.emit('createroom', room);
-
-     count++;
-     // document.getElementById('info').style.visibility= "hidden";
-
-
-    //  $('#info').text(room +" "+ count) ;
-
-                       
-  }
-  createroom();
-  socket.emit('share', room);
-  //startShare();
-
-  socket.on('screen-data', function(data){
-
-    $("img").attr("src", "data:image/jpg;base64," + data);
-console.log("on HTML");
-
-});
   //// Retrieve
     
      check_browser();
