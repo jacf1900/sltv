@@ -1,14 +1,13 @@
-const { v4: uuidv4 } = require('uuid');
+
 const screenshot = require('screenshot-desktop');
 
 
-var socket = require('socket.io-client');
+const socket = require('socket.io-client')('https://sl-share.herokuapp.com/');
 
 function startShare()
 {
-
        
-    var uuid = uuidv4();
+  
     socket.emit("join-message", uuid);
     uuid="url2"
     console.log(' inside share room' + uuid);

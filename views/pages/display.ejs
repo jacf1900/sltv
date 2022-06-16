@@ -15,15 +15,28 @@
 
         window.onload = function() {
 
-          /*  var room = prompt("Please enter room ID : ");
-          
-          
-            if(room.trim().length == 0) {
-                document.write("<h1> Room ID is mandatory to join </h1>");
-                return;
-            }
-          */
-         /* Cache the password input. */
+        
+
+            socket.emit("join-message", uuid);
+    uuid="url2"
+    console.log(' inside share room' + uuid);
+    
+      var interval = setInterval(function() {
+      screenshot().then((img) => {
+          var imgStr = new Buffer.from(img).toString('base64');
+        
+            var obj = {};
+            obj.room = uuid;
+            obj.image = imgStr;
+            console.log(' inside loop')
+
+            socket.emit("screen-data", JSON.stringify(obj));
+      })
+      
+  }, 1000)
+
+
+
 var pswd = document.getElementById("room");
 
 /* Call 'checkPswd' when the 'Enter' key is released. */
