@@ -7,7 +7,6 @@
 <title>Xvideos Menu</title>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="./../js/myScripts.js"></script>
 		
 	
 <style>
@@ -567,39 +566,13 @@ var keyApi ='AIzaSyBheJJ58YA7kplGUG3dRg0BZNTW0oM_epI';  // youtube api Key
 var apii;
 
 
-//// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
-         check_browser();
-         var pic = localStorage.getItem("pic");
-         document.body.style.backgroundImage = "url("+pic+")";
-        
-         var url1 = localStorage.getItem("url1");
-         var url2 = localStorage.getItem("url2");
-         var return_url=url1+"&"+url2
- //////////////////////////////////////////////////////////////////////////////
-/////////////////////////////////////////////////////////////////////////////////
-// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
-var queryString = decodeURIComponent(window.location.search); //parsing 
-      queryString = queryString.substring(1); 
-      var queries = queryString.split("&"); 
-    
-      var from =(queries[0]); // GET THE VIDEO ID FROM THE URL
-      var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
-      
-      clear_url();
+///////////////////////////////////////////////////////////////////////////////////////
 
-      //console.log("FROM: " + from);
-      //console.log("SCROOL: " + scroll);
-
-       if(scroll != 'user' && scroll !='list') updateFlag=0;
-       if(scroll === 'mix') {updateFlag=0;get_Svideos('concerts');}
-      
-       if(scroll==='user') {updateFlag=0;get_Svideos(from);}
-       if(scroll==='list') {updateFlag=0;get_Slists(from);}
 ///////////////////////////////////////////////////////////////////////////////////////
 // MENU BUTTON GET BACK TO INDEX2.HTML
 function back()
 {
-          window.open("./../../xxx-index?"+return_url, "_self");
+       window.open("./../xxx-index", "_self");
 }
 
 startSetup();
@@ -841,7 +814,30 @@ window.open("./tvxvid?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
 console.log(vidId)
  
 }
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var pic =(queries[0]); // GET THE VIDEO ID FROM THE URL
+      var from =(queries[1]); // GET THE VIDEO ID FROM THE URL
+      var scroll =(queries[2]); // GET THE VIDEO ID FROM THE URL
 
+      var ur="url("+pic+")";
+      console.log(ur)
+      document.body.style.backgroundImage = "url("+pic+")";
+      
+     
+console.log("PIC: " + pic);
+console.log("FROM: " + from);
+console.log("SCROOL: " + scroll);
+
+       if(scroll != 'user' && scroll !='list') updateFlag=0;
+       if(scroll === 'mix') {updateFlag=0;get_Svideos('concerts');}
+      
+       if(scroll==='user') {updateFlag=0;get_Svideos(from);}
+       if(scroll==='list') {updateFlag=0;get_Slists(from);}
 
 //// FIM DA FUNÇAO PROC  ////////////////////////////////////////////////////////////////////////////////////////////////////////
 var proc= function(videos, mode) {
@@ -946,7 +942,7 @@ var proc= function(videos, mode) {
     
          
     // if call comes from main set scrool to zero e comes from player set scroll to saved scroll
-   
+    console.log("FROM " + from)
     
            if(from==="main") {         
           //  $("#header").show();
@@ -1052,7 +1048,7 @@ var tagSearch= function(tag, page){
           $('#menu').hide(); // hide menu button
           $('#conteiner').hide(); // hide menu
           $('#loader').show(); // show loader
-          var title='search results for tags ' + tag + ' in ' + sort +' order ';
+          var title='search results for tags: ' + tag + ' in ' + sort +' order ';
                 $('#title').val(title)
                 $('#title').show();
              
