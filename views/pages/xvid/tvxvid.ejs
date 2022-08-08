@@ -424,7 +424,8 @@ var play_flag;
            // socket.emit('status', tempmyid);
            play_flag=0;
          //  play_flag=1;
-            socket.emit('toPlay', temp, room);
+ //           socket.emit('toPlay', temp, room);
+            html5player.play();
       });
 //////////////////////////////////////////////////////////////
 html5player.video.addEventListener("seeked", function(){
@@ -437,7 +438,8 @@ html5player.video.addEventListener("seeked", function(){
           //  socket.emit('status', tempmyid);
           console.log("PLAY_FLAG"+play_flag);
           if(play_flag===0)  {   
-            socket.emit('toSeek', temp, room);
+         //   socket.emit('toSeek', temp, room);
+         html5player.play();
             play_flag=1;
           }
       });
@@ -449,8 +451,9 @@ html5player.video.addEventListener("seeked", function(){
             myid = socket.id;
             tempmyid = myid + " emited " + temp;
             console.log("my id is: " + myid);
-            socket.emit('status', tempmyid);
-            socket.emit('toPause', temp, room);
+       //     socket.emit('status', tempmyid);
+          //  socket.emit('toPause', temp, room);
+          html5player.pause();
             pause_flag=1;
             
         }); 
