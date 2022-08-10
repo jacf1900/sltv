@@ -176,7 +176,11 @@ function sendUrl(mode){
          if(mode==="sl")       location.href = './radios/sl-radio?'+return_url 
          if(mode==="inter")    location.href = './radios/inter-radio?'+return_url 
        
-         if(mode==="back")     location.href = './?'+return_url 
+         if(mode==="back" && modelTv==="XXX")     location.href = './index-xxx?'+return_url 
+         if(mode==="back" && modelTv==="PG")     location.href = './index-pg?'+return_url
+         if(mode==="back" && modelTv==="PREMIUM")     location.href = './?'+return_url
+
+        
 }
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
@@ -188,6 +192,10 @@ function sendUrl(mode){
          var url1 = localStorage.getItem("url1");
          var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2
+
+         var modelTv = localStorage.getItem("modelTv");
+
+         console.log(modelTv)
 
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL

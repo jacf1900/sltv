@@ -404,10 +404,11 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
         <a id="main02" onClick="reply_click();  sendUrl('music');"    class="btn" >MUSIC</a>
         <a id="main03" onClick="reply_click();  sendUrl('movies');"   class="btn" >MOVIES</a>
         <a id="main04" onClick="reply_click();  sendUrl('youtube');"  class="btn" >YOUTUBE</a>
+        <a id="main08" onClick="reply_click();  sendUrl('xxx');"      class="btn" >XXX</a>
         <a id="main05" onClick="reply_click();  sendUrl('sl');"       class="btn" >SECOND LIFE</a>
         <a id="main06" onClick="reply_click();  sendUrl('flickr');"   class="btn" >FLICKR</a>
         <a id="main07" onClick="reply_click();  sendUrl('browsers');" class="btn" >BROWSERS</a>
-        <a id="main08" onClick="reply_click();  sendUrl('xxx');"      class="btn" >XXX</a>
+        
         <a id="main09" onClick="reply_click();  sendUrl('share');"    class="btn" >PARTY SHARE</a>
         <a id="main10" onClick="reply_click();  sendUrl('clip');"     class="btn" >CLIP GAMES</a> 
         <a id="main11" onClick="reply_click();  sendUrl('games');"    class="btn" >HTML GAMES</a>
@@ -503,12 +504,14 @@ readIndex();
     
       var url1 = (queries[0]);
       var url2 = (queries[1]);
-     // console.log("INDEX URL1: " + url1);
-     // console.log("INDEX URL2: " + url2);
+      console.log("INDEX URL1: " + url1);
+      console.log("INDEX URL2: " + url2);
     
       
   
       localStorage.clear();
+
+      localStorage.setItem("modelTv", "PREMIUM");
       
       var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
       

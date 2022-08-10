@@ -54,8 +54,12 @@ app.get('/display', function (req, res) {
   res.render('pages/display');
 });
 // OPEN XXX VER ENTRY MENU
-app.get('/xxx-ver-menu', function (req, res) {
-  res.render('pages/xxx-ver-menu');
+app.get('/index-xxx', function (req, res) {
+  res.render('pages/index-xxx');
+});
+// OPEN PG VER ENTRY MENU
+app.get('/index-pg', function (req, res) {
+  res.render('pages/index-pg');  
 });
 // OPEN XXX VER CHECK MENU
 app.get('/xxx-ver-check', function (req, res) {

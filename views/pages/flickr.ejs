@@ -964,6 +964,10 @@ function submit(){
                         setPage("group2");
                      }
  }                    
+ 
+ callMode="startPage";
+ submit2()
+ 
 function submit2(){
                    console.log(callMode);
                     var query=$("#tag").val();
@@ -976,7 +980,9 @@ function submit2(){
                    if(callMode==="tag" && query)   { tagSearch  (query,1);}
                    if(callMode==="userPhotos" && query)  { userSearch (callMode,query,1);}
                    if(callMode==="favoritePhotos" && query)  { userSearch (callMode,query,1);}
-                   if(callMode==="groupPhotos" && query) { userSearch (callMode,query,1);}          
+                   if(callMode==="groupPhotos" && query) { userSearch (callMode,query,1);}   
+                   
+                   if(callMode==="startPage" )  { userSearch ("userPhotos",'Dido Haas, visit Nitroglobus Roof Gallery',1);}
                                    
 }// submit() end
 
@@ -1308,7 +1314,7 @@ var tagSearch = function(tag, page) {
 // USER SEARCH ////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
-var userSearch = function(mode, user, page) {
+function userSearch (mode, user, page) {
                                               
                             var user_id="";
                             var stat;
