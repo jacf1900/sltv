@@ -141,6 +141,54 @@ hr.ldw{
                   margin: 5px;
                   padding: 8px;
 }
+
+.demo-1 {
+ height: 100px;	
+ overflow: hidden;
+ position: fixed;
+ top:-45px;
+ left:0px;
+}
+
+.demo-1 h3 {
+ font-size: 0.5em;
+ color: lime;
+ position: relative;
+ width: 1270px;
+ height: 100%;
+ 
+ line-height: 80px;
+ text-align: center;
+ /* Starting position */
+ -moz-transform:translateX(100%);
+ -webkit-transform:translateX(100%);	
+ transform:translateX(100%);
+ /* Apply animation to this element */	
+ -moz-animation: demo-1 25s linear infinite;
+ -webkit-animation: demo-1 25s linear infinite;
+ animation: demo-1 25s linear infinite;
+}
+/* Move it (define the animation) */
+@-moz-keyframes demo-1 {
+ 0%   { -moz-transform: translateX(100%); }
+ 100% { -moz-transform: translateX(-100%); }
+}
+@-webkit-keyframes demo-1 {
+ 0%   { -webkit-transform: translateX(100%); }
+ 100% { -webkit-transform: translateX(-100%); }
+}
+@keyframes demo-1 {
+ 0%   { 
+ -moz-transform: translateX(100%); /* Firefox bug fix */
+ -webkit-transform: translateX(100%); /* Firefox bug fix */
+ transform: translateX(100%); 		
+ }
+ 100% { 
+ -moz-transform: translateX(-100%); /* Firefox bug fix */
+ -webkit-transform: translateX(-100%); /* Firefox bug fix */
+ transform: translateX(-100%); 
+ }
+}
 </style>
 
 </head>
@@ -179,10 +227,16 @@ hr.ldw{
 <a  id="movie13" onClick="reply_click(); sendUrl('pink_panther');" class="btn first">Pink Panther</a>
 <a  id="movie14" onClick="reply_click(); sendUrl('warner_kids');" class="btn first">Warner Bros Kids</a> 
 
+<!-- <a  id="movie15" onClick="reply_click(); sendUrl('copyright');" class="btn first">Pages with Copyright Movies</a> -->
+
 <!-- <a  id="movie15"  onClick="reply_click();sendUrl('hivid');" class="btn first">HIVID</a> -->
 <!-- <a  id="movie16"  onClick="reply_click();sendUrl('xcontrol');" class="btn first">XCONTROL</a> -->
 
 <!-- <a  id="movie01"  onClick="reply_click(); sendUrl('copyright');" class="btn first">Copyright Movies</a>  -->
+
+ <div class="demo-1">
+<!-- <h3 style="font-size:20px;">for legal and security reasons we dont stream copyright movies through the Tv, but if you know the url´s of some servers </h3> -->
+</div> 
 
 </div>
 
@@ -250,9 +304,15 @@ function sendUrl(mode){
           
          if(mode==="copyright")            location.href='./movies/copyright?' + pic;
 
-         if(mode==="copyright")                 location.href='https://xemovie.co/genres/movies/sci-fi?filter%5Bcountry%5D=US';
-        if(mode==="hivid")            location.href='https:\\hivid.xyz/menu.php?auth=6e0d9eb4-08d7-4116-938d-e9310389db8f&uuid=cd06cfd6-08df-43dc-8a49-69291b595965';
-        if(mode==="xcontrol")            location.href='http:\\www.deadlyblogger.com/roku';
+         if(mode==="copyright")            location.href='https://xemovie.co/genres/movies/sci-fi?filter%5Bcountry%5D=US';
+
+         if(mode==="copyright2")            location.href='https://www.actvid.com/';
+         
+         
+    
+    
+         if(mode==="hivid")            location.href='https:\\hivid.xyz/menu.php?auth=6e0d9eb4-08d7-4116-938d-e9310389db8f&uuid=cd06cfd6-08df-43dc-8a49-69291b595965';
+         if(mode==="xcontrol")            location.href='http:\\www.deadlyblogger.com/roku';
       }
 
  
