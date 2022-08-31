@@ -423,7 +423,7 @@ playerVars={
           rel:0,
           autoplay:1,
           loop: 1,
-          playlist: video_id,
+        //  playlist: video_id,
           startSeconds: 0,
           suggestedQuality: 'hd1080'
           
@@ -460,15 +460,17 @@ playerVars={
 
 } // ENDS YOUTUBE FRAME API SETUP
    
-            setInterval( sync, 1000);
+           // setInterval( sync, 1000);
 
 
  // 4. The API will call this function when the video player is ready.
  function onPlayerReady(event) {
 
-            currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
-            socket.emit('ready', currenttime, room);
-            player.playVideo();
+        //    currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
+       //     socket.emit('ready', currenttime, room);
+           
+          //  player.playVideo();
+       
             
                 
  }
