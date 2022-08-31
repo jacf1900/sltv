@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlist",
-    "etag": "j4mZzr9FqxVmMyNGxq5YSDRnjb4",
+    "etag": "YhES1AZdidjctITbeEX3jAABR9g",
     "id": "PLoPLEt1InO1xeEVHhy1i06186FDbN8J-5",
     "snippet": {
       "publishedAt": "2019-06-05T03:47:03Z",
@@ -10,27 +10,27 @@
       "description": "Selection of clips and live videos from Don's Tunes Featured Artists.\nIf you want to be featured on the playlist, Spotify & the website check this link: https://www.donstunes.com/getfeatured/",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/W9mKb9PmAkQ/default.jpg",
+          "url": "https://i.ytimg.com/vi/vqBC8SkdPS4/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/W9mKb9PmAkQ/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/vqBC8SkdPS4/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/W9mKb9PmAkQ/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/vqBC8SkdPS4/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/W9mKb9PmAkQ/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/vqBC8SkdPS4/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/W9mKb9PmAkQ/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/vqBC8SkdPS4/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -42,7 +42,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 65
+      "itemCount": 76
     }
   },
   {
@@ -93,13 +93,13 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "o9_a4iy6fT-x3waX0XxvtlPXOp8",
+    "etag": "vtVDPhcVi9dd4OZ-iWO8X3uM0vY",
     "id": "PLoPLEt1InO1x_fhNUCZW2HgRI3uTUn5NY",
     "snippet": {
       "publishedAt": "2018-11-25T13:53:35Z",
       "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
       "title": "Whiskey Blues | Slow Blues Compilations | Don's Tunes",
-      "description": "The original Whiskey Blues Compilations by Don's Tunes.  Whiskey Blues on Spotify: https://shorturl.at/txz23\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n#Blues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes\nLet's keep the #Blues Alive, support Don's Tunes of Patreon: https://www.patreon.com/user?u=16109794",
+      "description": "The Original Whiskey Blues Compilations by Don's Tunes.  🥃 The Whiskey Blues Playlist on Spotify:   https://sptfy.com/WhiskeyBlues\n👉 The Best Blues / Blues-rock playlist on YouTube:  https://www.youtube.com/playlist?list=PL2140A0411C65DD13\n🔷Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 #Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷 Don's Tunes on Twitter: https://twitter.com/DonsTunes",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/1eNSWZ4x2ZU/default.jpg",
@@ -125,16 +125,16 @@
       "channelTitle": "Don's Tunes",
       "localized": {
         "title": "Whiskey Blues | Slow Blues Compilations | Don's Tunes",
-        "description": "The original Whiskey Blues Compilations by Don's Tunes.  Whiskey Blues on Spotify: https://shorturl.at/txz23\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n#Blues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes\nLet's keep the #Blues Alive, support Don's Tunes of Patreon: https://www.patreon.com/user?u=16109794"
+        "description": "The Original Whiskey Blues Compilations by Don's Tunes.  🥃 The Whiskey Blues Playlist on Spotify:   https://sptfy.com/WhiskeyBlues\n👉 The Best Blues / Blues-rock playlist on YouTube:  https://www.youtube.com/playlist?list=PL2140A0411C65DD13\n🔷Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 #Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷 Don's Tunes on Twitter: https://twitter.com/DonsTunes"
       }
     },
     "contentDetails": {
-      "itemCount": 8
+      "itemCount": 9
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "P4A7dBmz_R68HLnTGAs4hpVKX9Q",
+    "etag": "ogkxUa_uzyDV4cl6P2_sBIvn__Q",
     "id": "PLoPLEt1InO1yToyY60kXkUM5VqUXoH1u-",
     "snippet": {
       "publishedAt": "2017-03-29T08:39:15Z",
@@ -143,27 +143,27 @@
       "description": "Compilation of Covers of Famous Blues & Jazz tunes from Don's Tunes Collection. Audiophile Quality. Spotify: https://sptfy.com/574P~s\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nBlues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/Tn5yjbMKJk0/default.jpg",
+          "url": "https://i.ytimg.com/vi/PC-hykGSaM4/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/Tn5yjbMKJk0/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/PC-hykGSaM4/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/Tn5yjbMKJk0/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/PC-hykGSaM4/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/Tn5yjbMKJk0/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/PC-hykGSaM4/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/Tn5yjbMKJk0/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/PC-hykGSaM4/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -175,7 +175,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 88
+      "itemCount": 98
     }
   },
   {
@@ -226,7 +226,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "TGTwErhhLf4GjmFEQCZ1asxFKBM",
+    "etag": "e8xcWGExXhHjuIVj9Cob7QNbXYo",
     "id": "PLoPLEt1InO1xTEYaUav7HKwHca3CpI2k6",
     "snippet": {
       "publishedAt": "2013-12-13T15:58:53Z",
@@ -235,27 +235,27 @@
       "description": "The Best Audiophile Female Blues & Jazz Vocals by Don's Tunes On Spotify: https://sptfy.com/5b9n\nFacebook: https://www.facebook.com/dondraperstunes/",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/CH7SGThom2A/default.jpg",
+          "url": "https://i.ytimg.com/vi/cR3cqRY02Nk/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/CH7SGThom2A/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/cR3cqRY02Nk/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/CH7SGThom2A/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/cR3cqRY02Nk/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/CH7SGThom2A/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/cR3cqRY02Nk/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/CH7SGThom2A/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/cR3cqRY02Nk/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -267,18 +267,18 @@
       }
     },
     "contentDetails": {
-      "itemCount": 58
+      "itemCount": 63
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "Sc3dCf_gdQkDnBWZoB5_VQIqJUA",
+    "etag": "gkUSNCpXIbCfQEwfHoJzxdXqk2M",
     "id": "PLoPLEt1InO1yqWjvZTytVAW7bVe__dM3l",
     "snippet": {
       "publishedAt": "2013-12-13T15:52:58Z",
       "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
       "title": "Slow Blues & Blues-rock Ballads | Don's Tunes",
-      "description": "Don's Tunes Slow and Relaxing  #Blues Collection. Blues Ballads, Texas, Chicago, Delta,  Modern Electric Blues. On Spotify: https://open.spotify.com/user/dondraperstunes?si=KdqzAre2Q0ymHg-MGdtx8Q\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nBlues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes",
+      "description": "Don's Tunes Slow and Relaxing  #Blues Collection. Blues Ballads, Texas, Chicago, Delta Blues.\non Spotify:  🥃 Whiskey Blues Playlist - https://sptfy.com/WhiskeyBlues\n👉Don's Tunes Official Playlist - https://sptfy.com/DonsTunesOfficial\n🎸Slow Blues Playlist - https://sptfy.com/SlowBlues\n🎸New Blues Playlist - https://sptfy.com/NewBlues\n♠️Dark Americana Playlist - https://sptfy.com/DarkAmericana\n💃 The Best Female Blues & Jazz Vocals: https://sptfy.com/FemaleVocals\n🔷 Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷https://www.donstunes.com/",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/ioOzsi9aHQQ/default.jpg",
@@ -309,22 +309,22 @@
       "channelTitle": "Don's Tunes",
       "localized": {
         "title": "Slow Blues & Blues-rock Ballads | Don's Tunes",
-        "description": "Don's Tunes Slow and Relaxing  #Blues Collection. Blues Ballads, Texas, Chicago, Delta,  Modern Electric Blues. On Spotify: https://open.spotify.com/user/dondraperstunes?si=KdqzAre2Q0ymHg-MGdtx8Q\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nBlues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nDon's Tunes on Twitter: https://twitter.com/DonsTunes"
+        "description": "Don's Tunes Slow and Relaxing  #Blues Collection. Blues Ballads, Texas, Chicago, Delta Blues.\non Spotify:  🥃 Whiskey Blues Playlist - https://sptfy.com/WhiskeyBlues\n👉Don's Tunes Official Playlist - https://sptfy.com/DonsTunesOfficial\n🎸Slow Blues Playlist - https://sptfy.com/SlowBlues\n🎸New Blues Playlist - https://sptfy.com/NewBlues\n♠️Dark Americana Playlist - https://sptfy.com/DarkAmericana\n💃 The Best Female Blues & Jazz Vocals: https://sptfy.com/FemaleVocals\n🔷 Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷https://www.donstunes.com/"
       }
     },
     "contentDetails": {
-      "itemCount": 262
+      "itemCount": 294
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "tETl22k7tesDfsX8G37kFdehQQE",
+    "etag": "Veixed5FFZm92Qs9LRpRte4MXyI",
     "id": "PL2140A0411C65DD13",
     "snippet": {
       "publishedAt": "2012-05-31T16:13:42Z",
       "channelId": "UCYY_YLVWFI_IZ51Eu6x9bgA",
       "title": "Blues & Blues-Rock Best Of Playlist | Don's Tunes",
-      "description": "Don's Tunes Electric Blues, Blues-rock Playlist.\nOn Spotify: https://sptfy.com/donstunesspotify/\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nBlues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nhttps://www.donstunes.com/",
+      "description": "Don's Tunes - The Best Slow Blues, Blues-rock Playlist\non Spotify:  🥃 Whiskey Blues Playlist - https://sptfy.com/WhiskeyBlues\n👉Don's Tunes Official Playlist - https://sptfy.com/DonsTunesOfficial\n🎸Slow Blues Playlist - https://sptfy.com/SlowBlues\n🎸New Blues Playlist - https://sptfy.com/NewBlues\n♠️Dark Americana Playlist - https://sptfy.com/DarkAmericana\n💃 The Best Female Blues & Jazz Vocals: https://sptfy.com/FemaleVocals\n🔷 Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷https://www.donstunes.com/",
       "thumbnails": {
         "default": {
           "url": "https://i.ytimg.com/vi/VAmjWhpOLcI/default.jpg",
@@ -350,11 +350,11 @@
       "channelTitle": "Don's Tunes",
       "localized": {
         "title": "Blues & Blues-Rock Best Of Playlist | Don's Tunes",
-        "description": "Don's Tunes Electric Blues, Blues-rock Playlist.\nOn Spotify: https://sptfy.com/donstunesspotify/\nDon's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\nBlues & Jazz Group: https://goo.gl/72sLfA\nDon's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\nhttps://www.donstunes.com/"
+        "description": "Don's Tunes - The Best Slow Blues, Blues-rock Playlist\non Spotify:  🥃 Whiskey Blues Playlist - https://sptfy.com/WhiskeyBlues\n👉Don's Tunes Official Playlist - https://sptfy.com/DonsTunesOfficial\n🎸Slow Blues Playlist - https://sptfy.com/SlowBlues\n🎸New Blues Playlist - https://sptfy.com/NewBlues\n♠️Dark Americana Playlist - https://sptfy.com/DarkAmericana\n💃 The Best Female Blues & Jazz Vocals: https://sptfy.com/FemaleVocals\n🔷 Don's Tunes on Facebook: https://www.facebook.com/dondraperstunes/\n🔷 Blues & Jazz Group: https://goo.gl/72sLfA\n🔷 Don's Tunes on Instagram: https://www.instagram.com/mr.don.draper/\n🔷https://www.donstunes.com/"
       }
     },
     "contentDetails": {
-      "itemCount": 281
+      "itemCount": 313
     }
   }
 ]

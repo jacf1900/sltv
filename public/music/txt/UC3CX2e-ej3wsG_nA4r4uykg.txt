@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "ioGmGnceWkXXVZHsWVXB6vfaS-g",
+    "etag": "5FtS2o6IGce1jQSpfjZWxAKWyM0",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLmxlSHVnd0lLVUMw",
     "snippet": {
       "publishedAt": "2021-12-14T12:30:15Z",
@@ -1389,6 +1389,53 @@
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rHGpkO3bM4M"
+      },
+      "videoOwnerChannelTitle": "Strong Rock",
+      "videoOwnerChannelId": "UC3CX2e-ej3wsG_nA4r4uykg"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "UHXiW5293rjyrUuDWQb6Pr1N9WQ",
+    "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLmxQc0RQbjM3YUlF",
+    "snippet": {
+      "publishedAt": "2021-02-02T09:37:40Z",
+      "channelId": "UC3CX2e-ej3wsG_nA4r4uykg",
+      "title": "Aerosmith, U2, Bon Jovi, Led Zeppelin, Scorpions,  - Greatest Slow Rock Ballads 80s, 90s",
+      "description": "Aerosmith, U2, Bon Jovi, Led Zeppelin, Scorpions,  - Greatest Slow Rock Ballads 80s, 90s\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n► Thank you for watching the video, do not forget to Like, Comment, Share and Subscribe to My Channel",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/lPsDPn37aIE/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/lPsDPn37aIE/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/lPsDPn37aIE/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/lPsDPn37aIE/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/lPsDPn37aIE/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Strong Rock",
+      "playlistId": "UU3CX2e-ej3wsG_nA4r4uykg",
+      "position": 30,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "lPsDPn37aIE"
       },
       "videoOwnerChannelTitle": "Strong Rock",
       "videoOwnerChannelId": "UC3CX2e-ej3wsG_nA4r4uykg"

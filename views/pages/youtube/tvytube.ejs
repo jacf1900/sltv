@@ -270,6 +270,7 @@ p{
     <script>
 
 
+
 var socket = io.connect();
 var rom;
 var time;
@@ -279,8 +280,8 @@ var time;
   var count=0;
   function createroom() {
 
-      room='url2';
-
+     // room='url2';
+    
       socket.emit('createroom', room);
 
      count++;
@@ -300,7 +301,15 @@ var pic = localStorage.getItem("pic");
          var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2 
          rom=1;
+         
+
+         $( document ).ready(function() {
+    console.log( "ready!" );
+
+         room= url2;
          createroom(); 
+
+});
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 
@@ -317,16 +326,17 @@ var queryString = decodeURIComponent(window.location.search); //parsing
 
        video_id=(queries[0]); // GET THE VIDEO ID FROM THE URL
        console.log("VideoId no player: "+video_id);
+       console.log("ListId no player: "+(queries[1]));
   
       var scroll=(queries[1]);
       var roomName=(queries[2]);
      
       var id_length=video_id.length;
-     // console.log("Id lenght: " + id_length);
+      console.log("Id lenght: " + id_length);
        list_id=video_id;
       
        check_browser();
-       clear_url();
+      // clear_url();
  
 
 /////////////////////////////////////////////
@@ -385,7 +395,7 @@ playerVars={
           iv_load_policy : '3',
           fs:0,
           rel:0,
-          autoplay:0,
+          autoplay:1,
           list: list_id,
           listType: 'playlist',
           index: 0,
@@ -406,7 +416,7 @@ playerVars={
           iv_load_policy : '3',
           fs:0,
           rel:0,
-          autoplay:0,
+          autoplay:1,
           loop: 1,
           playlist: video_id,
           startSeconds: 0,

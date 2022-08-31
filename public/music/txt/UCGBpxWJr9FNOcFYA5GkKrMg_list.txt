@@ -1,6 +1,1616 @@
 [
   {
     "kind": "youtube#playlist",
+    "etag": "SHeHNNDBffxcQquOjXbCxnZvEMU",
+    "id": "PLx3QyNMosJdzhCk2ofLXj_rO6SujBc_Z5",
+    "snippet": {
+      "publishedAt": "2022-08-01T10:49:07Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: London",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/c0-hvjV2A5Y/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/c0-hvjV2A5Y/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/c0-hvjV2A5Y/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/c0-hvjV2A5Y/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/c0-hvjV2A5Y/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: London",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 3
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "psq4eHFB65ZcZyYX9VonAnYW_sc",
+    "id": "PLx3QyNMosJdz1UW_38QJ4sL4ETR1RijkF",
+    "snippet": {
+      "publishedAt": "2022-07-25T14:32:27Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Bali",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/EKj_dqeURZA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/EKj_dqeURZA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/EKj_dqeURZA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/EKj_dqeURZA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/EKj_dqeURZA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Bali",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "ChJETHSGWMj13exsh5cYdZQAzB8",
+    "id": "PLx3QyNMosJdzb2m1-r_sUp8GyyeV9ayRV",
+    "snippet": {
+      "publishedAt": "2022-07-19T11:12:21Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Contemporary Scenes: Istanbul",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/uOXY49Ar0b4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/uOXY49Ar0b4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/uOXY49Ar0b4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/uOXY49Ar0b4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/uOXY49Ar0b4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Contemporary Scenes: Istanbul",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 6
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "LKA1LVKNBYH-4cxyeVuwWskUVqY",
+    "id": "PLx3QyNMosJdzzhjaU7DO-aOCH0GiSjw9r",
+    "snippet": {
+      "publishedAt": "2022-07-14T13:53:34Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Barcelona",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/y_OLdm4MnuI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/y_OLdm4MnuI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/y_OLdm4MnuI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/y_OLdm4MnuI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/y_OLdm4MnuI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Barcelona",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 3
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "KZW_Wz5ylzUvaDDEju95B0tFAuI",
+    "id": "PLx3QyNMosJdxFMwYvImPPxAGe0blHUpDb",
+    "snippet": {
+      "publishedAt": "2022-07-13T16:14:57Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Houston: PU$$YRAP",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/b1IMlMuJACY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/b1IMlMuJACY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/b1IMlMuJACY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/b1IMlMuJACY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/b1IMlMuJACY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Houston: PU$$YRAP",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 8
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "0S9YxoSy3mg80TUWDcKBLd3lT7Y",
+    "id": "PLx3QyNMosJdyHLRaBfGQO-ALLFMZlhgqp",
+    "snippet": {
+      "publishedAt": "2022-07-12T09:32:04Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Bass Coast 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/2DtdE9l3L2s/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/2DtdE9l3L2s/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/2DtdE9l3L2s/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/2DtdE9l3L2s/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/2DtdE9l3L2s/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Bass Coast 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 10
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "SVo4wAOpQ35RxFESm4ueg9suTDY",
+    "id": "PLx3QyNMosJdySeoQqM1flqDK8TM-nb5lL",
+    "snippet": {
+      "publishedAt": "2022-07-05T15:15:11Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Piknic Electronik 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/7nPDVa3SCyI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/7nPDVa3SCyI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/7nPDVa3SCyI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/7nPDVa3SCyI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/7nPDVa3SCyI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Piknic Electronik 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "Ih-timw6wSRiMrLm6-5BoD11rto",
+    "id": "PLx3QyNMosJdzFYy3a4vf7VylUnoaJVuGg",
+    "snippet": {
+      "publishedAt": "2022-07-05T12:50:05Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room & Heineken: São Paulo",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/m69u6NHFJEw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/m69u6NHFJEw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/m69u6NHFJEw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/m69u6NHFJEw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/m69u6NHFJEw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room & Heineken: São Paulo",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 2
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "1zz9PYhbC8RtdzOUs4pIkgno5zY",
+    "id": "PLx3QyNMosJdxsGKMdS7NK6fOeS6j9s_3f",
+    "snippet": {
+      "publishedAt": "2022-07-04T09:58:23Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Ballantines's True Music Studios: Medellín",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wemg2vW8RWQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/wemg2vW8RWQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/wemg2vW8RWQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wemg2vW8RWQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/wemg2vW8RWQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Ballantines's True Music Studios: Medellín",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "XlXRj5ysU7A2skbtHOVTWUA-DG0",
+    "id": "PLx3QyNMosJdyJ-Hu3U3QMfy3LZ3WLjzBP",
+    "snippet": {
+      "publishedAt": "2022-06-21T10:53:50Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Pakistan",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/rATItxCSfew/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/rATItxCSfew/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/rATItxCSfew/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/rATItxCSfew/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/rATItxCSfew/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Pakistan",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 9
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "UNdPEgSXA-HvGONz6yVhujDsVo0",
+    "id": "PLx3QyNMosJdy7D_FP3Y9xmlXJizfSHMeN",
+    "snippet": {
+      "publishedAt": "2022-06-21T10:06:42Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Kosmos Festival x Closer x Transit",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/m8rfQYV_xj0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/m8rfQYV_xj0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/m8rfQYV_xj0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/m8rfQYV_xj0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/m8rfQYV_xj0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Kosmos Festival x Closer x Transit",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "QSZMDJBgOVH1rixdN76qhmyxulE",
+    "id": "PLx3QyNMosJdwZ63Xl8Tgibf8twFRGSarV",
+    "snippet": {
+      "publishedAt": "2022-06-17T15:17:10Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "São Paulo: Limitrofe Television",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/48L7zME8eoE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/48L7zME8eoE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/48L7zME8eoE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/48L7zME8eoE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/48L7zME8eoE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "São Paulo: Limitrofe Television",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 8
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "BX8qINBKDL3NzYFnLX7tZcnzPIk",
+    "id": "PLx3QyNMosJdwVpjs_8BPWQQLBDjeNp4Vm",
+    "snippet": {
+      "publishedAt": "2022-06-17T11:04:37Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Picnic",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/KHOAqClJi8s/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/KHOAqClJi8s/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/KHOAqClJi8s/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/KHOAqClJi8s/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/KHOAqClJi8s/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Picnic",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 6
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "OQ9PJr3f5FY2p4y_yTwbjt61rGU",
+    "id": "PLx3QyNMosJdwx9GSaudgPjDoyE31qoK93",
+    "snippet": {
+      "publishedAt": "2022-06-09T16:12:19Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x AVA Festival 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/lylcsb8OhzU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/lylcsb8OhzU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/lylcsb8OhzU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/lylcsb8OhzU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/lylcsb8OhzU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x AVA Festival 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 11
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "wIPr_E6qFTQ8vklaAEsMRpCthoI",
+    "id": "PLx3QyNMosJdyE_0jufbMVsbXAUOmyLfdK",
+    "snippet": {
+      "publishedAt": "2022-06-03T10:39:54Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Primavera Sound x Cupra",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/vc35GjGCVHY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/vc35GjGCVHY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/vc35GjGCVHY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/vc35GjGCVHY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/vc35GjGCVHY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Primavera Sound x Cupra",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 29
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "DaFwmu9TfoIYVNCnLblMaOxHNfo",
+    "id": "PLx3QyNMosJdxwnQgxesaXZwsonu1OW6tN",
+    "snippet": {
+      "publishedAt": "2022-06-01T09:39:17Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Hyderabad",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/RLFRSyzOgC0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/RLFRSyzOgC0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/RLFRSyzOgC0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/RLFRSyzOgC0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/RLFRSyzOgC0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Hyderabad",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 4
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "d-BWLggnionsVM24Sd5X1xtGTOg",
+    "id": "PLx3QyNMosJdwQXPNDaFnPlpUekqh01Mdk",
+    "snippet": {
+      "publishedAt": "2022-05-27T14:47:02Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "FLY Open Air 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/i80FRDOpP84/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/i80FRDOpP84/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/i80FRDOpP84/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/i80FRDOpP84/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/i80FRDOpP84/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "FLY Open Air 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 9
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "mj2G87nt3l-hdW4nVY17GmW86dM",
+    "id": "PLx3QyNMosJdwwt1q_Na1jlbc9fboDF7IN",
+    "snippet": {
+      "publishedAt": "2022-05-26T13:50:37Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room: Stockholm 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/zseT89esTI4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/zseT89esTI4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/zseT89esTI4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/zseT89esTI4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/zseT89esTI4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room: Stockholm 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "-TSCX-VG422dxTBzAHLVQp5Kda8",
+    "id": "PLx3QyNMosJdyBJD2iG65rVdkPaX2ldhgM",
+    "snippet": {
+      "publishedAt": "2022-05-24T12:48:51Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Sài Gòn: Gãy",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ZLLReVzpP7k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ZLLReVzpP7k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ZLLReVzpP7k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ZLLReVzpP7k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ZLLReVzpP7k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Sài Gòn: Gãy",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "fDebAbj5W39dsOFQv1j8_k5ru14",
+    "id": "PLx3QyNMosJdzqybB2b8OZz8uidObDR1mE",
+    "snippet": {
+      "publishedAt": "2022-05-19T13:58:27Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Naarm: Umami",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/5NtLTRmcKmc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Naarm: Umami",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "dokDEhwv782YKQPJPPQ1cufsQaU",
+    "id": "PLx3QyNMosJdzp__hgnPlmt_ZWQl10bE2U",
+    "snippet": {
+      "publishedAt": "2022-05-18T14:39:52Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "UPCOMING",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/LkMQR2B-bos/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "UPCOMING",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 1
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "0wzs-tfOlrF2umhGaU4F1Lx3YZY",
+    "id": "PLx3QyNMosJdzQLxFakrzStlgygHHlDmxB",
+    "snippet": {
+      "publishedAt": "2022-05-16T08:50:09Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Contemporary Scenes: Cape Town",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/An6ZoiMFY80/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Contemporary Scenes: Cape Town",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 6
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "rqw-l5-WJcWVt60YZw1ezh7OOKw",
+    "id": "PLx3QyNMosJdwkphNqTXMDsgBbnqthc5rX",
+    "snippet": {
+      "publishedAt": "2022-05-06T09:17:59Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Ballantine's True Music Studios: Yaoundé",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/8r-Dv3slOGM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Ballantine's True Music Studios: Yaoundé",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 9
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "WmdOY44-OBbUyJfAqeMvSGt44uA",
+    "id": "PLx3QyNMosJdx1eYEWvkhC-ThxhDj25LYs",
+    "snippet": {
+      "publishedAt": "2022-04-28T09:42:49Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Nine Nights: Channel B",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4i3IH51qBAg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4i3IH51qBAg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4i3IH51qBAg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4i3IH51qBAg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4i3IH51qBAg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Nine Nights: Channel B",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 9
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "2AeWW1f6dT7FJYNx0dU1y2QqOXg",
+    "id": "PLx3QyNMosJdy7nXEiZ2asBKJeTDZxneww",
+    "snippet": {
+      "publishedAt": "2022-04-28T09:36:15Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Barcelona: Voodoo Club",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/-rkLuE5Oo9k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/-rkLuE5Oo9k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/-rkLuE5Oo9k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/-rkLuE5Oo9k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/-rkLuE5Oo9k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Barcelona: Voodoo Club",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "RdIbhedYuMzmpemWSkXmhTUxkn8",
+    "id": "PLx3QyNMosJdxdt10EW8Kz9AR8U06a48YB",
+    "snippet": {
+      "publishedAt": "2022-04-27T15:06:33Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Ballantine's True Music Studios: Nairobi",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/32qLZ2YH2v0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/32qLZ2YH2v0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/32qLZ2YH2v0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/32qLZ2YH2v0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/32qLZ2YH2v0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Ballantine's True Music Studios: Nairobi",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "7rPC79MzM-v_ZP1Sn4xp_6zy_KQ",
+    "id": "PLx3QyNMosJdxAY6cz0_aIFyuscX3gkSGx",
+    "snippet": {
+      "publishedAt": "2022-04-06T09:54:58Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Technics x Dommune: A celebration of 50 years of ' SL-1200",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/glzg0WeIISI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/glzg0WeIISI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/glzg0WeIISI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/glzg0WeIISI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/glzg0WeIISI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Technics x Dommune: A celebration of 50 years of ' SL-1200",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 8
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "bD4OpI1ZE-C1n4XJhomlJteBU_g",
+    "id": "PLx3QyNMosJdyQ2vCu_91hGwapK0K3mq3J",
+    "snippet": {
+      "publishedAt": "2022-03-29T09:31:54Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Den Haag: Bubbling Forever",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/JxhW17QNpRI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/JxhW17QNpRI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/JxhW17QNpRI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/JxhW17QNpRI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/JxhW17QNpRI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Den Haag: Bubbling Forever",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "kxIN-aCPYFeYXXQm60PYC-sXnSA",
+    "id": "PLx3QyNMosJdxKTNyMNSb0xl0aawkQHlcb",
+    "snippet": {
+      "publishedAt": "2022-03-15T14:04:56Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Marseille: Maraboutage",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/KmDZ7H73Zuc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/KmDZ7H73Zuc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/KmDZ7H73Zuc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/KmDZ7H73Zuc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/KmDZ7H73Zuc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Marseille: Maraboutage",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 3
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "BhioaBcNUD0hBI53JPIRyehZuPA",
+    "id": "PLx3QyNMosJdz4UIO5OrlHkOaFnfZVvF0b",
+    "snippet": {
+      "publishedAt": "2022-03-09T14:24:16Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Sugar Mountain 2022",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/yUwFaayzerM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/yUwFaayzerM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/yUwFaayzerM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/yUwFaayzerM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/yUwFaayzerM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Sugar Mountain 2022",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "MybvbR_7acBluZa-vKAEe-0HUbw",
+    "id": "PLx3QyNMosJdzNvqalEv0jUlATZNJ_AZOL",
+    "snippet": {
+      "publishedAt": "2022-02-28T17:08:52Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Ballantine's True Music Studios: Johannesburg",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/yFmPB2JxWGY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/yFmPB2JxWGY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/yFmPB2JxWGY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/yFmPB2JxWGY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/yFmPB2JxWGY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Ballantine's True Music Studios: Johannesburg",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 13
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "2KLaKeI7CgkOtJJfxBDEI5VvVeA",
+    "id": "PLx3QyNMosJdyMv9ZFmBPVEOgWrJH0v0Rn",
+    "snippet": {
+      "publishedAt": "2022-02-07T10:31:11Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room CDMX: Traketeo",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/N_o9mAhxkw0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/N_o9mAhxkw0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/N_o9mAhxkw0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/N_o9mAhxkw0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/N_o9mAhxkw0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room CDMX: Traketeo",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 4
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "qLZfLUwpd4vyXP2Qf8lTYaQg4LU",
+    "id": "PLx3QyNMosJdwTA_aiDdZZtrB1BtiDpW5N",
+    "snippet": {
+      "publishedAt": "2022-01-28T12:42:05Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Chicago: DJ Manny's Footwork Therapy",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/t8sl48gKh0s/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/t8sl48gKh0s/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/t8sl48gKh0s/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/t8sl48gKh0s/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/t8sl48gKh0s/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Chicago: DJ Manny's Footwork Therapy",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "f5XTsqUPmIKDvFtPDWQTaREkVEs",
+    "id": "PLx3QyNMosJdx7RczoWR14FXgT2a9cQ_F2",
+    "snippet": {
+      "publishedAt": "2022-01-24T10:16:44Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room x Ballantine's True Music Studios: Madrid",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wnYwHl2E8bQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/wnYwHl2E8bQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/wnYwHl2E8bQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wnYwHl2E8bQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/wnYwHl2E8bQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room x Ballantine's True Music Studios: Madrid",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 14
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "ze05wFG0Q65k0Q-lHL9aTW3U7vk",
+    "id": "PLx3QyNMosJdwFCtMjwQDTptsRfQ5YVdum",
+    "snippet": {
+      "publishedAt": "2022-01-21T11:22:18Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Boiler Room Athens: BABYNYMPH pres. Kunthouse",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/jglTOLLhgzs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/jglTOLLhgzs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/jglTOLLhgzs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/jglTOLLhgzs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/jglTOLLhgzs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Boiler Room Athens: BABYNYMPH pres. Kunthouse",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 5
+    }
+  },
+  {
+    "kind": "youtube#playlist",
     "etag": "or_KT-fclrlwefmGDTKjwkj_qSw",
     "id": "PLx3QyNMosJdw3QdSwt-bMiT0cezwqj-lY",
     "snippet": {
@@ -47,7 +1657,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "gjChUO95znvH_HGSW4XECZYQCXU",
+    "etag": "fF72hg6fWK8quYSuYfpZ5A2upAM",
     "id": "PLx3QyNMosJdzPQIcGkaTRRs41XQp30x1_",
     "snippet": {
       "publishedAt": "2022-01-18T11:36:12Z",
@@ -56,19 +1666,29 @@
       "description": "",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "url": "https://i.ytimg.com/vi/YrAry5wn88w/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "url": "https://i.ytimg.com/vi/YrAry5wn88w/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+          "url": "https://i.ytimg.com/vi/YrAry5wn88w/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/YrAry5wn88w/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/YrAry5wn88w/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Boiler Room",
@@ -78,7 +1698,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 1
+      "itemCount": 5
     }
   },
   {
@@ -175,7 +1795,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "I3UFSPZn0tdt4OZCqsWGNFrg9Ak",
+    "etag": "mnugGqpWzXBlcomyaqFTKwPRhyE",
     "id": "PLx3QyNMosJdzHGDL0VwqJApqboKzDXlNw",
     "snippet": {
       "publishedAt": "2021-12-13T20:26:34Z",
@@ -216,7 +1836,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 4
+      "itemCount": 5
     }
   },
   {
@@ -405,43 +2025,43 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "nTmPFR7AMLH1DCgwCA60Rl6uWd8",
+    "etag": "w1pxLHOi9srGi-8TldoMEskPk0o",
     "id": "PLx3QyNMosJdzIo5SEuoTelxNQxRQzg3eU",
     "snippet": {
       "publishedAt": "2021-11-30T12:37:11Z",
       "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Festival: Barcelona",
+      "title": "Boiler Room Festival 2021: Barcelona",
       "description": "",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/d7j1-rD9tYI/default.jpg",
+          "url": "https://i.ytimg.com/vi/kjRtIAPKjjk/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/d7j1-rD9tYI/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/kjRtIAPKjjk/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/d7j1-rD9tYI/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/kjRtIAPKjjk/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/d7j1-rD9tYI/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/kjRtIAPKjjk/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/d7j1-rD9tYI/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/kjRtIAPKjjk/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
       },
       "channelTitle": "Boiler Room",
       "localized": {
-        "title": "Boiler Room Festival: Barcelona",
+        "title": "Boiler Room Festival 2021: Barcelona",
         "description": ""
       }
     },
@@ -957,7 +2577,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "NE_4BVWuL1_l2bVMiQreJnOFqz0",
+    "etag": "bxKdfaTXXaA_4c9jMrLlcxnoeEg",
     "id": "PLx3QyNMosJdzsCvNjUPWAghR720OcNgcC",
     "snippet": {
       "publishedAt": "2021-10-12T12:01:11Z",
@@ -966,27 +2586,27 @@
       "description": "Boiler Room Festival returns to London this October. The stacked programme continues to deliver our core mission: giving as much space to emerging artists as established names.\n\nLive streamed to the world, the ambitious programme will unfold over four nights, shifting focus to explore four scenes and sounds: Jazz Mind, Rap Fantasy, System Sound, Club.",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/sIcp4185_uc/default.jpg",
+          "url": "https://i.ytimg.com/vi/pZhUS_q4jkc/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/sIcp4185_uc/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/pZhUS_q4jkc/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/sIcp4185_uc/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/pZhUS_q4jkc/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/sIcp4185_uc/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/pZhUS_q4jkc/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/sIcp4185_uc/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/pZhUS_q4jkc/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -998,7 +2618,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 118
+      "itemCount": 80
     }
   },
   {
@@ -1141,7 +2761,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "d32CmysMGJgr6i5nyfi81xMzRfw",
+    "etag": "3xAEy0PhrpISZhvRShY57yWRUb8",
     "id": "PLx3QyNMosJdynBJpKGPduzSnxLwRwP_Yp",
     "snippet": {
       "publishedAt": "2021-09-28T15:49:42Z",
@@ -1150,27 +2770,27 @@
       "description": "We make our triumphant return to AVA Festival after the great hiatus with our biggest stage yet.",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/1RLDslJw2w4/default.jpg",
+          "url": "https://i.ytimg.com/vi/JdAboqblhxQ/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/1RLDslJw2w4/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JdAboqblhxQ/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/1RLDslJw2w4/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JdAboqblhxQ/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/1RLDslJw2w4/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/JdAboqblhxQ/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/1RLDslJw2w4/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JdAboqblhxQ/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -1325,7 +2945,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "Yj2sxouAt2mLcLkrUEfo_qGJA6w",
+    "etag": "1y3x96rzsiWPDUAW8JOgJxoBLT0",
     "id": "PLx3QyNMosJdyeKY1XoCjgju8U2pYJwqH0",
     "snippet": {
       "publishedAt": "2021-09-10T13:26:40Z",
@@ -1334,27 +2954,27 @@
       "description": "",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/R2S5tJzqEmY/default.jpg",
+          "url": "https://i.ytimg.com/vi/qRjSwSiHoco/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/R2S5tJzqEmY/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/qRjSwSiHoco/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/R2S5tJzqEmY/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/qRjSwSiHoco/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/R2S5tJzqEmY/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/qRjSwSiHoco/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/R2S5tJzqEmY/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/qRjSwSiHoco/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -4402,6 +6022,52 @@
   },
   {
     "kind": "youtube#playlist",
+    "etag": "TBhTeVBf8cS8T2JXNTuGZTozHKc",
+    "id": "PLx3QyNMosJdzPAQRvwIde4fbceUofTv1c",
+    "snippet": {
+      "publishedAt": "2020-04-01T16:01:48Z",
+      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
+      "title": "Working From Home",
+      "description": "Isolation anthems to get you through.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/T8O7eNO236c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/T8O7eNO236c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/T8O7eNO236c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/T8O7eNO236c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/T8O7eNO236c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Boiler Room",
+      "localized": {
+        "title": "Working From Home",
+        "description": "Isolation anthems to get you through."
+      }
+    },
+    "contentDetails": {
+      "itemCount": 17
+    }
+  },
+  {
+    "kind": "youtube#playlist",
     "etag": "xfILiBFd7d-zWAqs1jhLm0J8V6U",
     "id": "PLx3QyNMosJdw1K4nrTFvmS4ultNM-VLa3",
     "snippet": {
@@ -5036,7 +6702,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "Joka9UcVaL_FbxA4ZlcdnKy5myw",
+    "etag": "zsfUWuYGfFoMoSImG3qooJiMLao",
     "id": "PLx3QyNMosJdys20DTezhHg_kWG1CPyiWQ",
     "snippet": {
       "publishedAt": "2020-01-15T17:58:08Z",
@@ -5058,6 +6724,16 @@
           "url": "https://i.ytimg.com/vi/ke2ZBRBChm4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ke2ZBRBChm4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ke2ZBRBChm4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Boiler Room",
@@ -5118,7 +6794,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "VmLBBrovD0XP2BYCs6n7KIADuwg",
+    "etag": "Lhn5DlWgAnr5SqXZz22RAIHOE8k",
     "id": "PLx3QyNMosJdxxJ5sag2g_4kTU68ZmKAPf",
     "snippet": {
       "publishedAt": "2019-11-27T10:43:13Z",
@@ -5140,6 +6816,16 @@
           "url": "https://i.ytimg.com/vi/Fz6yAmdikpc/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Fz6yAmdikpc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Fz6yAmdikpc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Boiler Room",
@@ -5200,7 +6886,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "4De2oizS8wBq0HBNCu8V0F4lvao",
+    "etag": "0tTbWmpYgrkIZS3BumJsTMh6_Wc",
     "id": "PLx3QyNMosJdwHpPLGOkXDs2inBrmiW1pp",
     "snippet": {
       "publishedAt": "2019-11-22T11:09:08Z",
@@ -5222,6 +6908,16 @@
           "url": "https://i.ytimg.com/vi/E4v61EdGFI4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/E4v61EdGFI4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/E4v61EdGFI4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Boiler Room",
@@ -7436,1652 +9132,6 @@
     },
     "contentDetails": {
       "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "Vztrbe1yLylrTvrRBDjQTOebE1A",
-    "id": "PLx3QyNMosJdyd4PoKG9-z1I9S7D82Dgz-",
-    "snippet": {
-      "publishedAt": "2019-08-27T11:49:42Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x IFFY FM",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/4ypRo6RdHs8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/4ypRo6RdHs8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/4ypRo6RdHs8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/4ypRo6RdHs8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/4ypRo6RdHs8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x IFFY FM",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 1
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "PKqT5X11nN0IZqY33T-sAqkvogk",
-    "id": "PLx3QyNMosJdy5o72ktM8AnkPRRBnIAR0s",
-    "snippet": {
-      "publishedAt": "2019-08-27T11:00:41Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "London: Carnival Warm Up",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/24s8zNQrgzY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/24s8zNQrgzY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/24s8zNQrgzY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/24s8zNQrgzY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/24s8zNQrgzY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "London: Carnival Warm Up",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "0Jrm-njJ7YaDRjCe3EcUS95Yaos",
-    "id": "PLx3QyNMosJdxYuL39Q0qOl8IM3PwQgTzI",
-    "snippet": {
-      "publishedAt": "2019-08-23T12:38:28Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room London",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/2VrztYTNYT8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/2VrztYTNYT8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/2VrztYTNYT8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/2VrztYTNYT8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/2VrztYTNYT8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room London",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 2
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "yBA7gxVBFiEwSwo86oCNSMJeGeM",
-    "id": "PLx3QyNMosJdxVgAn0sPjIw2J3sRuUc_IF",
-    "snippet": {
-      "publishedAt": "2019-08-21T13:16:20Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Freddie Gibbs & Madlib - Bandana LP Launch",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/ec72Sx6sThs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/ec72Sx6sThs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/ec72Sx6sThs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/ec72Sx6sThs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/ec72Sx6sThs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Freddie Gibbs & Madlib - Bandana LP Launch",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "qZU1Ndd9yZg522mMrFza3bmpQeo",
-    "id": "PLx3QyNMosJdwOc2NvPXsb76d3eGauuU8m",
-    "snippet": {
-      "publishedAt": "2019-08-19T15:59:12Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "System LDN: Juls' Afrobeats Summer Jam",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/-fL2C-pS5n8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/-fL2C-pS5n8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/-fL2C-pS5n8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/-fL2C-pS5n8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/-fL2C-pS5n8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "System LDN: Juls' Afrobeats Summer Jam",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 3
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "OYgY0o6Rs1DOoInI6zj0b5SIRSI",
-    "id": "PLx3QyNMosJdxns9ZMactJ1KjKsn_tVHdb",
-    "snippet": {
-      "publishedAt": "2019-08-19T09:13:26Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Sistaspin x Boiler Room: New York",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/S0JHEW4KnHI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/S0JHEW4KnHI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/S0JHEW4KnHI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/S0JHEW4KnHI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/S0JHEW4KnHI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Sistaspin x Boiler Room: New York",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 8
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "isHoFE0VNQmxkrncXUA2QR1KzZI",
-    "id": "PLx3QyNMosJdy6GxwlbTcRycUcfyV9uUxE",
-    "snippet": {
-      "publishedAt": "2019-08-15T09:11:47Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Glitch Festival",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/4mtfCl5J78c/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/4mtfCl5J78c/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/4mtfCl5J78c/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/4mtfCl5J78c/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/4mtfCl5J78c/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Glitch Festival",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "vCT0heSDyxqL4CoUQfEMEDGM2Y8",
-    "id": "PLx3QyNMosJdxmlpxhXTlxOhuozWLTeFNM",
-    "snippet": {
-      "publishedAt": "2019-08-12T16:35:13Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room: London",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/jIyjNUoGKP0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/jIyjNUoGKP0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/jIyjNUoGKP0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/jIyjNUoGKP0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/jIyjNUoGKP0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room: London",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "xIn3BNysmBe-s7qPKJ5K9gK8CEg",
-    "id": "PLx3QyNMosJdxR-2Z5um6rxyDXMa2yZxwc",
-    "snippet": {
-      "publishedAt": "2019-08-12T09:04:50Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Paris: Dehors Brut",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/hjVfh2sOfsA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/hjVfh2sOfsA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/hjVfh2sOfsA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/hjVfh2sOfsA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/hjVfh2sOfsA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room Paris: Dehors Brut",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 3
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "6e_4foXKmUiLVpgo3koAL2T9xgs",
-    "id": "PLx3QyNMosJdyvL7Bddrfdl_9_NSMZHx-X",
-    "snippet": {
-      "publishedAt": "2019-08-09T09:08:49Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Kompass",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/GFIBjIqkWqE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/GFIBjIqkWqE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/GFIBjIqkWqE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/GFIBjIqkWqE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/GFIBjIqkWqE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Kompass",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 7
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "wPtcWk0i06jTiERs5tvEpkGJ_LU",
-    "id": "PLx3QyNMosJdxQaY8qlaWJUAPhk1un8Y7_",
-    "snippet": {
-      "publishedAt": "2019-08-05T13:51:17Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Beijing",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/5uv6MyIETqo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/5uv6MyIETqo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/5uv6MyIETqo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/5uv6MyIETqo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/5uv6MyIETqo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room Beijing",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "LO_qnCe4egLOB3rHEVDMJ-F3QZ0",
-    "id": "PLx3QyNMosJdzdIEuDxGOsgRsGgYmJRVxL",
-    "snippet": {
-      "publishedAt": "2019-08-05T09:09:19Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Dekmantel Festival 2019",
-      "description": "Three-day royal rumble with 25+ of dance music's fantasy league– live from the outskirts of Amsterdam.",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/phClx3879HM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/phClx3879HM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/phClx3879HM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/phClx3879HM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/phClx3879HM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Dekmantel Festival 2019",
-        "description": "Three-day royal rumble with 25+ of dance music's fantasy league– live from the outskirts of Amsterdam."
-      }
-    },
-    "contentDetails": {
-      "itemCount": 21
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "jvjBCamxsYeA9FSYBIZYzS5CbaU",
-    "id": "PLx3QyNMosJdwkc3uKWmxEUJze7orzuj5q",
-    "snippet": {
-      "publishedAt": "2019-07-30T14:15:59Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Toronto Warehouse",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/f9GOxWKJnOw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/f9GOxWKJnOw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/f9GOxWKJnOw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/f9GOxWKJnOw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/f9GOxWKJnOw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room Toronto Warehouse",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "x3WcZEyhwCNlwNBK8tolj7l41co",
-    "id": "PLx3QyNMosJdxfRVSi5uRSGvUKYQqGcUEX",
-    "snippet": {
-      "publishedAt": "2019-07-29T12:31:19Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x AXE Music One Night Only São Paulo",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/4IYY6uYAqMA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/4IYY6uYAqMA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/4IYY6uYAqMA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/4IYY6uYAqMA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/4IYY6uYAqMA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x AXE Music One Night Only São Paulo",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 7
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "PbKybldHGkt0Dadr4YjTgTSGiPk",
-    "id": "PLx3QyNMosJdy8au7GaLhqdNy0IFAyB3aa",
-    "snippet": {
-      "publishedAt": "2019-07-29T09:02:50Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Present Perfect Festival 2019",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/NeGVwxXJNCg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/NeGVwxXJNCg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/NeGVwxXJNCg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/NeGVwxXJNCg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/NeGVwxXJNCg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Present Perfect Festival 2019",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "-yshOW8CpmfMqbM6d_y_hVMWrAM",
-    "id": "PLx3QyNMosJdypA-5-NCG0_5vinFgL3FXG",
-    "snippet": {
-      "publishedAt": "2019-07-29T09:01:26Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Ibiza: DC-10",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/QbeD_Q3l0ts/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/QbeD_Q3l0ts/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/QbeD_Q3l0ts/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/QbeD_Q3l0ts/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/QbeD_Q3l0ts/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room Ibiza: DC-10",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "ssNkog92_b5xruvqkomTKSTZAMU",
-    "id": "PLx3QyNMosJdyZnNLo-sAhXXtWFEney-QB",
-    "snippet": {
-      "publishedAt": "2019-07-26T11:46:41Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x System: Barcelona",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/6GcGmksDkps/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/6GcGmksDkps/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/6GcGmksDkps/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/6GcGmksDkps/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/6GcGmksDkps/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x System: Barcelona",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "HJCLh0WRXy4i_MjtMR6tK_u1v-o",
-    "id": "PLx3QyNMosJdw5A1VtGH3Rjvnrw5Zby51O",
-    "snippet": {
-      "publishedAt": "2019-07-26T09:35:16Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Puma x Foot Locker",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/tw1xMSMNhPI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/tw1xMSMNhPI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/tw1xMSMNhPI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/tw1xMSMNhPI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/tw1xMSMNhPI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Puma x Foot Locker",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "9vNLGrRYM9saEQ5ibd4R1QuquoA",
-    "id": "PLx3QyNMosJdyZLWboE5XUuu-_f3Timz3D",
-    "snippet": {
-      "publishedAt": "2019-07-25T09:25:31Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Überhaus Egypt",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/i3BLXxl9maA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/i3BLXxl9maA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/i3BLXxl9maA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/i3BLXxl9maA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/i3BLXxl9maA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Überhaus Egypt",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "0-VtJCPUThghm2KVe6BKl7i9Rrs",
-    "id": "PLx3QyNMosJdxxuyAts4avDFrTRnPk47Ek",
-    "snippet": {
-      "publishedAt": "2019-07-25T09:19:10Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "KOKOKO! Boiler Room London",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/J5XIopR2gAE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/J5XIopR2gAE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/J5XIopR2gAE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/J5XIopR2gAE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/J5XIopR2gAE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "KOKOKO! Boiler Room London",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "gQCTF9iwGhyyznHkeC1KEI9W8RU",
-    "id": "PLx3QyNMosJdxALuaCn36Ro5PmSVHkC8T6",
-    "snippet": {
-      "publishedAt": "2019-07-23T16:19:56Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Hiedrah Club de Bail",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/TEXmu8JDZM4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/TEXmu8JDZM4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/TEXmu8JDZM4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Hiedrah Club de Bail",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 6
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "Uo4ofzSidhfbcI4etgUzEpYEkHg",
-    "id": "PLx3QyNMosJdxzRYcWRwzrOYfiGAloY-Am",
-    "snippet": {
-      "publishedAt": "2019-07-22T09:19:13Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Bumble London",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/4IFjw68VfnQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/4IFjw68VfnQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/4IFjw68VfnQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/4IFjw68VfnQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/4IFjw68VfnQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Bumble London",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 2
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "10zvcmyp0DPNp27VicPe9PKy4rc",
-    "id": "PLx3QyNMosJdyGj2hbgQKvR5Q-57X1CTsD",
-    "snippet": {
-      "publishedAt": "2019-07-22T08:59:21Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Manifattura Tabacchi: Florence",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/_QNLakl2xIY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/_QNLakl2xIY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/_QNLakl2xIY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/_QNLakl2xIY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/_QNLakl2xIY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Manifattura Tabacchi: Florence",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 4
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "UEWo8RcRi9x8dWyUaRSFyRu7dNo",
-    "id": "PLx3QyNMosJdxsh1xzOEikcAmioIge7bCk",
-    "snippet": {
-      "publishedAt": "2019-07-19T09:07:55Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Craigie Knowes",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/3874ue4oC2U/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/3874ue4oC2U/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/3874ue4oC2U/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/3874ue4oC2U/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/3874ue4oC2U/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Craigie Knowes",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "wu7FEeYO2_VbFu33H0sVfj4iY8Q",
-    "id": "PLx3QyNMosJdzxuLsFLBM-QokzE2uioCJW",
-    "snippet": {
-      "publishedAt": "2019-07-16T10:47:22Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "HARD DANCE: kit ket",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/jEU8uIjwUSM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/jEU8uIjwUSM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/jEU8uIjwUSM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/jEU8uIjwUSM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/jEU8uIjwUSM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "HARD DANCE: kit ket",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "bUuySTB1TOMg4T9pug0sTNvsjtQ",
-    "id": "PLx3QyNMosJdywDmUEvJcIWECN6Aac0nSm",
-    "snippet": {
-      "publishedAt": "2019-07-15T14:49:15Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Bumble Munich",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/LbojisydfBo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/LbojisydfBo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/LbojisydfBo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/LbojisydfBo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/LbojisydfBo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Bumble Munich",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "lyO2o3JjoIKvCBjMFrQIVLsLvMU",
-    "id": "PLx3QyNMosJdxFkvCDWLoISMkcILrc1v5K",
-    "snippet": {
-      "publishedAt": "2019-07-15T14:33:22Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Bass Coast 2019",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/qPSH0Og0FH0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/qPSH0Og0FH0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/qPSH0Og0FH0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/qPSH0Og0FH0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/qPSH0Og0FH0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Bass Coast 2019",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 11
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "S1k_wQxfRLxlN9V7TNUeT5I07Ts",
-    "id": "PLx3QyNMosJdzNUx9dryPZGb2QK9OkkOlw",
-    "snippet": {
-      "publishedAt": "2019-07-11T21:13:40Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room X UP Festival",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/o_z2mRtMqKE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/o_z2mRtMqKE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/o_z2mRtMqKE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/o_z2mRtMqKE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/o_z2mRtMqKE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room X UP Festival",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 6
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "Maq_-6n_SXSbj-P-P6ylwtGJJZU",
-    "id": "PLx3QyNMosJdwy1oTU3uCvVF-Y-bMPZMiT",
-    "snippet": {
-      "publishedAt": "2019-07-11T14:21:09Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "System: Latin LDN #2",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/X3UqOTEOFjU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/X3UqOTEOFjU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/X3UqOTEOFjU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/X3UqOTEOFjU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/X3UqOTEOFjU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "System: Latin LDN #2",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "jfkncvWRDBS3cxIL_JUoJFFF8Lo",
-    "id": "PLx3QyNMosJdxvIVeXQHPo3OPnW52U0pga",
-    "snippet": {
-      "publishedAt": "2019-07-08T15:19:46Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room Shanghai",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/gs79nN6PFHM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/gs79nN6PFHM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/gs79nN6PFHM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/gs79nN6PFHM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/gs79nN6PFHM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room Shanghai",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "oRkzifRfNGMXrh9FCUYGJ30qV08",
-    "id": "PLx3QyNMosJdxZ9BlEwdX43rmdl-YbrCz0",
-    "snippet": {
-      "publishedAt": "2019-07-08T10:47:09Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Higher Vision",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/CFtiz4p0jr4/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/CFtiz4p0jr4/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/CFtiz4p0jr4/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/CFtiz4p0jr4/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/CFtiz4p0jr4/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Higher Vision",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 6
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "dZC7s3ld7sFH3dkfuAwFjAj_Q68",
-    "id": "PLx3QyNMosJdzgUiXT3cP7tVL-jC7a6mvL",
-    "snippet": {
-      "publishedAt": "2019-07-05T18:16:55Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room: Shenzhen",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/9s4lBhwpmPg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/9s4lBhwpmPg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/9s4lBhwpmPg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/9s4lBhwpmPg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/9s4lBhwpmPg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room: Shenzhen",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 6
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "0-KzxShH_zXAJpHm5V4ubDzWTbc",
-    "id": "PLx3QyNMosJdzpw_y8F99Tx8Sd1A7L2zzv",
-    "snippet": {
-      "publishedAt": "2019-07-05T09:58:34Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "BOILER ROOM X KOSMOS CHEMNITZ: #WIRBLEIBENMEHR",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/ACSiPsNxWCc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/ACSiPsNxWCc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/ACSiPsNxWCc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/ACSiPsNxWCc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/ACSiPsNxWCc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "BOILER ROOM X KOSMOS CHEMNITZ: #WIRBLEIBENMEHR",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 8
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "kJF--zaJai2-eoK2OMOmQQJMPJI",
-    "id": "PLx3QyNMosJdxYNZaNDNV_5wYEUxALKX22",
-    "snippet": {
-      "publishedAt": "2019-07-04T13:45:00Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Novelist Presents: The Reload | Boiler Room London",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/eeGr0jcOeCo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/eeGr0jcOeCo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/eeGr0jcOeCo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/eeGr0jcOeCo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/eeGr0jcOeCo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Novelist Presents: The Reload | Boiler Room London",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 8
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "TWwGH4L7-f1BBcSDsxzp8et57O8",
-    "id": "PLx3QyNMosJdz8wc8yy4QWQZ49Zso2p-sE",
-    "snippet": {
-      "publishedAt": "2019-07-03T13:39:54Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Big A.G. & President T's Birthday Bash",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/xgs9EqZl1wc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/xgs9EqZl1wc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/xgs9EqZl1wc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/xgs9EqZl1wc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/xgs9EqZl1wc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Big A.G. & President T's Birthday Bash",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 2
-    }
-  },
-  {
-    "kind": "youtube#playlist",
-    "etag": "jc37DPgGLQZJyoQAI2Z1c2HXxWM",
-    "id": "PLx3QyNMosJdy0CJrUMpRpZsJsJFhEoory",
-    "snippet": {
-      "publishedAt": "2019-07-02T10:56:13Z",
-      "channelId": "UCGBpxWJr9FNOcFYA5GkKrMg",
-      "title": "Boiler Room x Bumble Hamburg",
-      "description": "",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/xV8yyQB1w-c/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/xV8yyQB1w-c/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/xV8yyQB1w-c/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/xV8yyQB1w-c/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/xV8yyQB1w-c/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Boiler Room",
-      "localized": {
-        "title": "Boiler Room x Bumble Hamburg",
-        "description": ""
-      }
-    },
-    "contentDetails": {
-      "itemCount": 5
     }
   }
 ]

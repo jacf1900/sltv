@@ -1,6 +1,88 @@
 [
   {
     "kind": "youtube#playlist",
+    "etag": "2C6vEe_16FzT88sRwr_tI2dudxg",
+    "id": "PLc87N-d3x2CplbhKWEZAnaRLqeEcp3VG-",
+    "snippet": {
+      "publishedAt": "2022-08-22T17:52:08Z",
+      "channelId": "UC68KnvCZ-nJzmmuSu_tKASA",
+      "title": "Relaxing Videos",
+      "description": "Hi! Our best relaxing nature videos to relax yourself.\n\n-------------------\n\nWelcome to Just Instrumental Music!\n\nWe love classical music as well as relaxing instrumental music so some years ago we decided to create this channel where you can find the best videos of well-known pieces of classical piano, violin and orchestral music combined with nature sounds and visuals in a unique way. We made original and educative videos from musical compositions which we transform to make them more suitable and attractive to the average viewer. This results in videos that are perfect to focus on studying, reading, working and improving your concentration and memorization while listening to the greatest composers of all times such as Mozart, Beethoven, Bach, Chopin and many more. \n\nWe hope you enjoy them!\n\nTake a look at our social networks:\n\n- Become a member and support the channel ^_^\nhttps://www.youtube.com/c/JustInstrumentalMusicYT/join\n\n- Have a look at our cool merchandising store ;)\nhttps://teespring.com/stores/just-instrumental-music\n\n- Follow us on Facebook: https://www.facebook.com/JustInstrumentalMusic/\n\n- ... and on Twitter too: https://twitter.com/JustInstrument1\n\n- Our Blog: https://justinstrumentalmusicc.blogspot.com\n\nThank you so much for watching this video. I hope you enjoy it and don't forget to Subscribe :)\n\n-------------------\n\n#relaxingvideo  #naturevideo",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        }
+      },
+      "channelTitle": "Just Instrumental Music",
+      "localized": {
+        "title": "Relaxing Videos",
+        "description": "Hi! Our best relaxing nature videos to relax yourself.\n\n-------------------\n\nWelcome to Just Instrumental Music!\n\nWe love classical music as well as relaxing instrumental music so some years ago we decided to create this channel where you can find the best videos of well-known pieces of classical piano, violin and orchestral music combined with nature sounds and visuals in a unique way. We made original and educative videos from musical compositions which we transform to make them more suitable and attractive to the average viewer. This results in videos that are perfect to focus on studying, reading, working and improving your concentration and memorization while listening to the greatest composers of all times such as Mozart, Beethoven, Bach, Chopin and many more. \n\nWe hope you enjoy them!\n\nTake a look at our social networks:\n\n- Become a member and support the channel ^_^\nhttps://www.youtube.com/c/JustInstrumentalMusicYT/join\n\n- Have a look at our cool merchandising store ;)\nhttps://teespring.com/stores/just-instrumental-music\n\n- Follow us on Facebook: https://www.facebook.com/JustInstrumentalMusic/\n\n- ... and on Twitter too: https://twitter.com/JustInstrument1\n\n- Our Blog: https://justinstrumentalmusicc.blogspot.com\n\nThank you so much for watching this video. I hope you enjoy it and don't forget to Subscribe :)\n\n-------------------\n\n#relaxingvideo  #naturevideo"
+      }
+    },
+    "contentDetails": {
+      "itemCount": 4
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "g_8SjtGOEtqzuYEjK6rrqk_fpZ8",
+    "id": "PLc87N-d3x2CpPFPyi3sUXQBiZ1TQQsap4",
+    "snippet": {
+      "publishedAt": "2022-08-04T17:59:15Z",
+      "channelId": "UC68KnvCZ-nJzmmuSu_tKASA",
+      "title": "Classical Music Nature Videos",
+      "description": "Hi, playlist of some of our nature videos with classical music pieces.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Just Instrumental Music",
+      "localized": {
+        "title": "Classical Music Nature Videos",
+        "description": "Hi, playlist of some of our nature videos with classical music pieces."
+      }
+    },
+    "contentDetails": {
+      "itemCount": 7
+    }
+  },
+  {
+    "kind": "youtube#playlist",
     "etag": "shFOoHjgiX-ZJp7SzLGH3eFJrNA",
     "id": "PLc87N-d3x2CqFZkHtvMHrePOQgDy7Co7u",
     "snippet": {
@@ -272,7 +354,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "7TB_W2HqCcO0QvtXOBAw_YlFdF8",
+    "etag": "Hw45sku0rvhiUMUsgwWKNSBX8RU",
     "id": "PLc87N-d3x2CpsrnJhp0r0vrxycCAQE98G",
     "snippet": {
       "publishedAt": "2020-05-18T16:28:22Z",
@@ -281,27 +363,27 @@
       "description": "The Best classical music and most famous classical pieces of all time.\n\n-------------------\n\nWelcome to Just Instrumental Music! \n\nWe love classical music as well as relaxing instrumental music so some years ago we decided to create this channel where you can find the best videos of well-known pieces of classical piano, violin and orchestral music combined with nature sounds and visuals in a unique way. We made original and educative videos from musical compositions which we transform making them perfect to focus on studying, reading, working and improving your concentration and memorization while listening to the greatest composers of all times.\n\n- Follow us on Facebook: https://www.facebook.com/JustInstrumentalMusic/\n\n- Twitter: https://twitter.com/JustInstrument1\n\n- Our Blog: https://justinstrumentalmusicc.blogspot.com\n\nThank you so much for watching this video. I hope you enjoy it and don't forget to Subscribe :)\n\n-------------------\n\n- All visual content and nature sounds featured in this video have been recorded by us. Please do not reupload our content. \n\n#classicalmusic #classical #music",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/default.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -313,7 +395,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 29
+      "itemCount": 31
     }
   },
   {
@@ -446,7 +528,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "h5atsdd_TCmQ9HPzYAuMOhYFE5Q",
+    "etag": "Z5YI_gywCm0vn0iQUBaAM2uGyxM",
     "id": "PLc87N-d3x2CrawZVDY5IRmulKNVEKk-4g",
     "snippet": {
       "publishedAt": "2018-05-29T12:44:36Z",
@@ -487,12 +569,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 15
+      "itemCount": 19
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "u1xV572CPDhYdOgdX70tux3JUt8",
+    "etag": "ZU7ZFDaKHtfoIB1qgwPxAgoNbbo",
     "id": "PLc87N-d3x2CpbS8cw-1rYcRDiu0Wcu64x",
     "snippet": {
       "publishedAt": "2018-05-22T12:44:48Z",
@@ -533,12 +615,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 3
+      "itemCount": 6
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "Xci8ViM_xxMgZrubkFsYxMcyTC4",
+    "etag": "azUshVN7Tq0GQZKvdRGRP5lSVxw",
     "id": "PLc87N-d3x2CoR0Nt6sc4u1gO19UL5_dEZ",
     "snippet": {
       "publishedAt": "2018-02-19T13:15:11Z",
@@ -547,27 +629,27 @@
       "description": "Some of the best classical orchestral music for studying and concentration. It is the perfect relaxing instrumental music for studying and better learning to focus and it is also great classical orchestra music to study, concentrate, writing or working in office. Use this classical music for relaxation and reading or as study music for exams and study time.\n\nThank you so much for watching this video by Just Instrumental Music channel. I hope you enjoy it and don't forget to Subscribe :)",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/default.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -579,12 +661,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 25
+      "itemCount": 28
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "9s7IU3yr1JqPT028X8dTC7sSs2Q",
+    "etag": "6Mp7THYk3qzduH2lLIfLbatIBFA",
     "id": "PLc87N-d3x2CodYUSfXEbGVA373Kl8lD6o",
     "snippet": {
       "publishedAt": "2016-09-13T13:04:56Z",
@@ -620,12 +702,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 186
+      "itemCount": 188
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "t6_ejC6wbiQY6U3aI_noIpcSMxE",
+    "etag": "Rjw9kCdBN2nDap-STqFKoZGho6E",
     "id": "PLc87N-d3x2CqNUiafB4gGC5hjl27gNQyx",
     "snippet": {
       "publishedAt": "2015-10-05T15:54:22Z",
@@ -666,12 +748,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 184
+      "itemCount": 187
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "7Oyf5OFegc3nM4TAVekWRqALFM4",
+    "etag": "F8aD0xNvnlfLBbVJOU2vDl4tg1Q",
     "id": "PLc87N-d3x2CrBpHUMfFlRsh6Vfjz7hurs",
     "snippet": {
       "publishedAt": "2015-09-01T13:11:29Z",
@@ -680,29 +762,19 @@
       "description": "Just Instumental Music is a channel dedicated to classical music in which you can find the best well-known pieces of classical music. Enjoy!",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/default.jpg",
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/m4T1QwWlXbs/hqdefault.jpg",
           "width": 480,
           "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/1bPqd2Qmpuw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
         }
       },
       "channelTitle": "Just Instrumental Music",
@@ -712,7 +784,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 228
+      "itemCount": 230
     }
   },
   {
@@ -763,7 +835,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "hPINbGtao0p03EC-rlTTP3DpCTQ",
+    "etag": "VSUrqAGSdGzxnrJDLzp9L3Xor44",
     "id": "PLc87N-d3x2Cp864VdAOQgjYRaDdJq93rW",
     "snippet": {
       "publishedAt": "2015-07-08T14:27:33Z",
@@ -772,27 +844,27 @@
       "description": "",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/e5zUDrNom9Y/default.jpg",
+          "url": "https://i.ytimg.com/vi/lW-QNVuNkc8/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/e5zUDrNom9Y/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/lW-QNVuNkc8/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/e5zUDrNom9Y/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/lW-QNVuNkc8/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/e5zUDrNom9Y/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/lW-QNVuNkc8/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/e5zUDrNom9Y/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/lW-QNVuNkc8/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -809,7 +881,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "MsVdSZyCczh5fFl69cgUpmPM2Fw",
+    "etag": "8CRI5FMSS_OSXxS49QRjYtAlhlA",
     "id": "PLc87N-d3x2CoIM3pNvL25XKSqOVebEMxi",
     "snippet": {
       "publishedAt": "2015-06-23T21:54:18Z",
@@ -818,27 +890,27 @@
       "description": "Erik Satie",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/URPBKDSrQBk/default.jpg",
+          "url": "https://i.ytimg.com/vi/BVBtoiPtFNg/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/URPBKDSrQBk/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/BVBtoiPtFNg/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/URPBKDSrQBk/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/BVBtoiPtFNg/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/URPBKDSrQBk/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/BVBtoiPtFNg/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/URPBKDSrQBk/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/BVBtoiPtFNg/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -850,12 +922,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 8
+      "itemCount": 9
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "LKR6Q6cuLe-aSAjYeqmm8w4ft8c",
+    "etag": "pQ829HG2PVZwRODVOOiUZKCTCAY",
     "id": "PLc87N-d3x2CqCzhGHJlIlMev_k5HcZ4Je",
     "snippet": {
       "publishedAt": "2015-05-25T18:51:57Z",
@@ -864,27 +936,27 @@
       "description": "Classical music violin for studying and concentration",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/default.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/zQ1M5x08NOk/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -896,12 +968,12 @@
       }
     },
     "contentDetails": {
-      "itemCount": 28
+      "itemCount": 31
     }
   },
   {
     "kind": "youtube#playlist",
-    "etag": "uVAKfekZISgUmXIpMyNWloEkQto",
+    "etag": "wykNz3JHQ_wOVse1PNUBZ_XEuvc",
     "id": "PLc87N-d3x2CrSLCAMo8QKtqKcim_Y45-t",
     "snippet": {
       "publishedAt": "2015-04-27T13:17:34Z",
@@ -937,7 +1009,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 103
+      "itemCount": 104
     }
   },
   {
@@ -1075,7 +1147,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "wjxzYBIiHelqpldxXiUwwRjOl84",
+    "etag": "0qz4am9iPq5L5hcIjRdHHGGknWk",
     "id": "PLc87N-d3x2Cp6r9xS3CO3SRjzon8qWiOJ",
     "snippet": {
       "publishedAt": "2014-12-13T11:48:34Z",
@@ -1116,7 +1188,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 188
+      "itemCount": 192
     }
   },
   {
@@ -1249,7 +1321,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "IPEezJsiI4greHJzJuvOZv7bbWQ",
+    "etag": "C3HuGKT2XiQYl3P-XfiCpcQKTw8",
     "id": "PLc87N-d3x2CpqW-RIsAKPh3-CTXWT0hcv",
     "snippet": {
       "publishedAt": "2014-04-28T19:14:10Z",
@@ -1290,7 +1362,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 19
+      "itemCount": 20
     }
   },
   {
@@ -1336,7 +1408,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "l0yVF9nXQ_pnUqffIG8aV1Yslr8",
+    "etag": "gzbYwNqfl0JKKaaFOnVGha8kA7Q",
     "id": "PLc87N-d3x2CpyMQpR0cpN_qtgb_ptrVls",
     "snippet": {
       "publishedAt": "2014-04-16T11:31:53Z",
@@ -1345,27 +1417,27 @@
       "description": "Some of the best classical music for studying and concentration by Ludwig van Beethoven.\n\nIt's the perfect classical music playlist for studying and concentration, focusing memory and brain development. \n\nThank you so much for watching this playlist. I hope you enjoy it and don't forget to share it!",
       "thumbnails": {
         "default": {
-          "url": "https://i.ytimg.com/vi/FW1ZpEpz2TY/default.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/default.jpg",
           "width": 120,
           "height": 90
         },
         "medium": {
-          "url": "https://i.ytimg.com/vi/FW1ZpEpz2TY/mqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/mqdefault.jpg",
           "width": 320,
           "height": 180
         },
         "high": {
-          "url": "https://i.ytimg.com/vi/FW1ZpEpz2TY/hqdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/hqdefault.jpg",
           "width": 480,
           "height": 360
         },
         "standard": {
-          "url": "https://i.ytimg.com/vi/FW1ZpEpz2TY/sddefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/sddefault.jpg",
           "width": 640,
           "height": 480
         },
         "maxres": {
-          "url": "https://i.ytimg.com/vi/FW1ZpEpz2TY/maxresdefault.jpg",
+          "url": "https://i.ytimg.com/vi/JV6crJiopKA/maxresdefault.jpg",
           "width": 1280,
           "height": 720
         }
@@ -1377,7 +1449,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 26
+      "itemCount": 27
     }
   },
   {

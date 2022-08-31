@@ -1,7 +1,99 @@
 [
   {
     "kind": "youtube#playlist",
-    "etag": "cEdHILoJmg-J0Cd2IyxBZj0XQ9s",
+    "etag": "pxBBCJ3wLbOzcsEOGxIaljGIHG0",
+    "id": "PLHNLKeG6BVco7_5gnokQXA1x5twf58C_p",
+    "snippet": {
+      "publishedAt": "2022-08-02T09:14:27Z",
+      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
+      "title": "Sound Bath",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/7c5b4svHSpc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/7c5b4svHSpc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/7c5b4svHSpc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/7c5b4svHSpc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/7c5b4svHSpc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Dr. SaxLove Music Experience",
+      "localized": {
+        "title": "Sound Bath",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 1
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "17Lg3yBe8MQcKEcbkzs-6Nd5SkA",
+    "id": "PLHNLKeG6BVcoF-ftACaZ71CCUa3UeWeqB",
+    "snippet": {
+      "publishedAt": "2022-08-02T09:13:48Z",
+      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
+      "title": "About Dr. SaxLove",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Dr. SaxLove Music Experience",
+      "localized": {
+        "title": "About Dr. SaxLove",
+        "description": ""
+      }
+    },
+    "contentDetails": {
+      "itemCount": 2
+    }
+  },
+  {
+    "kind": "youtube#playlist",
+    "etag": "Ij5Gc1B1e19Old1CYRPFXd8A9AI",
     "id": "PLHNLKeG6BVcpelsepmNMIVJjbOrH7BI4a",
     "snippet": {
       "publishedAt": "2021-02-24T04:33:42Z",
@@ -42,7 +134,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 5
+      "itemCount": 7
     }
   },
   {
@@ -231,7 +323,7 @@
   },
   {
     "kind": "youtube#playlist",
-    "etag": "cyJZd0cO8TDiR0b5lhwskGcm8kM",
+    "etag": "U0jf3HlWaT2yxQqc13RKlTiTgs8",
     "id": "PLHNLKeG6BVcrtPP0PsDabY4WFVVX6XBbV",
     "snippet": {
       "publishedAt": "2019-04-10T16:42:32Z",
@@ -272,7 +364,7 @@
       }
     },
     "contentDetails": {
-      "itemCount": 22
+      "itemCount": 20
     }
   },
   {

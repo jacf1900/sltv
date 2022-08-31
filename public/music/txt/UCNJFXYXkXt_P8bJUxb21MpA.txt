@@ -1,7 +1,101 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "Mi73uQK1S5U23LwEJVG2kThaPP0",
+    "etag": "aSpGS5gKOagEw1AVyIBTwRde1o0",
+    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk9rMkZVUExXM0tz",
+    "snippet": {
+      "publishedAt": "2022-08-31T08:38:02Z",
+      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
+      "title": "Wednesday Jazz ❤️ Smooth Jazz Music to Get You Over The Hump",
+      "description": "Wednesday Smooth Jazz for people who love saxophone. Dr. SaxLove has the music medicine you need! Relax ... enjoy! ❤️\n\n► Subscribe to Dr. SaxLove: http://bit.ly/2s0tLE4\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n► Get the backing tracks: https://backingtracks.pro\n\nAll tracks are available here: https://markmaxwellmusic.com/\n\n..................................\n\nDr. SaxLove specializes in Wednesday Music, Wednesday jazz, smooth jazz, jazz music, relaxing music, background instrumental music, jazz saxophone music, relaxing music for studying, relaxing music for stress release, relax music for stress, relax music for studying, and relax music for work. \n\n#smoothjazz\n#Wednesdaymusic\n#Wednesdayjazz",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Ok2FUPLW3Ks/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Ok2FUPLW3Ks/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Ok2FUPLW3Ks/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Ok2FUPLW3Ks/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Ok2FUPLW3Ks/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Dr. SaxLove Music Experience",
+      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Ok2FUPLW3Ks"
+      },
+      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
+      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "TDkBNGzeaBDpxuL4w91FzVdCrws",
+    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmFwbUtWRXVsS0VR",
+    "snippet": {
+      "publishedAt": "2022-08-30T08:30:19Z",
+      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
+      "title": "Tuesday Jazz ❤️ Smooth Jazz Music for Peace and Relaxation",
+      "description": "Tuesday Smooth Jazz will keep your week mellow, relaxing, and chill. Be happy, my friends, and enjoy the music! \n\n► Subscribe to Dr. SaxLove: http://bit.ly/2s0tLE4\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n► Get the backing tracks: https://backingtracks.pro\n\nAll Tracks are available here - https://markmaxwellmusic.com/\n\n..................................\n\nDr. SaxLove specializes in Tuesday Jazz, Tuesday music, smooth jazz, jazz music, relaxing music, background instrumental music, jazz saxophone music, relaxing music for studying, relaxing music for stress release, relax music for stress, relax music for studying, and relax music for work. \n\nEnjoy more of Dr. SaxLove's Relaxing Music on the Romantic Love Songs Channel: \n► http://bit.ly/2wqRKi0\n\n#smoothjazz\n#tuesdayjazz\n#tuesdaymusic",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/apmKVEulKEQ/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/apmKVEulKEQ/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/apmKVEulKEQ/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/apmKVEulKEQ/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/apmKVEulKEQ/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Dr. SaxLove Music Experience",
+      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "apmKVEulKEQ"
+      },
+      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
+      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "IPn9XjzWKrsixnZIVBvlw4RBYp0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjFDN1FCVWdrUjg0",
     "snippet": {
       "publishedAt": "2022-05-05T23:17:48Z",
@@ -23,11 +117,21 @@
           "url": "https://i.ytimg.com/vi/1C7QBUgkR84/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1C7QBUgkR84/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 0,
+      "position": 2,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1C7QBUgkR84"
@@ -38,7 +142,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9sCyZlf635Tqf6WZJUOPJ3fyrt4",
+    "etag": "atFhLceC0iYXpcoEM9nMIsw5B44",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjdjNWI0c3ZIU3Bj",
     "snippet": {
       "publishedAt": "2022-01-18T00:19:57Z",
@@ -74,7 +178,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 1,
+      "position": 3,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7c5b4svHSpc"
@@ -85,7 +189,54 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_vofc8u4ECD9kb3q_SLldQQ_xrs",
+    "etag": "ze8cHsUjvKu3jUsTPA2427dK6Is",
+    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkc5T3pzZ2M0RzJJ",
+    "snippet": {
+      "publishedAt": "2021-08-21T04:26:25Z",
+      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
+      "title": "Fireplace Jazz ❤️ Mellow Smooth Jazz Saxophone for Chilling out with a Fireplace",
+      "description": "Fireplace Jazz • The perfect music for chilling in front of a fireplace with a glass of wine and someone you love. ❤️\n\n► Subscribe to Dr. SaxLove: http://bit.ly/2s0tLE4\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n► Get the backing tracks: https://backingtracks.pro\n\n..................................\n\nDr. SaxLove specializes in fireplace jazz, fireplace music, smooth jazz, jazz music, smooth jazz instrumental, soft jazz, Motown jazz, jazz blues, jazz saxophone, weekend jazz, weekend music, and saxophone jazz.  His music is optimized for relaxation, studying, dinner music, sensual moments, and any time chill out saxophone music is desired.\n\nEnjoy more of Dr. SaxLove's Smooth Jazz Music on the Romantic Love Songs Channel: \n► http://bit.ly/2wqRKi0\n\n#fireplacejazz\n#fireplacejazz\n#smoothjazz\n#softjazz\n#jazzsaxophone\n#jazzinstrumental",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/G9Ozsgc4G2I/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/G9Ozsgc4G2I/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/G9Ozsgc4G2I/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/G9Ozsgc4G2I/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/G9Ozsgc4G2I/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Dr. SaxLove Music Experience",
+      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "G9Ozsgc4G2I"
+      },
+      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
+      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "lu2TAwIX7BkYxJMm4q-DAvlTF8s",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjV5WXZoWXB0NEUw",
     "snippet": {
       "publishedAt": "2021-06-30T15:37:51Z",
@@ -121,7 +272,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 2,
+      "position": 5,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5yYvhYpt4E0"
@@ -132,7 +283,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cTpBEjQMy3sObUd6ZjOE0p4Lkv0",
+    "etag": "ChdCNSjJJ2GBinzIFexlPja3qoA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdkU255SzE0bmlN",
     "snippet": {
       "publishedAt": "2021-06-29T01:16:19Z",
@@ -168,7 +319,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 3,
+      "position": 6,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gdSnyK14niM"
@@ -179,7 +330,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wR7zwcJ0hLGDgXQSrnU-8Fk_mDs",
+    "etag": "Aqd5P1cA7SUdP_Rs5ytzMJdt59o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlZqeVdPWVQ3TG9v",
     "snippet": {
       "publishedAt": "2021-06-02T01:41:52Z",
@@ -201,11 +352,21 @@
           "url": "https://i.ytimg.com/vi/VjyWOYT7Loo/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/VjyWOYT7Loo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/VjyWOYT7Loo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 4,
+      "position": 7,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VjyWOYT7Loo"
@@ -216,7 +377,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BozC4-nZnZu2wwZfhb7s-a9-aHg",
+    "etag": "U44C1m_DC39rEGoNq_3P90r4v4o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdvaWdKQWM3NlQw",
     "snippet": {
       "publishedAt": "2021-05-28T10:00:17Z",
@@ -252,7 +413,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 5,
+      "position": 8,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "goigJAc76T0"
@@ -263,7 +424,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VCQTB2EchJ816Ca-dcsHZidLxZ0",
+    "etag": "zuMAKh1E-hL9R3NTgTCa-HtJiC0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnh0WDlKVkg0amE4",
     "snippet": {
       "publishedAt": "2021-05-27T00:20:15Z",
@@ -299,7 +460,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 6,
+      "position": 9,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xtX9JVH4ja8"
@@ -310,7 +471,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zuntOBcz0Z_R_2y1jGWiRaY3TaY",
+    "etag": "1oQkAva2CA3HHbCFcyzyM_3rS5o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmJ0RFFkQ0VjckxV",
     "snippet": {
       "publishedAt": "2021-05-26T12:00:15Z",
@@ -346,7 +507,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 7,
+      "position": 10,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "btDQdCEcrLU"
@@ -357,7 +518,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BDFDiarWkIYCeu9yxp5Fu__HUWc",
+    "etag": "Zjr4CVuFZ-MgdH02aAlswQAI6OA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkNfd01ZOXk5d0NF",
     "snippet": {
       "publishedAt": "2021-05-25T22:59:29Z",
@@ -393,7 +554,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 8,
+      "position": 11,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "C_wMY9y9wCE"
@@ -404,7 +565,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tafx9MeoUkYUceF4jHp9TrON52k",
+    "etag": "YpR-mwcg6pFMYJFoCKRc4BVimXo",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmljdGVkR01FMlZ3",
     "snippet": {
       "publishedAt": "2021-05-19T16:37:10Z",
@@ -440,7 +601,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 9,
+      "position": 12,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ictedGME2Vw"
@@ -451,7 +612,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "b34Oyn3BDyXS1ayOMJTd8_15LM8",
+    "etag": "tlSqswwrSLGYxse7tPh1I1PnAHM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmlMRlEwVHZiNE5F",
     "snippet": {
       "publishedAt": "2021-05-14T08:39:32Z",
@@ -487,7 +648,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 10,
+      "position": 13,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iLFQ0Tvb4NE"
@@ -498,7 +659,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ghiLGlckj81yV8AgM6GK9qbUy0c",
+    "etag": "a99Z4wvjJPNerNe-WMKiPINYI8I",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkhNLWRDQkVYdDBz",
     "snippet": {
       "publishedAt": "2021-05-13T10:00:16Z",
@@ -534,7 +695,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 11,
+      "position": 14,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HM-dCBEXt0s"
@@ -545,7 +706,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cnu0lzelAwCoNc-F-3i_cu8sszI",
+    "etag": "i3pux6GVFKXwvZJ7Y8fcnIao2F0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk9udWwwWHhoVzRR",
     "snippet": {
       "publishedAt": "2021-05-12T13:00:20Z",
@@ -581,7 +742,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 12,
+      "position": 15,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Onul0XxhW4Q"
@@ -592,7 +753,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EJGA84uDVsyAYC0GJUlWeKf6tx0",
+    "etag": "Y6zxva9cG5hSwPArh2ogch9vvyw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnl2MHczUUdObkNz",
     "snippet": {
       "publishedAt": "2021-04-13T07:50:28Z",
@@ -628,7 +789,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 13,
+      "position": 16,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yv0w3QGNnCs"
@@ -639,7 +800,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ycD7m0bhGKNVi3uWzzFYpe0zGJM",
+    "etag": "LgS0XxkO8DAQdFDlB7Db_v5i09U",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnZITVhZQ3VFbUpV",
     "snippet": {
       "publishedAt": "2021-03-13T08:33:36Z",
@@ -675,7 +836,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 14,
+      "position": 17,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vHMXYCuEmJU"
@@ -686,7 +847,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BH0IwOKq6dMwsVRkt_uaJNnHgEI",
+    "etag": "-Hu2s1nOZ6_4YVj1ShZemLy58CM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm0wQzNRdWlfMXJR",
     "snippet": {
       "publishedAt": "2021-03-12T11:00:27Z",
@@ -722,7 +883,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 15,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "m0C3Qui_1rQ"
@@ -733,7 +894,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9mRKbWurSTEPar2_6x6z1Bbauxk",
+    "etag": "2_WwHvCfQ8vORqPck2IiyJK_QK4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjhfVnRBdVdmS0dn",
     "snippet": {
       "publishedAt": "2021-02-24T11:00:02Z",
@@ -769,7 +930,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 16,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8_VtAuWfKGg"
@@ -780,7 +941,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PGmsPWoUPFsWKHDSbFS5MDLTpGI",
+    "etag": "gGCXYuhW1q7PWdV1BS1jGfH3C8M",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdTdVFCS19yYm53",
     "snippet": {
       "publishedAt": "2021-02-04T14:36:21Z",
@@ -816,7 +977,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 17,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gSuQBK_rbnw"
@@ -827,7 +988,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pYmp9MN98pgiJDnlrC_1p0lvy7M",
+    "etag": "JvOXp7Ryvsk-7klrlDLxTycYwKw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkY3SmFJS3Q1OFVr",
     "snippet": {
       "publishedAt": "2020-12-16T03:45:49Z",
@@ -863,7 +1024,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 18,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F7JaIKt58Uk"
@@ -874,7 +1035,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WaXdARR36A8LpQ8ZhfZcBxPeA4s",
+    "etag": "4lBc_2ppYQxdnojBQ6zTlDEy9SQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkkwdkZCSkQ5cnhV",
     "snippet": {
       "publishedAt": "2020-12-11T03:56:31Z",
@@ -910,7 +1071,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 19,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "I0vFBJD9rxU"
@@ -921,7 +1082,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "T6CdEqcS61hW7hsrvsOkbSFcJ24",
+    "etag": "EGiuVhv4YEZxKTzgVG6r08Z0hh8",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkQ5ZGxpSWhlNHFB",
     "snippet": {
       "publishedAt": "2020-11-13T17:14:49Z",
@@ -957,7 +1118,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 20,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D9dliIhe4qA"
@@ -968,7 +1129,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XPVL5ChyA3szSJWecpu1xn42RaE",
+    "etag": "X8xk1Q8Ar_vEFA8_yUnvUHgrYMw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjd6U3NwVEZ0RmtZ",
     "snippet": {
       "publishedAt": "2020-11-03T15:09:33Z",
@@ -1004,7 +1165,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 21,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7zSspTFtFkY"
@@ -1015,7 +1176,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nLBvVhs_EGSG2tiuXaEwkxl6xyQ",
+    "etag": "hM72dzjXxIEPLGd3D6rpbwNrVog",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkR6YzUxQWJ4R3ZR",
     "snippet": {
       "publishedAt": "2020-10-09T10:54:19Z",
@@ -1051,7 +1212,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 22,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Dzc51AbxGvQ"
@@ -1062,7 +1223,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AuOAnpB612FMhS8NsUkILV4zcyY",
+    "etag": "wUdSPsnIPH0t827VtGKyhxT4W9E",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLldnbkQwTFVsWmpv",
     "snippet": {
       "publishedAt": "2020-10-09T08:41:51Z",
@@ -1098,7 +1259,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 23,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WgnD0LUlZjo"
@@ -1109,7 +1270,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wsg_PXoa-CkQ0UEx5g-aRZ19I2Q",
+    "etag": "mYCrB-lFRyMm1yY6iATP4t0yvqA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmREbC1fWVlpZkRz",
     "snippet": {
       "publishedAt": "2020-10-09T08:05:01Z",
@@ -1145,7 +1306,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 24,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dDl-_YYifDs"
@@ -1156,7 +1317,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7udobOWJzAfqNugJXyq48a6O1ks",
+    "etag": "cCNitrg94FDChD3ZCCqAuLDxy9w",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlRNOEJGUmlmUE1j",
     "snippet": {
       "publishedAt": "2020-08-13T15:17:26Z",
@@ -1192,7 +1353,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 25,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TM8BFRifPMc"
@@ -1203,7 +1364,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JFiqarQD61LaJvDboifxfJ-2T_c",
+    "etag": "OZdLNK2hb55LHe7jNGI5lcFgBXU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLl9ZeEVYbTJmcXY0",
     "snippet": {
       "publishedAt": "2020-07-16T18:15:41Z",
@@ -1239,7 +1400,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 26,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_YxEXm2fqv4"
@@ -1250,7 +1411,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_aepgh4xIK3Nc7cxopLZIjQhy2c",
+    "etag": "tJW2M7L9efUBYToYKJ-jY_DiAFg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjdGcE0zWGF2WG5n",
     "snippet": {
       "publishedAt": "2020-06-03T17:24:52Z",
@@ -1286,7 +1447,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 27,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7FpM3XavXng"
@@ -1297,7 +1458,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "r17cr2D0HIN_ekKn4tTS29KW0oM",
+    "etag": "6hs5tq3PSRjUlEr_NzbKPLMN8Wk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmx6aWNWRTNKX2tR",
     "snippet": {
       "publishedAt": "2020-05-22T20:36:20Z",
@@ -1333,7 +1494,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 28,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lzicVE3J_kQ"
@@ -1344,7 +1505,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rq_LFFWlTMVlmBpVXDndtNg2TtM",
+    "etag": "1WCROEQw4cERcUuzvvOvNMgxd2w",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLml4S1lkY2xDQjhn",
     "snippet": {
       "publishedAt": "2020-05-15T02:39:28Z",
@@ -1380,7 +1541,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 29,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ixKYdclCB8g"
@@ -1391,7 +1552,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7ldjwBks4lIJjUbZrRBL-4zBNUA",
+    "etag": "waxc1tnATo0HIEtfXcHDV0u46SE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlpOYnNTWTdDb0I0",
     "snippet": {
       "publishedAt": "2020-04-24T16:40:32Z",
@@ -1427,7 +1588,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 30,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZNbsSY7CoB4"
@@ -1438,7 +1599,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uQeGOTMIlkX0Fi-8hGIVHNrKQbU",
+    "etag": "ovRntRouG8kt08nvIm_LivkflTg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlpiclRURzdzaUdB",
     "snippet": {
       "publishedAt": "2020-04-24T02:09:54Z",
@@ -1474,7 +1635,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 31,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZbrTTG7siGA"
@@ -1485,7 +1646,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OHHighERZXGQGzsUvL_fBwiIu04",
+    "etag": "z9z17IPOynqaTH9Ht_La75GTbQQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmc2TkdONnZzN1VB",
     "snippet": {
       "publishedAt": "2020-04-17T16:53:29Z",
@@ -1521,7 +1682,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 32,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "g6NGN6vs7UA"
@@ -1532,7 +1693,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fJrKD_cQ4FuWiamayzkQwbOfei4",
+    "etag": "DiBpwIoroTzx7LJ55JQOONo7hmg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLi11NjVBM3IxY3ZR",
     "snippet": {
       "publishedAt": "2020-04-15T17:20:57Z",
@@ -1568,7 +1729,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 33,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-u65A3r1cvQ"
@@ -1579,7 +1740,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1lJYlPRyf0VufvpP-1GD-dSY7HI",
+    "etag": "-Gsp9cRDyccvCn_cyjxoJn_bSJE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjBFUjJHTXJKOTZN",
     "snippet": {
       "publishedAt": "2020-04-10T22:59:39Z",
@@ -1615,7 +1776,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 34,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0ER2GMrJ96M"
@@ -1626,7 +1787,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "f7YeRwJQgW23EW-zQGxNArIF_00",
+    "etag": "2LQUDd9VBa5SYDc1cNuphaj9urw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkVDbXJQTVJyQlNB",
     "snippet": {
       "publishedAt": "2020-04-08T00:39:36Z",
@@ -1662,7 +1823,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 35,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ECmrPMRrBSA"
@@ -1673,7 +1834,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eYREwWpYt4q4j9CjvAT3RJvYX1M",
+    "etag": "S99xTiek1T4YvWSA5sulMU3mqHU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkQyRkJ0cHhlcElv",
     "snippet": {
       "publishedAt": "2020-04-06T17:42:02Z",
@@ -1709,7 +1870,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 36,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D2FBtpxepIo"
@@ -1720,7 +1881,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7AdfMjlDsUekWh0ZdALGw6-LaJE",
+    "etag": "ZAPl-IqGWokRIrIySXiCODOUhkM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjZCSmppYmVuYWlR",
     "snippet": {
       "publishedAt": "2020-04-03T21:20:36Z",
@@ -1756,7 +1917,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 37,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6BJjibenaiQ"
@@ -1767,7 +1928,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "S2Ub_XKYM6hAdsBuUMksvF2VZcw",
+    "etag": "1HM4fyI6KDLd4B25HLH2qVAhEUs",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLi1MN0lYMnhWZjFZ",
     "snippet": {
       "publishedAt": "2020-04-01T00:59:48Z",
@@ -1803,7 +1964,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 38,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-L7IX2xVf1Y"
@@ -1814,7 +1975,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bJ4CcWwhndUhGTVCsnnENx7cXMI",
+    "etag": "ZUkcxC_bMtzIUOecXfLCLjxaybs",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnRIQXcxb3lSeXN3",
     "snippet": {
       "publishedAt": "2020-03-31T23:39:35Z",
@@ -1850,7 +2011,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 39,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tHAw1oyRysw"
@@ -1861,7 +2022,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YUKQRta8hUji84yYW9xBut0IOGk",
+    "etag": "r6_53C_f1AQk9rtr5em2XPHDMnw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjV5TlFkYUlUSzBV",
     "snippet": {
       "publishedAt": "2020-03-27T20:45:24Z",
@@ -1897,7 +2058,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 40,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5yNQdaITK0U"
@@ -1908,7 +2069,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rr8eD8gnvw_fUPkkqLFGhlGg574",
+    "etag": "VjNp8cqGdDY9_wbQQfRve-0XWjQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlVzdFZKWTJ0MUlv",
     "snippet": {
       "publishedAt": "2020-03-27T03:49:52Z",
@@ -1944,7 +2105,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 41,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UstVJY2t1Io"
@@ -1955,7 +2116,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4Xlw9LRg1NigpLqZIDoFMgkyd78",
+    "etag": "wc1IJ1XvWsvUK8yhIzu6Ut4Efqw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjRCY05fMjRUM19B",
     "snippet": {
       "publishedAt": "2020-03-24T19:29:16Z",
@@ -1991,7 +2152,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 42,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4BcN_24T3_A"
@@ -2002,7 +2163,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BjGi-4gY2wlorTsO4z7ZJXBM6Lc",
+    "etag": "8T9Xbf3uTjyX3q0kHTXt6HCPARU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmZXWWhwcHJUNHJn",
     "snippet": {
       "publishedAt": "2020-03-20T19:28:36Z",
@@ -2038,7 +2199,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 43,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fWYhpprT4rg"
@@ -2049,7 +2210,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y3lthwENymcNf9gXwpq6OAagLgg",
+    "etag": "T5SMCD6n9JdeV7w2ymG42FkzppQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnNRMV82TkZmYmtn",
     "snippet": {
       "publishedAt": "2020-03-20T19:11:52Z",
@@ -2085,7 +2246,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 44,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sQ1_6NFfbkg"
@@ -2096,7 +2257,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aebVp22IQ9p9G0ZLfgueT4-i75U",
+    "etag": "fiOgDYyL6U1_lRZN_-AQOPO3ioQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnJGblFtZ3dRQ2Iw",
     "snippet": {
       "publishedAt": "2020-03-19T18:38:46Z",
@@ -2132,7 +2293,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 45,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rFnQmgwQCb0"
@@ -2143,7 +2304,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fwVQjxB7TNldvcKxVK83bXAzPQk",
+    "etag": "csAqNYeCtc_0I9qadekIg5ssEBU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjFnWGlDX0QtSWVZ",
     "snippet": {
       "publishedAt": "2020-03-17T19:43:57Z",
@@ -2179,7 +2340,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 46,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1gXiC_D-IeY"
@@ -2190,7 +2351,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jydb7fi1UdqbtyYZ0aIkS_XNy_o",
+    "etag": "Ds4fXvqbCEIIiOxA2nsb8lEr0h0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnRxMzJRNWNLaGtR",
     "snippet": {
       "publishedAt": "2020-03-13T19:02:28Z",
@@ -2226,7 +2387,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 47,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tq32Q5cKhkQ"
@@ -2237,7 +2398,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mVvZxaFCw5f0wYTjQiYCwzEc68I",
+    "etag": "ttMSZkdc_Pa1hknYvguuUDAezfI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmRob2pRdER1a3Iw",
     "snippet": {
       "publishedAt": "2020-03-12T18:51:00Z",
@@ -2273,7 +2434,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 48,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dhojQtDukr0"
@@ -2284,7 +2445,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "m2hO2QYCz69j2yOIXrtTGu7BUhs",
+    "etag": "Wbqo4mlXemVpdmVYHDVUM5d0V-g",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmRGUVRzTUppYnpj",
     "snippet": {
       "publishedAt": "2020-03-05T22:27:29Z",
@@ -2320,7 +2481,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 49,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dFQTsMJibzc"
@@ -2331,7 +2492,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WUQJRhGsrHC_w23QzD-DRJpSNrs",
+    "etag": "8KX1kJN8vJe3U35AJLtdN3NiBaQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmpHWW9oclNXX3Fr",
     "snippet": {
       "publishedAt": "2020-03-03T21:10:19Z",
@@ -2367,7 +2528,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 50,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jGYohrSW_qk"
@@ -2378,7 +2539,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "F9nC-tk1Nm_Ny-K6y0SSCLpwgAU",
+    "etag": "d7qReUaEGtspLmTcQL01VG1npm8",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnNGR0pZQkxybXVv",
     "snippet": {
       "publishedAt": "2020-02-28T23:04:52Z",
@@ -2414,7 +2575,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 51,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sFGJYBLrmuo"
@@ -2425,7 +2586,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "geicEmyU5NrQDNN5_PYNZvGU1lo",
+    "etag": "ArC7lWskvw_-MJxIljf6STN1zcU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmRQc1BDTl9tdUE0",
     "snippet": {
       "publishedAt": "2020-02-27T23:27:59Z",
@@ -2461,7 +2622,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 52,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dPsPCN_muA4"
@@ -2472,7 +2633,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gf2Xf4zuUqFzeM6HBvQ3QzFF0pc",
+    "etag": "OkyTH-ucJX-p_nqjNgYIgCQnezQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnpEVm9jWGZtVjhr",
     "snippet": {
       "publishedAt": "2020-02-26T00:00:05Z",
@@ -2508,7 +2669,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 53,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zDVocXfmV8k"
@@ -2519,7 +2680,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qodTYiKcpJLvSwbkm5iqvnMdQjI",
+    "etag": "7QLPJ31_jlRF8O2V4Scbwc65BKg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkhyREZJMnBUS3Zn",
     "snippet": {
       "publishedAt": "2020-02-22T00:30:00Z",
@@ -2555,7 +2716,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 54,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HrDFI2pTKvg"
@@ -2566,7 +2727,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hP5G6EUFJjfQ1LdiGVaFQksY4_w",
+    "etag": "sKTaJGYtkyextMp4p6VNueOqRyQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk5lOXVacFpHdjZj",
     "snippet": {
       "publishedAt": "2020-02-20T16:48:32Z",
@@ -2602,7 +2763,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 55,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ne9uZpZGv6c"
@@ -2613,7 +2774,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2OJkwwBJzWIWiumx1y903WsTOzw",
+    "etag": "88zZF3fAheAWeaNy4KCaQUmlpF8",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdrUDNDWmgzcHdj",
     "snippet": {
       "publishedAt": "2020-02-14T19:49:48Z",
@@ -2649,7 +2810,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 56,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gkP3CZh3pwc"
@@ -2660,7 +2821,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Cle1h-oUFDN_RQvfjaVwEWEKDmU",
+    "etag": "jaC3_UB198q7_V-k5rAzlY85WCI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkswRVgzbXRCeUxn",
     "snippet": {
       "publishedAt": "2020-02-11T14:00:04Z",
@@ -2696,7 +2857,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 57,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "K0EX3mtByLg"
@@ -2707,7 +2868,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LfKl2PG-1leTariuxLWVF_h28Ic",
+    "etag": "QRIjj7xhmAvWvJ1OWe839W2ChFY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjNEUm53Y3QwczJJ",
     "snippet": {
       "publishedAt": "2020-02-07T01:49:54Z",
@@ -2743,7 +2904,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 58,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3DRnwct0s2I"
@@ -2754,7 +2915,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fvun4KRQ1pNoqOKuY2oLId8EWHM",
+    "etag": "asrD5W0SgAv4eKUn4-lFacEiXqY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLi10LVo1b2RXa2Zj",
     "snippet": {
       "publishedAt": "2020-02-05T00:57:35Z",
@@ -2790,7 +2951,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 59,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-t-Z5odWkfc"
@@ -2801,7 +2962,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pv8VhxvBSe9jhBSwwSQDH3Y3dmY",
+    "etag": "0AX6P2teCi79-wTFwk7qtArZTAk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLi1Ua1FRUXJscWlN",
     "snippet": {
       "publishedAt": "2020-02-01T00:00:00Z",
@@ -2837,7 +2998,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 60,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-TkQQQrlqiM"
@@ -2848,7 +3009,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Qde-ZAECoPa1yMvcInQnV7CErqo",
+    "etag": "MiUvnNQRNEN3gUaMNLxBxo0tGj0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm43VHh3VWdWMktZ",
     "snippet": {
       "publishedAt": "2020-01-29T23:00:11Z",
@@ -2884,7 +3045,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 61,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n7TxwUgV2KY"
@@ -2895,7 +3056,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6aabPHXfH3i6vaQVTqGKYrmZp_c",
+    "etag": "ZisdLyK3X26a3k67bFBrIq44Bkk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLi0tY21ZenZWQVNj",
     "snippet": {
       "publishedAt": "2020-01-25T00:00:00Z",
@@ -2931,7 +3092,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 62,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "--cmYzvVASc"
@@ -2942,7 +3103,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AGjzd_Z4BEpVKQvcR9wozFO81xM",
+    "etag": "HP9mlbapdAhEj5PQT-uVVM1n4WE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjZ5ekdLT3FiYW5R",
     "snippet": {
       "publishedAt": "2020-01-24T00:26:39Z",
@@ -2978,7 +3139,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 63,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6yzGKOqbanQ"
@@ -2989,7 +3150,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CbO3VeprirLyUzXR5-5JBc7vg_s",
+    "etag": "X0EbbY7-XOSiv6b-870rKUgFVJ0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmZDb29TQzBZVmlv",
     "snippet": {
       "publishedAt": "2020-01-20T18:32:17Z",
@@ -3011,11 +3172,21 @@
           "url": "https://i.ytimg.com/vi/fCooSC0YVio/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/fCooSC0YVio/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/fCooSC0YVio/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 64,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fCooSC0YVio"
@@ -3026,7 +3197,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yW_KAt9BfFbLvtPBrxfTRz6lMro",
+    "etag": "pKPUvDRzshql6Drs9JyzpXJYl9M",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLktyRDFjcmtFS3VJ",
     "snippet": {
       "publishedAt": "2020-01-16T11:00:04Z",
@@ -3048,11 +3219,21 @@
           "url": "https://i.ytimg.com/vi/KrD1crkEKuI/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/KrD1crkEKuI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/KrD1crkEKuI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 65,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KrD1crkEKuI"
@@ -3063,7 +3244,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0AF9eM-DL06Kl3RYiVCbmkV2N6Q",
+    "etag": "-kjqd5ajuJfYzMs14y7r_Vzre_o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjJOUnB1VHJCS2RF",
     "snippet": {
       "publishedAt": "2020-01-14T11:00:00Z",
@@ -3085,11 +3266,21 @@
           "url": "https://i.ytimg.com/vi/2NRpuTrBKdE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/2NRpuTrBKdE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/2NRpuTrBKdE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 66,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2NRpuTrBKdE"
@@ -3100,7 +3291,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TswY-R9xmS68KMPnTLl0q0C7WGs",
+    "etag": "8IULMXx6MJd336WgSoEBoW9EXdQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjYzWi0tQUFSOU9R",
     "snippet": {
       "publishedAt": "2020-01-09T13:00:00Z",
@@ -3136,7 +3327,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 67,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "63Z--AAR9OQ"
@@ -3147,7 +3338,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "b4WcO0CVA6BjbL8HRpDs2igrkXI",
+    "etag": "9vCEbbJpFuKS9iXtCnXbs8Y4hYY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLktTLW5rWkhSendR",
     "snippet": {
       "publishedAt": "2020-01-07T14:00:03Z",
@@ -3183,7 +3374,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 68,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KS-nkZHRzwQ"
@@ -3194,7 +3385,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JnmMwQjGLsr03T5H3iFW-GZylkw",
+    "etag": "_CbWFfa7h4uT2hecjKhVJrELEOI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjlxX3B2WGJLaTNz",
     "snippet": {
       "publishedAt": "2020-01-05T00:00:01Z",
@@ -3230,7 +3421,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 69,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9q_pvXbKi3s"
@@ -3241,7 +3432,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "s-3XRWQ9tyUHtRFOwX2WX7H8Uuc",
+    "etag": "EWEHX6mq-cCm3_S0tEosiz0hlsA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlJaQ2hCNVZXb1NJ",
     "snippet": {
       "publishedAt": "2019-12-31T14:00:09Z",
@@ -3277,7 +3468,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 70,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RZChB5VWoSI"
@@ -3288,7 +3479,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hCgmka5T1u103orHT9eHaDZWXhg",
+    "etag": "-8VoObTZI-fziNwlKMeIqfq4bmw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLndOZTYzWEtSeWM4",
     "snippet": {
       "publishedAt": "2019-12-29T12:45:00Z",
@@ -3324,7 +3515,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 71,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wNe63XKRyc8"
@@ -3335,7 +3526,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "z_nP_JP9yOCbZv1qv25uhDnk2xQ",
+    "etag": "H1yp_HA9Zjapg9zXvJpYDL7igUs",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmNlVG0yYUZRR2hJ",
     "snippet": {
       "publishedAt": "2019-12-21T13:00:14Z",
@@ -3371,7 +3562,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 72,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ceTm2aFQGhI"
@@ -3382,7 +3573,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-yuj4OV0FOtgrVtTzDiDVl6grKA",
+    "etag": "ndbvZCLG4lnUwO3p9jSwWoYbHDg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdiZWZ2MzZES2Zr",
     "snippet": {
       "publishedAt": "2019-12-19T11:54:02Z",
@@ -3418,7 +3609,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 73,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gbefv36DKfk"
@@ -3429,7 +3620,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kHVyKF-JfCtUpjEijqpd9AodmfE",
+    "etag": "L2KhzjXB7S4I0ItjrsCaDm8qmM4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjlYZEVhRnhNZFZn",
     "snippet": {
       "publishedAt": "2019-12-17T13:00:00Z",
@@ -3465,7 +3656,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 74,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9XdEaFxMdVg"
@@ -3476,7 +3667,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ekezGCD_JaHYaRkbCdGNd2KJwH0",
+    "etag": "SLFLM7q7z3PeotSondVjq1uxE-4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLndNU3laSTZiNVd3",
     "snippet": {
       "publishedAt": "2019-12-14T14:00:17Z",
@@ -3512,7 +3703,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 75,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wMSyZI6b5Ww"
@@ -3523,7 +3714,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Uk5n1VVvbIFCs-M813nmwX0d9-o",
+    "etag": "oE2Xl4M_v8HPNV-nG34U8aQIH-M",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkJIajRSQ1k2UXc4",
     "snippet": {
       "publishedAt": "2019-12-12T13:00:01Z",
@@ -3559,7 +3750,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 76,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BHj4RCY6Qw8"
@@ -3570,7 +3761,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H8yiS6ACDXkVvCzs9Ja4CFMoMNY",
+    "etag": "tmCyUPYT4RuIAehXXVq8X54eBKI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjdpRTFEdGRBdTVZ",
     "snippet": {
       "publishedAt": "2019-12-09T23:00:05Z",
@@ -3606,7 +3797,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 77,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7iE1DtdAu5Y"
@@ -3617,7 +3808,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rtypDHF7nbTcszfbKs6NkaeUMTI",
+    "etag": "ebrSqjKtDMQlOeSyH04BqGujtxU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk5CUjE2SGJtajAw",
     "snippet": {
       "publishedAt": "2019-12-07T14:00:07Z",
@@ -3653,7 +3844,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 78,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NBR16Hbmj00"
@@ -3664,7 +3855,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "b8Fsm64CpMvnxzMSi6WqsmF3iek",
+    "etag": "5sK1TWOPW5uIswA_1GCK-V_BBnU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnRPVU05c2pCTVVN",
     "snippet": {
       "publishedAt": "2019-12-05T11:39:55Z",
@@ -3700,7 +3891,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 79,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tOUM9sjBMUM"
@@ -3711,7 +3902,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dI0rP7cgGQQUtPyZpnmf-ENE8DA",
+    "etag": "CBq4ShXKLzU9xSNNut7CnzZ8XWA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkxfMHlCd2F6Vjh3",
     "snippet": {
       "publishedAt": "2019-12-03T13:00:04Z",
@@ -3747,7 +3938,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 80,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "L_0yBwazV8w"
@@ -3758,7 +3949,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WQGBDkEqhxZrFBYr475gwoQMmak",
+    "etag": "N_8RaBb-X2UBivH59ALb9jh4LlE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjlicGhnOEQ1TG5R",
     "snippet": {
       "publishedAt": "2019-12-02T01:06:13Z",
@@ -3794,7 +3985,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 81,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9bphg8D5LnQ"
@@ -3805,7 +3996,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Yy1xdGMp0yXJCJdLVbnHYIY_BNU",
+    "etag": "qbqtJwFHolIOIkG-hN3YzcGvuU0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjF3NVJQb2tJT1dB",
     "snippet": {
       "publishedAt": "2019-11-30T18:28:19Z",
@@ -3841,7 +4032,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 82,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1w5RPokIOWA"
@@ -3852,7 +4043,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Xc-Ochl_4AmxY6blQ8IBN6Qs6js",
+    "etag": "r5BPnXgN0ckOz6g2tIpMD-RBPLQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjlydk5BZ0tKLUpn",
     "snippet": {
       "publishedAt": "2019-11-28T13:00:01Z",
@@ -3888,7 +4079,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 83,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9rvNAgKJ-Jg"
@@ -3899,7 +4090,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "k6oIuqZjSBgvuaTvi_5FyMKvR8k",
+    "etag": "R3nQQbzenmB_xMCPXkxTzWRXN18",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjRueUo4MFpJUEtB",
     "snippet": {
       "publishedAt": "2019-11-26T13:00:01Z",
@@ -3935,7 +4126,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 84,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4nyJ80ZIPKA"
@@ -3946,7 +4137,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dP6V2HKfb69du4VO2dNUJU7g1Oo",
+    "etag": "RzTVvdSs-FbVW6QcH9L-4I3SJko",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLloxNjNjWThTUm1Z",
     "snippet": {
       "publishedAt": "2019-11-24T06:00:02Z",
@@ -3982,7 +4173,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 85,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Z163cY8SRmY"
@@ -3993,7 +4184,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hlJidGbA0xIYvVOAzl31C-sU7-M",
+    "etag": "LyS3yYqsPBRf5kER7htRVdYVShM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjFGMWlINVBXZ1dj",
     "snippet": {
       "publishedAt": "2019-11-21T13:00:00Z",
@@ -4029,7 +4220,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 86,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1F1iH5PWgWc"
@@ -4040,7 +4231,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0kwKmi2TVVFwBbhIUBYg2S_AGKg",
+    "etag": "KDmdUqy0fH3mIJO5N1nIxWVnGbg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmJFYWViMlFiaWE4",
     "snippet": {
       "publishedAt": "2019-11-18T12:00:06Z",
@@ -4076,7 +4267,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 87,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bEaeb2Qbia8"
@@ -4087,7 +4278,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xrAkKydkUsJwOjKFFWqMT2Juci8",
+    "etag": "d-gtJGK8rWWkDyPQ4zdMtDzNgsg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkk0X0NmWFdzU01n",
     "snippet": {
       "publishedAt": "2019-11-16T10:00:32Z",
@@ -4123,7 +4314,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 88,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "I4_CfXWsSMg"
@@ -4134,7 +4325,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VUJ-26ffFeO6m7v4u9oB5JqkUtA",
+    "etag": "JkgNkYZ6sCAtaBBj1IWByj1NnFc",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkZ6bjgzcmlnZFRr",
     "snippet": {
       "publishedAt": "2019-11-14T15:03:37Z",
@@ -4170,7 +4361,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 89,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fzn83rigdTk"
@@ -4181,7 +4372,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AnhcW0uHHikMwWj_wWUmcKPlSQc",
+    "etag": "geOhaDJ0kqYI9fB9gDBYuR7KilQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmN0cE9Va3pEZ3Z3",
     "snippet": {
       "publishedAt": "2019-11-11T16:56:49Z",
@@ -4217,7 +4408,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 90,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ctpOUkzDgvw"
@@ -4228,7 +4419,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EuXoFf-pnEcfR_0z1UaKZzKC8sk",
+    "etag": "T3s-5Da8zt-BfSp8EU9Mqz8G2HU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlVtZGo5TVhMeW04",
     "snippet": {
       "publishedAt": "2019-11-09T19:07:18Z",
@@ -4250,11 +4441,21 @@
           "url": "https://i.ytimg.com/vi/Umdj9MXLym8/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Umdj9MXLym8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Umdj9MXLym8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 91,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Umdj9MXLym8"
@@ -4265,7 +4466,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H5j0BmzFzHzPAK6gxoIE-lVf0Mg",
+    "etag": "12eeCQo0jRgWTSykqj2pTaU3NBg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlMwQURRTWw2REVB",
     "snippet": {
       "publishedAt": "2019-11-07T14:00:04Z",
@@ -4301,7 +4502,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 92,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "S0ADQMl6DEA"
@@ -4312,7 +4513,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wf0fj2rTsR6aOaR4de4-e8K6W2U",
+    "etag": "QptgxpFx6SfasmmhBYvHWYS8qsI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjY4aXJFbXgtbGZz",
     "snippet": {
       "publishedAt": "2019-11-05T13:00:03Z",
@@ -4348,7 +4549,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 93,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "68irEmx-lfs"
@@ -4359,7 +4560,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1fhfbuJakmo0vQohIIBCMZ65Kfg",
+    "etag": "jZzyIqWqhe3WqASbcyYvXJaKUmU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmNCdnJrRnUwQlFv",
     "snippet": {
       "publishedAt": "2019-11-02T12:00:09Z",
@@ -4395,7 +4596,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 94,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cBvrkFu0BQo"
@@ -4406,7 +4607,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GQ1IO7Bpu-T0F2L5uxDPaQtWgbo",
+    "etag": "bXyBm9rNcYKBer6e1wsBtHJV1_E",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmhQTlJEODVlX2tn",
     "snippet": {
       "publishedAt": "2019-10-31T13:00:11Z",
@@ -4442,7 +4643,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 95,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hPNRD85e_kg"
@@ -4453,7 +4654,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mz5gB7VerlZlYkZ9ZHWzNPN6kRg",
+    "etag": "_OanZvLBzjWpmKMpXgLMRjMaE8k",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjRzMlJENGU1WndV",
     "snippet": {
       "publishedAt": "2019-10-29T10:00:00Z",
@@ -4489,7 +4690,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 96,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4s2RD4e5ZwU"
@@ -4500,7 +4701,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Nlksg49HQ-d4kFDGIFYbfw3W0oY",
+    "etag": "BdjjDL0rgQpC7UwdgrkF83939Js",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlJwcUJHU3JrS2d3",
     "snippet": {
       "publishedAt": "2019-10-27T12:00:03Z",
@@ -4536,7 +4737,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 97,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RpqBGSrkKgw"
@@ -4547,7 +4748,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vDBdqvhfYnWM5Y8prCM4PNcMkRI",
+    "etag": "aVA3GUGCSo2BFJkEgTywv0J1_4g",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjJlNXpJVEhoVmRz",
     "snippet": {
       "publishedAt": "2019-10-24T11:00:00Z",
@@ -4583,7 +4784,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 98,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2e5zITHhVds"
@@ -4594,7 +4795,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jGlBrk3k1fO5pYhes2a-7yiRnfU",
+    "etag": "ceJqRpaEIpxR3-Uc1ZjKrL2sYV4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkgzVjNYeEpsVGxJ",
     "snippet": {
       "publishedAt": "2019-10-21T09:51:22Z",
@@ -4630,7 +4831,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 99,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H3V3XxJlTlI"
@@ -4641,7 +4842,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-jEiBzuSHNEx9AdMUvZzGx-G_4M",
+    "etag": "zJWNisUqL2gxxGQZQJw0JHLbK0I",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm1vbFZJbFJDNUhj",
     "snippet": {
       "publishedAt": "2019-10-19T10:00:12Z",
@@ -4677,7 +4878,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 100,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "molVIlRC5Hc"
@@ -4688,7 +4889,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nCa5ntqI9Q3oPESyzSxr1z_lHOg",
+    "etag": "2Xn3rCyNssD1Acpo6co1woUoT1k",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnJ2R284ZnlrbmNr",
     "snippet": {
       "publishedAt": "2019-10-16T10:00:14Z",
@@ -4724,7 +4925,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 101,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rvGo8fyknck"
@@ -4735,7 +4936,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n5xA4YsGxaXbJejL0yXqnF5yo4k",
+    "etag": "Mx8xkZ_xKpVZuXFKqaZ2kgLZMFU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm1qTGVMT1J4NXNN",
     "snippet": {
       "publishedAt": "2019-10-14T10:00:07Z",
@@ -4771,7 +4972,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 102,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mjLeLORx5sM"
@@ -4782,7 +4983,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pxXJyxrNvXSTK_A6JYFAFPat3OQ",
+    "etag": "BrFI6qqbPRl2aD0g-DrUqbtoCds",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjV0WHc0YnlDVmdn",
     "snippet": {
       "publishedAt": "2019-10-12T05:40:46Z",
@@ -4818,7 +5019,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 103,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5tXw4byCVgg"
@@ -4829,7 +5030,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YG82uw5QfalbDnqD7VshEWxraQQ",
+    "etag": "qcfSyPp_3tQIStUEyvfEfvSrIzY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkZiUDBsd0xEekI4",
     "snippet": {
       "publishedAt": "2019-10-09T16:01:35Z",
@@ -4865,7 +5066,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 104,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FbP0lwLDzB8"
@@ -4876,7 +5077,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kGJErsYTMmNYPQmPcOn5dQ7StRQ",
+    "etag": "bcpZ7e9um7I7C74EyreEyv9CL2I",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlBWUDd4bU82ZElr",
     "snippet": {
       "publishedAt": "2019-10-07T10:00:04Z",
@@ -4912,7 +5113,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 105,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PVP7xmO6dIk"
@@ -4923,7 +5124,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aC21Jfs1Eug-vVVBS1Yfk-2fxiU",
+    "etag": "BNd7tR6PsAAHiak_aydv4100u6I",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklaWHhOM1FzRnlv",
     "snippet": {
       "publishedAt": "2019-10-05T07:09:20Z",
@@ -4959,7 +5160,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 106,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IZXxN3QsFyo"
@@ -4970,7 +5171,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Bl_YvT2ZS_RqbbiwBtibtI9E2kA",
+    "etag": "h57hxq9iuCq1_aettmX-Tl207es",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmZHVmppOWRvVkVV",
     "snippet": {
       "publishedAt": "2019-10-02T20:00:04Z",
@@ -5006,7 +5207,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 107,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fGVji9doVEU"
@@ -5017,7 +5218,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Qpj-xNABU9JoB1Ueo5G3rhNgLX0",
+    "etag": "xXE9jKV4QNEIfEqOhSu3mlzWaSE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnBMc3NsTHI1eGcw",
     "snippet": {
       "publishedAt": "2019-09-28T13:00:10Z",
@@ -5053,7 +5254,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 108,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pLsslLr5xg0"
@@ -5064,7 +5265,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0mkg9RIoqdBusu67sWaHsAWYZUU",
+    "etag": "GQd1rKJEkeoc1NmwMp30QRq9rt8",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmJLMzBZWTNqWTA4",
     "snippet": {
       "publishedAt": "2019-09-26T13:00:06Z",
@@ -5100,7 +5301,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 109,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bK30YY3jY08"
@@ -5111,7 +5312,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PidRV8rKa17_6oiMh97GcCID_Wk",
+    "etag": "ALcUAYMnrRl-0wWEjdgx6LmZ2dg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnhTU2gtVzJNemV3",
     "snippet": {
       "publishedAt": "2019-09-24T11:48:36Z",
@@ -5147,7 +5348,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 110,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xSSh-W2Mzew"
@@ -5158,7 +5359,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RMsUmvk2IphB3SquqKcYfLWct3o",
+    "etag": "pi263guw9vUU4lK_ETzloZSoF8o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkloYk8tT0l0ZnlJ",
     "snippet": {
       "publishedAt": "2019-09-20T22:02:25Z",
@@ -5194,7 +5395,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 111,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IhbO-OItfyI"
@@ -5205,7 +5406,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "m5LSskuzz9oyg9_P8qLWbdSpmR0",
+    "etag": "r-EtBR2T-euhtc3v5OuKabV6luE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmJCcFNrTE5SWFZv",
     "snippet": {
       "publishedAt": "2019-09-19T17:57:33Z",
@@ -5241,7 +5442,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 112,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bBpSkLNRXVo"
@@ -5252,7 +5453,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QY9vTZkUxKKp2apYhLx5ZBN3-90",
+    "etag": "RCjg1GCleZKCH_DapGulp5JF6BA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnBIajZ0bG1wZVdB",
     "snippet": {
       "publishedAt": "2019-09-13T22:23:28Z",
@@ -5288,7 +5489,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 113,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pHj6tlmpeWA"
@@ -5299,7 +5500,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ybdma_y9c4DyzPmSqXvNSuS1aS0",
+    "etag": "5MRLiCoMxtp1yIecfKQ0cS9bHM0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlcya2RLZFFzV1A4",
     "snippet": {
       "publishedAt": "2019-09-13T04:18:45Z",
@@ -5335,7 +5536,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 114,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "W2kdKdQsWP8"
@@ -5346,7 +5547,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WQ-48NQ-q1OJMonGJaVavrN3OAA",
+    "etag": "gvYBAMrB9D_ijEUB1vxoPNHkw4Y",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnA3LU05Y01MTEJn",
     "snippet": {
       "publishedAt": "2019-09-12T02:06:25Z",
@@ -5382,7 +5583,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 115,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "p7-M9cMLLBg"
@@ -5393,7 +5594,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-haVHe0VFfOVl4FzDq9Wvw1Rnng",
+    "etag": "d4ezU2z5wCluB0pDSoqP57WVK74",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLl95YktPb2xKSGxr",
     "snippet": {
       "publishedAt": "2019-09-06T22:00:05Z",
@@ -5429,7 +5630,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 116,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_ybKOolJHlk"
@@ -5440,7 +5641,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xqJL3I3L4q7V2Y5vKvxzEAmKxJ0",
+    "etag": "uCsraaq4sv8XoyYlmhSjfkQkQgw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmVKTE5ORnN2SEJR",
     "snippet": {
       "publishedAt": "2019-09-05T04:00:05Z",
@@ -5476,7 +5677,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 117,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eJLNNFsvHBQ"
@@ -5487,7 +5688,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2d6Pt6zKygSLXFxX9QM7cvhXILw",
+    "etag": "0TLzt6UTO65Dq5-cehN_WmUj7pE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLl9pUzk1TUF3MVgw",
     "snippet": {
       "publishedAt": "2019-09-03T08:00:08Z",
@@ -5523,7 +5724,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 118,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_iS95MAw1X0"
@@ -5534,7 +5735,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MiDGB3tyfE1R1fmXC7XRGorfo4U",
+    "etag": "-dH0BC3Io_HWK1SzSEX-gujtQ6o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnhiMU53QWxQUEJV",
     "snippet": {
       "publishedAt": "2019-08-31T02:36:20Z",
@@ -5570,7 +5771,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 119,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xb1NwAlPPBU"
@@ -5581,7 +5782,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zxjjby8MoclFvLnXS3VSKcCOy68",
+    "etag": "SQ4ZSky22yx0KX2cKX1sBfDNxwE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlB1a1YwcEZGbjJJ",
     "snippet": {
       "publishedAt": "2019-08-29T14:00:02Z",
@@ -5617,7 +5818,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 120,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PukV0pFFn2I"
@@ -5628,7 +5829,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_NPoEijyj3p00y0ZlvVX4ckf9ow",
+    "etag": "AZHVbP8Dn2QQy_SckJJlLYeXLyw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm9MNHdwVDIxSmlV",
     "snippet": {
       "publishedAt": "2019-08-27T07:00:03Z",
@@ -5664,7 +5865,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 121,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oL4wpT21JiU"
@@ -5675,7 +5876,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tN-UFok--fLb8CHZab_DimGvlhQ",
+    "etag": "SsdS17aQ193NQSj8IO1XFW7GZGU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm42elBOdzJOWlhZ",
     "snippet": {
       "publishedAt": "2019-08-24T14:23:29Z",
@@ -5711,7 +5912,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 122,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n6zPNw2NZXY"
@@ -5722,7 +5923,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Wmeh-Ladn8KoYhkJf7it7nO0Rl4",
+    "etag": "hdNcBHOg9DGuwWQdZyGt4eUNOPw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmF3UVB6N0pJOENR",
     "snippet": {
       "publishedAt": "2019-08-22T06:00:02Z",
@@ -5758,7 +5959,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 123,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "awQPz7JI8CQ"
@@ -5769,7 +5970,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BxYgnE54iv979Ku3K_vhjZjBSXY",
+    "etag": "WiLp28Ss6rgvv0tDxrqCx2tz5rk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklqZXoxbUgwUy1N",
     "snippet": {
       "publishedAt": "2019-08-20T05:38:13Z",
@@ -5805,7 +6006,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 124,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ijez1mH0S-M"
@@ -5816,7 +6017,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gCAEMfXY3R8UT2Ur5Phtfb9ZmYM",
+    "etag": "aKWXTwDRfBKgYBGId0wlkMR-xB8",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmY2ZTNrWkxsNExr",
     "snippet": {
       "publishedAt": "2019-08-16T22:29:54Z",
@@ -5852,7 +6053,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 125,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f6e3kZLl4Lk"
@@ -5863,7 +6064,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "k4UDPshPiTmzXN3YoYbx70JiXHI",
+    "etag": "Bd-xcAJ9dpOL9EKWvNEOAC6_5lM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnNQb3k0Y2tVSkYw",
     "snippet": {
       "publishedAt": "2019-08-13T10:00:12Z",
@@ -5899,7 +6100,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 126,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sPoy4ckUJF0"
@@ -5910,7 +6111,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "j_GeTC0dVVBr8B0pWaPHbg_bkIU",
+    "etag": "r6KqyQNDpUKXnp5Pp-3z5vRVkyY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlZrUWFPMG9IUHp3",
     "snippet": {
       "publishedAt": "2019-08-12T10:00:07Z",
@@ -5946,7 +6147,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 127,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VkQaO0oHPzw"
@@ -5957,7 +6158,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tRXczATJ173r6X8Fjf7gTbE-DRg",
+    "etag": "PS_fVx_SaM8_tqJwA8HOjG4yA7o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkR5UnlpWHhhTWVF",
     "snippet": {
       "publishedAt": "2019-08-10T13:08:16Z",
@@ -5993,7 +6194,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 128,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DyRyiXxaMeE"
@@ -6004,7 +6205,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TaJs4BhYGCRN3hsefPsU36_gq0c",
+    "etag": "m5zui2zt3RYRLU3G5V3tnINV0Sg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklnNWNBdTRock1R",
     "snippet": {
       "publishedAt": "2019-08-08T11:00:02Z",
@@ -6040,7 +6241,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 129,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ig5cAu4hrMQ"
@@ -6051,7 +6252,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dUfb-8E3KSaTC76g-SU1okKhk3w",
+    "etag": "uWVvM87_XWislUOauwxrSnlDiVQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdKY3JtdHJTNlJj",
     "snippet": {
       "publishedAt": "2019-08-06T13:18:02Z",
@@ -6087,7 +6288,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 130,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gJcrmtrS6Rc"
@@ -6098,7 +6299,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JOYAeDPOsjmHr6I-eXumlQhDRgo",
+    "etag": "iOJnC-kQpWJtshJGkgTZsr98oAs",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmV5SDgzeWZ0RlRR",
     "snippet": {
       "publishedAt": "2019-08-05T10:00:07Z",
@@ -6134,7 +6335,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 131,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eyH83yftFTQ"
@@ -6145,7 +6346,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OKHOyVRd5YHRgmllFXjDic2IK54",
+    "etag": "y6oX0luHoPP9qOYHMypuL5Ex2_Y",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlJXWnhxajAwMU5N",
     "snippet": {
       "publishedAt": "2019-08-03T11:06:10Z",
@@ -6181,7 +6382,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 132,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RWZxqj001NM"
@@ -6192,7 +6393,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "25e-vDbWetI1_8qCB7NNDZVzkWw",
+    "etag": "O8-o9BZ45Cx6w4ZlyxR6H4Hom5E",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk9ZdjNKQVJSOXNZ",
     "snippet": {
       "publishedAt": "2019-08-02T10:00:04Z",
@@ -6228,7 +6429,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 133,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OYv3JARR9sY"
@@ -6239,7 +6440,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JgOw-QTnYW0CTwjy2wVavmHbHtc",
+    "etag": "TV0piORmY-F2RwVspJaXPqFgizE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnlJdDFJT1h0ZEpN",
     "snippet": {
       "publishedAt": "2019-08-01T16:26:24Z",
@@ -6275,7 +6476,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 134,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yIt1IOXtdJM"
@@ -6286,7 +6487,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UNKtKfJwz6FLahRgibD7oEz7Ua8",
+    "etag": "SvYP43BcBsTMhBjSg2PieOnrTEk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkVfRG5mVGlSZXRj",
     "snippet": {
       "publishedAt": "2019-08-01T10:00:02Z",
@@ -6322,7 +6523,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 135,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "E_DnfTiRetc"
@@ -6333,7 +6534,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4kEIX6edHTCEdf-5IgoOETYKJ6s",
+    "etag": "pJM_qSaPtB1uD_OxPZLeNmB2cm0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjI0RDFXUUFQeEdZ",
     "snippet": {
       "publishedAt": "2019-07-30T10:00:00Z",
@@ -6369,7 +6570,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 136,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "24D1WQAPxGY"
@@ -6380,7 +6581,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IZAFP1cbFBFphRxHiOX2iAGWaFs",
+    "etag": "zNfRiZVFXEky9Go-K8xspl1-5wY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkpTN2dxd1pnZDRB",
     "snippet": {
       "publishedAt": "2019-07-29T16:54:49Z",
@@ -6416,7 +6617,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 137,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JS7gqwZgd4A"
@@ -6427,7 +6628,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eOaxRjayOkzoDTQ5xIAqvMmTJwI",
+    "etag": "Rlf0x6sq9JrprbEeihZ3PsOEgGo",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnFIM1p5ZHA1OWo4",
     "snippet": {
       "publishedAt": "2019-07-29T11:00:14Z",
@@ -6463,7 +6664,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 138,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qH3Zydp59j8"
@@ -6474,7 +6675,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8gv0tyXVCspe_9Z7mm6eVFtemxE",
+    "etag": "WXPHs9x2ICM5We0Zcjv75DgvmmA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk5iRXFpaWl1cDVF",
     "snippet": {
       "publishedAt": "2019-07-27T11:00:08Z",
@@ -6510,7 +6711,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 139,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NbEqiiiup5E"
@@ -6521,7 +6722,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hVdnQjAaSXY9l2l_UrVEwimLUbo",
+    "etag": "TAQne_M7BOipQhycqqVRW_IJvPo",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmMwbFEwbk1HZ2M0",
     "snippet": {
       "publishedAt": "2019-07-25T11:00:04Z",
@@ -6557,7 +6758,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 140,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c0lQ0nMGgc4"
@@ -6568,7 +6769,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ktvc48bo1d6-BaCyvVXx8tKRcDU",
+    "etag": "EyTQ1mCZSOGj5tN-p0MtA_yhpyc",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLndiQzA3c1NabUNZ",
     "snippet": {
       "publishedAt": "2019-07-23T10:00:09Z",
@@ -6604,7 +6805,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 141,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wbC07sSZmCY"
@@ -6615,7 +6816,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lhE3oBLLsCfOUHWMxCbpiDscv-Y",
+    "etag": "kY1UkhJBqnyUxD5vzbVgINZGMys",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkY5R0Z2Tm55N0hN",
     "snippet": {
       "publishedAt": "2019-07-22T12:37:46Z",
@@ -6651,7 +6852,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 142,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F9GFvNny7HM"
@@ -6662,7 +6863,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J0CWBkMY1GIuDcU7ulqBZi5BSZA",
+    "etag": "JPu81WuUGzVxD9tqm3nI9cn7g2Q",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnp3T1piUFhuUlBv",
     "snippet": {
       "publishedAt": "2019-07-20T10:00:09Z",
@@ -6698,7 +6899,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 143,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zwOZbPXnRPo"
@@ -6709,7 +6910,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xLO5T7yu3VlaytZeVVJ18SjsnkM",
+    "etag": "TzpqWnrRCX4_rhUDaXHsBzIBMYI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjdRZjRjazhaNjJJ",
     "snippet": {
       "publishedAt": "2019-07-19T17:17:13Z",
@@ -6745,7 +6946,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 144,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7Qf4ck8Z62I"
@@ -6756,7 +6957,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "66sNnjD6rlwhUlaCmsF0HzKHL5Y",
+    "etag": "DjXfwDIqAvwKKCog9Z0KqVSCmxg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLks3Um1oVTRtMm5v",
     "snippet": {
       "publishedAt": "2019-07-18T11:00:03Z",
@@ -6792,7 +6993,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 145,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "K7RmhU4m2no"
@@ -6803,7 +7004,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rmxq-8hC9ygLGQXxQffcyBZYScM",
+    "etag": "IA0wOfg-erSqnngrTm4WE2Hi8d4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmhuM2RLVjI1UjN3",
     "snippet": {
       "publishedAt": "2019-07-16T10:00:08Z",
@@ -6839,7 +7040,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 146,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hn3dKV25R3w"
@@ -6850,7 +7051,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CRz_EcTOD9NAnR_0YCFXeok451Y",
+    "etag": "Wr2Pp60SSIIyl0MwReyze3oc1u0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmFrd0o4eG1EMUZF",
     "snippet": {
       "publishedAt": "2019-07-15T11:00:00Z",
@@ -6886,7 +7087,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 147,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "akwJ8xmD1FE"
@@ -6897,7 +7098,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YfZ3TUzKdkvzUG7i5y7m54yUXuw",
+    "etag": "aC2Mgv03W3ZLRxk6wxEGybwFQtM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkRYYjZPNGV6UmNZ",
     "snippet": {
       "publishedAt": "2019-07-13T14:36:36Z",
@@ -6933,7 +7134,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 148,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DXb6O4ezRcY"
@@ -6944,7 +7145,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8dv3zeOnf5WUtq9-Exd5O_hhq-4",
+    "etag": "JMabUMp1pSfx4QjRTUmUnwVILsI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm1IUjBNZWQ3dkRJ",
     "snippet": {
       "publishedAt": "2019-07-12T11:00:09Z",
@@ -6980,7 +7181,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 149,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mHR0Med7vDI"
@@ -6991,7 +7192,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0NCPxTh3_gA9BTudapqVXhzEKww",
+    "etag": "Yo0SJvZpIEebdxSirkCnYojV7lE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmRrNU5FcDlDSzlV",
     "snippet": {
       "publishedAt": "2019-07-11T12:16:39Z",
@@ -7027,7 +7228,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 150,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dk5NEp9CK9U"
@@ -7038,7 +7239,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tkMvys2TMcbGArzFi5UXNaf3U9E",
+    "etag": "depl7dee2alTQuTvUqDxH7Qqf1o",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlozdEs4anE0ZUhV",
     "snippet": {
       "publishedAt": "2019-07-09T11:00:10Z",
@@ -7074,7 +7275,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 151,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Z3tK8jq4eHU"
@@ -7085,7 +7286,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9_POFvKtZVHEF1aZAvf7o1J0bEE",
+    "etag": "VsDH7rlAulY2k_erk_QOMTo6-JM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkVQUjNpVW5hTkRF",
     "snippet": {
       "publishedAt": "2019-07-08T10:00:02Z",
@@ -7121,7 +7322,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 152,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EPR3iUnaNDE"
@@ -7132,7 +7333,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "E6NkXa0BsU_t9fyE2C095sHLRiM",
+    "etag": "FGU9z-Hy6p1dfCATdAXMe0F1W_s",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm9aMkN4QUxQNDV3",
     "snippet": {
       "publishedAt": "2019-07-06T10:00:06Z",
@@ -7168,7 +7369,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 153,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oZ2CxALP45w"
@@ -7179,7 +7380,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1YaU8lP9_EjW79lJurqEPV-9SxA",
+    "etag": "m-s6kTTcDIWy2ZdibYdEVByRJ08",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlBCUHQ2TFpNLTI4",
     "snippet": {
       "publishedAt": "2019-05-29T11:00:07Z",
@@ -7215,7 +7416,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 154,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PBPt6LZM-28"
@@ -7226,7 +7427,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "afKUsgKXPOuRt5GEpiVuMFLPx5M",
+    "etag": "8u70bFT2OEctnxDASHxP7WL8_LY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmVWQWZTR01BdzVN",
     "snippet": {
       "publishedAt": "2019-05-25T12:43:13Z",
@@ -7262,7 +7463,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 155,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eVAfSGMAw5M"
@@ -7273,7 +7474,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "a-a2X---xexFLfiqYy7FjRDq58I",
+    "etag": "I36YJd0kClKvAqiMOsBiwWdwOyo",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnlRQlVBYi04Snhj",
     "snippet": {
       "publishedAt": "2019-05-24T17:47:54Z",
@@ -7309,7 +7510,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 156,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yQBUAb-8Jxc"
@@ -7320,7 +7521,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dNJas-4ZQ1l0WY8Xbdj4CtDKrIk",
+    "etag": "vAifKtnx9l2bU0KqPVPad_BGIJk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLldsUGI3am1pUUZj",
     "snippet": {
       "publishedAt": "2019-05-17T18:00:04Z",
@@ -7356,7 +7557,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 157,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WlPb7jmiQFc"
@@ -7367,7 +7568,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "I1kCQGcHYzh9OvUlxQD7bj7Dqkc",
+    "etag": "YLj2kdPsJSSX_M6TQsDxBIMbsGQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjQza1p1UmtiMlBF",
     "snippet": {
       "publishedAt": "2019-05-08T10:53:21Z",
@@ -7403,7 +7604,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 158,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "43kZuRkb2PE"
@@ -7414,7 +7615,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_FKap3G49WJKx7G_YCgnU8cQT-Q",
+    "etag": "Km-FPF5E0eqreqjCPG6bc3zfxvA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnlpclRqMUlhU0FR",
     "snippet": {
       "publishedAt": "2019-05-07T11:00:08Z",
@@ -7450,7 +7651,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 159,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yirTj1IaSAQ"
@@ -7461,7 +7662,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XJwCS-5IEdnyAx9ASmQAOzxjKwk",
+    "etag": "q784Yz72zB6sJgzyVGR6-yTh_Eg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjhPZ0JtOFBpeGJr",
     "snippet": {
       "publishedAt": "2019-05-06T23:09:19Z",
@@ -7497,7 +7698,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 160,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8OgBm8Pixbk"
@@ -7508,7 +7709,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TUrY-QESkf5itKwm_yK039tOqhY",
+    "etag": "QQ2dVvXHDiffTr3thQXzD2sNpew",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkczMGxmaDhCbXNz",
     "snippet": {
       "publishedAt": "2019-05-04T15:16:58Z",
@@ -7544,7 +7745,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 161,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "G30lfh8Bmss"
@@ -7555,7 +7756,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5IRmCcZIQtylS5ro9mA0rU1tQFE",
+    "etag": "S5XMdYzfjjamRE3-k299c6mT2YQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmNONjk3bXVhX1Vr",
     "snippet": {
       "publishedAt": "2019-05-02T11:00:05Z",
@@ -7591,7 +7792,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 162,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cN697mua_Uk"
@@ -7602,7 +7803,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wV98i56c-u_yodinDLp_Rg8ykTM",
+    "etag": "n75FPnFSCMAaz27dcD1hA_MnRdY",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkp0YnVCbXBBM3Rj",
     "snippet": {
       "publishedAt": "2019-05-01T11:00:02Z",
@@ -7638,7 +7839,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 163,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JtbuBmpA3tc"
@@ -7649,7 +7850,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NH7n0yHsN0q9Qg-tFV4x4DR0Vvs",
+    "etag": "U2MMCetJKCqYaBIyMUlzmfY1f7g",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmMtNkhCS2FWREZn",
     "snippet": {
       "publishedAt": "2019-04-30T11:00:11Z",
@@ -7685,7 +7886,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 164,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c-6HBKaVDFg"
@@ -7696,7 +7897,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D4Mj-h454IWQoWjU-J7zNqALLx4",
+    "etag": "pizXPtQYGU3-WwpEHZZx6snP-Ck",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmxMWFc3QkhhNHRr",
     "snippet": {
       "publishedAt": "2019-04-25T11:00:13Z",
@@ -7732,7 +7933,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 165,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lLXW7BHa4tk"
@@ -7743,7 +7944,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZMh9rj2JgOAx7oCiQVcy2kGDHw0",
+    "etag": "jJ5bA2W5kCHRgurFTxcATc9E-qg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkd4ZVJ0dmtiNzlJ",
     "snippet": {
       "publishedAt": "2019-04-24T11:36:23Z",
@@ -7779,7 +7980,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 166,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GxeRtvkb79I"
@@ -7790,7 +7991,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oF7Pe3GUGEc8x-oRVEP20UV8uw8",
+    "etag": "SS2dN2DUWrWeDU36NmarLWEmW2c",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlNEamYtbVZETXI4",
     "snippet": {
       "publishedAt": "2019-04-24T00:23:04Z",
@@ -7826,7 +8027,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 167,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SDjf-mVDMr8"
@@ -7837,7 +8038,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mkaK9xyKyu9xjREN7ezyZv9KpuE",
+    "etag": "c8Kri2NYG3XEWDHy8AQvo8fSI-Y",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmlER1RkOGh4SXVj",
     "snippet": {
       "publishedAt": "2019-04-17T17:49:27Z",
@@ -7873,7 +8074,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 168,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iDGTd8hxIuc"
@@ -7884,7 +8085,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kDPL8aLpNoptzNGmom7mLLHJE0M",
+    "etag": "CBBY5XJxIZfZvhMkXv9k6K48oMw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlN5anJKNXVraGJB",
     "snippet": {
       "publishedAt": "2019-04-16T11:00:04Z",
@@ -7920,7 +8121,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 169,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SyjrJ5ukhbA"
@@ -7931,7 +8132,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_aGILYDD5WnjFvURaY4O6EGoXq8",
+    "etag": "nbE3rxAZcpds3EsasvkJOe_KLSc",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmFYSExveG44VXlV",
     "snippet": {
       "publishedAt": "2019-04-14T13:47:50Z",
@@ -7967,7 +8168,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 170,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aXHLoxn8UyU"
@@ -7978,7 +8179,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XIqii-qscsRjuRmU3ke9jlrNWUA",
+    "etag": "G_LuEt8Lqv7J3hRPGiU4LdrpXIA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmRIYVQtNEViaWcw",
     "snippet": {
       "publishedAt": "2019-04-12T14:45:25Z",
@@ -8014,7 +8215,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 171,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dHaT-4Ebig0"
@@ -8025,7 +8226,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tgVwZ5wHz7gNRft-NkjNGNrgFqg",
+    "etag": "a_Mpzjy4zskzh36hB0x86jskDtM",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLm5HRUxaZHdTQXZ3",
     "snippet": {
       "publishedAt": "2019-04-10T21:08:23Z",
@@ -8061,7 +8262,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 172,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nGELZdwSAvw"
@@ -8072,7 +8273,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fXAFNTz3C7lHFPXJR5hInODRh0c",
+    "etag": "kXOjPk8a1d7rEipvO4eRLJVW3AQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklrcFd2UU9ZVnRV",
     "snippet": {
       "publishedAt": "2019-04-09T11:00:04Z",
@@ -8108,7 +8309,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 173,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IkpWvQOYVtU"
@@ -8119,7 +8320,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2DOZG1rK-XUZ21kxxVXxXUUJ-d0",
+    "etag": "TUPod1-A7fQjFJgKQPNcaUf36tw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmVyWWVaZmFScFBj",
     "snippet": {
       "publishedAt": "2019-04-08T12:46:11Z",
@@ -8155,7 +8356,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 174,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "erYeZfaRpPc"
@@ -8166,7 +8367,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LvnTue-hk-hdEAgjfkse_8adKvg",
+    "etag": "8mp7CSyApDHAUMC4ppNtpsPPdXc",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLndyRnZrT1RDQjNF",
     "snippet": {
       "publishedAt": "2019-04-06T13:02:53Z",
@@ -8202,7 +8403,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 175,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wrFvkOTCB3E"
@@ -8213,7 +8414,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Em8TMBEWnLqxM11o9BOeumh1CXE",
+    "etag": "x4OmtEcn-rewmFfaYiMPNksZVkc",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLk9GWEM2UER5SUJz",
     "snippet": {
       "publishedAt": "2019-04-05T11:00:04Z",
@@ -8249,7 +8450,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 176,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OFXC6PDyIBs"
@@ -8260,7 +8461,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kdq1t1iqG0BJqrP9meBLOAwhcag",
+    "etag": "I2G-oV-WOahNhwgpN-qxH_PwUaQ",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnRRVDdpbUxJNkpZ",
     "snippet": {
       "publishedAt": "2019-04-03T11:00:13Z",
@@ -8296,7 +8497,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 177,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tQT7imLI6JY"
@@ -8307,7 +8508,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "I-1D8c7ZsPk6uSJFw5mh_6cGvZQ",
+    "etag": "X2kL1ojKQp6g3EFH4xa5sRkaeZg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLjdhQ3FFV1hDa1Rj",
     "snippet": {
       "publishedAt": "2019-04-02T15:35:41Z",
@@ -8343,7 +8544,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 178,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7aCqEWXCkTc"
@@ -8354,7 +8555,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3pPGL6NF9vASWsdvaW2Q7pJPYdY",
+    "etag": "eqd_Kg0ZT7R0jO4DWspzbS5Vgao",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkpySjZfU2VYOF9j",
     "snippet": {
       "publishedAt": "2019-03-29T22:54:43Z",
@@ -8390,7 +8591,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 179,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JrJ6_SeX8_c"
@@ -8401,7 +8602,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MkGrJ8l7yLGiI68BGCuQfx73uak",
+    "etag": "Iy_yDVN9BTqfQV6Zs7-tlCDqInw",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLldEOS1TSlhqNUJ3",
     "snippet": {
       "publishedAt": "2019-03-29T11:00:03Z",
@@ -8437,7 +8638,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 180,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WD9-SJXj5Bw"
@@ -8448,7 +8649,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4NfuNkIeQVcncI455FPAa7EFyzo",
+    "etag": "esC4bOKd9aZM5GkF03nPmYRemQU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmhuQjRlN0xINmFJ",
     "snippet": {
       "publishedAt": "2019-03-28T03:37:30Z",
@@ -8484,7 +8685,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 181,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hnB4e7LH6aI"
@@ -8495,7 +8696,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VxIMdJTuFSCqQVR0gxyFpbJfDMw",
+    "etag": "PzanYxYiZx4-6vBkBLcvDn0kJJg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmU2UWJfM0J6NjBN",
     "snippet": {
       "publishedAt": "2019-03-26T23:51:49Z",
@@ -8531,7 +8732,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 182,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "e6Qb_3Bz60M"
@@ -8542,7 +8743,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Nd_u5-VkWcUCU15OUSv-Wk-7Z5g",
+    "etag": "YcHU-6iNC6wLOIji2PUdBq2hAQI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkg0S29jZkFJbWtJ",
     "snippet": {
       "publishedAt": "2019-03-26T02:48:55Z",
@@ -8578,7 +8779,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 183,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H4KocfAImkI"
@@ -8589,7 +8790,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dvGkrNIOVwxB2Y6leeCJDWeLbJo",
+    "etag": "19IgdUyAQx0k8Mbsdz4B0iZnGK0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnd1TlE0a1RMRlVz",
     "snippet": {
       "publishedAt": "2019-03-22T11:00:09Z",
@@ -8625,7 +8826,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 184,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wuNQ4kTLFUs"
@@ -8636,7 +8837,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qz9eBvZxr_sVLsqcSEDqQirpwBM",
+    "etag": "sNwCOcuKCXulkZ_jnD4FOlXIGmI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklpUU5qR1BzMkNZ",
     "snippet": {
       "publishedAt": "2019-03-21T16:00:03Z",
@@ -8672,7 +8873,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 185,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IiQNjGPs2CY"
@@ -8683,7 +8884,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sXakmSMfSenhlROWvLaa6aOEOqE",
+    "etag": "-O5Z5TR2cGeOZ-0PnucRA6v2SN4",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLnFPSnJDanVvaGpJ",
     "snippet": {
       "publishedAt": "2019-03-20T11:00:10Z",
@@ -8719,7 +8920,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 186,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qOJrCjuohjI"
@@ -8730,7 +8931,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "efwguyHjm22l_KyoMSc2xgX-2lQ",
+    "etag": "CZfvGQ3E-tkEwtqg9Qu8c0ywBmU",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmQ1ZkY2bWgwSFhj",
     "snippet": {
       "publishedAt": "2019-03-19T16:00:04Z",
@@ -8766,7 +8967,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 187,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "d5fF6mh0HXc"
@@ -8777,7 +8978,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ay-AeXxaxjMiXYWa-h0N4FA8BCE",
+    "etag": "mwW8oRtAhw24OKxuKmxIirBUYJs",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLklEWDdYVTRaUHY0",
     "snippet": {
       "publishedAt": "2019-03-18T07:49:21Z",
@@ -8813,7 +9014,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 188,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IDX7XU4ZPv4"
@@ -8824,7 +9025,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RP81HZpdQ1w0lA6VGPHJQOTKFog",
+    "etag": "2UPK1sZwZ5bM2uYpV7uwHZoP_fA",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkVHMnBHa1FTTkY4",
     "snippet": {
       "publishedAt": "2019-03-16T21:13:50Z",
@@ -8860,7 +9061,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 189,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EG2pGkQSNF8"
@@ -8871,7 +9072,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Lh2XzN-5sLahH0j1UzCRg-ip3mo",
+    "etag": "PTAdS-3OyhZkTmsddmqeKW3vt5k",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkR6MHpXenhpS2xr",
     "snippet": {
       "publishedAt": "2019-03-16T00:15:36Z",
@@ -8907,7 +9108,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 190,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Dz0zWzxiKlk"
@@ -8918,7 +9119,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AP26eebRSzoXn49Wi1S6wMqje-o",
+    "etag": "_eZinPj0b4TeSaI_z0XAQA2mKxE",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlk2Vk12ZkV2em4w",
     "snippet": {
       "publishedAt": "2019-03-15T10:20:05Z",
@@ -8954,7 +9155,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 191,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Y6VMvfEvzn0"
@@ -8965,7 +9166,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qTktmYuSXH6z_Mu4QEzX6I5rTwg",
+    "etag": "_BoXZAqUZ5LlZN01IHCseYcMMkk",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmVJSnExRGhuNnVN",
     "snippet": {
       "publishedAt": "2019-03-13T16:00:03Z",
@@ -9001,7 +9202,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 192,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eIJq1Dhn6uM"
@@ -9012,7 +9213,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WxPS-qBP4N79P-ZVmKIpmQpViZ4",
+    "etag": "_MXyjfyDC4iBPQPToxhjfPEwDF0",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkpDQktkbTEzNVNB",
     "snippet": {
       "publishedAt": "2019-03-12T10:00:04Z",
@@ -9048,7 +9249,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 193,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JCBKdm135SA"
@@ -9059,7 +9260,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2SjPJ_jwUxz1i1GztKsymTFeTHM",
+    "etag": "J0XWFDzWUdTTCh94Wf7ce2-2ejo",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLlBnd0lhOTVYaC1Z",
     "snippet": {
       "publishedAt": "2019-03-10T14:30:12Z",
@@ -9095,7 +9296,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 194,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PgwIa95Xh-Y"
@@ -9106,7 +9307,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tWzjdE4Dp_vsJXFYVtRdypmiQnU",
+    "etag": "fCCtczvtn86xEuvlYm66_M6S5Dg",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmdkc09mQ3FLTndZ",
     "snippet": {
       "publishedAt": "2019-03-08T17:00:11Z",
@@ -9142,7 +9343,7 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 195,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gdsOfCqKNwY"
@@ -9153,7 +9354,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XyWYZYpnofpXHFYCgsjkibX92EE",
+    "etag": "xrAL2hvtfK8na1hLv0rGDaMw1uI",
     "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmlFTC1oY29XZDNj",
     "snippet": {
       "publishedAt": "2019-03-07T12:00:04Z",
@@ -9189,151 +9390,10 @@
       },
       "channelTitle": "Dr. SaxLove Music Experience",
       "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 196,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "iEL-hcoWd3c"
-      },
-      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
-      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "u-fvykfs7BHbTWH44b6AcrhtGsc",
-    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLkhOWUloNngzMnFR",
-    "snippet": {
-      "publishedAt": "2019-03-05T12:00:01Z",
-      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
-      "title": "Jazz Music • Best Smooth Jazz Saxophone • Relaxing Chill Out Music • 4 Hours",
-      "description": "All music arranged and recorded by Dr. SaxLove. Thanks for listening... we love you!\n\n► Subscribe: http://bit.ly/2s0tLE4\n► Backing tracks to these songs: https://backingtracks.pro\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n\n.........................\n\n(Public Service Announcement)\n\nIt's good to have goals; here are some suggestions:\n\nsmile more.\ntell the people around you that you love them.\nspeak less. listen more.\nforgive yourself and others.\nmeditate.\nwork the body!\nturn off the tv. listen to more music.\nlove. love. love.\nbreathe deeply.\ndrink more water.\nvalue yourself.\nsurround yourself with good people.\ntry not to judge yourself too harshly.\nbe a positive force.\ndon't be afraid to ask for help.\nexpress your emotions in a healthy way.\nget some fresh air.\nenjoy the moment.\nlet go of guilt!\nrecognize your success.\nlearn something new.\nlaugh more!\ntry new experiences.\nread more books.\nuse your imagination.\nstop worrying.\nsay hi to strangers.\ncelebrate and learn from your mistakes.\nstrive for balance with work & family.\nlook for the good.\ntake more risks!\nexpand your horizons.\nfind your passion.\nbe less critical about yourself and others.\nsmell the flowers.\nlisten to the wind.\ntake a walk in the rain.\nlay down in the grass.\nwalk barefoot in the grass.\neat less and enjoy it more.\nget high.\ngaze at the stars.\nlet go of attachments.\nbring flowers to someone you love.\nsay please and thank you.\navoid idle gossip.\noffer to help.\nmaintain a harmonious environment.\ndo good deeds selflessly.\ngive up trying to be perfect.\nlook for the blessings in life.\npray. (whatever that means to you.)\nwalk a mile in someone else's shoes.\nwrite a poem. share it with someone.\nsing!\nmemorize a few jokes. share them!\npractice your saxophone.\nshoot for the stars.\nkiss your dog.\nlive with gratitude.\nlive as if to live and to love are one.\nembrace the truth. don't lie.\nembrace compassion.\nexpress kindness.\nlook for beauty.\nsave more money.\nbalance your checkbook.\nfind your truth.\nread to your children.\nwrite in your journal.\ntake a me day.\nstop drinking soda!\neat more vegetables!\nget more sleep.\ndeclutter your home.\nvolunteer.\nbe generous.\nover-tip.\nclean out your closets.\naccentuate the positive.\ntake responsibility.\ndream big. create goals. take action!\ndon't. give. up.\nbe better tomorrow than you were today.\nforgive. forget. move on.\nsuck the marrow out of every moment.\nopen your heart!\nfree your mind!\nstay positive, work hard, make it happen.\nmove toward the light.\ngive more than you take.\nenjoy this moment. that's all there is.\nstop talking about it and start doing it!\nlove yourself.\nforgive yourself.\nencourage yourself.\naccept yourself.\nlove. love. love.\nnow love some more.\n\n..................................\n\nDr. SaxLove specializes in soft music, smooth jazz, smooth jazz instrumental music, Motown jazz, pop jazz, romantic jazz, saxofon jazz, and jazz blues.  His music is optimized for relaxation, studying, dinner music, sensual moments, and any time chill out saxophone music is desired.\n\nDr. SaxLove's Romantic Love Songs Channel: \n► http://bit.ly/2wqRKi0\n\n#smoothjazz\n#jazzmusic\n#jazzsaxophone\n#jazzinstrumental\n#smoothjazzinstrumental\n#softjazz",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/HNYIh6x32qQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/HNYIh6x32qQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/HNYIh6x32qQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/HNYIh6x32qQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/HNYIh6x32qQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Dr. SaxLove Music Experience",
-      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 197,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "HNYIh6x32qQ"
-      },
-      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
-      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "9AVNmbUoK3JzgoPzhxFxj1MnpcM",
-    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLmVQY1pfOWRDOTRN",
-    "snippet": {
-      "publishedAt": "2019-03-01T17:31:23Z",
-      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
-      "title": "Smooth Jazz Night Music • Best Relaxing Chill Out Saxophone Instrumental Music",
-      "description": "Relax and chill out with the best smooth jazz on YouTube. Thank you - we love you!\n\n► Subscribe for more chill out smoothness: http://bit.ly/2s0tLE4\n► Play along with the backing tracks to these chill out songs: https://backingtracks.pro\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n\n🎧 Smooth Jazz Night Music Playlist 🎧\n\n\n*composed by Dr. SaxLove\n\n.........................\n\nDr. SaxLove specializes in chill out music, chillout music, relax music, relaxing music, smooth jazz, smooth jazz instrumental music, romantic jazz, saxofon jazz, and jazz blues.  His music is optimized for relaxation, studying, dinner music, sensual moments, and any time chill out saxophone music is desired.\n\nEnjoy more of Dr. SaxLove's Chill Out Music on the Romantic Love Songs Channel: \n► http://bit.ly/2wqRKi0\n\n#smoothjazz\n#chillout\n#chilloutlounge\n#jazzinstrumental\n#smoothjazzinstrumental\n#softjazz",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/ePcZ_9dC94M/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/ePcZ_9dC94M/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/ePcZ_9dC94M/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/ePcZ_9dC94M/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/ePcZ_9dC94M/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Dr. SaxLove Music Experience",
-      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
-      "position": 198,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "ePcZ_9dC94M"
-      },
-      "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
-      "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "nXsuPNYPPYHtX60DcxMJv17g1cE",
-    "id": "VVVOSkZYWVhrWHRfUDhiSlV4YjIxTXBBLl95dEZnMGhGYWQ4",
-    "snippet": {
-      "publishedAt": "2019-02-28T11:00:10Z",
-      "channelId": "UCNJFXYXkXt_P8bJUxb21MpA",
-      "title": "Smooth Jazz Chillout Lounge • Smooth Jazz Saxophone Instrumental Music for Relaxing, Dinner, Study",
-      "description": "Smooth Jazz Chillout Lounge from Dr. SaxLove. Relax, enjoy, chill out, be cool...\n\n► Download this album: https://bit.ly/2YTaxni\n► Subscribe for more smooth jazz saxophone: http://bit.ly/2s0tLE4\n► Play along with the backing tracks: https://backingtracks.pro\n► Reach out to Dr. SaxLove: https://drsaxlove.com/contact\n► Hear Smooth Jazz Chillout Lounge on Spotify: https://spoti.fi/38NjwI4\n\n🎧 Smooth Jazz Chillout Lounge Playlist 🎧\n\n00:00 Sweetness*\n04:57 Summer Dream*\n09:53 Just My Imagination\n14:52 The Frequency Of Knowing*\n20:57 Use Me\n25:50 I'll Follow The Sun\n29:51 Love Me Do\n34:31 Mercy Mercy Me\n38:54 I'm Not The Only One\n43:13 Lean On Me\n47:29 Always*\n53:58 Where Is The Love?\n58:59 Ain't Nothing Like The Real Thing\n\n*composed by Dr. SaxLove\n\n.........................\n\n\"Smooth jazz is music that evolved from a blend of jazz fusion and easy listening pop music, featuring a polished pop feel with little to no jazz improvisation. The genre arose in the mid-1970s in the United States, but it was not named \"smooth jazz\" until the 1980s. Traditional jazz players and jazz purists did not embrace the popular style; Jazz Journal's \"Sound Investment\" column stated in November 1999 that it \"would cover an extremely wide spectrum of jazz styles\" while avoiding smooth jazz.\n\nThe earliest smooth jazz music appearing in the 1970s includes the 1975 album Touch by saxophonist John Klemmer, the song \"Breezin'\" as performed by guitarist George Benson in 1976, the 1977 instrumental composition \"Feels So Good\" by flugelhorn player Chuck Mangione, and jazz fusion group Spyro Gyra's instrumental \"Morning Dance\", released in 1979. Smooth jazz grew in popularity in the 1980s as Anita Baker, Sade, Al Jarreau and Grover Washington released multiple hit songs. The smooth jazz genre began to decline at the end of the 1980s in a backlash exemplified by critical complaints about what many critics saw as the \"bland\" sound of top-selling saxophonist Kenny G, whose popularity peaked with his 1992 album Breathless.\" ~Wikipedia\n\n..................................\n\nDr. SaxLove specializes in soft music, smooth jazz, smooth jazz instrumental music, Motown jazz, pop jazz, smooth jazz chillout lounge, romantic jazz, saxofon jazz, and jazz blues.  His music is optimized for relaxation, studying, dinner music, sensual moments, and any time chill out saxophone music is desired.\n\nReuse of audio/video not permitted. ©️2021 by SaxLove Productions, Inc\n\n#smoothjazz\n#jazzmusic\n#chilloutmusic\n#jazzsaxophone\n#smoothjazzinstrumental\n#softjazz",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/_ytFg0hFad8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/_ytFg0hFad8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/_ytFg0hFad8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/_ytFg0hFad8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/_ytFg0hFad8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Dr. SaxLove Music Experience",
-      "playlistId": "UUNJFXYXkXt_P8bJUxb21MpA",
       "position": 199,
       "resourceId": {
         "kind": "youtube#video",
-        "videoId": "_ytFg0hFad8"
+        "videoId": "iEL-hcoWd3c"
       },
       "videoOwnerChannelTitle": "Dr. SaxLove Music Experience",
       "videoOwnerChannelId": "UCNJFXYXkXt_P8bJUxb21MpA"

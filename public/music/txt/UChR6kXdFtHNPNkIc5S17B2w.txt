@@ -2445,7 +2445,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wEqrC9uVbnWJFTW-Aa1h-A66cFk",
+    "etag": "2GqZFzJy9A6PL1dNTrBq8TgyamQ",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lnc1dXNwZXNzd19v",
     "snippet": {
       "publishedAt": "2021-09-20T21:00:11Z",
@@ -2467,6 +2467,16 @@
           "url": "https://i.ytimg.com/vi/w5uspessw_o/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/w5uspessw_o/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/w5uspessw_o/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2576,7 +2586,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "icadL9LVC-Ayd5F6Pt8IyNCni-s",
+    "etag": "V6X5F3q05UaxrsW7-8OR18erLco",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm5kc3c4aDdXM2tz",
     "snippet": {
       "publishedAt": "2021-09-17T22:00:11Z",
@@ -2598,6 +2608,16 @@
           "url": "https://i.ytimg.com/vi/ndsw8h7W3ks/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ndsw8h7W3ks/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ndsw8h7W3ks/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2613,7 +2633,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mE5kz3glLgplHaLp-kKOGwOibEg",
+    "etag": "o-ay3zCX9KMCZfxUJ2wYKGwDH5U",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Ll9IWXV4eG51MVhR",
     "snippet": {
       "publishedAt": "2021-09-17T10:30:33Z",
@@ -2635,6 +2655,16 @@
           "url": "https://i.ytimg.com/vi/_HYuxxnu1XQ/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/_HYuxxnu1XQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/_HYuxxnu1XQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2697,7 +2727,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "O31ZGwUlmJ3obKmsNeGsUTlZ31M",
+    "etag": "0GcihjcVFM_NHooM9P4offhdr_w",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmFRNnpnVVVNVUYw",
     "snippet": {
       "publishedAt": "2021-09-15T21:45:11Z",
@@ -2719,6 +2749,16 @@
           "url": "https://i.ytimg.com/vi/aQ6zgUUMUF0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/aQ6zgUUMUF0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/aQ6zgUUMUF0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2734,7 +2774,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TiTU25dn7AzdlxjzEFXNrBoa15I",
+    "etag": "zZZJ4BW_XWYaPsvuCCoe69mVuBU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lll5ZlNpQnNuNFMw",
     "snippet": {
       "publishedAt": "2021-09-15T10:30:13Z",
@@ -2756,6 +2796,16 @@
           "url": "https://i.ytimg.com/vi/YyfSiBsn4S0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/YyfSiBsn4S0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/YyfSiBsn4S0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2818,7 +2868,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "K0rbbdy0c879lw2AjaXI-_X-fak",
+    "etag": "i5IVheRTQ7YimqUglv33KGYwZ9U",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlAxWWRKNWRJZ1RV",
     "snippet": {
       "publishedAt": "2021-09-13T21:30:12Z",
@@ -2840,6 +2890,16 @@
           "url": "https://i.ytimg.com/vi/P1YdJ5dIgTU/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/P1YdJ5dIgTU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/P1YdJ5dIgTU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2855,7 +2915,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PlK21Z3Rrvp6fVE1O3snM2iiNjo",
+    "etag": "4CNYE39amcRCq177i-N6_MKxkVE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkRtOWFKUzZvS19F",
     "snippet": {
       "publishedAt": "2021-09-13T10:30:11Z",
@@ -2877,6 +2937,16 @@
           "url": "https://i.ytimg.com/vi/Dm9aJS6oK_E/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Dm9aJS6oK_E/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Dm9aJS6oK_E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -2892,7 +2962,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1cXvgCkckTNcDXFl3S4uFvmsK8Q",
+    "etag": "KgcyYWlqVccsN6icURl6pegr3Rg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlltOWs5X0pSck1v",
     "snippet": {
       "publishedAt": "2021-09-11T10:00:11Z",
@@ -2914,6 +2984,16 @@
           "url": "https://i.ytimg.com/vi/Ym9k9_JRrMo/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Ym9k9_JRrMo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Ym9k9_JRrMo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3023,7 +3103,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QuCF1qhyG1AIXG9RmtkGME9OPXo",
+    "etag": "NkS8H7vICKCJTt1xJK_egX2SKho",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lk9vT0N5VTktWTgw",
     "snippet": {
       "publishedAt": "2021-09-09T10:30:25Z",
@@ -3045,6 +3125,16 @@
           "url": "https://i.ytimg.com/vi/OoOCyU9-Y80/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/OoOCyU9-Y80/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/OoOCyU9-Y80/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3060,7 +3150,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ytUJC_IOLdfRW-Onhfn51_2IRjs",
+    "etag": "2cvC00DFuVJj5j9JIS5n2YE9tYg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkxMSV9OejkxZlJR",
     "snippet": {
       "publishedAt": "2021-09-08T21:30:11Z",
@@ -3082,6 +3172,16 @@
           "url": "https://i.ytimg.com/vi/LLI_Nz91fRQ/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/LLI_Nz91fRQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/LLI_Nz91fRQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3097,7 +3197,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_JdByffd4j7QbDhv_5O7lrHOTGk",
+    "etag": "o_Qup3OkflSINuCj056XZHJUArE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnBJWFNORC12bzE4",
     "snippet": {
       "publishedAt": "2021-09-08T11:00:11Z",
@@ -3119,6 +3219,16 @@
           "url": "https://i.ytimg.com/vi/pIXSND-vo18/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/pIXSND-vo18/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/pIXSND-vo18/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3181,7 +3291,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2uJo5UxuSAW0MqMSsI2D3aDMBKg",
+    "etag": "vx5xVzkHq_6xnLp74E-dsvRAKgY",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnRfMWxrRmhMbnJ3",
     "snippet": {
       "publishedAt": "2021-09-06T22:00:12Z",
@@ -3203,6 +3313,16 @@
           "url": "https://i.ytimg.com/vi/t_1lkFhLnrw/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/t_1lkFhLnrw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/t_1lkFhLnrw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3218,7 +3338,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KuT4_GHbOzijMfuC3bel65KS4no",
+    "etag": "hK6IV5xDcfY3KjW5l6l9PLH6hWU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnoxZ3A0WmloSkk4",
     "snippet": {
       "publishedAt": "2021-09-06T10:30:09Z",
@@ -3240,6 +3360,16 @@
           "url": "https://i.ytimg.com/vi/z1gp4ZihJI8/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/z1gp4ZihJI8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/z1gp4ZihJI8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3255,7 +3385,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kz9WhfjHP1u-4ZZZxpdUmvpqDjY",
+    "etag": "cHTx71UR0wnDinslEUd1UVPkzOY",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnY0SWptMHJnekFr",
     "snippet": {
       "publishedAt": "2021-09-05T09:30:13Z",
@@ -3277,6 +3407,16 @@
           "url": "https://i.ytimg.com/vi/v4Ijm0rgzAk/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/v4Ijm0rgzAk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/v4Ijm0rgzAk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3292,7 +3432,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HacoSDo66gAqsQkXI0c9FicGXVc",
+    "etag": "HBC_PGDt6QgiZ4Pk8i_2OoBOC2c",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lmc0SFdYekZTMHEw",
     "snippet": {
       "publishedAt": "2021-09-04T09:30:10Z",
@@ -3314,6 +3454,16 @@
           "url": "https://i.ytimg.com/vi/g4HWXzFS0q0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/g4HWXzFS0q0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/g4HWXzFS0q0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3329,7 +3479,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Q3syBxek4tJ8MaUztNO7UiXrCgQ",
+    "etag": "oKzAvLPBfCXFqM-oeCsy2E2mOsc",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LldfVkVOYWFqMjBN",
     "snippet": {
       "publishedAt": "2021-09-03T22:00:09Z",
@@ -3351,6 +3501,16 @@
           "url": "https://i.ytimg.com/vi/W_VENaaj20M/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/W_VENaaj20M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/W_VENaaj20M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3366,7 +3526,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4VDCSMIE8B5S-VfnHhinksj8FeQ",
+    "etag": "Lb2sbBjN5toW_kJ8NG72cJBfxqw",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnR5WmRCWGtUcEdF",
     "snippet": {
       "publishedAt": "2021-09-03T09:45:11Z",
@@ -3388,6 +3548,16 @@
           "url": "https://i.ytimg.com/vi/tyZdBXkTpGE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/tyZdBXkTpGE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/tyZdBXkTpGE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3403,7 +3573,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jIGtGbbPtdJoiJirn7xwT6ncyyg",
+    "etag": "KiG5h2lNm1E9seU28c8oNqBdkTU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm1ybkszcUdzclc0",
     "snippet": {
       "publishedAt": "2021-09-02T10:00:11Z",
@@ -3425,6 +3595,16 @@
           "url": "https://i.ytimg.com/vi/mrnK3qGsrW4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/mrnK3qGsrW4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/mrnK3qGsrW4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3440,7 +3620,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nI2hmhjUz8nx9so71GeDCU82I7s",
+    "etag": "2pkZ129yT2gy5V_0FYBz1HFK8rU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjM4M3FDdVNwMFp3",
     "snippet": {
       "publishedAt": "2021-09-01T10:00:12Z",
@@ -3462,6 +3642,16 @@
           "url": "https://i.ytimg.com/vi/383qCuSp0Zw/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/383qCuSp0Zw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/383qCuSp0Zw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3759,7 +3949,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CWsl0ZqCBCZLNM4d4CiZLdNTKk4",
+    "etag": "XxA-ytlxBkXc4l4f4cjxxHbCENo",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlRLdkE4enpkVmFN",
     "snippet": {
       "publishedAt": "2021-08-27T10:45:11Z",
@@ -3781,6 +3971,16 @@
           "url": "https://i.ytimg.com/vi/TKvA8zzdVaM/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/TKvA8zzdVaM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/TKvA8zzdVaM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3796,7 +3996,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tX8tKhXk3-4RyT2sWliwFLWtank",
+    "etag": "g-mU4JeWUiKUCSQSwwdUlDqRncg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkVSWVRjT2JEN0xJ",
     "snippet": {
       "publishedAt": "2021-08-26T23:00:14Z",
@@ -3818,6 +4018,16 @@
           "url": "https://i.ytimg.com/vi/ERYTcObD7LI/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ERYTcObD7LI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ERYTcObD7LI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3833,7 +4043,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6BqUtTy5Ul1MszmTnCBV-psKeTo",
+    "etag": "scMx7ZNszZ1ugsbwPIeF0Obs7Ao",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjE5M2l4Nm1Rbzg4",
     "snippet": {
       "publishedAt": "2021-08-26T09:30:14Z",
@@ -3855,6 +4065,16 @@
           "url": "https://i.ytimg.com/vi/193ix6mQo88/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/193ix6mQo88/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/193ix6mQo88/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3870,7 +4090,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YLOpzh-_DZEnGXjeIwXouPTn_b8",
+    "etag": "9fjaNq4mo63xgnVm0ege88kwvCc",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlRlYklEWWNSbVJV",
     "snippet": {
       "publishedAt": "2021-08-24T23:00:11Z",
@@ -3892,6 +4112,16 @@
           "url": "https://i.ytimg.com/vi/TebIDYcRmRU/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/TebIDYcRmRU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/TebIDYcRmRU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3907,7 +4137,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_TVvJhXP4soi7_Cq8vZ9dGyYN7Q",
+    "etag": "BKBpLC6FsJj2w36Nbn8R_qUXeyU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmFnSjFVaUhnRmRF",
     "snippet": {
       "publishedAt": "2021-08-24T09:30:11Z",
@@ -3929,6 +4159,16 @@
           "url": "https://i.ytimg.com/vi/agJ1UiHgFdE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/agJ1UiHgFdE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/agJ1UiHgFdE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3944,7 +4184,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jSMcx_XB6su4QkKoiPmnl50KrnE",
+    "etag": "zn1_lmHchE3CjLpyAT1d4Yfxy8k",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm44S21NdFJBRm5r",
     "snippet": {
       "publishedAt": "2021-08-23T23:30:28Z",
@@ -3966,6 +4206,16 @@
           "url": "https://i.ytimg.com/vi/n8KmMtRAFnk/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/n8KmMtRAFnk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/n8KmMtRAFnk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -3981,7 +4231,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lVkSj9L8dziDjm2TyytxJggRYYs",
+    "etag": "sjtnAI8Dbdw2m0nO4LFgdm-8vvE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lk85VndIZ1hBYm0w",
     "snippet": {
       "publishedAt": "2021-08-23T09:30:10Z",
@@ -4003,6 +4253,16 @@
           "url": "https://i.ytimg.com/vi/O9VwHgXAbm0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/O9VwHgXAbm0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/O9VwHgXAbm0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4018,7 +4278,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ls0FON4qoI-vACm_8TmjggKUUmk",
+    "etag": "0ZjPI9nIH4coAjnb8KjE1qygx-I",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm0tb3lKeVdsMnQ0",
     "snippet": {
       "publishedAt": "2021-08-22T09:30:14Z",
@@ -4040,6 +4300,16 @@
           "url": "https://i.ytimg.com/vi/m-oyJyWl2t4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/m-oyJyWl2t4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/m-oyJyWl2t4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4337,7 +4607,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KeKVIWNaMULhGSgSqgRgPM2uDtw",
+    "etag": "dmA5lZb04BB3MCb6NfxnNifWxBQ",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Llc5WVYzNy1teG5r",
     "snippet": {
       "publishedAt": "2021-08-18T10:00:12Z",
@@ -4359,6 +4629,16 @@
           "url": "https://i.ytimg.com/vi/W9YV37-mxnk/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/W9YV37-mxnk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/W9YV37-mxnk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4468,7 +4748,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "x4EN1De-xm8TWyGOt6k1OoTBxjg",
+    "etag": "nm4BjsLhFOTHSXaukv0bmZP_Ai8",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnJFXzRXM3NTN2lB",
     "snippet": {
       "publishedAt": "2021-08-16T23:15:16Z",
@@ -4490,6 +4770,16 @@
           "url": "https://i.ytimg.com/vi/rE_4W3sS7iA/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/rE_4W3sS7iA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/rE_4W3sS7iA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4552,7 +4842,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0amt1kDgrfqYS0Xzu5AYUGeI9ws",
+    "etag": "cCJd41xc5UT1Hfz0YmuFEQ4gE00",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm02bldlZkJFcmNz",
     "snippet": {
       "publishedAt": "2021-08-15T09:30:15Z",
@@ -4574,6 +4864,16 @@
           "url": "https://i.ytimg.com/vi/m6nWefBErcs/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/m6nWefBErcs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/m6nWefBErcs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4730,7 +5030,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "faRjG2yVTIVd7YlgOzEQo5Bo460",
+    "etag": "AjewLCksDejeoQg3k4uqpU2_Vp0",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkpYWEVacU5jNG1r",
     "snippet": {
       "publishedAt": "2021-08-12T23:15:12Z",
@@ -4752,6 +5052,16 @@
           "url": "https://i.ytimg.com/vi/JXXEZqNc4mk/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/JXXEZqNc4mk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/JXXEZqNc4mk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4767,7 +5077,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FS45ncIphgiAzOVmjdxpnGXYHM0",
+    "etag": "7xc3lKAI0YS2GWN7WpTbAdTwRPA",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjZpYV95S19uZ3g4",
     "snippet": {
       "publishedAt": "2021-08-12T10:00:14Z",
@@ -4789,6 +5099,16 @@
           "url": "https://i.ytimg.com/vi/6ia_yK_ngx8/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/6ia_yK_ngx8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/6ia_yK_ngx8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -4992,7 +5312,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jbhL8iygnUb9qDe2OSKlw3iLHPk",
+    "etag": "GTSoNjnmBMsX-QHCWHV4lNYUHgs",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lkx5dVk3R2w2a3hR",
     "snippet": {
       "publishedAt": "2021-08-09T23:30:13Z",
@@ -5014,6 +5334,16 @@
           "url": "https://i.ytimg.com/vi/LyuY7Gl6kxQ/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/LyuY7Gl6kxQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/LyuY7Gl6kxQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5029,7 +5359,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EyeSNScfVnJCQhtHyLDpWaFWlQQ",
+    "etag": "hVa4YXX6EdD8Etp2A7IaaPMZO84",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmktcU92ektHZWk0",
     "snippet": {
       "publishedAt": "2021-08-09T10:00:12Z",
@@ -5051,6 +5381,16 @@
           "url": "https://i.ytimg.com/vi/i-qOvzKGei4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/i-qOvzKGei4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/i-qOvzKGei4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5160,7 +5500,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UFN-h1wS3YzJRVqK185vD9Av_3I",
+    "etag": "E2bl7sEtO_-ZcylbiuLBYAIGlOg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LndTeHVEUnd3UzhF",
     "snippet": {
       "publishedAt": "2021-08-06T23:00:13Z",
@@ -5182,6 +5522,16 @@
           "url": "https://i.ytimg.com/vi/wSxuDRwwS8E/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wSxuDRwwS8E/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/wSxuDRwwS8E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5338,7 +5688,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "f8fIUnWOJmaYHgIb4bW4Vgntsgw",
+    "etag": "j7L1xiBZ2EiBi3_YYG2mRTF9ntg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjZBVFhVTWpycWZr",
     "snippet": {
       "publishedAt": "2021-08-04T23:00:14Z",
@@ -5360,6 +5710,16 @@
           "url": "https://i.ytimg.com/vi/6ATXUMjrqfk/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/6ATXUMjrqfk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/6ATXUMjrqfk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5422,7 +5782,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TEcVcj-iBQVeYBb4cYfQhHQZOnI",
+    "etag": "EDrYmDpcrEQWl0BM2P-fgwzqORM",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkphUkQ2T09tN1J3",
     "snippet": {
       "publishedAt": "2021-08-03T23:15:12Z",
@@ -5444,6 +5804,16 @@
           "url": "https://i.ytimg.com/vi/JaRD6OOm7Rw/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/JaRD6OOm7Rw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/JaRD6OOm7Rw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5459,7 +5829,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4EUEcswreTAwWe78my82h3XOqZI",
+    "etag": "1g7rSB0swLaW0P6taFSMuLK5Hvc",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjRWRXZCVUFpRFow",
     "snippet": {
       "publishedAt": "2021-08-03T10:00:11Z",
@@ -5481,6 +5851,16 @@
           "url": "https://i.ytimg.com/vi/4VEvBUAiDZ0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4VEvBUAiDZ0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4VEvBUAiDZ0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5543,7 +5923,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EfQ961Zz-tGBM70U2ke5LFQckwk",
+    "etag": "29_uICiZurHvJhwiMRi2-HSvtbs",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjcxYXFlRE9Ed3Zv",
     "snippet": {
       "publishedAt": "2021-08-02T10:00:14Z",
@@ -5565,6 +5945,16 @@
           "url": "https://i.ytimg.com/vi/71aqeDODwvo/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/71aqeDODwvo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/71aqeDODwvo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5580,7 +5970,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aGS2DQt2EjicR5o6TvRcHRgQQhM",
+    "etag": "kcmi7YwTbEmTGiNRdDzzH8JuHfc",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lm83STEzUTFfeWNV",
     "snippet": {
       "publishedAt": "2021-08-01T09:30:14Z",
@@ -5602,6 +5992,16 @@
           "url": "https://i.ytimg.com/vi/o7I13Q1_ycU/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/o7I13Q1_ycU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/o7I13Q1_ycU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5617,7 +6017,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LcHCk8Q1GucDiE-rg0OAx71fHhM",
+    "etag": "dI_L-H2h7vTrOA4gaAQOsxieWns",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmNPazBaRXZSOFRn",
     "snippet": {
       "publishedAt": "2021-08-01T00:15:11Z",
@@ -5639,6 +6039,16 @@
           "url": "https://i.ytimg.com/vi/cOk0ZEvR8Tg/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/cOk0ZEvR8Tg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/cOk0ZEvR8Tg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5748,7 +6158,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IJhHH8kcCUtK1I_-OUNQwBCoVn8",
+    "etag": "EFtGqzD0vUKWQ_AMsGxwdh0OdWo",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjdydjdOVE1FNlZN",
     "snippet": {
       "publishedAt": "2021-07-29T23:00:10Z",
@@ -5770,6 +6180,16 @@
           "url": "https://i.ytimg.com/vi/7rv7NTME6VM/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/7rv7NTME6VM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/7rv7NTME6VM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5785,7 +6205,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-GIkFccA0RLejTnOr74ymngUkms",
+    "etag": "NXXDSxPSqAs0opz5JPS91sib_d8",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LklYVG9VSDQzMThN",
     "snippet": {
       "publishedAt": "2021-07-29T09:45:13Z",
@@ -5807,6 +6227,16 @@
           "url": "https://i.ytimg.com/vi/IXToUH4318M/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/IXToUH4318M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/IXToUH4318M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -5916,7 +6346,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rdmBw1XafyYFReuGMjyfrlXQbeI",
+    "etag": "QyrhN0zI1BRP0AC5B7QNhGDu2ZU",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnZwS3pFRG8zdG9Z",
     "snippet": {
       "publishedAt": "2021-07-28T00:15:28Z",
@@ -5938,6 +6368,16 @@
           "url": "https://i.ytimg.com/vi/vpKzEDo3toY/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/vpKzEDo3toY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/vpKzEDo3toY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6282,7 +6722,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3phTME7mUXCpyxRyHsg11nmi6dI",
+    "etag": "DIt_dc40rRbiQV9qEj9uYK2iA-A",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkF3anNpMGZDcFhv",
     "snippet": {
       "publishedAt": "2021-07-23T10:30:13Z",
@@ -6304,6 +6744,16 @@
           "url": "https://i.ytimg.com/vi/Awjsi0fCpXo/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Awjsi0fCpXo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Awjsi0fCpXo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6319,7 +6769,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NUADUTnFpmIUqd50d9ykxlTjJgc",
+    "etag": "927VomD2ZDKwtlkXNH8yvxFjQsk",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LktSWDNZTXJjZmRJ",
     "snippet": {
       "publishedAt": "2021-07-23T00:15:09Z",
@@ -6413,7 +6863,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hItiTO8pGQrZT1LUSnlg0TFtsWo",
+    "etag": "zQIMklIQZHaWwIxIXsFu8bG0uNE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlRPOW9XcWI4LVBN",
     "snippet": {
       "publishedAt": "2021-07-21T23:00:14Z",
@@ -6435,6 +6885,16 @@
           "url": "https://i.ytimg.com/vi/TO9oWqb8-PM/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/TO9oWqb8-PM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/TO9oWqb8-PM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6497,7 +6957,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "r3wDEEGvlvITDtKFEfCoDAmwOj4",
+    "etag": "zViPFBtxID_xQ_vRnPWw_D11aiI",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnlJNENQQnlwZnRV",
     "snippet": {
       "publishedAt": "2021-07-21T00:00:14Z",
@@ -6591,7 +7051,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "G9-lLAyshs5RS90J-yFN5IYPm4M",
+    "etag": "7xCJxEnx79qjn3mTHLN4NlSVuas",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnBJWDV5WEpkOHk0",
     "snippet": {
       "publishedAt": "2021-07-19T23:00:13Z",
@@ -6613,6 +7073,16 @@
           "url": "https://i.ytimg.com/vi/pIX5yXJd8y4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/pIX5yXJd8y4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/pIX5yXJd8y4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6675,7 +7145,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qqwu7rhoYQd4YaISdhUFhscRaPM",
+    "etag": "_0FfPLQtaxhZ5iC5CL-J_vW1QXk",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnQ5Nzd3MnZVQmRZ",
     "snippet": {
       "publishedAt": "2021-07-17T23:00:13Z",
@@ -6697,6 +7167,16 @@
           "url": "https://i.ytimg.com/vi/t977w2vUBdY/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/t977w2vUBdY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/t977w2vUBdY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6712,7 +7192,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hLlgnazwYkfAe40bGRDsVILfNkw",
+    "etag": "mzt2VmVPDxhCZw_nTcqubwcUNfk",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkZ0X2Njb0taTlRz",
     "snippet": {
       "publishedAt": "2021-07-17T09:30:11Z",
@@ -6734,6 +7214,16 @@
           "url": "https://i.ytimg.com/vi/Ft_ccoKZNTs/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Ft_ccoKZNTs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Ft_ccoKZNTs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6843,7 +7333,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OfyXyktq5ouRgJutNID-4IS4W1A",
+    "etag": "c8aPlgoLfmUVFoCflSjaIbqpU38",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmRBRHlpUGJEVjc0",
     "snippet": {
       "publishedAt": "2021-07-15T23:43:41Z",
@@ -6865,6 +7355,16 @@
           "url": "https://i.ytimg.com/vi/dADyiPbDV74/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/dADyiPbDV74/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/dADyiPbDV74/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -6927,7 +7427,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zfaEguTX6i-zwr3gGOfoizECGzg",
+    "etag": "2Y_VIPH-oqYbVN-z5e7pkjqO7us",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlBWOU1IalhES2tF",
     "snippet": {
       "publishedAt": "2021-07-14T10:00:14Z",
@@ -6949,6 +7449,16 @@
           "url": "https://i.ytimg.com/vi/PV9MHjXDKkE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/PV9MHjXDKkE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/PV9MHjXDKkE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7011,7 +7521,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YNRl-VwUTWH6LGNbtOX5fPGd_M4",
+    "etag": "tC7fDHOyJZgDrCGs90WOfAJOa_s",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lkt3Z0gxX2VCcm5F",
     "snippet": {
       "publishedAt": "2021-07-13T12:01:54Z",
@@ -7033,6 +7543,16 @@
           "url": "https://i.ytimg.com/vi/KwgH1_eBrnE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/KwgH1_eBrnE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/KwgH1_eBrnE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7048,7 +7568,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wuzLYJdhNvzTHfR0ifsGKirQBiY",
+    "etag": "qSt9wR62qR3yHh2OigLjgO9ESao",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmEwN1V1eWIwZFVJ",
     "snippet": {
       "publishedAt": "2021-07-13T00:01:45Z",
@@ -7070,6 +7590,16 @@
           "url": "https://i.ytimg.com/vi/a07Uuyb0dUI/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/a07Uuyb0dUI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/a07Uuyb0dUI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7085,7 +7615,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yFPc8qU27WBDgm2a6o3jPmYvPTI",
+    "etag": "zHtIWF8KRZT8w2_1oVSxC-2WmJQ",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlVDNjB0ZlNlRWF3",
     "snippet": {
       "publishedAt": "2021-07-12T10:33:30Z",
@@ -7107,6 +7637,16 @@
           "url": "https://i.ytimg.com/vi/UC60tfSeEaw/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/UC60tfSeEaw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/UC60tfSeEaw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7263,7 +7803,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XUGX2oNuheOHO3LZicoNo9VSfUs",
+    "etag": "aeMg823esS7bBeG9weqQZC1xKaY",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjFqZ2NZV0FjR2VZ",
     "snippet": {
       "publishedAt": "2021-07-10T00:13:30Z",
@@ -7285,6 +7825,16 @@
           "url": "https://i.ytimg.com/vi/1jgcYWAcGeY/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1jgcYWAcGeY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/1jgcYWAcGeY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7300,7 +7850,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VyyQ01eW8eJqhcmNMuwYTk9FQPc",
+    "etag": "MEfqUfYUgf66SPaz--PwDj53VPM",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlZFRGRBS2Nzc1Jj",
     "snippet": {
       "publishedAt": "2021-07-09T11:00:10Z",
@@ -7322,6 +7872,16 @@
           "url": "https://i.ytimg.com/vi/VEDdAKcssRc/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/VEDdAKcssRc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/VEDdAKcssRc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7337,7 +7897,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qwQRL_9hqqyIxIu2lRa7_A0k96A",
+    "etag": "qLhhgJJTm9ThUtkouHrdIsdQ2gA",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Lmh0ZGpqQ05tR2Zv",
     "snippet": {
       "publishedAt": "2021-07-08T23:30:31Z",
@@ -7359,6 +7919,16 @@
           "url": "https://i.ytimg.com/vi/htdjjCNmGfo/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/htdjjCNmGfo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/htdjjCNmGfo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7468,7 +8038,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aVzkkyIeiWfq6xNLlC9jC_dckko",
+    "etag": "LTx9V3RUF6WVVyVSXgLZYngbick",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlhRTHVBTUdLREsw",
     "snippet": {
       "publishedAt": "2021-07-07T10:30:13Z",
@@ -7490,6 +8060,16 @@
           "url": "https://i.ytimg.com/vi/XQLuAMGKDK0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/XQLuAMGKDK0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/XQLuAMGKDK0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7740,7 +8320,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ykvb7p4QE2Q9519mwTtWPyn4sy0",
+    "etag": "CX7NzMKRIecyB1l-v0N5f051-Ok",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3Li0xVGVLQ1hscWs0",
     "snippet": {
       "publishedAt": "2021-07-04T11:00:12Z",
@@ -7762,6 +8342,16 @@
           "url": "https://i.ytimg.com/vi/-1TeKCXlqk4/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/-1TeKCXlqk4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/-1TeKCXlqk4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7777,7 +8367,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2R858PkpR3VaA22X0EdnlKja-JA",
+    "etag": "IYtGds3JViPde_97swZa2oazDdg",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LngyUnVURC1GWDVR",
     "snippet": {
       "publishedAt": "2021-07-04T00:50:43Z",
@@ -7799,6 +8389,16 @@
           "url": "https://i.ytimg.com/vi/x2RuTD-FX5Q/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/x2RuTD-FX5Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/x2RuTD-FX5Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7908,7 +8508,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lpmIpaCWgrVrK1yinzDoWNS11Ao",
+    "etag": "FE8mwHcZXqti60Bjt2-zFBUd7Bs",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LkM0ODA5cDFQanIw",
     "snippet": {
       "publishedAt": "2021-07-02T10:20:27Z",
@@ -7930,6 +8530,16 @@
           "url": "https://i.ytimg.com/vi/C4809p1Pjr0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/C4809p1Pjr0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/C4809p1Pjr0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -7945,7 +8555,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Eyx8VXKvu4bO4VTbODOkYxvrUVA",
+    "etag": "mb6gZnNe7hJMoXVs_zNVg3muYnE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LlBKVl9pNnA4d2ZN",
     "snippet": {
       "publishedAt": "2021-07-01T23:00:04Z",
@@ -7967,6 +8577,16 @@
           "url": "https://i.ytimg.com/vi/PJV_i6p8wfM/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/PJV_i6p8wfM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/PJV_i6p8wfM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8029,7 +8649,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rxlVSn0e1wQ-kulNhtWt_JtW8b0",
+    "etag": "Twbux1JFlWG2dZHI5kxtENyKdb4",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnhpOENQYXlQLXRJ",
     "snippet": {
       "publishedAt": "2021-06-30T23:00:11Z",
@@ -8051,6 +8671,16 @@
           "url": "https://i.ytimg.com/vi/xi8CPayP-tI/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/xi8CPayP-tI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/xi8CPayP-tI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8160,7 +8790,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "l5eeDqbwL1mHUHiUf-fpoZktbcU",
+    "etag": "1YlRcB_St74-7LjXEM7wV1d7ieE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnpQSU9ENWx4dXFF",
     "snippet": {
       "publishedAt": "2021-06-28T22:45:13Z",
@@ -8182,6 +8812,16 @@
           "url": "https://i.ytimg.com/vi/zPIOD5lxuqE/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/zPIOD5lxuqE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/zPIOD5lxuqE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8197,7 +8837,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qUxGLx9b47-ONTo5qbIVMWXXgYw",
+    "etag": "dkmKYMkROtlGQ_1f1zgJ6t7kMRE",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnRMamJHZ1liS0Ew",
     "snippet": {
       "publishedAt": "2021-06-28T10:00:10Z",
@@ -8219,6 +8859,16 @@
           "url": "https://i.ytimg.com/vi/tLjbGgYbKA0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/tLjbGgYbKA0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/tLjbGgYbKA0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8281,7 +8931,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vE4e9HSTbPvyrcBPaZ9ERBbmsNY",
+    "etag": "7F-JTlqAy9GLTiVtgSSw767yAok",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LnRkSmJrLWFpODZj",
     "snippet": {
       "publishedAt": "2021-06-27T10:45:41Z",
@@ -8303,6 +8953,16 @@
           "url": "https://i.ytimg.com/vi/tdJbk-ai86c/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/tdJbk-ai86c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/tdJbk-ai86c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8412,7 +9072,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IxiP1wdJddZ8dj_SsT26ftvQw68",
+    "etag": "O1Jbb07rsz-7215oHA8lG2g_j7Q",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LjEyRF90c0JnYTRB",
     "snippet": {
       "publishedAt": "2021-06-25T23:11:28Z",
@@ -8434,6 +9094,16 @@
           "url": "https://i.ytimg.com/vi/12D_tsBga4A/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/12D_tsBga4A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/12D_tsBga4A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8449,7 +9119,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zGqw7Fwh-N8ItAoCeG5P1Z93h1k",
+    "etag": "SnFulAiZNOB5bsZmWXYCqxu8Mc4",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmJVMXV1WDh6YmtV",
     "snippet": {
       "publishedAt": "2021-06-25T10:00:15Z",
@@ -8471,6 +9141,16 @@
           "url": "https://i.ytimg.com/vi/bU1uuX8zbkU/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/bU1uuX8zbkU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/bU1uuX8zbkU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Love Songs Playlist",
@@ -8533,7 +9213,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y-KA9WRjqS_MacB32PQB8ii8RIM",
+    "etag": "q_Z6E8oJTcNtAX8GSVPCiT9fDPI",
     "id": "VVVoUjZrWGRGdEhOUE5rSWM1UzE3QjJ3LmswRDBGWHc2OW4w",
     "snippet": {
       "publishedAt": "2021-06-24T10:00:14Z",
@@ -8555,6 +9235,11 @@
           "url": "https://i.ytimg.com/vi/k0D0FXw69n0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/k0D0FXw69n0/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Love Songs Playlist",

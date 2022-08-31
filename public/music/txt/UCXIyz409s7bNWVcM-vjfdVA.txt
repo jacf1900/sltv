@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "KHE6aaJV9PThysEWu_wBNfwv8V8",
+    "etag": "gOKrqeTMoJb6vN8LA-vhXtP1yI0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlRvUUVaeHJRN2ow",
     "snippet": {
       "publishedAt": "2022-08-04T20:00:05Z",
@@ -23,6 +23,16 @@
           "url": "https://i.ytimg.com/vi/ToQEZxrQ7j0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ToQEZxrQ7j0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ToQEZxrQ7j0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Majestic Casual",
@@ -132,54 +142,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VPNk_hoA8m6pTy6Ar49x7TTZgd0",
-    "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkxMeENIUGh3X3B3",
-    "snippet": {
-      "publishedAt": "2022-07-01T17:41:43Z",
-      "channelId": "UCXIyz409s7bNWVcM-vjfdVA",
-      "title": "toh inc. - healing",
-      "description": "we said that if our feelings ever changed we owed it to each other to say something. 💔 toh inc. - healing kinda reminds me of a dope dj poolboi lofi house tune. ✨\n\nStream & Download 'healing': https://tohinc.lnk.to/healing \n\nMusic: toh inc.\nhttps://www.instagram.com/tohinc_/\n\nDirector: Hunter Lyon \nhttps://www.instagram.com/hunterlyon/\n\nEditor: delshnjorinski\nhttps://www.instagram.com/delshnjorinski\n\nCinematographer: Andy Fronczak\nGaffer: Brandon Waddell\nKey Grip: Colin Shepard\nDay One AC: Ryan Sax\nDay Two AC: Caitlin Brown\nColorist: Jacob McKee\n\nFemale Lead: Zoe Elyse\nMale Lead: Brent Burdett\n\n///\n\n» Spotify: https://majestic.lnk.to/playlist/spotify\n» Apple Music: https://majestic.lnk.to/playlist/applemusic\n» Instagram: https://instagram.com/majesticcasual\n\nGet featured:\n» Submit your photos: https://gallery.majesticcasual.com\n» Submit your music: https://submit.majesticcasual.com\n\nSupport:\n» Check out our store: https://store.majesticcasual.com",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/LLxCHPhw_pw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/LLxCHPhw_pw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/LLxCHPhw_pw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/LLxCHPhw_pw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/LLxCHPhw_pw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Majestic Casual",
-      "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 3,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "LLxCHPhw_pw"
-      },
-      "videoOwnerChannelTitle": "Majestic Casual",
-      "videoOwnerChannelId": "UCXIyz409s7bNWVcM-vjfdVA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "ddL1N7ubaOjteSFmBq7UOraJKy4",
+    "etag": "96TCtcDJ8x24-AI4D3U5LweEI5E",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlVQOEMwQ1dwZkRN",
     "snippet": {
       "publishedAt": "2022-06-17T18:51:43Z",
@@ -215,7 +178,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 4,
+      "position": 3,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UP8C0CWpfDM"
@@ -226,7 +189,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gWEvjG9hnXPu7Xz8LtqdjlWIuuw",
+    "etag": "z1bLTz1bLBgDCJj8EtdLg96Jjbs",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnFJZ1ZMRnEzQWNz",
     "snippet": {
       "publishedAt": "2022-05-30T19:18:50Z",
@@ -262,7 +225,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 5,
+      "position": 4,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qIgVLFq3Acs"
@@ -273,7 +236,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nx3xOahQbQba73mZZG0L5cktoS4",
+    "etag": "cAwOX2P57rVjzh3nP30jiWanwUY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmN5S3F0UlJJdHJN",
     "snippet": {
       "publishedAt": "2022-05-26T18:59:16Z",
@@ -309,7 +272,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 6,
+      "position": 5,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cyKqtRRItrM"
@@ -320,7 +283,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lQCQ2HL0MpcpW7wz34u8FwlIp_o",
+    "etag": "VLk5XLJQSRZyelxa72rFaBC23xY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnhOV2ZmQjlPS2dF",
     "snippet": {
       "publishedAt": "2022-05-24T15:00:28Z",
@@ -356,7 +319,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 7,
+      "position": 6,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xNWffB9OKgE"
@@ -367,7 +330,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xDki7Q7mfDUV6JRcwLbGQgM0Ux4",
+    "etag": "TIla4734Psux7IvX91rf8X_BKRk",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm1idWtyU3FKQktn",
     "snippet": {
       "publishedAt": "2022-05-12T17:18:06Z",
@@ -398,7 +361,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 8,
+      "position": 7,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mbukrSqJBKg"
@@ -409,7 +372,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "j72NezHEdgFCYHJ3nHtnXKyTed8",
+    "etag": "RCPlbfSOq-iEvQl37CUWPVtJmaY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk9nYWRCY3pZejVR",
     "snippet": {
       "publishedAt": "2022-04-13T17:00:14Z",
@@ -445,7 +408,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 9,
+      "position": 8,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OgadBczYz5Q"
@@ -456,7 +419,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4nlXuYs2-pQfU0q9u6pEzSVFgis",
+    "etag": "t2mHtE2J_etAGOPRmtnBWw4XI9A",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlZCeDdUZWRnXzFN",
     "snippet": {
       "publishedAt": "2022-04-10T16:00:11Z",
@@ -492,7 +455,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 10,
+      "position": 9,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VBx7Tedg_1M"
@@ -503,7 +466,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iwWurXV1dEvZWQJ9xW8zfLDvYJo",
+    "etag": "CAr7LlAh9v1vGG_IMw-iSiT1ivw",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlk0RWZxaHhVSUJj",
     "snippet": {
       "publishedAt": "2022-03-27T15:00:22Z",
@@ -539,7 +502,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 11,
+      "position": 10,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Y4EfqhxUIBc"
@@ -550,7 +513,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UkGFw8YMLhs0xydDResHdRQ357s",
+    "etag": "uJO89qGuxY26m_0SZQqdjzH18bA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkJ6N0doR044TTdn",
     "snippet": {
       "publishedAt": "2022-03-25T15:51:06Z",
@@ -586,7 +549,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 12,
+      "position": 11,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Bz7GhGN8M7g"
@@ -597,7 +560,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-rANoY2Izmo8FOufAHvqls94ok0",
+    "etag": "YJfdkR6ldxcSK7DJHueglmDXY14",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk5JWjZFdGUyTVpR",
     "snippet": {
       "publishedAt": "2022-03-23T16:30:06Z",
@@ -623,7 +586,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 13,
+      "position": 12,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NIZ6Ete2MZQ"
@@ -634,7 +597,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "192NeA6WVSyGRcpMNqO-rPBCnM0",
+    "etag": "5APkvP9WCLw3tJ1iH1t3RTd2iAQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLld0WHcyTFVhbjJR",
     "snippet": {
       "publishedAt": "2022-02-21T19:04:53Z",
@@ -670,7 +633,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 14,
+      "position": 13,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WtXw2LUan2Q"
@@ -681,7 +644,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XgrX4yd7ZVkyZD5mGFZK6UZ87xs",
+    "etag": "pi_CbtdrZXvmxbtRoZBNhSwjReQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnBTQ1BkTzdZeGZj",
     "snippet": {
       "publishedAt": "2022-02-20T15:57:44Z",
@@ -717,7 +680,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 15,
+      "position": 14,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pSCPdO7Yxfc"
@@ -728,7 +691,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pyWbSfC5qtzzQf4BCaMQnUnWH7A",
+    "etag": "L3kwx7QsvlLuME7sHhZ5P4eXUmY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnlPN01QU2Rhem9n",
     "snippet": {
       "publishedAt": "2022-02-06T16:00:27Z",
@@ -764,7 +727,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 16,
+      "position": 15,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yO7MPSdazog"
@@ -775,7 +738,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eecfzcHzqGrjuTZlzLs0OC_a_vI",
+    "etag": "5AVbuhrD9kMpf6-VpWAfdDYO5Ak",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlZ5ekV3YzJfa0Fj",
     "snippet": {
       "publishedAt": "2022-01-23T15:56:27Z",
@@ -811,7 +774,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 17,
+      "position": 16,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VyzEwc2_kAc"
@@ -822,7 +785,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SJUhUEEyEFfkH0FrQtjYhvK6c3g",
+    "etag": "pnmnp2i62yL18r0dvdMekn1T6Go",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlc5d2tnUWp2dmx3",
     "snippet": {
       "publishedAt": "2021-12-18T23:00:13Z",
@@ -858,7 +821,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 18,
+      "position": 17,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "W9wkgQjvvlw"
@@ -869,7 +832,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9MjjaoU4w0_LHYfH7fWJBF9KyIw",
+    "etag": "xmj77kltQpnJxwH1apsgO0bTExg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnd6djZnVjNTdkdN",
     "snippet": {
       "publishedAt": "2021-12-15T16:53:11Z",
@@ -905,7 +868,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 19,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wzv6gV3SvGM"
@@ -916,7 +879,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_bYtlojwUdIviQpN5q3VK0iSIjE",
+    "etag": "zEGqNTUboakRMx59xNe0QpGjeb8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnJUUDlxa1lzTy1n",
     "snippet": {
       "publishedAt": "2021-12-05T15:55:07Z",
@@ -952,7 +915,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 20,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rTP9qkYsO-g"
@@ -963,7 +926,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vQrFxO7lA0ib7BqxxTNxfhTEqns",
+    "etag": "Z3_rNckIx3XhXcdL5kJD5tUrIwY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjd4LW5SbHozc2h3",
     "snippet": {
       "publishedAt": "2021-12-01T20:18:27Z",
@@ -999,7 +962,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 21,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7x-nRlz3shw"
@@ -1010,7 +973,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fOJBYnvO-5zrmD3juKrr5UiZT4w",
+    "etag": "ZbTFdK_13cj6Qny-5oLRqb1DtjI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkpkTnhiOFNnZC1R",
     "snippet": {
       "publishedAt": "2021-11-28T16:00:18Z",
@@ -1046,7 +1009,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 22,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JdNxb8Sgd-Q"
@@ -1057,7 +1020,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pMHUDOb8WMW9XomzFwmWEy9C7k8",
+    "etag": "EGof_8ueKgNSfViJIuT2JC7tEFg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnpGcVduUHRaVWlj",
     "snippet": {
       "publishedAt": "2021-11-23T17:54:39Z",
@@ -1093,7 +1056,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 23,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zFqWnPtZUic"
@@ -1104,7 +1067,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uSrdyOs1zNBehkiM_DlG0wUsyb0",
+    "etag": "8qc1q2vzNcLITc3OiUM2zui6MCI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlFKaThRMlhnRmRV",
     "snippet": {
       "publishedAt": "2021-11-21T16:00:15Z",
@@ -1140,7 +1103,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 24,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QJi8Q2XgFdU"
@@ -1151,7 +1114,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "g3RF7a_kAC4Sp6FBSIKFEG1w-48",
+    "etag": "bNVnUsqlPCTnZhiJ_ypox0dWo6M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjBHVklYQmxCOGFv",
     "snippet": {
       "publishedAt": "2021-11-20T21:09:02Z",
@@ -1187,7 +1150,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 25,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0GVIXBlB8ao"
@@ -1198,7 +1161,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "v8McC0-jNjf_b5-kMVpxVhaM2_o",
+    "etag": "Ma9nbFZIObqfdVNg1yOM1X_JOvo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlhzY0pkNGo3Skg4",
     "snippet": {
       "publishedAt": "2021-11-19T20:38:57Z",
@@ -1234,7 +1197,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 26,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XscJd4j7JH8"
@@ -1245,7 +1208,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PuWjGajZZfLSbOu-OLhZaXYcCMw",
+    "etag": "M0dyzSuceXM-Zp_BFyQDGS9tILY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlhTWTdPb2FYa3Nz",
     "snippet": {
       "publishedAt": "2021-11-15T16:40:33Z",
@@ -1281,7 +1244,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 27,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XSY7OoaXkss"
@@ -1292,7 +1255,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nQP-AXHZunnXVVkTc3Pif9TJebY",
+    "etag": "p08b5h15iYoFnDprV5fpe8NJKPE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLl9TQ0lTMHdwNlBV",
     "snippet": {
       "publishedAt": "2021-11-14T15:56:11Z",
@@ -1328,7 +1291,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 28,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_SCIS0wp6PU"
@@ -1339,7 +1302,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bnQAHaCPUgRABLjZayFH7igcH2Y",
+    "etag": "xE1HIJG_xYT3Kah5LFytKYiasv8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjhwSWxqRlZRQlpn",
     "snippet": {
       "publishedAt": "2021-11-11T19:27:46Z",
@@ -1375,7 +1338,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 29,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8pIljFVQBZg"
@@ -1386,7 +1349,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3Ys04g4NbxMMR7lhgiUNvmBgpUA",
+    "etag": "RyKjLEqTTW5vUL9Pi8k2IXciRp0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmtLOHlZT0ZEbEhz",
     "snippet": {
       "publishedAt": "2021-11-10T16:24:55Z",
@@ -1422,7 +1385,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 30,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kK8yYOFDlHs"
@@ -1433,7 +1396,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BewWaWjNhCmghuvlMymn2eegQPg",
+    "etag": "-QYu-wBAEsebiCcGj4odkj-7854",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLncyLUxyOTRVcVhr",
     "snippet": {
       "publishedAt": "2021-11-07T17:00:41Z",
@@ -1469,7 +1432,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 31,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "w2-Lr94UqXk"
@@ -1480,7 +1443,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Uj3JibfXe7iowfCUj1nNyr5fMPk",
+    "etag": "5W5qIOPEKUc4mybaE26YGZIST3c",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjd1anAzVU52X05r",
     "snippet": {
       "publishedAt": "2021-11-04T16:30:04Z",
@@ -1511,7 +1474,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 32,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7ujp3UNv_Nk"
@@ -1522,7 +1485,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "40-tafiXV_C7M1oGRQPKcVdngNU",
+    "etag": "-xWuhnG--P5ucK5gwOiyzGHWsQo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmVNV1RlVzA1em5F",
     "snippet": {
       "publishedAt": "2021-11-03T14:19:47Z",
@@ -1558,7 +1521,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 33,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eMWTeW05znE"
@@ -1569,7 +1532,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cRirpFUAIDGrgneqhAx4lRSBgjo",
+    "etag": "cS5aLqOvLS4DuySbie74t0LImbA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmNZVjBCZnBlMU1z",
     "snippet": {
       "publishedAt": "2021-10-31T16:47:53Z",
@@ -1605,7 +1568,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 34,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cYV0Bfpe1Ms"
@@ -1616,7 +1579,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U8wdcPu4XyFvGPQJAdeCIuF7INY",
+    "etag": "n2gs0mw-LBwur88XIv2t9rvDcxA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmI2cFZYbzFEQnk4",
     "snippet": {
       "publishedAt": "2021-10-24T14:54:21Z",
@@ -1652,7 +1615,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 35,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "b6pVXo1DBy8"
@@ -1663,7 +1626,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cIbSJz7NP7AkFhXlA6ZSxopSHlU",
+    "etag": "iTB7L46X8BUxL_4zQBl5AJNEgMU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnlhRHJZMnd4Vm4w",
     "snippet": {
       "publishedAt": "2021-10-07T15:18:29Z",
@@ -1699,7 +1662,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 36,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yaDrY2wxVn0"
@@ -1710,7 +1673,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h7lyvkIq0IDNTdDpdUAE5eQkR5Q",
+    "etag": "XcokyHy5XLRSArUA_6l572PXhBY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi1tSDB0LTNOdVNr",
     "snippet": {
       "publishedAt": "2021-10-06T14:26:08Z",
@@ -1746,7 +1709,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 37,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-mH0t-3NuSk"
@@ -1757,7 +1720,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XavKjrciAPhfpPKW-a3OwCxQc-A",
+    "etag": "uKl8P_ZOSr_FMQWvfD2fjl6oF9M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlNjWndjS3NTWldn",
     "snippet": {
       "publishedAt": "2021-10-04T19:53:30Z",
@@ -1793,7 +1756,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 38,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ScZwcKsSZWg"
@@ -1804,7 +1767,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WvJd2zO6ne7ucJkscsVrKr_s33I",
+    "etag": "suzmLFL9SbRRUyxiyYNpoCvWbHc",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmppejBHZ3VqZEZj",
     "snippet": {
       "publishedAt": "2021-08-22T14:41:28Z",
@@ -1840,7 +1803,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 39,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jiz0GgujdFc"
@@ -1851,7 +1814,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UKXPUUw9HraaFACw_68TQq5aqS8",
+    "etag": "lFHhFffuHhFb7M_SLiaPmBeXUDc",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmRkTGlZVGFBSG5v",
     "snippet": {
       "publishedAt": "2021-08-16T16:18:06Z",
@@ -1882,7 +1845,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 40,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ddLiYTaAHno"
@@ -1893,7 +1856,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CsivrF6oSSn56aGzh0VxMjrqJQ8",
+    "etag": "2nO1KCb_SMJV7-fJkTOgeBuAU_Y",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlZvZlVCWVhoeGxV",
     "snippet": {
       "publishedAt": "2021-07-27T15:44:57Z",
@@ -1929,7 +1892,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 41,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VofUBYXhxlU"
@@ -1940,7 +1903,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1lPckm9lHZeTrrqWVtOFwqB8ZWI",
+    "etag": "hMkUrOFI46Rg_vXErjz6vkxqqis",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnYtekFDMzktVU1j",
     "snippet": {
       "publishedAt": "2021-07-20T16:33:34Z",
@@ -1976,7 +1939,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 42,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v-zAC39-UMc"
@@ -1987,7 +1950,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XaCQyCH1G-nI5zRusKm5F7sbd98",
+    "etag": "m7RGeJj4D_fh9zbitE_P8zKz1Y4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlNMUE1GZ0oyV0Rz",
     "snippet": {
       "publishedAt": "2021-07-16T05:46:27Z",
@@ -2023,7 +1986,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 43,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SLPMFgJ2WDs"
@@ -2034,7 +1997,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dZzX0Rom9JnSldUtAO8HidQBTB8",
+    "etag": "oKNAE7F9_0H-YNnApSDiFDttU5E",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnVkY1RySVV0LVVF",
     "snippet": {
       "publishedAt": "2021-07-16T05:39:53Z",
@@ -2070,7 +2033,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 44,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "udcTrIUt-UE"
@@ -2081,7 +2044,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KABr2SDhFyQ9qloGukHOXCWArxg",
+    "etag": "11Kxz5kMeXXhivSuA3qKjWtj9SI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkdSM0xsUzBja21R",
     "snippet": {
       "publishedAt": "2021-07-01T16:18:33Z",
@@ -2117,7 +2080,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 45,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GR3LlS0ckmQ"
@@ -2128,7 +2091,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mYuHsXtn3m-BHlqutAYPR6mkYUc",
+    "etag": "B153GaX9R9fXaBXQ0fYg3EFuCq8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjd4ZTVfZG1QYzRN",
     "snippet": {
       "publishedAt": "2021-06-25T14:54:38Z",
@@ -2164,7 +2127,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 46,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7xe5_dmPc4M"
@@ -2175,7 +2138,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ulDivtljB_aOv_YeTS0Jhi3--iY",
+    "etag": "tHDRAqit1BAeo6whjzbaol69_EY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLklBbU5WLXZtS0lN",
     "snippet": {
       "publishedAt": "2021-06-14T13:24:23Z",
@@ -2206,7 +2169,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 47,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IAmNV-vmKIM"
@@ -2217,7 +2180,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vokf3ThBHf3VbGbR7CoUE3SASOY",
+    "etag": "gTZRacVA42KwkpTxhi2RWDabeRI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk40X2N3bHE3Rm9n",
     "snippet": {
       "publishedAt": "2021-06-09T07:14:19Z",
@@ -2253,7 +2216,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 48,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N4_cwlq7Fog"
@@ -2264,7 +2227,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VMNGSneKKXXKHLNb5iELILnLvAc",
+    "etag": "WIdiJ0rMDAu4TtO4qQice9BAnhM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjlEcU1aZkFDU0pr",
     "snippet": {
       "publishedAt": "2021-06-08T15:01:59Z",
@@ -2295,7 +2258,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 49,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9DqMZfACSJk"
@@ -2306,7 +2269,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "b_L9vOTyr0p9GI525apnYjO3M54",
+    "etag": "xE9mPvuObbncms6weYbYeb0yLuI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjN2NzRWVnZjNGp3",
     "snippet": {
       "publishedAt": "2021-05-27T20:14:06Z",
@@ -2342,7 +2305,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 50,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3v74VVvc4jw"
@@ -2353,7 +2316,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9O_ZxSMGxx1R0zOjpqHErqwnSrU",
+    "etag": "QMGhuoTfllKUotoIfn50lbjAoJg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjUxcXBNQ3lhcTlF",
     "snippet": {
       "publishedAt": "2021-05-26T15:21:33Z",
@@ -2389,7 +2352,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 51,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "51qpMCyaq9E"
@@ -2400,7 +2363,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PDStAq7sxKSznYJHF8KU8pNL0P0",
+    "etag": "dUY9eIwdMvSvAzgMxJFXauNcZuo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkR1TjhnNFZTQ0NF",
     "snippet": {
       "publishedAt": "2021-05-19T22:33:59Z",
@@ -2431,7 +2394,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 52,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DuN8g4VSCCE"
@@ -2442,7 +2405,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fvWYJfa1ZfE0D9SuKtiye-lYV0k",
+    "etag": "-GV_exedL3othAUv1x7fzIXyEp4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk1vdUlyZjlnS3NJ",
     "snippet": {
       "publishedAt": "2021-05-17T22:03:00Z",
@@ -2478,7 +2441,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 53,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MouIrf9gKsI"
@@ -2489,7 +2452,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Q0ZtSz-VbfggWD9wQ7oBBWj5c1w",
+    "etag": "jbbU2kTQHAPNtH1j4WThwOQVc6Q",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlNNU08wNmJCRkZz",
     "snippet": {
       "publishedAt": "2021-05-17T17:59:24Z",
@@ -2525,7 +2488,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 54,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SMSO06bBFFs"
@@ -2536,7 +2499,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "meV85u8XU_EILXjdCMMMhMphRjg",
+    "etag": "bYkdI2fqfbH2LvbH4nw_wc4dpbo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmVoNGJRZ19YTF9Z",
     "snippet": {
       "publishedAt": "2021-05-16T18:51:02Z",
@@ -2567,7 +2530,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 55,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eh4bQg_XL_Y"
@@ -2578,7 +2541,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xDxS-gOhA9LP7F2e22vg4mm0WuQ",
+    "etag": "47_NCQKFr0cN2i1U03XugtM2p-c",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmY2a3JSSXowOXRJ",
     "snippet": {
       "publishedAt": "2021-05-16T06:55:35Z",
@@ -2614,7 +2577,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 56,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f6krRIz09tI"
@@ -2625,7 +2588,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KXQaZv8n7pIt_BTJfUAyhwT3Z1A",
+    "etag": "x4FtfEqW043D8JqKTkmeNlS1K-k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlhjcGRPeDFBNzlJ",
     "snippet": {
       "publishedAt": "2021-05-15T20:03:48Z",
@@ -2661,7 +2624,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 57,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XcpdOx1A79I"
@@ -2672,7 +2635,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XLrmRzW3KS8LylJIhu8GUY7JFvs",
+    "etag": "nXYk2ctLlrKMQdp-yYqXPSdwwoE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLndLYXowNlhsRU9J",
     "snippet": {
       "publishedAt": "2021-05-14T14:51:00Z",
@@ -2703,7 +2666,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 58,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wKaz06XlEOI"
@@ -2714,7 +2677,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "300ZDAFaS8Ty8ZgMBlUSWfVDUbw",
+    "etag": "dULUXY2v-c5hMH3S6_gaJFnF6xU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkxVdm5SM1RySWlF",
     "snippet": {
       "publishedAt": "2021-05-12T19:34:02Z",
@@ -2750,7 +2713,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 59,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LUvnR3TrIiE"
@@ -2761,7 +2724,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "97ItBwP9_LroYCpkpztfuKw_H10",
+    "etag": "8VnGsbc9AuocVX1vHwDRwXvm5RA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnd2eHdtdVJMVnYw",
     "snippet": {
       "publishedAt": "2021-05-10T20:13:28Z",
@@ -2797,7 +2760,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 60,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wvxwmuRLVv0"
@@ -2808,7 +2771,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Cmi_oGbm2CQC3rMskPunEwQ8KcI",
+    "etag": "cjU0uO9iEzgZwnWICFIS8ctZNm0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlFoVUE5ZWtWbldz",
     "snippet": {
       "publishedAt": "2021-05-08T21:26:54Z",
@@ -2844,7 +2807,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 61,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QhUA9ekVnWs"
@@ -2855,7 +2818,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "C9OfRgXNMUVvkWsX30r9eW_JRwk",
+    "etag": "_8J_TdUk4YXXv03hw5mSCstOzR8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm1CM0IzNzdJY2NF",
     "snippet": {
       "publishedAt": "2021-05-07T15:31:18Z",
@@ -2886,7 +2849,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 62,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mB3B377IccE"
@@ -2897,7 +2860,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "DO6U_cVlvbl66DqWVPsqzUsmffU",
+    "etag": "usQT5-sMHxI2IdDnUY6XuL4PtO0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkdIUlVERkZxQ01Z",
     "snippet": {
       "publishedAt": "2021-05-07T08:28:28Z",
@@ -2933,7 +2896,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 63,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GHRUDFFqCMY"
@@ -2944,7 +2907,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QOBuNd38YQjLCOz9VJjCbIDiC_I",
+    "etag": "dr8bp71-E-Di-QgDX3z4XafF4q8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm1GUUxseTNMM0Vz",
     "snippet": {
       "publishedAt": "2021-05-06T19:11:38Z",
@@ -2980,7 +2943,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 64,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mFQLly3L3Es"
@@ -2991,7 +2954,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eHxaA--pOuiAExmh-gXukOuCrYI",
+    "etag": "fLH-0Mld48wPdqIufetty0fohSs",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlBnYkxJTEtWVUpj",
     "snippet": {
       "publishedAt": "2021-05-05T18:45:22Z",
@@ -3027,7 +2990,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 65,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PgbLILKVUJc"
@@ -3038,7 +3001,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1KbnPUgc7n_Gsi1fhadtUenqYk0",
+    "etag": "2a6JKU75M8OjExtUWc873KI_H_M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnhEbE12cHE2YWww",
     "snippet": {
       "publishedAt": "2021-05-04T18:37:51Z",
@@ -3074,7 +3037,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 66,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xDlMvpq6al0"
@@ -3085,7 +3048,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "liG6LfUHn0yBULVHhcyHloPy94g",
+    "etag": "dfXxSe0la-V6YuVl4Mf4MzcZ_RU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkNTSjF6Q0NHVW53",
     "snippet": {
       "publishedAt": "2021-04-30T15:01:19Z",
@@ -3121,7 +3084,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 67,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CSJ1zCCGUnw"
@@ -3132,7 +3095,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XgRYbFog-yO_HaIynA6N18wqc2k",
+    "etag": "BKfKAJE6rKAacaSygANYIR5QkG0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkN1LU1ja1p5VXBJ",
     "snippet": {
       "publishedAt": "2021-04-29T17:16:28Z",
@@ -3168,7 +3131,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 68,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Cu-MckZyUpI"
@@ -3179,7 +3142,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "G0eSw9YTlWpr0VoyUaJLVQVW89U",
+    "etag": "NI_lQ5VAYOEl4FGmefkge8f0JgA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlBfZnRURnViM0hJ",
     "snippet": {
       "publishedAt": "2021-04-27T15:12:00Z",
@@ -3215,7 +3178,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 69,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "P_ftTFub3HI"
@@ -3226,7 +3189,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xh78kKgvCE_L9zlqO9_iLowZzGg",
+    "etag": "BgPm3IuIZCslmtB9KhNue3jBqtg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLl9yMlBuZmF2RWow",
     "snippet": {
       "publishedAt": "2021-04-22T15:46:58Z",
@@ -3262,7 +3225,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 70,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_r2PnfavEj0"
@@ -3273,7 +3236,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RTYGdDIyMXoJDDG3GBqUHg8Xi8c",
+    "etag": "usybiyGO213NgX6DZYUuS__1b5w",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnR6Vi1GQmdBXzNF",
     "snippet": {
       "publishedAt": "2021-04-19T15:15:11Z",
@@ -3309,7 +3272,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 71,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tzV-FBgA_3E"
@@ -3320,7 +3283,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XPrdxXGCDzRfddPZ9HtZOXHlWwU",
+    "etag": "A8hLMZEXt24OWKS72k6QVpVXt_I",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnhndkJIRk04a0o4",
     "snippet": {
       "publishedAt": "2021-04-14T15:13:16Z",
@@ -3356,7 +3319,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 72,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xgvBHFM8kJ8"
@@ -3367,7 +3330,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9aLh90nMvvTg-2rUwAbDkdpjFfU",
+    "etag": "KbaR2ZOoOKFE7yZt3TmHC4iP5dI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk8xdWtGSXo3anhN",
     "snippet": {
       "publishedAt": "2021-04-13T15:14:10Z",
@@ -3403,7 +3366,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 73,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O1ukFIz7jxM"
@@ -3414,7 +3377,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-RKIkefHvl5-Q7S6xnlJ5CkUU-8",
+    "etag": "JHEtKA425VkDGfpHlHOEODI43YY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnAxOEc1eVRRVzlv",
     "snippet": {
       "publishedAt": "2021-04-12T14:06:54Z",
@@ -3450,7 +3413,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 74,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "p18G5yTQW9o"
@@ -3461,7 +3424,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VWZuJXNBTZ-XQNVQll9jFUHMiJ8",
+    "etag": "MrWA5KO9bAIiVnHEA9cQ5SXHm1Y",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlBMUkQ1UFdXWHlR",
     "snippet": {
       "publishedAt": "2021-04-09T16:06:03Z",
@@ -3497,7 +3460,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 75,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PLRD5PWWXyQ"
@@ -3508,7 +3471,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "b70aPO7ABQwnZ6hQyMc5A5ZWyEo",
+    "etag": "LBpEyOknJ1BRAGtxO3dzbIYc4Yw",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlFHMXFWMTlhem1F",
     "snippet": {
       "publishedAt": "2021-04-08T15:18:33Z",
@@ -3544,7 +3507,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 76,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QG1qV19azmE"
@@ -3555,7 +3518,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Y2IHhZUYRYNfO9XZ_jXFKbZA5yw",
+    "etag": "_43C2RJLEODZbUIalkF78IGs-Rg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLklXU3oteXlFUjVB",
     "snippet": {
       "publishedAt": "2021-04-07T15:32:48Z",
@@ -3591,7 +3554,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 77,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IWSz-yyER5A"
@@ -3602,7 +3565,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mHvgY_YT_V7GLQZrY5T7ttKFGNM",
+    "etag": "11_89AwUNikFzawjMHNu27T46m0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm5fVlhfb1JZcnpB",
     "snippet": {
       "publishedAt": "2021-04-06T15:24:18Z",
@@ -3638,7 +3601,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 78,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n_VX_oRYrzA"
@@ -3649,7 +3612,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XE88GoITBKIWTO-MR25cPkKtFJo",
+    "etag": "fogopjFtNnPfeePfi4II73ytEpc",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi14dFJLUkdWbGZR",
     "snippet": {
       "publishedAt": "2021-03-22T16:49:00Z",
@@ -3685,7 +3648,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 79,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-xtRKRGVlfQ"
@@ -3696,7 +3659,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rWXTUbR4z6foVbUIqc-YDSA-icw",
+    "etag": "npndhjaH2tELYXIjQgI3NTp5utY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk01c2hfVzM3ZUxv",
     "snippet": {
       "publishedAt": "2021-03-21T23:16:08Z",
@@ -3732,7 +3695,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 80,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "M5sh_W37eLo"
@@ -3743,7 +3706,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "11OUbY9ES8iM5WGAgW94sguRwSM",
+    "etag": "ApQ86ziA8Va7mkjHnRNR_hJhdtE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmJwVVpVNEswNUVF",
     "snippet": {
       "publishedAt": "2021-03-19T16:09:41Z",
@@ -3779,7 +3742,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 81,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bpUZU4K05EE"
@@ -3790,7 +3753,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CZTdNphuhwbh2P_zBXH7ktD-yQs",
+    "etag": "aBUEbf9lJpu_kplGzez99FgjVhw",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkdBNkdab0xxMlNF",
     "snippet": {
       "publishedAt": "2021-03-18T17:48:23Z",
@@ -3826,7 +3789,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 82,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GA6GZoLq2SE"
@@ -3837,7 +3800,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PE8CltLQM3Eoir4nNj8v6qTAUOM",
+    "etag": "XxZYkLSrwpB5fKR8ugJAET0Z9LI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkI1ZFdfTzdOd1Zr",
     "snippet": {
       "publishedAt": "2021-03-17T16:18:05Z",
@@ -3873,7 +3836,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 83,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B5dW_O7NwVk"
@@ -3884,7 +3847,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6Z59ydpS0zBTgBW8sWLpocvf-Lc",
+    "etag": "RbLzKlbMQ9CQLNT1qweRq39pBTc",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk5yWVBGYXhWT0pn",
     "snippet": {
       "publishedAt": "2021-03-16T21:23:08Z",
@@ -3920,7 +3883,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 84,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NrYPFaxVOJg"
@@ -3931,7 +3894,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3qgOOxz_fRWV7lJkn-3emxgfLDk",
+    "etag": "QOlAN4q0t-miFpY3QwKnxVDcbws",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjg1QXhJbFpMdU5v",
     "snippet": {
       "publishedAt": "2021-03-15T16:17:28Z",
@@ -3967,7 +3930,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 85,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "85AxIlZLuNo"
@@ -3978,7 +3941,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xg06bxcEOnXyWp4PvVe1kAeJQUs",
+    "etag": "jiGjtfX5tcxmuKjTgKiVeqzEpzo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmNiTmhJdmN0R3pr",
     "snippet": {
       "publishedAt": "2021-03-14T22:02:01Z",
@@ -4014,7 +3977,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 86,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cbNhIvctGzk"
@@ -4025,7 +3988,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uCi-oCqfdVxEJh6oxJNmqyf0clQ",
+    "etag": "d1cXGqg7BOqeV-Pbk7_dTqFtUso",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnU5RzZCVzVfQ2JV",
     "snippet": {
       "publishedAt": "2021-03-11T17:14:51Z",
@@ -4061,7 +4024,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 87,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u9G6BW5_CbU"
@@ -4072,7 +4035,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CW6PBVV9MWYpFwpF5YiCiLwbGTU",
+    "etag": "i6jk7t430RnqjXxUCJZHkAzKnPs",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjNLQmhXdlVoeENr",
     "snippet": {
       "publishedAt": "2021-03-10T18:48:43Z",
@@ -4108,7 +4071,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 88,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3KBhWvUhxCk"
@@ -4119,7 +4082,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "O0et91V_ZLtEui70wjrOlu8Xrts",
+    "etag": "hOkNwCJAAnokhBSZDTJddws2SBk",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjRNS2JUNVltMnFn",
     "snippet": {
       "publishedAt": "2021-03-09T16:17:39Z",
@@ -4155,7 +4118,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 89,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4MKbT5Ym2qg"
@@ -4166,7 +4129,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1dbKmBPV3YEvpbYOJpyixRMvPEc",
+    "etag": "hO-j7eHw0SgeYKG78Dz_ezHXC0k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkNKT3ZMVkpVRVhz",
     "snippet": {
       "publishedAt": "2021-03-07T17:04:10Z",
@@ -4202,7 +4165,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 90,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CJOvLVJUEXs"
@@ -4213,7 +4176,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KwBwgnFbk61HY9RP4PpU5r3aCAc",
+    "etag": "F5CiD_RcUUvJCq05QL2zdze8HdA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmZ4LWU0OWFWSTRJ",
     "snippet": {
       "publishedAt": "2021-03-06T16:29:35Z",
@@ -4249,7 +4212,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 91,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fx-e49aVI4I"
@@ -4260,7 +4223,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "548M90tTHJ-5p8IJwhfK0wM8AJs",
+    "etag": "PJnmT_9F3uoTcPiMQ1whQKgofh8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm9QaExzbDlVNDFz",
     "snippet": {
       "publishedAt": "2021-03-05T16:44:27Z",
@@ -4296,7 +4259,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 92,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oPhLsl9U41s"
@@ -4307,7 +4270,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SclrEgK7Nunn4igkAZXzxP6Qu8k",
+    "etag": "fmmfqJIjna51pDiAxefQu9MYbN0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnNxR2hMZ0U1bkhV",
     "snippet": {
       "publishedAt": "2021-03-04T16:49:04Z",
@@ -4343,7 +4306,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 93,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sqGhLgE5nHU"
@@ -4354,7 +4317,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "F0LiTjDdB1SfOduDB6gAOtfgQFM",
+    "etag": "pd3tWZQQdrAEu1sC10-x-Xww61M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlFxQkVnRzh0eG80",
     "snippet": {
       "publishedAt": "2021-03-02T18:59:09Z",
@@ -4390,7 +4353,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 94,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QqBEgG8txo4"
@@ -4401,7 +4364,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bIDV6BrnssE4-Kto2cxG-Pg5lgI",
+    "etag": "YkVAhgMeuISbKKQr5NtiA91W4qM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnluM0JhM2NjVkhv",
     "snippet": {
       "publishedAt": "2021-03-01T21:02:44Z",
@@ -4437,7 +4400,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 95,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yn3Ba3ccVHo"
@@ -4448,7 +4411,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "r-oNQPWAagWNcdMCCbPwpGHsKk4",
+    "etag": "u-iiy6JD97Cw0YjS52PNOcCKcUA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnNYc3cySy10MURB",
     "snippet": {
       "publishedAt": "2021-02-27T17:12:23Z",
@@ -4484,7 +4447,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 96,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sXsw2K-t1DA"
@@ -4495,7 +4458,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cHFa8AQxTRwc3EiYYXAZJzpEd9k",
+    "etag": "xlawCSmHstHqcqBqGqp7aY4K2D4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnBncUNjZVZINHNn",
     "snippet": {
       "publishedAt": "2021-02-26T16:04:40Z",
@@ -4531,7 +4494,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 97,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pgqCceVH4sg"
@@ -4542,7 +4505,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "an_gjxVRvO7-EE9wvC0ZfBYEomM",
+    "etag": "DKJYabjDz3bEMoEtCIKaurTwV7Q",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkdLOUpGbi1Fak80",
     "snippet": {
       "publishedAt": "2021-02-25T16:08:48Z",
@@ -4578,7 +4541,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 98,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GK9JFn-EjO4"
@@ -4589,7 +4552,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "K0UCrqOGuEvvtuE6NRXA2nXi8zk",
+    "etag": "EWxTAWDIs6u4uoOwEpQHizOxdLg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkJfaUdlX19YbXFN",
     "snippet": {
       "publishedAt": "2021-02-24T15:57:31Z",
@@ -4625,7 +4588,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 99,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B_iGe__XmqM"
@@ -4636,7 +4599,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "louBk2MNUoqc4V33cxtlGE6CRPU",
+    "etag": "O4WMMEeCeA_-aYRPX5isnvaHqGE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk9iQklMMWVNaWc0",
     "snippet": {
       "publishedAt": "2021-02-23T18:45:04Z",
@@ -4672,7 +4635,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 100,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ObBIL1eMig4"
@@ -4683,7 +4646,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nMlcayKixv6laUFgFhOtU8_1UjI",
+    "etag": "2eEhNDQ35z5mz8OWBM-B8nKzS5k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjVzT1g5cmR1blVN",
     "snippet": {
       "publishedAt": "2021-02-23T07:24:31Z",
@@ -4719,7 +4682,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 101,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5sOX9rdunUM"
@@ -4730,7 +4693,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L0f8YFH5NBW_4P4X4GOhU5aPZo4",
+    "etag": "2f3l7jWxT2hLsOyiSpHvWDa76xk",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi0wYlBkcElvQTUw",
     "snippet": {
       "publishedAt": "2021-02-19T16:25:22Z",
@@ -4766,7 +4729,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 102,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-0bPdpIoA50"
@@ -4777,7 +4740,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZEoUTaSDA3FAVqbHkg81aFWSXvc",
+    "etag": "fT6F7SxYQp7o8JAsJIcmHSW7rWs",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkt0RXluNmFXdDJZ",
     "snippet": {
       "publishedAt": "2021-02-18T16:47:09Z",
@@ -4813,7 +4776,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 103,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KtEyn6aWt2Y"
@@ -4824,7 +4787,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bagCP2Xrl8Yr_Pj7SlknUcQK0Ro",
+    "etag": "OwkdHTbXe9jtgdCQ7B4YZTqpCos",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkVxbjdBcFFmQzlZ",
     "snippet": {
       "publishedAt": "2021-02-15T13:39:24Z",
@@ -4860,7 +4823,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 104,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Eqn7ApQfC9Y"
@@ -4871,7 +4834,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0QGOjR4EfZlHC8OJNsvphaFgFs4",
+    "etag": "QmsxySIzp7E4lyV-a2LZUl65t9k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmFWcndXSF8yaDlF",
     "snippet": {
       "publishedAt": "2021-02-12T18:37:55Z",
@@ -4907,7 +4870,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 105,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aVrwWH_2h9E"
@@ -4918,7 +4881,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-DE2zDt-Ggt2XCJ-EITijERFRpY",
+    "etag": "9FVzspa0T1I4yj74tB4YWDOk-9s",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk4wNk9ZUzhZN0dz",
     "snippet": {
       "publishedAt": "2021-02-10T18:32:16Z",
@@ -4954,7 +4917,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 106,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N06OYS8Y7Gs"
@@ -4965,7 +4928,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MjPhmwaKXeDiy6NiG81J48ULGCY",
+    "etag": "UR-Hc3TtqyUFLYTPjp_zOROgKLo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnlwRGY5Mi1laHF3",
     "snippet": {
       "publishedAt": "2021-02-09T22:28:31Z",
@@ -5001,7 +4964,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 107,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ypDf92-ehqw"
@@ -5012,7 +4975,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xKbBP6AcbJAX75CpOgginTVU9zE",
+    "etag": "EqUrMBByz5cFiYS5504LMI4ooKU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkdsb3l2VXpVN2cw",
     "snippet": {
       "publishedAt": "2021-02-08T16:27:35Z",
@@ -5048,7 +5011,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 108,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GloyvUzU7g0"
@@ -5059,7 +5022,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5-oefJ_FNPaoQKz9k9HvdcKWq2E",
+    "etag": "1bnX_upLM9DU27mNR_Alxlx6OSY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm5kb0c4aXJxbUxj",
     "snippet": {
       "publishedAt": "2021-02-07T18:18:37Z",
@@ -5095,7 +5058,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 109,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ndoG8irqmLc"
@@ -5106,7 +5069,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hpW3ANb5UXS_X_IDmG8DdkyvXiQ",
+    "etag": "il53awDnHBssGWB50Z9tOQ8iI-k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkY5M1R5eFFfVmZr",
     "snippet": {
       "publishedAt": "2021-02-05T14:57:26Z",
@@ -5142,7 +5105,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 110,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F93TyxQ_Vfk"
@@ -5153,7 +5116,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "c0eS_Wn1kIxnWriXuFHzbT4j0r0",
+    "etag": "XvqwRmN_DC86guupW1cD3IkEmaU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkd4OXZEcWpIRzlJ",
     "snippet": {
       "publishedAt": "2021-02-04T14:43:15Z",
@@ -5189,7 +5152,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 111,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Gx9vDqjHG9I"
@@ -5200,7 +5163,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JtqWGXkUBcwzwh9sNCBcshSxjDk",
+    "etag": "UbjDpJKZ3RXGtn1OtfritGn1g9I",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjhocG5HQm5rUmlN",
     "snippet": {
       "publishedAt": "2021-02-03T15:16:18Z",
@@ -5236,7 +5199,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 112,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8hpnGBnkRiM"
@@ -5247,7 +5210,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XmeRB9oYhfLI160kpcLrM0nhOio",
+    "etag": "oFbaPfYKueQVO5aY1QCVnnkz8L8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnhRVUpDUHB1OWU0",
     "snippet": {
       "publishedAt": "2021-02-02T16:54:37Z",
@@ -5283,7 +5246,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 113,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xQUJCPpu9e4"
@@ -5294,7 +5257,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lz9uW7BUKskg9MSLSdwF61hNZ1c",
+    "etag": "Y4VEIvWQWyxzuRZ25Knyb-_6M70",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlI2RFcxZEdHZXlz",
     "snippet": {
       "publishedAt": "2021-02-01T11:59:15Z",
@@ -5330,7 +5293,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 114,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "R6DW1dGGeys"
@@ -5341,7 +5304,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2tt-waIpjNdgw5w4zFO7CRDRGxI",
+    "etag": "TlBLZfDvQhb7e4oQmxDwloDntZo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlZveUlseTNXUXlj",
     "snippet": {
       "publishedAt": "2021-01-31T20:01:00Z",
@@ -5377,7 +5340,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 115,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VoyIly3WQyc"
@@ -5388,7 +5351,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5nFtsgRSIUilyKbQKaE5ykn7x_4",
+    "etag": "C8YQzAkk_0XNs5rviRVqcrj6y2w",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk9WTWRGVDItSlhn",
     "snippet": {
       "publishedAt": "2021-01-29T14:47:28Z",
@@ -5424,7 +5387,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 116,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OVMdFT2-JXg"
@@ -5435,7 +5398,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XBsnpcdQ3jG0Fan03uotJOhc0bU",
+    "etag": "l-_yQ5M-PtVCECCA-gBrrsM2wcU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLllYcllxNloyWFNr",
     "snippet": {
       "publishedAt": "2021-01-28T14:51:04Z",
@@ -5466,7 +5429,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 117,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YXrYq6Z2XSk"
@@ -5477,7 +5440,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TUhyukwOwvCqsvWiVpsYScAhMvY",
+    "etag": "uHI_Bu__7DVUvhblRQpNRU9KZ-E",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkt1SXQ5blFhM0V3",
     "snippet": {
       "publishedAt": "2021-01-20T15:07:17Z",
@@ -5513,7 +5476,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 118,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KuIt9nQa3Ew"
@@ -5524,7 +5487,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FOYno9-a5reoX1RmApL_7qxZrjc",
+    "etag": "oElsLhqPUNNkzFcA0F7t_K_OD2M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkIxeXhLNzUyaDhr",
     "snippet": {
       "publishedAt": "2021-01-17T16:36:56Z",
@@ -5560,7 +5523,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 119,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B1yxK752h8k"
@@ -5571,7 +5534,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0o1Bh5bCoO5nANCocch9B_bPHiM",
+    "etag": "3jlYts26zqMuJeDEMOxnV5aFq-4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk1NYXgtY0RxbFlj",
     "snippet": {
       "publishedAt": "2021-01-14T14:01:11Z",
@@ -5607,7 +5570,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 120,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MMax-cDqlYc"
@@ -5618,7 +5581,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hAMQ9MT1jc1vHvK9tL3S_AwS4GI",
+    "etag": "QiN5e7Ata9wOXY3aEFZteDCn-GY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnYwVVFGeXpVLXVn",
     "snippet": {
       "publishedAt": "2021-01-13T11:59:34Z",
@@ -5654,7 +5617,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 121,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v0UQFyzU-ug"
@@ -5665,7 +5628,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PvBDUQgLMQnjutp9cB66AeHCYNA",
+    "etag": "5StlDwS8_gACxMlGINq9O8pWTY8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkstV1ZQTWhYWDFv",
     "snippet": {
       "publishedAt": "2021-01-05T17:00:07Z",
@@ -5701,7 +5664,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 122,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "K-WVPMhXX1o"
@@ -5712,7 +5675,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VUHCw9tNFI5GMVFA6IBrtd0SCFI",
+    "etag": "UsZ1U8ZjZoKpV4kcZO31vGIuQjY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm5SYjJGdWk5bkE4",
     "snippet": {
       "publishedAt": "2021-01-03T17:00:15Z",
@@ -5748,7 +5711,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 123,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nRb2Fui9nA8"
@@ -5759,7 +5722,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2caPoqVyDI6nnnsI9HsEEFuZnVk",
+    "etag": "7EI1kIq4Zyd4S3KNnvUfa6nczio",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkRUZVJGOERRYW9V",
     "snippet": {
       "publishedAt": "2020-12-31T17:00:04Z",
@@ -5795,7 +5758,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 124,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DTeRF8DQaoU"
@@ -5806,7 +5769,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QLkvIWtGWV-ji1qbew3twmr0mgA",
+    "etag": "_Syc6_r56gn_Ig7d37N0E24TUos",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmJLTkVvb19OeFJB",
     "snippet": {
       "publishedAt": "2020-12-27T17:00:10Z",
@@ -5842,7 +5805,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 125,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bKNEoo_NxRA"
@@ -5853,7 +5816,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6xdyS3IB3CFd5sQL98eHGPuqfvA",
+    "etag": "tsyLXumoP3qbYRpH-u_0yU3Ki2Y",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmFGRGM1ZTNPRnlF",
     "snippet": {
       "publishedAt": "2020-12-26T17:00:01Z",
@@ -5889,7 +5852,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 126,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aFDc5e3OFyE"
@@ -5900,7 +5863,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OZw2-0MGT7tQPgqXmqSmmyPT0co",
+    "etag": "gz0iIQRoAhs0D7IM1aehOMz4QZY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlJXYVpUSGNjZ013",
     "snippet": {
       "publishedAt": "2020-12-25T17:00:10Z",
@@ -5936,7 +5899,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 127,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RWaZTHccgMw"
@@ -5947,7 +5910,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gq3KH0QVa_REbXeqLi3Pg3jFQRo",
+    "etag": "HRKZ7HY_6THDDY0T1lntz9pSibI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmxVbkcwa0JwWGkw",
     "snippet": {
       "publishedAt": "2020-12-24T17:00:17Z",
@@ -5983,7 +5946,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 128,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lUnG0kBpXi0"
@@ -5994,7 +5957,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "29CO04rHdQd7CvWjVldTMZkPUZs",
+    "etag": "h1nhOs74yhx-Z-xyF4kkZN7aRKY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLndpSUhYMkRIcnJV",
     "snippet": {
       "publishedAt": "2020-12-23T17:00:21Z",
@@ -6030,7 +5993,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 129,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wiIHX2DHrrU"
@@ -6041,7 +6004,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Be5cjAlldkXLtRef5C_3J63B2eQ",
+    "etag": "RnXrEtE298clP9pWvlxfTtd9ja4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjJjTDlZQkQ5QjRB",
     "snippet": {
       "publishedAt": "2020-12-21T17:00:03Z",
@@ -6077,7 +6040,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 130,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2cL9YBD9B4A"
@@ -6088,7 +6051,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "T2-J-f2SP3vCglHci5gM1XogF1o",
+    "etag": "2LSPixmwDi5wmiCDFn5ChDsO7vg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlZwR3BHQ2RkbXhZ",
     "snippet": {
       "publishedAt": "2020-12-20T17:00:25Z",
@@ -6124,7 +6087,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 131,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VpGpGCddmxY"
@@ -6135,7 +6098,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qeSLwsaF3jMCBlvygklP_Ro0RIc",
+    "etag": "EXdltxvGbCOOOD56EaMSZ2-P-8o",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkI4blBlSER6RVlN",
     "snippet": {
       "publishedAt": "2020-12-19T15:47:55Z",
@@ -6171,7 +6134,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 132,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B8nPeHDzEYM"
@@ -6182,7 +6145,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hfYA3tFcpEL3nTgCD9dGt0Vj-kk",
+    "etag": "o5qTBR9-Ug5xY5oND2sjaQbwIGo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmFyNllPdEM3NlM4",
     "snippet": {
       "publishedAt": "2020-12-17T12:49:11Z",
@@ -6218,7 +6181,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 133,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ar6YOtC76S8"
@@ -6229,7 +6192,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vWkaPXILUbnH1CDw4xdb_rPJ0uQ",
+    "etag": "DJsSugYR0EkTw3HXpiqiVIksEuo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlN6c2V3NzI3ZFlR",
     "snippet": {
       "publishedAt": "2020-12-16T12:34:07Z",
@@ -6265,7 +6228,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 134,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Szsew727dYQ"
@@ -6276,7 +6239,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bh1hG4xuxw4S85kVgujCe14NAPE",
+    "etag": "rVj6d8pp1VxROdlZVDxIe8dRiA4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnRtMjZ1d3hBSGFr",
     "snippet": {
       "publishedAt": "2020-12-15T13:53:40Z",
@@ -6312,7 +6275,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 135,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tm26uwxAHak"
@@ -6323,7 +6286,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IPS7ZEghLrfQ9_q7X4gzRKRmCTI",
+    "etag": "5-sH8_-tUlndpW_-GpDyRknKm3w",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLllTTWRXb0lEcERr",
     "snippet": {
       "publishedAt": "2020-12-14T19:44:54Z",
@@ -6359,7 +6322,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 136,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YSMdWoIDpDk"
@@ -6370,7 +6333,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "C43KRLICL_YEYDfwAmnlkLb5pkk",
+    "etag": "_n1GV81O8GyAxf_iaFwDGGrFvKY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLl9McUlRU3ZVZTc0",
     "snippet": {
       "publishedAt": "2020-12-13T18:31:16Z",
@@ -6406,7 +6369,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 137,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_LqIQSvUe74"
@@ -6417,7 +6380,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "26WQTN9ccNwpW3sFi2-yjBrzbhA",
+    "etag": "IWQs0Q8k-PE4xKoBAnXmxmxoukg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi1rOVZLN0JtZDhj",
     "snippet": {
       "publishedAt": "2020-12-12T19:54:18Z",
@@ -6453,7 +6416,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 138,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-k9VK7Bmd8c"
@@ -6464,7 +6427,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "acKzVzoTCmqkQGi0WZW-kwdIhUw",
+    "etag": "J6sOkvxh-f4u787iMOZihvXB3wo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlAwZjVpM1FSQ2lj",
     "snippet": {
       "publishedAt": "2020-12-11T16:02:22Z",
@@ -6500,7 +6463,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 139,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "P0f5i3QRCic"
@@ -6511,7 +6474,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "E6Fqvv79880qKtjDUTTwUmwiIUs",
+    "etag": "_ohFqF47HnoiLd9_LY2lHZppK6k",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkJzX2cxdnpFTnJ3",
     "snippet": {
       "publishedAt": "2020-12-10T15:25:10Z",
@@ -6547,7 +6510,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 140,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Bs_g1vzENrw"
@@ -6558,7 +6521,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pGsg2EWwkMWJMKwjiRoGLVdLF-E",
+    "etag": "wgLPl_wlrtyB20b5xKsiHBYGZ_4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjhtZUtfWVlMY3JB",
     "snippet": {
       "publishedAt": "2020-12-09T20:57:17Z",
@@ -6594,7 +6557,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 141,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8meK_YYLcrA"
@@ -6605,7 +6568,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "e0Vx2T1aKybQm0WtqWiBKoh3ONc",
+    "etag": "nxL3FN5wGPPpCMQoujRDlHtNOGQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkduakRQYlBXLVQ0",
     "snippet": {
       "publishedAt": "2020-12-08T15:23:01Z",
@@ -6641,7 +6604,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 142,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GnjDPbPW-T4"
@@ -6652,7 +6615,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-z3O7Jbjs_qvfwzNGvk-909UTLg",
+    "etag": "KA66CjIca1Cx0FxaeTSbqJuJtUk",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmFlWnVEWEdRLUJN",
     "snippet": {
       "publishedAt": "2020-12-07T18:08:36Z",
@@ -6688,7 +6651,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 143,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aeZuDXGQ-BM"
@@ -6699,7 +6662,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "00Rg9lu4pE5_p8seKKoIbXZuC3o",
+    "etag": "dOpYea2YU_A3GX8-gYiUAZ6Ysus",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmcyczJQZjBaRUJJ",
     "snippet": {
       "publishedAt": "2020-12-06T15:56:28Z",
@@ -6735,7 +6698,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 144,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "g2s2Pf0ZEBI"
@@ -6746,7 +6709,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XEpplI_QLb0ZeXy1V_tkwLz3hsE",
+    "etag": "XsRcv-tsbUkg9haqbpovVK3KyLo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlA1dm1FMnl0SzlV",
     "snippet": {
       "publishedAt": "2020-12-05T18:14:30Z",
@@ -6782,7 +6745,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 145,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "P5vmE2ytK9U"
@@ -6793,7 +6756,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZEYmdCQEPTZtAa0V7E1I9id2CO8",
+    "etag": "7eySAs2XCqBFou76jYsDi9KLOvI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlVKNkl3TWcwd3o4",
     "snippet": {
       "publishedAt": "2020-12-01T18:48:07Z",
@@ -6824,7 +6787,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 146,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UJ6IwMg0wz8"
@@ -6835,7 +6798,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SVYsQqfgjzQe30XYdeaiihbXU_Q",
+    "etag": "C7LoeM6zJc8m6THhGn5Fw0Cw0tk",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi1XMDhROW9SVEdr",
     "snippet": {
       "publishedAt": "2020-11-28T15:47:24Z",
@@ -6871,7 +6834,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 147,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-W08Q9oRTGk"
@@ -6882,7 +6845,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AdEGFQCo9L2h6TmSURZ_2sk0KzA",
+    "etag": "BEFr1bUAXmU_tn7Tk6lGK4_KmiA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm9acHlSYTZ4dHA4",
     "snippet": {
       "publishedAt": "2020-11-27T16:34:05Z",
@@ -6918,7 +6881,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 148,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oZpyRa6xtp8"
@@ -6929,7 +6892,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9EW19P8EHImE5nh4hmwBlPoPJfo",
+    "etag": "IMHaQBF1kYFraQH4kUmQ45QggD4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLllZN1RnN0xVX18w",
     "snippet": {
       "publishedAt": "2020-11-26T16:37:52Z",
@@ -6965,7 +6928,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 149,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YY7Tg7LU__0"
@@ -6976,7 +6939,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cA4aQr4nhMpMgl_GBOzrDqNyONo",
+    "etag": "8g1r3fC7Ksac1iYl-MtiwlYugiU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmxrOFNkSS15VEpz",
     "snippet": {
       "publishedAt": "2020-11-25T16:46:03Z",
@@ -7012,7 +6975,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 150,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lk8SdI-yTJs"
@@ -7023,7 +6986,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QG5w1tTd8u9p7YMb6zJvq5kzmLs",
+    "etag": "liCF8uXcfwooumZVU33VFG-OsAo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlllR291LWJNUmR3",
     "snippet": {
       "publishedAt": "2020-11-24T16:51:40Z",
@@ -7059,7 +7022,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 151,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YeGou-bMRdw"
@@ -7070,7 +7033,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ep_Ze9uuWPe_fCQMbS8mMsheULM",
+    "etag": "QzD9cvOj_WiEiBqrJ9XzdJId_ho",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnBmS0VBLVRYZTRR",
     "snippet": {
       "publishedAt": "2020-11-23T16:41:18Z",
@@ -7106,7 +7069,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 152,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pfKEA-TXe4Q"
@@ -7117,7 +7080,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lVWcbu0u9m_wDn11Sh48q94dZT0",
+    "etag": "htqp9q6gxxt86Kobg5KB8x_-AGM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjhkeUltX3VUZDV3",
     "snippet": {
       "publishedAt": "2020-11-22T18:44:59Z",
@@ -7153,7 +7116,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 153,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8dyIm_uTd5w"
@@ -7164,7 +7127,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "My4c9gCHkxtgtjBL-69JGgUMnuE",
+    "etag": "2Cd9ex1HNV1HkU9DDP5swZ98zS8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkZvSGQ3QUZ1REVr",
     "snippet": {
       "publishedAt": "2020-11-21T17:15:52Z",
@@ -7200,7 +7163,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 154,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FoHd7AFuDEk"
@@ -7211,7 +7174,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JRaLkNt-W6X-RWWoznxl3LFWRaA",
+    "etag": "ehYixV70ry9BLTPmGjKdtMGKSa0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnNtOTFxc1h3cjJn",
     "snippet": {
       "publishedAt": "2020-11-19T16:15:37Z",
@@ -7247,7 +7210,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 155,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sm91qsXwr2g"
@@ -7258,7 +7221,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4zyh4jQil8XzvRtTsDW0B8CXhyE",
+    "etag": "Cr_kCrWeb1uBEcS-_dzPiE6mqgU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmZXY0QwUC1kSWdB",
     "snippet": {
       "publishedAt": "2020-11-18T17:43:23Z",
@@ -7294,7 +7257,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 156,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fWcD0P-dIgA"
@@ -7305,7 +7268,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xI6VyX2W7GGlseE5qSi-mFL69go",
+    "etag": "TVl0Qn73BkwxL6SHvwv20aOXTH8",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkg0QzdzbHNmRUg4",
     "snippet": {
       "publishedAt": "2020-11-17T16:07:45Z",
@@ -7341,7 +7304,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 157,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H4C7slsfEH8"
@@ -7352,7 +7315,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X-zqBnZvgv7OWWTy3ERX8Bvh-QM",
+    "etag": "z-Wq7aPKkq8uTH-80snKu5pu3YE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLngzZlFZNkQ2TGk4",
     "snippet": {
       "publishedAt": "2020-11-16T17:20:35Z",
@@ -7388,7 +7351,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 158,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x3fQY6D6Li8"
@@ -7399,7 +7362,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qFx9v0BWpnYKxmAGIuEWGZYNDTc",
+    "etag": "7xoaeRnVvWWQ_oJMKHbJLqjr6Ec",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjU0U1p2M0RPZzdn",
     "snippet": {
       "publishedAt": "2020-11-15T17:36:38Z",
@@ -7435,7 +7398,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 159,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "54SZv3DOg7g"
@@ -7446,7 +7409,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ClZF8nGJsvM5ukgP6KgWhBg7Xr8",
+    "etag": "JLGET-3kwmz0biwqgrkn5C8Fajo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkNJUmtsOFlYVmVF",
     "snippet": {
       "publishedAt": "2020-11-14T17:30:32Z",
@@ -7482,7 +7445,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 160,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CIRkl8YXVeE"
@@ -7493,7 +7456,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dqPRId3zc5ngHFBPBFQUm1Hf694",
+    "etag": "KbfAdO016MkZmEYIWYk_9HAkqV0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLldSNVJxd285aUdv",
     "snippet": {
       "publishedAt": "2020-11-13T16:03:22Z",
@@ -7529,7 +7492,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 161,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WR5Rqwo9iGo"
@@ -7540,7 +7503,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tNx8lKezvQ74FlO5iI2vm0Cr9nE",
+    "etag": "aN_Fe2c3jVtX6IQi9xhfz9HepjM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlJaREJMLW5nMWpv",
     "snippet": {
       "publishedAt": "2020-11-12T16:06:28Z",
@@ -7576,7 +7539,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 162,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RZDBL-ng1jo"
@@ -7587,7 +7550,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Uc5ht7t_ojtQMBuj8_vBTTTjbSo",
+    "etag": "yj5JEuXm_a1-YM1-D2ssnMFYjE0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkViT0NueWZmRUFn",
     "snippet": {
       "publishedAt": "2020-11-11T15:49:47Z",
@@ -7623,7 +7586,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 163,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EbOCnyffEAg"
@@ -7634,7 +7597,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qRKIjUfelHYDYTczrwslHyzoioQ",
+    "etag": "vGfbZekTFV239Z9mN6QSOhJ7V6I",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkg3RVRrYjY4V3Fv",
     "snippet": {
       "publishedAt": "2020-11-10T16:03:19Z",
@@ -7670,7 +7633,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 164,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H7ETkb68Wqo"
@@ -7681,7 +7644,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nNLViSkOX5oFTD5wt-3gkfse-GA",
+    "etag": "bL-3XcS-UfHRg24dIh2-prJHk7c",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm04V2hhNVMxeHFF",
     "snippet": {
       "publishedAt": "2020-11-08T17:26:51Z",
@@ -7717,7 +7680,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 165,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "m8Wha5S1xqE"
@@ -7728,7 +7691,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5LIS0nsgTU9ykoZPE1rBLBTXDDM",
+    "etag": "pwee65CvgIQjMBEv1LPScaEQFPQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkZnWVVjb3N3emtN",
     "snippet": {
       "publishedAt": "2020-11-07T16:43:42Z",
@@ -7764,7 +7727,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 166,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FgYUcoswzkM"
@@ -7775,7 +7738,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Pu79eu6HWp1nuPX3PzvDQaHp6HQ",
+    "etag": "I0vGGb1y5olw0EpG9P554lSsATg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlhDX3FqTEtYYXRZ",
     "snippet": {
       "publishedAt": "2020-11-06T16:22:02Z",
@@ -7811,7 +7774,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 167,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XC_qjLKXatY"
@@ -7822,7 +7785,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xBWGLpp_X6Q1_fvv37pLV_yjSBQ",
+    "etag": "ASpLAZID5NCqmgqtA_cZCH6atds",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnFxdk16ZU9jVTlJ",
     "snippet": {
       "publishedAt": "2020-11-05T16:03:25Z",
@@ -7858,7 +7821,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 168,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qqvMzeOcU9I"
@@ -7869,7 +7832,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "DFBk2ip2bD-phmwHFxBksTysL84",
+    "etag": "DgGlM96-yNWbQwwnoOxQV7l4WHc",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkh1MklhaUZzbUVj",
     "snippet": {
       "publishedAt": "2020-10-30T17:38:16Z",
@@ -7905,7 +7868,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 169,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Hu2IaiFsmEc"
@@ -7916,7 +7879,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yVgbKIlLTg7OYY75kpKEgmgLKxQ",
+    "etag": "bsQNzjtd24qBq7kd-OlgdSXigaQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmZXcFFVWkJmM2Y0",
     "snippet": {
       "publishedAt": "2020-10-29T16:10:58Z",
@@ -7952,7 +7915,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 170,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fWpQUZBf3f4"
@@ -7963,7 +7926,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Knz7lHRlQtLtxgfksGDl9XV4S5g",
+    "etag": "YQNaqQ3MY6uQDzJy9sWN5uhkowE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnFid3lNck01ekhJ",
     "snippet": {
       "publishedAt": "2020-10-28T16:03:07Z",
@@ -7999,7 +7962,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 171,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qbwyMrM5zHI"
@@ -8010,7 +7973,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pbQsXhD-IzDsLvTsVY6qMQ-f8_A",
+    "etag": "mpQY-rRND-SFGvVJtGXwc_SrGAM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLktEdkxwRXpreTlN",
     "snippet": {
       "publishedAt": "2020-10-26T17:26:23Z",
@@ -8046,7 +8009,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 172,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KDvLpEzky9M"
@@ -8057,7 +8020,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MepLvV223n6N6iHFmLNXEQ-qUf8",
+    "etag": "MhMMptvrvBcB-pqNaX3vqYxdrL4",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnI0UngtbWhEN3JB",
     "snippet": {
       "publishedAt": "2020-10-23T22:49:11Z",
@@ -8088,7 +8051,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 173,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "r4Rx-mhD7rA"
@@ -8099,7 +8062,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XoQZtWE46twgPWHaq-L7h-h5XC0",
+    "etag": "qq9SxVhviqbjLEwU8RdyPDkr-mE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjE3ZVh3WGNuYl9z",
     "snippet": {
       "publishedAt": "2020-10-16T15:02:06Z",
@@ -8135,7 +8098,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 174,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "17eXwXcnb_s"
@@ -8146,7 +8109,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "r29QfqHgou_qKHktg3ap095uD4c",
+    "etag": "fIpzwiBXul1HJ7VhHmC_JXLXXmY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkpmbTJDU1labldv",
     "snippet": {
       "publishedAt": "2020-10-11T14:44:32Z",
@@ -8182,7 +8145,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 175,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Jfm2CSYZnWo"
@@ -8193,7 +8156,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cBYvutCTblLwaAo8YknYcpOnlgE",
+    "etag": "XKYPLhT_oUlEmxqFuJ7rz-vejog",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlVoTWpYdUFpWUhV",
     "snippet": {
       "publishedAt": "2020-10-09T16:16:02Z",
@@ -8229,7 +8192,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 176,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UhMjXuAiYHU"
@@ -8240,7 +8203,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yjeVgYBTt_Ok8xw9xNSH15YmJq0",
+    "etag": "29Gmes1eW2a0aBe5aOPUouOeKnM",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlRILWpTbFZ6SnhR",
     "snippet": {
       "publishedAt": "2020-10-06T16:23:51Z",
@@ -8276,7 +8239,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 177,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TH-jSlVzJxQ"
@@ -8287,7 +8250,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yEfQqa5NHef7TnHW-u_E5D0ooTw",
+    "etag": "0sULHgWLdEBnPmoBh2JazBXIXSI",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmx3UExfRW1sZm1v",
     "snippet": {
       "publishedAt": "2020-10-02T15:52:30Z",
@@ -8323,7 +8286,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 178,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lwPL_Emlfmo"
@@ -8334,7 +8297,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qdMl3KJ1rSXF8DTuacayjXwT40A",
+    "etag": "YpPXInTKpxaVy-ffWE93G0JQP3A",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmdaNGZRcDd4LVZB",
     "snippet": {
       "publishedAt": "2020-09-28T20:34:43Z",
@@ -8370,7 +8333,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 179,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gZ4fQp7x-VA"
@@ -8381,7 +8344,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YTLUYaBux9l-2DDNbrhAZ3yi0-Y",
+    "etag": "sgeSPQJlL9q-K7E_aivR9NQGQBo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkhrTXRhS2taUnBR",
     "snippet": {
       "publishedAt": "2020-09-26T14:36:59Z",
@@ -8417,7 +8380,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 180,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HkMtaKkZRpQ"
@@ -8428,7 +8391,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qzYykJljcoegrrpTQ95eqqIX-ZQ",
+    "etag": "MDOXUIol9onnom-IQUMVvXzAx48",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnlsYnNxTHU5cmZn",
     "snippet": {
       "publishedAt": "2020-09-25T14:24:36Z",
@@ -8464,7 +8427,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 181,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ylbsqLu9rfg"
@@ -8475,7 +8438,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "M2mSK9gTd1_dwYICysh78O1CKD8",
+    "etag": "CRokJ5susOAWiFuIVN1KKJwQbuU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk80VjBScFNneTdN",
     "snippet": {
       "publishedAt": "2020-09-24T14:39:03Z",
@@ -8511,7 +8474,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 182,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O4V0RpSgy7M"
@@ -8522,7 +8485,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zkX_JwH4X6DUmAdHWRrMVJMx-tY",
+    "etag": "O3VvBPP6sBZSzrqcNcvtFzf8Y78",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLk1Qd3FMbzdmQlg4",
     "snippet": {
       "publishedAt": "2020-09-23T15:52:27Z",
@@ -8558,7 +8521,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 183,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MPwqLo7fBX8"
@@ -8569,7 +8532,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MBHSOgOQuzn69O4_3-GtumouqaY",
+    "etag": "ROqxhx5DjSyzrp96wMpiZWctGcQ",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjRlZmhrV2FET1NB",
     "snippet": {
       "publishedAt": "2020-09-22T19:45:26Z",
@@ -8605,7 +8568,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 184,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4efhkWaDOSA"
@@ -8616,7 +8579,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uE5z9lGVT39_uhXtkg7qFFQWpZ4",
+    "etag": "bO7wrEsmTtngnhTNj7eC8xfLa-g",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlpVQWtra2xUdzg0",
     "snippet": {
       "publishedAt": "2020-09-21T16:19:05Z",
@@ -8652,7 +8615,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 185,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZUAkkklTw84"
@@ -8663,7 +8626,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "k4DILajjj7n8q47tJHcZfNWM53w",
+    "etag": "ODIuivfl1pX25ptg-UmaOH5D1RE",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLktiQnZ6MTdQZF9V",
     "snippet": {
       "publishedAt": "2020-09-20T22:21:42Z",
@@ -8699,7 +8662,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 186,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KbBvz17Pd_U"
@@ -8710,7 +8673,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iBG4c_bXF2z8-jFds0NVnHsG7-A",
+    "etag": "1FxnKxODFO-1vouWNDg_vH3ywVs",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm5nYWNfMTNLTW0w",
     "snippet": {
       "publishedAt": "2020-09-18T13:31:27Z",
@@ -8746,7 +8709,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 187,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ngac_13KMm0"
@@ -8757,7 +8720,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tDp_n-VvBGrsRtCzCEYuhHP_ceM",
+    "etag": "8lCCHileiX17x0Ee0N6s0aQ7nys",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlMzVE1YcGpVdzRr",
     "snippet": {
       "publishedAt": "2020-09-16T15:49:28Z",
@@ -8793,7 +8756,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 188,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "S3TMXpjUw4k"
@@ -8804,7 +8767,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dHUgTT34wgmxN0vDs9Q6d1NJQ-Q",
+    "etag": "WQqlLKrwTYhnHAiRnGDVJMlUhMU",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLlJSOVowWFdkM2Rn",
     "snippet": {
       "publishedAt": "2020-09-11T15:25:43Z",
@@ -8840,7 +8803,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 189,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RR9Z0XWd3dg"
@@ -8851,7 +8814,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-zAYKeWxw7TjcbxbKRZzZlCowWM",
+    "etag": "8MxJAqdpN35SZ0PPcD5xtoKzB0U",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmVTMGU2ODlJRW1r",
     "snippet": {
       "publishedAt": "2020-09-09T16:13:15Z",
@@ -8887,7 +8850,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 190,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eS0e689IEmk"
@@ -8898,7 +8861,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H7HleEtrcsB1cTeyF3xpLXnrLF4",
+    "etag": "ZPF1JkLVT-8Iy35r4gm2s2inzoY",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkt5emRBRUJ6Skd3",
     "snippet": {
       "publishedAt": "2020-09-06T22:27:19Z",
@@ -8934,7 +8897,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 191,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KyzdAEBzJGw"
@@ -8945,7 +8908,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Rp07a2uKyCuREqpaXfxg8_DC1G4",
+    "etag": "BliPp5pFKfSLO5lmzSv1SoBAOAo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm9GM0FrZG5hNlRz",
     "snippet": {
       "publishedAt": "2020-09-02T14:23:33Z",
@@ -8981,7 +8944,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 192,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oF3Akdna6Ts"
@@ -8992,7 +8955,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lTeyew2wtXEufCRhjODhsz6hGQo",
+    "etag": "6iaKmg9UvYy1Alc_QI1vpr091kA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLjN5LUxPOVZRVWFn",
     "snippet": {
       "publishedAt": "2020-09-01T15:08:17Z",
@@ -9028,7 +8991,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 193,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3y-LO9VQUag"
@@ -9039,7 +9002,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sth-VayFR2w0nzwn5j-HV8D_AGI",
+    "etag": "6lnruzLmvC-vPGGZadQJA7KAFwg",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmZLRXJlWURLdG9N",
     "snippet": {
       "publishedAt": "2020-08-28T15:32:09Z",
@@ -9075,7 +9038,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 194,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fKEreYDKtoM"
@@ -9086,7 +9049,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1ZU9_W_kJTr-fv2dNFlUhjBQHoQ",
+    "etag": "K0uILi8QmULysRrwf7wTYIalxn0",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLkJMeDFwdU1rTVBn",
     "snippet": {
       "publishedAt": "2020-08-26T17:06:12Z",
@@ -9122,7 +9085,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 195,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BLx1puMkMPg"
@@ -9133,7 +9096,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cCzXmNjSVbJGDM2VGKNI0L2Iu6I",
+    "etag": "PRN2RNyAM-bNeUkrHyBh3mxxMxo",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnEzWXhSekJuWC0w",
     "snippet": {
       "publishedAt": "2020-08-25T12:56:02Z",
@@ -9169,7 +9132,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 196,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q3YxRzBnX-0"
@@ -9180,7 +9143,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "odUOlPHbTPQjl6KEHOKjit5GGRc",
+    "etag": "dgufxVq0pPAxViFbtQUbGEnu-_M",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLmYxZ0VNajZzb29B",
     "snippet": {
       "publishedAt": "2020-08-21T22:07:22Z",
@@ -9216,7 +9179,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 197,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f1gEMj6sooA"
@@ -9227,7 +9190,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VD-bV0u0eAIXnkvE4wC8EQEVj6s",
+    "etag": "dKaajKPnawfMFyIjmEKwNC9SaAA",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLm9DTlhFVVM1NF9N",
     "snippet": {
       "publishedAt": "2020-08-21T11:52:34Z",
@@ -9263,7 +9226,7 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 198,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oCNXEUS54_M"
@@ -9274,7 +9237,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5Z36DEcJu697nIxZK0zUFovJRbQ",
+    "etag": "ujEtU0T_uqrT82uA6bwKaoSLR-w",
     "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLi05M0xGY25oX1o0",
     "snippet": {
       "publishedAt": "2020-08-20T15:07:13Z",
@@ -9310,10 +9273,57 @@
       },
       "channelTitle": "Majestic Casual",
       "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
-      "position": 199,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-93LFcnh_Z4"
+      },
+      "videoOwnerChannelTitle": "Majestic Casual",
+      "videoOwnerChannelId": "UCXIyz409s7bNWVcM-vjfdVA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Z2XB1f2m8CvjV8lJkoaYlmoIiF8",
+    "id": "VVVYSXl6NDA5czdiTldWY00tdmpmZFZBLnJwby1ZSkZzNllJ",
+    "snippet": {
+      "publishedAt": "2020-08-19T09:56:11Z",
+      "channelId": "UCXIyz409s7bNWVcM-vjfdVA",
+      "title": "Worry Club - In My Ear",
+      "description": "lovely indie vibes ♥️\n\nStream or download \"In My Ear\" here:  https://linktr.ee/WorryClub\n\nFollow Worry Club\n● Instagram: https://instagram.com/worryclub\n● Twitter: https://twitter.com/WorryClub\n\nPhoto by Denise Basta\n● https://flickr.com/people/184479089@N02/\n\nExplore Majestic Casual:\n● Spotify: https://smarturl.it/spotifymajestic\n● Apple music: https://smarturl.it/applemusicmajestic\n● Subscribe to our channel https://youtube.com/majesticcasual\n● Instagram https://instagram.com/majesticcasual\n● Facebook https://facebook.com/majesticcasual\n● Submit your photos https://gallery.majesticcasual.com\n● Check out our Store https://store.majesticcasual.com",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/rpo-YJFs6YI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/rpo-YJFs6YI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/rpo-YJFs6YI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/rpo-YJFs6YI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/rpo-YJFs6YI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Majestic Casual",
+      "playlistId": "UUXIyz409s7bNWVcM-vjfdVA",
+      "position": 199,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "rpo-YJFs6YI"
       },
       "videoOwnerChannelTitle": "Majestic Casual",
       "videoOwnerChannelId": "UCXIyz409s7bNWVcM-vjfdVA"

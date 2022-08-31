@@ -771,13 +771,27 @@ function submitUrl(){
                         if(head==="https://www.youtube.com/watch?v=")
                         {
                         console.log("URL: " + url);  
-                        var pos=url.search("v=") + 2;
+                        var stripHead=url.search("v=") + 2;
+                        var idVideo =url.substring(stripHead);
 
-                        var id =url.substring(pos);
-                        console.log(id); 
-                        
-                        window.open("./tvytube?"+ id , "_self");
-                        }
+                        var ids = idVideo.split("&"); 
+
+                        console.log(ids.length);
+
+                        if(ids.length>1)
+                          {
+                        var listId=ids[1].substring(ids[1].search("list=") + 5);
+                            idVideo=ids[0];
+                            window.open("./tvytube?"+ listId +'&'+'list');
+                            
+                            console.log(idVideo);
+                        console.log(listId);
+                        console.log(ids[2]);
+                          }
+                        else
+                        window.open("./tvytube?"+ idVideo , "_self");    
+
+                  }
                         else
                         {
                          $("#tag1").val("Invalid youtube Url");
