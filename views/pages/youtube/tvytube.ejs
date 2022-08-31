@@ -275,12 +275,14 @@ var socket = io.connect();
 var rom;
 var time;
 
-  // var room = Math.floor(Math.random() * 10000);
-  // console.log("random room"+room);
+
+
   var count=0;
   function createroom() {
 
-     // room='url2';
+      room=roomName;
+
+    
     
       socket.emit('createroom', room);
 
@@ -289,9 +291,9 @@ var time;
 
 
       $('#info').text(room +" "+ count) ;
-
                        
   }
+  document.getElementById('info').style.visibility= "hidden";
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          
 var pic = localStorage.getItem("pic");
@@ -301,13 +303,15 @@ var pic = localStorage.getItem("pic");
          var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2 
          rom=1;
+
+        
          
 
          $( document ).ready(function() {
     console.log( "ready!" );
 
-         room= url2;
-         createroom(); 
+        // room= url2;
+         if (roomName!="noRoom") createroom(); 
 
 });
 /////////////////////////////////////////////////////////////////////////////////
@@ -332,6 +336,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var roomName=(queries[2]);
      
       var id_length=video_id.length;
+      console.log("Id lenght: " + id_length);
       console.log("Id lenght: " + id_length);
        list_id=video_id;
       
@@ -463,6 +468,8 @@ playerVars={
 
             currenttime = player.getCurrentTime(); // GET THE CURRENT TIME
             socket.emit('ready', currenttime, room);
+            player.playVideo();
+            
                 
  }
 

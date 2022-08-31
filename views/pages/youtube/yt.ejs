@@ -668,7 +668,7 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       var scroll =(queries[1]); // GET THE VIDEO ID FROM THE URL
 
       check_browser(); 
-      clear_url();
+     // clear_url();
 
       console.log("FROM: " + from);
       console.log("SCROOL: " + scroll);
@@ -782,7 +782,7 @@ function submitUrl(){
                           {
                         var listId=ids[1].substring(ids[1].search("list=") + 5);
                             idVideo=ids[0];
-                            window.open("./tvytube?"+ listId +'&'+'list');
+                            window.open("./tvytube?"+ listId +'&'+'list', "_self");   
                             
                             console.log(idVideo);
                         console.log(listId);
@@ -822,7 +822,10 @@ function sendVideo(vidId){
 
 var scrollPos = ($("#conteiner").scrollTop() );
 
-window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+roomName, "_self");
+var randomRoom = Math.floor(Math.random() * 10000);
+   console.log("random room"+randomRoom);
+
+window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+randomRoom, "_self");
 console.log(vidId)
  
 }
