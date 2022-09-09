@@ -164,10 +164,27 @@ hr.ldw{
 
 </body>
 
-
+<script src="./socket.io/socket.io.js"></script>
 
 <script>
 
+
+var socket = io.connect();
+createroom()
+
+function createroom() {
+
+room='roomName';
+socket.emit('createroom', room);
+                 
+}
+
+socket.on('openPage', function(url){
+
+location.href = url;
+console.log("uurrll"+url);
+
+});
 //////////////////////////////////////////////////////////////
 
 function sendUrl(mode){
@@ -176,11 +193,12 @@ function sendUrl(mode){
          if(mode==="sl")       location.href = './radios/sl-radio?'+return_url 
          if(mode==="inter")    location.href = './radios/inter-radio?'+return_url 
        
-         if(mode==="back" && modelTv==="XXX")     location.href = './index-xxx?'+return_url 
-         if(mode==="back" && modelTv==="PG")     location.href = './index-pg?'+return_url
-         if(mode==="back" && modelTv==="PREMIUM")     location.href = './?'+return_url
+     //    if(mode==="back" && modelTv==="XXX")     location.href = './index-xxx?'+return_url 
+     //    if(mode==="back" && modelTv==="PG")     location.href = './index-pg?'+return_url
+     //    if(mode==="back" && modelTv==="PREMIUM")     location.href = './?'+return_url
 
-        
+       //  if(mode==="back")    socket.emit("open", './?'+return_url); 
+           if(mode==="back")    location.href = './?'+return_url;
 }
 //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
          

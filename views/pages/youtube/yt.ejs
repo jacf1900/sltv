@@ -640,10 +640,33 @@ p{
            
 <!-- HTML END -->
       
+
+<script src="./../socket.io/socket.io.js"></script>
+
+
 <script>
 // SCRIPT START //////////////////////////////////////////////
 
+var socket = io.connect();
+createroom()
 
+function createroom() {
+
+room='roomName';
+socket.emit('createroom', room);
+                 
+}
+
+socket.on('openPage', function(url){
+
+//location.href = url;
+
+window.open(url, "_self");
+
+console.log("uurrll"+url);
+
+});
+//////////////////////////////////////////////////////////////
 
 /////////////////////////////////////
 var apiKey="c90dea5c7207bea531ac489747938f44";        
@@ -825,8 +848,12 @@ var scrollPos = ($("#conteiner").scrollTop() );
 var randomRoom = Math.floor(Math.random() * 10000);
    console.log("random room"+randomRoom);
 
-window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+randomRoom, "_self");
-console.log(vidId)
+   var urlToSend=  "./tvytube?"+vidId+"&"+scrollPos+"&"+randomRoom;
+
+//   socket.emit("open", urlToSend);  
+  
+   window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+randomRoom, "_self");
+   console.log(vidId)
  
 }
 //////////////////////////////////////////////////////////////////////

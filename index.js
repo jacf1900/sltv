@@ -1301,7 +1301,7 @@ io.on('connection', function(socket){
     
     socket.on('createroom', function(createroom){
     socket.join(createroom);
-   // room = createroom;
+    room = createroom;
     console.log(socket.id +" joined " + createroom);
     count++;
     console.log(' users connected:' + count);
@@ -1339,7 +1339,7 @@ socket.on('status', function(status){
 
 socket.on('ready', function(currenttim, room){
  
-  //playTime=currenttim;
+  playTime=currenttim;
   console.log("READY: "+ playTime);
 
   if(currenttim!=playTime)
@@ -1366,7 +1366,9 @@ socket.on('timeReset', function( room){
 });
 
 socket.on('open', function(data){
-  io.in(room).emit('openpage', data);
+  io.in(room).emit('openPage', data);
+ 
+ //socket.broadcast.to(room).emit('openPage', data);
   console.log("DATA: "+data);
 });
 
