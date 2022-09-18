@@ -121,11 +121,35 @@ p{
          color: black;
 }
 
+#tag1{
+          display:none;  
+          position:fixed;
+          height:50px;
+          top:570px;
+          left:170px;
+          width:620px;
+          font-size:28px;
+          padding:0px 15px;
+          border: 3px solid DarkSlateGray;
+          border-radius: 12px;
+          background:#a9d8c0;
+          z-index:1000000;
 
+}
+#submit1{
+          display:none;
+          position:fixed;
+          top:570px;
+          left:830px;
+           padding:0px 15px;
+           height:50px;
+          font-size:30px;
+          background:#5ab565;
+}
 
 #userBut{
           position:fixed;
-          top:280px;
+          top:250px;
           font-size:40px;
 }
 #groupBut{
@@ -135,7 +159,12 @@ p{
 }
 #tagBut{
           position:fixed;
-          top:390px;
+          top:360px;
+          font-size:40px;
+}
+#inputBut{
+          position:fixed;
+          top:470px;
           font-size:40px;
 }
 #infoBut{
@@ -227,6 +256,7 @@ p{
           z-index:1000000;
 
 }
+
 #submit{
           display:none;
           position:fixed;
@@ -523,6 +553,8 @@ p{
     
        <input id="tagBut"    onclick="openSub('tag');"   type="button"  class="btn mainbu" value="Tag's Search" />
 
+       <input id="inputBut"  onclick="openSub('input');"        type="button"  class="btn mainbu" value="Submit Video Url" />
+
 <!-- TOPICS DIV DINAMIC -->  
       <div id="buttons"></div>
 
@@ -531,6 +563,9 @@ p{
        <input id="tag" type="text" name="query" class="sub"   />
        <input id="submit" onclick="submit();"  type="button" value="Submit" class="btn sub subbut" />
     
+       <input id="tag1" type="text" name="query"  onfocus="this.placeholder=''" class="subbut" placeholder="https://www.youtube.com/watch?v=S2Ip-uUhaoI"  />
+       <input id="submit1" onclick="submitUrl();"  type="button" value="Submit Video Url" class="btn  sub subbut" />
+
         <input id="sugestBut" onclick="help();" type="button"  class="btn  sub subbut" value="Suggested users" />
         <input id="group" onclick="submit2();" type="button"  class="btn  sub subbut" value="Start Search" />
 
@@ -567,7 +602,23 @@ var apii;
 
 
 ///////////////////////////////////////////////////////////////////////////////////////
+function submitUrl(){
+                     if(callMode==="input")
+                     {
+                      var randomRoom = Math.floor(Math.random() * 10000);
+                      var scrollPos = ($("#conteiner").scrollTop() );
 
+                      var url=$("#tag1").val();
+                       
+                       console.log(url)
+                    
+                        window.open("./tvxvid?"+ url+"&"+pic+"&"+scrollPos+"&"+randomRoom, "_self");
+
+                  }
+                
+
+                     
+}
 ///////////////////////////////////////////////////////////////////////////////////////
 // MENU BUTTON GET BACK TO INDEX2.HTML
 function back()
@@ -584,6 +635,7 @@ function startSetup() {
         $('#countInfo').hide();
         $('#buttons').hide();
         $('#title').hide();
+        $('#tag1').hide();
         readVids("file"); // startup loader with saved txt file
 }
 ///////////////////////////////////////////////////////////////////////////////////////
@@ -603,6 +655,7 @@ function menu(){
               $('#countInfo').hide();
               $('#title').hide();
               $("#header").show();
+              $('#tag1').hide();
             }              
                $("#topics").empty();
                clear();
@@ -620,16 +673,60 @@ function clear(){
               //    $('').show();           // show buttons
 
 }// clear() end
+
+function setPage(page){
+
+$('#tag1').hide();
+$('#tag').hide();
+$('#submit').hide();
+$('#submit1').hide();
+$('#submit2').hide();
+
+                     
+if(page==="input")
+      {
+            $('#infoBut').show();
+            $('#tag1').show();
+            $('#submit1').show();
+           // $('#stepback').show();
+            $('.mainbu').hide();
+            $("#sugestBut").hide();
+            $('#group').hide();
+
+            $("#infoBut").   css({ "font-size": "27px"});
+            $('#infoBut').val("video dont start in 5s means that you have submit a invalid link"); 
+            $('#tag1').attr("placeholder", "use 'Ctlr v' to past Xvideo/XnXX video link here");
+            $('#tag1').val("");
+            $('#submit1').val("Submit Video Url");
+
+            $("#infoBut").  css({ top: 250 });
+            $("#tag1").      css({ top: 360, left: 310});
+            $("#submit1").   css({ top: 435, left: 510});
+
+
+              step=1;
+}         
+                                                     
+
+}
 ///////////////////////////////////////////////////////////////////////////////////////
 // OPEN SUBMIT FIELD /////////////////////////////////////////////
 function openSub(type){ 
                
                $('.sub').show();
+               $('#tag1').hide();
+
+               if(type==="input")   {
+                                     callMode="input";
+                                     setPage("input");
+                                   }    
+
                if(type==="user")   {callMode="user";
                                     $('.mainbu').show();    // hide main buttons
                                     $('.groupbu').hide();   // hide group buttons
                                     $('.userbu').show();    // show user sub menu
                                     $('.sub').hide();              // hide submit
+                                    $('#tag1').hide();
                                    }
                                     
                if(type==="group")  {callMode="group";
@@ -640,8 +737,9 @@ function openSub(type){
                                    }
             
                if(type==="tag")    {callMode="tag";
+                                    $('#tag1').hide();
                                     $('.mainbu').hide();    // hide main buttons
-                                 
+                                    $('#submit1').hide();
                                     $('#infoBut').val('submit your tag words separated by space');  
                                     $('#infoBut').show();
                                     $('#tag').attr("placeholder", " insert tag words");
@@ -806,9 +904,12 @@ function addSearchBtns(topic) {
 // FUNCTION TO CALL TVYTUBE SENDING VIDEOID, BACKPIC E SCROLL POSITION 
 function sendVideo(vidId){
 
+  var randomRoom = Math.floor(Math.random() * 10000);
+   console.log("random room"+randomRoom);
+
 var scrollPos = ($("#conteiner").scrollTop() );
 var roomName="teste";
-window.open("./tvxvid?"+vidId+"&"+pic+"&"+scrollPos+"&"+roomName, "_self");
+window.open("./tvxvid?"+vidId+"&"+pic+"&"+scrollPos+"&"+randomRoom, "_self");
 
 
 console.log(vidId)

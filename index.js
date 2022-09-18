@@ -1348,6 +1348,10 @@ socket.on('ready', function(currenttim, room){
   // io.in(room).emit('currenttim', currenttim);
   
 });
+socket.on('toSeek', function(currenttime, room){
+  io.in(room).emit('Seek', currenttime);
+  console.log("TIME to Pause: "+currenttime + "Room: " + room);
+});
 socket.on('toPause', function(currenttime, room){
   io.in(room).emit('Pause', currenttime);
   console.log("TIME to Pause: "+currenttime + "Room: " + room);

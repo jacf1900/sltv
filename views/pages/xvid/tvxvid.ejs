@@ -257,17 +257,21 @@ img{
 <script>
 
 ///////////////////////////////////////////////
-var socket = io();
-   
-   var room = 'abc';
-  
+var socket = io.connect();
+var rom;
+var time;
+
+
+
+  var count=0;
   function createroom() {
+
+      room=roomName;
+
       
       socket.emit('createroom', room);
       
-      socket.on('createroom', function(createroom){
-          console.log(socket.id +" joined " + room);
-      });
+    
   }
 
   createroom();
@@ -301,7 +305,15 @@ function goBack() {
 window.open("./xvid?"+pic+"&player&"+scroll,"_self");
 
 }
+///////////////////////////
 
+$( document ).ready(function() {
+    console.log( "ready!" );
+
+        // room= url2;
+         if (roomName!="noRoom") createroom(); 
+
+});
 /////////////////////////////////////////////////////////////////////////////////
 // FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
 var queryString = decodeURIComponent(window.location.search); //parsing
@@ -319,12 +331,10 @@ var queryString = decodeURIComponent(window.location.search); //parsing
       console.log("Id lenght: " + id_length);
        list_id=video_id;
       
+      // if (roomName!="noRoom") createroom(); 
+
        console.log("NAME: " + roomName)
-  if(roomName != 'noname')
-    {
-      room="teste";
-      createroom();
-    }
+  
 ////////////////////////////////////////////////////////////////////////////////////
 
 playVideo(video_id);
@@ -424,7 +434,7 @@ var play_flag;
            // socket.emit('status', tempmyid);
            play_flag=0;
          //  play_flag=1;
- //           socket.emit('toPlay', temp, room);
+             socket.emit('toPlay', temp, room);
             html5player.play();
       });
 //////////////////////////////////////////////////////////////
@@ -438,8 +448,8 @@ html5player.video.addEventListener("seeked", function(){
           //  socket.emit('status', tempmyid);
           console.log("PLAY_FLAG"+play_flag);
           if(play_flag===0)  {   
-         //   socket.emit('toSeek', temp, room);
-         html5player.play();
+            socket.emit('toSeek', temp, room);
+       //  html5player.play();
             play_flag=1;
           }
       });
@@ -452,38 +462,41 @@ html5player.video.addEventListener("seeked", function(){
             tempmyid = myid + " emited " + temp;
             console.log("my id is: " + myid);
        //     socket.emit('status', tempmyid);
-          //  socket.emit('toPause', temp, room);
-          html5player.pause();
+       socket.emit('toPause', temp, roomName);
+        //  html5player.pause();
             pause_flag=1;
             
         }); 
 ///////////////////////////////////////////////////////////////        
-      socket.on('toPlay', function(currenttim){
+      socket.on('Play', function(currenttime){
       
      if(play_flag===1){
-       seek_flag=0;
-          html5player.video.currentTime=currenttim;
+      seek_flag=0;
+          html5player.video.currentTime=currenttime;
           html5player.play();
         }
   });
 /////////////
-socket.on('toSeek', function(currenttim){
+socket.on('Seek', function(currenttim){
     
          console.log("MY-SEEKTIME222: " + html5player.video.currentTime ); 
-       
+        //  html5player.pause();
           html5player.video.currentTime=currenttim;
           html5player.play();
    
   });
  
 /////////////
-        socket.on('toPause', function(currenttim){
-      if(pause_flag===1){
-          html5player.pause();
-          html5player.video.currentTime=currenttim;
-         // ok=1;
-      }
-    });
+
+socket.on('Pause', function(currenttime){
+             //player.seekTo(currenttime, true);  
+             html5player.pause();
+             html5player.video.currentTime=currenttime;
+             m=0;
+
+           });
+
+    
 //////////////
 
 html5player.video.video_event_click ("click", function(t) {
