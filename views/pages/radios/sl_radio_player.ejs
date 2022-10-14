@@ -28,7 +28,7 @@
 body{
              height:100%;
          width:1270px;
-         color: #fff;
+       
       
          font: 100 1.5em 'Fira Sans', sans-serif;
          justify-content: center;
@@ -110,9 +110,10 @@ cursor:pointer;
          readColors('./../colors.txt');
 
 
-         var pic = sessionStorage.getItem("pic");
+         var pic = localStorage.getItem("pic");
          document.body.style.backgroundImage = "url("+pic+")";
         
+         console.log(pic)
          var url1 = localStorage.getItem("url1");
          var url2 = localStorage.getItem("url2");
          var return_url=url1+"&"+url2  

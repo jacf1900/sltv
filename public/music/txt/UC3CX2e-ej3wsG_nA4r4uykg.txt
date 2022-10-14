@@ -743,7 +743,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oixPkEGQ3dbNTLEObZoOH78OB28",
+    "etag": "_FZIuXrov3598z6ROlMMK0wNp3E",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLmpuY1BVUm1GeHdR",
     "snippet": {
       "publishedAt": "2021-04-24T13:00:16Z",
@@ -790,7 +790,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "m37GsvRbHs9vpd9umhX2Om5sVkU",
+    "etag": "a4FJ7FXI_479F8x8t4JIEAIxb9A",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLkpCZm1GbDQyRHdj",
     "snippet": {
       "publishedAt": "2021-04-23T13:00:07Z",
@@ -884,7 +884,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WfpnTicKTdAqMHzDWnRxRaIYWHc",
+    "etag": "DqlfNtxPv_O0v0V-8Vs7pyU-MD8",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLnNVXzVEVDVrTDhv",
     "snippet": {
       "publishedAt": "2021-04-21T13:00:20Z",
@@ -973,7 +973,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hJu_hFqG0OHRIcSbRdyfTc8_LGg",
+    "etag": "9I4E0cqtQoN7WZh5N3GoS-_-124",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLmdwSm5NWDBvRXFn",
     "snippet": {
       "publishedAt": "2021-04-19T13:00:30Z",
@@ -1020,7 +1020,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LzWwGSmFjLZj0ENcwBycmu9sFMg",
+    "etag": "WDUM3xzpse-q75Q_cdo_Td4WBgs",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLnkwYXZBb19mU2Rn",
     "snippet": {
       "publishedAt": "2021-04-18T13:00:17Z",
@@ -1067,7 +1067,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rm8EJCUuHpgltYeL9TB05L3xvX8",
+    "etag": "RuKHFU0qGF5S6V0CDtiX4yD3QgQ",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLjc1dmRqQmM1M2lN",
     "snippet": {
       "publishedAt": "2021-04-17T13:00:06Z",
@@ -1114,7 +1114,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OBthuqyWYPkzV8WjI-RaJ9LOBpc",
+    "etag": "bcz_b2Bau2ixrQTcsMBSFtJJuyY",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLnRndThJZ2NHdVh3",
     "snippet": {
       "publishedAt": "2021-04-16T13:00:33Z",
@@ -1255,7 +1255,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NKVoAe_Ca3TeuMJeldSrZ9AA2HI",
+    "etag": "eJIHqAEzhUfeXAxnNCFeK-wFGQA",
     "id": "VVUzQ1gyZS1lajN3c0dfbkE0cjR1eWtnLkN2VjJHM3V1ZGNF",
     "snippet": {
       "publishedAt": "2021-04-13T13:00:03Z",

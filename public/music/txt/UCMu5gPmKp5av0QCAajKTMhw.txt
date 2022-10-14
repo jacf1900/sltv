@@ -236,7 +236,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JahYsi9oEfAqnfTklLa587_Ajkc",
+    "etag": "A4U8QkrI_kV6t7_pv09BiZXrF48",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3LnYxdlhDLXZLZ0tn",
     "snippet": {
       "publishedAt": "2019-12-18T23:00:21Z",
@@ -1176,7 +1176,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UEKIVERL_SyIT64dYMaQ4YZBww8",
+    "etag": "4porVhtVgJKV0mvEKFLk1_UmUHk",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3LjgxMEZXdEtuSC1v",
     "snippet": {
       "publishedAt": "2016-06-30T01:38:50Z",
@@ -1411,7 +1411,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mItfBGxjpnF8HghN53-wQf8Tsfg",
+    "etag": "-RczL2viHeSSrQhQc57Q4KPETgY",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3Lmc3MDhQbUpBYnVJ",
     "snippet": {
       "publishedAt": "2015-12-16T13:05:31Z",
@@ -1433,6 +1433,11 @@
           "url": "https://i.ytimg.com/vi/g708PmJAbuI/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/g708PmJAbuI/sddefault.jpg",
+          "width": 640,
+          "height": 480
         },
         "maxres": {
           "url": "https://i.ytimg.com/vi/g708PmJAbuI/maxresdefault.jpg",
@@ -2299,7 +2304,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "flmxGX1QlxyggHkXIaNo3rt6vic",
+    "etag": "gGn-8Vxy0fWrTie7eaEmcECVCVQ",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3LjBNVzlOcmdfa1pV",
     "snippet": {
       "publishedAt": "2014-05-19T13:00:06Z",
@@ -3140,7 +3145,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ci1ApaL2wwm4gxYkzanGD-Y59v0",
+    "etag": "MTUPko1_zvZvmpJYMkYhZeLdxzY",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3LmxpTFUydEV6N0tZ",
     "snippet": {
       "publishedAt": "2013-02-11T17:01:54Z",
@@ -3422,7 +3427,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rbFWwT3DFibgGHLYa3XszhLPHSE",
+    "etag": "l2dgvgO95QoWtLlfLfkyyUwrCVg",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3LmRYXzFCMHc3SHpj",
     "snippet": {
       "publishedAt": "2012-10-15T17:01:09Z",
@@ -3469,7 +3474,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LUrTFtJM9iPOGcTctf46cTMhccQ",
+    "etag": "emy_Tb5-LeTb03EJtsmHf4bfjyM",
     "id": "VVVNdTVnUG1LcDVhdjBRQ0FhaktUTWh3Lks1YV92ME1QX0Zr",
     "snippet": {
       "publishedAt": "2012-10-01T19:00:10Z",

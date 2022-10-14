@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "rSdPtMjDbV_VX6jg1NaWcMohCfE",
+    "etag": "53NFkUd8MCFYiVYS5AtXzHjb_7A",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmRYYUhqQ3VSbmNz",
     "snippet": {
       "publishedAt": "2022-04-25T19:41:23Z",
@@ -23,6 +23,16 @@
           "url": "https://i.ytimg.com/vi/dXaHjCuRncs/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/dXaHjCuRncs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/dXaHjCuRncs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Classic Rock",
@@ -38,7 +48,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "p9c4AzCsznr1-Wo5pkZXgZEi7Zc",
+    "etag": "gVwXFUHGZ6zmv-D6zIeipgT0HxA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLndSTWxodmZVSGYw",
     "snippet": {
       "publishedAt": "2022-03-16T18:36:41Z",
@@ -60,6 +70,11 @@
           "url": "https://i.ytimg.com/vi/wRMlhvfUHf0/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wRMlhvfUHf0/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Classic Rock",
@@ -159,7 +174,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dBFOsB-BnYrk_WFzc6CkrUhH1ho",
+    "etag": "hY5pqefGKkP9xYKQTiEnTewKxS8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnJ0V1M5ZE1iZHlZ",
     "snippet": {
       "publishedAt": "2021-08-18T21:33:57Z",
@@ -181,6 +196,11 @@
           "url": "https://i.ytimg.com/vi/rtWS9dMbdyY/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/rtWS9dMbdyY/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Classic Rock",
@@ -196,7 +216,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ePI528taHwmlYjRvs-SPqxcqj2w",
+    "etag": "3auH7bNSoUgbvg3hgW-MMZeYHjw",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjRJQWxld19fSVVV",
     "snippet": {
       "publishedAt": "2021-07-31T06:46:54Z",
@@ -218,6 +238,11 @@
           "url": "https://i.ytimg.com/vi/4IAlew__IUU/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4IAlew__IUU/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Classic Rock",
@@ -317,7 +342,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KqlNp9okAeziuIl160v61W2howo",
+    "etag": "ChOMs3VY7aAXY2Dpm-L4VeLvK6E",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnYyWWJYYmhSOXRR",
     "snippet": {
       "publishedAt": "2021-06-19T20:57:45Z",
@@ -339,6 +364,11 @@
           "url": "https://i.ytimg.com/vi/v2YbXbhR9tQ/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/v2YbXbhR9tQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Classic Rock",
@@ -475,7 +505,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mR1xXs-uml3zM5GIB4D9GbGItyA",
+    "etag": "_J6x1-DLsDGt6i9FXDsMFwRtRrw",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLi1jQkFGRENxRlZv",
     "snippet": {
       "publishedAt": "2021-05-24T16:18:35Z",
@@ -517,7 +547,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ttRwocUo3Ev_v3gtVdMkyfhp-6Y",
+    "etag": "-x_n92V2ql8ITP6tdlUdc0NRDXA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmNQVnJtNXN3czZz",
     "snippet": {
       "publishedAt": "2021-05-22T12:35:59Z",
@@ -539,6 +569,11 @@
           "url": "https://i.ytimg.com/vi/cPVrm5sws6s/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/cPVrm5sws6s/sddefault.jpg",
+          "width": 640,
+          "height": 480
         }
       },
       "channelTitle": "Classic Rock",
@@ -2874,7 +2909,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X_rbIHg894nZWJ7oeYp54nTUvwY",
+    "etag": "p9zC9X9HJroT19SAGeY4ajoL0VM",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkRTS1dSaTBMMFFv",
     "snippet": {
       "publishedAt": "2021-03-08T18:36:30Z",
@@ -3094,7 +3129,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "toBVi84jM471RMAXOBGWfo0GyJU",
+    "etag": "ek2szc_QR5JktOooYKCPK_nhcbQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnlMSUhnLU1BSnlF",
     "snippet": {
       "publishedAt": "2021-02-25T22:41:59Z",
@@ -3121,6 +3156,11 @@
           "url": "https://i.ytimg.com/vi/yLIHg-MAJyE/sddefault.jpg",
           "width": 640,
           "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/yLIHg-MAJyE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Classic Rock",
@@ -4354,54 +4394,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6zZhKLGKIv5oAbAKVBznuk1f7aY",
-    "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLldaNG9OMmFaekR3",
-    "snippet": {
-      "publishedAt": "2021-01-15T19:37:26Z",
-      "channelId": "UCXynnXkWjVqGgZo02vCfl9g",
-      "title": "Di̲o̲ - H̲oly D̲iver (Full Album) 1983",
-      "description": "For  suggestions & support, you can send your message at: \nloveclassicrock26@gmail.com\nThank you very much !",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/WZ4oN2aZzDw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/WZ4oN2aZzDw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/WZ4oN2aZzDw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/WZ4oN2aZzDw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/WZ4oN2aZzDw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Classic Rock",
-      "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 104,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "WZ4oN2aZzDw"
-      },
-      "videoOwnerChannelTitle": "Classic Rock",
-      "videoOwnerChannelId": "UCXynnXkWjVqGgZo02vCfl9g"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "-BkasSykGIBuRzwnvBVVOVHsnHM",
+    "etag": "aZdWqhhnLNzJ1ubRVf3TC6oMdyE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlViWVNWbHN1Slpz",
     "snippet": {
       "publishedAt": "2021-01-14T16:00:44Z",
@@ -4432,7 +4425,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 105,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UbYSVlsuJZs"
@@ -4443,7 +4436,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iyvx7KS2lH6RZzZodvF7EfGITGI",
+    "etag": "t0b8PZSzNzrAHaQetlc6SnUZKzk",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlJsNlI5NXZ1VnJJ",
     "snippet": {
       "publishedAt": "2021-01-13T16:57:35Z",
@@ -4479,7 +4472,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 106,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Rl6R95vuVrI"
@@ -4490,7 +4483,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_NnL2khg6-YFAlR8eTqqPwX9duQ",
+    "etag": "ORA8Z1U4unTn_o4V-VR1PefjCXA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkdMN1k2d2V4WnRn",
     "snippet": {
       "publishedAt": "2021-01-11T15:06:16Z",
@@ -4516,7 +4509,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 107,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GL7Y6wexZtg"
@@ -4527,7 +4520,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3WjQ_RFYeo8oORU_7bRFS23yIy4",
+    "etag": "hdfPOMxDAoHJKFLjjRhtNeuhF1Q",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmhwVWNnWUZfcHlj",
     "snippet": {
       "publishedAt": "2021-01-10T16:55:20Z",
@@ -4558,7 +4551,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 108,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hpUcgYF_pyc"
@@ -4569,7 +4562,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TCM5LmWmozFCJMeiAgE3CbdfDA4",
+    "etag": "VlD01agFvL7m--7KzfZsngalBvU",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnB5eGRnaFlsVVJV",
     "snippet": {
       "publishedAt": "2021-01-08T21:24:28Z",
@@ -4600,7 +4593,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 109,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pyxdghYlURU"
@@ -4611,7 +4604,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WJMrEDzskMWihhHnJL2egO5_-oo",
+    "etag": "HFilWWZjYEvFPpyf6yq7EW30xUU",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnRQM0VrX1dhc18w",
     "snippet": {
       "publishedAt": "2021-01-05T07:13:35Z",
@@ -4637,7 +4630,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 110,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tP3Ek_Was_0"
@@ -4648,7 +4641,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8Xpcwz7KaLtXtiVA5LCAmQ-bKZk",
+    "etag": "SFzAD-SjBZzDnn6T6iGq_L05rBE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjh4SVhtbHdMczNn",
     "snippet": {
       "publishedAt": "2021-01-04T14:19:15Z",
@@ -4679,7 +4672,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 111,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8xIXmlwLs3g"
@@ -4690,7 +4683,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9Op6wlNWbUWhALft9rd1ERhTjLI",
+    "etag": "CLnY_Biyv-SM8m4l95n7RB8qAR4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjltOXd3UDRMTk9R",
     "snippet": {
       "publishedAt": "2020-12-30T20:52:56Z",
@@ -4721,7 +4714,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 112,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9m9wwP4LNOQ"
@@ -4732,7 +4725,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1W3aK_zHR6Cd4prTEDwEuD_cCfw",
+    "etag": "Buc7VYnh90gK2ldWWkxdglDz0P4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLllmUTUzM3NTQ1Nn",
     "snippet": {
       "publishedAt": "2020-12-26T22:45:11Z",
@@ -4768,7 +4761,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 113,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YfQ533sSCSg"
@@ -4779,7 +4772,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-PNrCsr3ZkLIdzEOaJatRLxArd8",
+    "etag": "r_uQcEtuY15FSk7XymINQ8lFuEA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnZNWWhEYXQ4RFhZ",
     "snippet": {
       "publishedAt": "2020-12-23T18:40:04Z",
@@ -4805,7 +4798,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 114,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vMYhDat8DXY"
@@ -4816,7 +4809,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MDx2X6PCMH7uKnc41_gl7ykfHng",
+    "etag": "8k2hdOx-DDlFJIZ7s4fqU6hWSp8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmJMLXFRUnhiMUxv",
     "snippet": {
       "publishedAt": "2020-12-22T22:20:27Z",
@@ -4847,7 +4840,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 115,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bL-qQRxb1Lo"
@@ -4858,7 +4851,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uYH6RFOXuBDFHbqvpa7oj1aZosw",
+    "etag": "ubSI0Gjw5Eqd8tlfASMZyT-dNT4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlhXLVcyZ3BObVI0",
     "snippet": {
       "publishedAt": "2020-12-19T03:01:10Z",
@@ -4884,7 +4877,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 116,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XW-W2gpNmR4"
@@ -4895,7 +4888,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Kqlof7WQSywSY6Aq_SfWPcorlQk",
+    "etag": "9Y83K1XPk2e7CJiiBwyUFXoVjI0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlFpeFZJcklmVFEw",
     "snippet": {
       "publishedAt": "2020-12-17T16:36:26Z",
@@ -4926,7 +4919,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 117,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QixVIrIfTQ0"
@@ -4937,7 +4930,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Jo2rDxdvH1__qG88S8LLbtc-jhg",
+    "etag": "4G2xU8ruFJe_aMNdCm8WHCWlLo4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkZZVHkyY2NZOWVV",
     "snippet": {
       "publishedAt": "2020-12-16T18:50:43Z",
@@ -4968,7 +4961,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 118,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FYTy2ccY9eU"
@@ -4979,7 +4972,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1wHZiwRu8aT6MvRc6NsSGo0_xqo",
+    "etag": "8Ri_E87RV0n39_7eKJnNaGfsAuA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLi1xbHpnNV9oQ1hv",
     "snippet": {
       "publishedAt": "2020-12-15T21:00:45Z",
@@ -5010,7 +5003,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 119,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-qlzg5_hCXo"
@@ -5021,7 +5014,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xUnLlXTo51Fl_MuZyRzkkRpR7AY",
+    "etag": "qsNwUYag3AAodcQwM0e_-8_cPpw",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnExSzlqM09UNklz",
     "snippet": {
       "publishedAt": "2020-12-15T16:55:47Z",
@@ -5057,7 +5050,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 120,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q1K9j3OT6Is"
@@ -5068,7 +5061,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "H2q6m-C8YEcIKpY4HEmQH3NdyD0",
+    "etag": "Ag0xyV8msIlXcS0BOHwHYGc0jio",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjg2TVpSQ0haWlIw",
     "snippet": {
       "publishedAt": "2020-12-14T15:29:06Z",
@@ -5099,7 +5092,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 121,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "86MZRCHZZR0"
@@ -5110,7 +5103,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HDkXv5K9lRnMPMXc-L0cQ96EllA",
+    "etag": "iuzrMll6AvqHnO2XBlZglsmKBfc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLngzY2E3aUtvMEhv",
     "snippet": {
       "publishedAt": "2020-12-11T17:34:15Z",
@@ -5136,7 +5129,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 122,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x3ca7iKo0Ho"
@@ -5147,7 +5140,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VM-4VEA18jk6DiyE2op9dTolYOY",
+    "etag": "jmfzVpeqff-ioA40PUunJHEmXMg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmsxVmtVUHFQX05J",
     "snippet": {
       "publishedAt": "2020-12-09T17:01:57Z",
@@ -5178,7 +5171,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 123,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k1VkUPqP_NI"
@@ -5189,7 +5182,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RlL0H08CuW6iVcSlT78X_b0vyPU",
+    "etag": "PcWtIj50ic45hxHVTUklARt-RAw",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkIzOWUtVDJLUjh3",
     "snippet": {
       "publishedAt": "2020-12-08T22:26:45Z",
@@ -5220,7 +5213,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 124,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B39e-T2KR8w"
@@ -5231,7 +5224,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jBxTCnGMXQyPHwPMNKYS-Jh1uXU",
+    "etag": "Ak9SE1HO-8ps5irH_2ZDcDkJOt4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnlSeFNVQ0ZIa0hv",
     "snippet": {
       "publishedAt": "2020-12-08T13:43:25Z",
@@ -5257,7 +5250,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 125,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yRxSUCFHkHo"
@@ -5268,7 +5261,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dKdrW4UGYdhPUP3_4nHSP45jBxY",
+    "etag": "cL3CqbIKEAfvV_i2MF3lD8fD2Y4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlZUdWdmREFIMnhN",
     "snippet": {
       "publishedAt": "2020-12-07T16:20:10Z",
@@ -5294,7 +5287,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 126,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VTugfDAH2xM"
@@ -5305,7 +5298,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Pc5x6Eye0AfoqD-xD8bLDwMWrow",
+    "etag": "MuMLNgU03eBROUem1bkZZ9gsLiA",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkg5c2tSRmQ5V0xF",
     "snippet": {
       "publishedAt": "2020-12-06T17:27:32Z",
@@ -5336,7 +5329,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 127,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H9skRFd9WLE"
@@ -5347,7 +5340,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uXirmUtEKwirvmiLAVqg4zA7TPo",
+    "etag": "vKTm2NNVjmJmKnumKFIcnmD-bSc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjVkOU9leFhKMllz",
     "snippet": {
       "publishedAt": "2020-12-03T07:23:51Z",
@@ -5373,7 +5366,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 128,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5d9OexXJ2Ys"
@@ -5384,7 +5377,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PKQGoFCSFvmsPCZsdIBFjWAHQ2I",
+    "etag": "f6poPAfolOcT43SVyAhWhPlELWc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmp3dDN5Q1NjbUpr",
     "snippet": {
       "publishedAt": "2020-11-30T16:21:58Z",
@@ -5415,7 +5408,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 129,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jwt3yCScmJk"
@@ -5426,7 +5419,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q_Q6Rt_KJRE3gsv1AqT9UlwQWsY",
+    "etag": "ps7NtS-DomC9LRa5toIFsRNuhA8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnBvTWpWY3g2OGVj",
     "snippet": {
       "publishedAt": "2020-11-29T19:59:56Z",
@@ -5452,7 +5445,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 130,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "poMjVcx68ec"
@@ -5463,7 +5456,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "S5ULD6zqjHuWh0QYHbsz3bn5evw",
+    "etag": "VAtn6WMvtSw9GmL-Czbtbp3c3M4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLndUdEE3WWpTTnI4",
     "snippet": {
       "publishedAt": "2020-11-28T15:49:47Z",
@@ -5494,7 +5487,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 131,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wTtA7YjSNr8"
@@ -5505,7 +5498,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5mfbGg_n9lscrrBy-qCicGBstDY",
+    "etag": "MUJu7QEK3bctzH86hOZb3THSjAc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLi0wZEhfR1FudnZ3",
     "snippet": {
       "publishedAt": "2020-11-26T14:06:09Z",
@@ -5541,7 +5534,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 132,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-0dH_GQnvvw"
@@ -5552,7 +5545,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ym6tGBg_beiwzikU3HU17QnpKfM",
+    "etag": "WaIuaZqgmCOvKy7d0YRfRs6vq5o",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmV4TGhBY1N2LUIw",
     "snippet": {
       "publishedAt": "2020-11-23T06:25:55Z",
@@ -5583,7 +5576,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 133,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "exLhAcSv-B0"
@@ -5594,7 +5587,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3TWx_xJLZdarWBrTqZpQVRcAWcI",
+    "etag": "gPhLqFfVeiNRxzeIo6XGiFXJYbc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnlNZUVaM3VaYXc4",
     "snippet": {
       "publishedAt": "2020-11-22T20:11:18Z",
@@ -5620,7 +5613,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 134,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yMeEZ3uZaw8"
@@ -5631,7 +5624,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "KzZ9ofqX_RtU39ZwyAMg19szazk",
+    "etag": "Y4h2SXpZ-itTqRo7MBmA-oTREMo",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkxfOWtleFpHcVBv",
     "snippet": {
       "publishedAt": "2020-11-22T00:58:32Z",
@@ -5662,7 +5655,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 135,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "L_9kexZGqPo"
@@ -5673,7 +5666,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Q8TlccgYXmmZntyc6jgZ_SE777s",
+    "etag": "HgRbhayagGT0WVVtHlt7zkhLPRc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnRScVltNzEzVDI4",
     "snippet": {
       "publishedAt": "2020-11-21T20:20:20Z",
@@ -5709,7 +5702,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 136,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tRqYm713T28"
@@ -5720,7 +5713,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zwdPk9d7jDB86-V0Rl_sw8btWqo",
+    "etag": "Ifoi0dZxpZcsjbTEQxVL2vPeOTg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkxlcFNpcXBDNmhB",
     "snippet": {
       "publishedAt": "2020-11-21T02:33:26Z",
@@ -5751,7 +5744,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 137,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LepSiqpC6hA"
@@ -5762,7 +5755,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EFq8L6hyKUdTccO2uOk_iEUf6YE",
+    "etag": "4ul7tMESC04sEJne5Xzni7pcsOE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnZFbXBVektzMjVR",
     "snippet": {
       "publishedAt": "2020-11-20T16:33:20Z",
@@ -5798,7 +5791,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 138,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vEmpUzKs25Q"
@@ -5809,7 +5802,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iab1wqVufvwISjNqYEUdHzUYlRI",
+    "etag": "kewACvpIar4IYb8N9GnuGPvnypQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkxFdV9vZUtkamNB",
     "snippet": {
       "publishedAt": "2020-11-16T15:21:10Z",
@@ -5840,7 +5833,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 139,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LEu_oeKdjcA"
@@ -5851,7 +5844,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zb391OS38V2OHxRLXl9tJBZDdKw",
+    "etag": "kfs9ZoKWeDtgQD97d-gxU-tBRfs",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjVQWHBNR1gzQ3JZ",
     "snippet": {
       "publishedAt": "2020-11-16T14:58:50Z",
@@ -5882,7 +5875,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 140,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5PXpMGX3CrY"
@@ -5893,7 +5886,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "m5FqoHA560YRc9wbuowh4bdPHlE",
+    "etag": "4lQKklJ3W3r6M1uqqnSMfnV027w",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjY4YnhDZnV2MTNV",
     "snippet": {
       "publishedAt": "2020-11-15T23:37:47Z",
@@ -5929,7 +5922,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 141,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "68bxCfuv13U"
@@ -5940,7 +5933,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hCmVQoKiXbvZ5yzHX-XTHmu1gSw",
+    "etag": "DUs0Iy9tC0wYChcmz6Jz-JI9s84",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmJUN1Vadl9lX3B3",
     "snippet": {
       "publishedAt": "2020-11-15T21:36:40Z",
@@ -5966,7 +5959,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 142,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bT7UZv_e_pw"
@@ -5977,7 +5970,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PT7x8NWGjsLR4C1lhf2YcdorRn0",
+    "etag": "2ej_S2J8CrX9iMjCJuIaYuJBA1E",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmZXOV9ORFI2ejFJ",
     "snippet": {
       "publishedAt": "2020-11-15T04:51:21Z",
@@ -6003,7 +5996,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 143,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fW9_NDR6z1I"
@@ -6014,7 +6007,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3qtA2YMEA1HKDgJ-xhYo8JGHRuM",
+    "etag": "nPBINRGekdqD2m9sTZGLAW_JtAQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm5TUXJxaEJFcUk0",
     "snippet": {
       "publishedAt": "2020-11-15T04:34:01Z",
@@ -6050,7 +6043,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 144,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nSQrqhBEqI4"
@@ -6061,7 +6054,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xRiMA87xfNeR7wa-kxycH1rnc1U",
+    "etag": "dRZmnvfU7Nu9Q8XU718Lj-nKV4k",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkxERTd4MVNQWW1F",
     "snippet": {
       "publishedAt": "2020-11-15T04:23:31Z",
@@ -6097,7 +6090,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 145,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LDE7x1SPYmE"
@@ -6108,7 +6101,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Iyr_nE80a_RTheEigaGXAVAHEdk",
+    "etag": "eSFToSSHk-HzIOl94s4PoGWht7k",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLk5wZ0tuQ1VJX0g0",
     "snippet": {
       "publishedAt": "2020-11-15T04:18:05Z",
@@ -6144,7 +6137,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 146,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NpgKnCUI_H4"
@@ -6155,7 +6148,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5qCh9c67O3cJJKN6eU-2nrTyEW0",
+    "etag": "qpkRBprbsWD3sZ7Dcv7CA7gdaHI",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm42Xzdvekx3OERr",
     "snippet": {
       "publishedAt": "2020-11-14T20:05:44Z",
@@ -6186,7 +6179,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 147,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n6_7ozLw8Dk"
@@ -6197,7 +6190,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Lz0EmhyVsKLiydmDDYTRFp5x4GU",
+    "etag": "4MbXLT6xxkfCzXb4YUTCSJUtT0M",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLk5sNV92cmxPR21Z",
     "snippet": {
       "publishedAt": "2020-11-14T19:51:32Z",
@@ -6233,7 +6226,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 148,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Nl5_vrlOGmY"
@@ -6244,7 +6237,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VvjvGkw6Cj_w8Q7-6gsMuCRJbmI",
+    "etag": "HVY3lQxgEmeJzf9bVeFCDD4f0LM",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjNvN3NRRzVOcWkw",
     "snippet": {
       "publishedAt": "2020-11-14T19:21:59Z",
@@ -6275,7 +6268,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 149,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3o7sQG5Nqi0"
@@ -6286,7 +6279,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kEWpUzzRtJZkOvXOQQhxiMocf8o",
+    "etag": "bbBZl8pj4NU2UvqEp7RVKcZsF0A",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkI3TV91TEZiX2JV",
     "snippet": {
       "publishedAt": "2020-11-14T16:45:05Z",
@@ -6322,7 +6315,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 150,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "B7M_uLFb_bU"
@@ -6333,7 +6326,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YLAX3YReHEX_3eiP-LyeV3jd_z0",
+    "etag": "zIa2TQWGLVdCc1-mFdpiex0mzJY",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnVLTmYyTXYxYzBz",
     "snippet": {
       "publishedAt": "2020-11-14T16:44:39Z",
@@ -6364,7 +6357,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 151,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "uKNf2Mv1c0s"
@@ -6375,7 +6368,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "a79x4UgTTczdWFY-lGQQLbbYfWQ",
+    "etag": "rxoD36OTCFmMCNd5pL5MEyLRVVQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmJ3bTk2N2xHQm9N",
     "snippet": {
       "publishedAt": "2020-11-14T16:39:47Z",
@@ -6411,7 +6404,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 152,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bwm967lGBoM"
@@ -6422,7 +6415,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gg_V2Z_awLxd1sAM4eXQdz2TnRs",
+    "etag": "gFINGYaf1jHq_TWFt9F8KPHR4EU",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLl9zTXpkaXE5LXpz",
     "snippet": {
       "publishedAt": "2020-11-14T16:34:41Z",
@@ -6453,7 +6446,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 153,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_sMzdiq9-zs"
@@ -6464,7 +6457,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "d1l4ZslDU-KBz3Ygayy1-oLaRc0",
+    "etag": "j16VAKyJE1Gz12TtjzeqEr2aSFE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmNkQk8zY1JPb01r",
     "snippet": {
       "publishedAt": "2020-11-14T16:31:07Z",
@@ -6500,7 +6493,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 154,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cdBO3cROoMk"
@@ -6511,7 +6504,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Eipf9pQlubw2-pahkPIoYdHS4Rs",
+    "etag": "FtJaDj6nibjTVuW1DJOFv1WyXME",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlAxdGlkSjM2Ri13",
     "snippet": {
       "publishedAt": "2020-11-14T16:31:05Z",
@@ -6542,7 +6535,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 155,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "P1tidJ36F-w"
@@ -6553,7 +6546,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PmegpUDmZGzwXmAnGU2WqBTWNZc",
+    "etag": "4yr2o5_R7UvFcYAIPjtBZ1MYUg0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmpGLWRiWXJZRVNN",
     "snippet": {
       "publishedAt": "2020-11-14T16:29:34Z",
@@ -6589,7 +6582,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 156,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jF-dbYrYESM"
@@ -6600,7 +6593,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HIJ4SY8822B0NuSrwv__4D_oBTQ",
+    "etag": "7qKh7_im61S7r-C5DGy04RCedz0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm1XSlpZOGM4eEtV",
     "snippet": {
       "publishedAt": "2020-11-14T16:29:24Z",
@@ -6626,7 +6619,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 157,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mWJZY8c8xKU"
@@ -6637,7 +6630,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dBgCJlOzTB6J1yVtq1r7wdc_fRM",
+    "etag": "CmWt4jT2cpsIgBjILGW5HkHJZw8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmpfc0JodDJ3R2hB",
     "snippet": {
       "publishedAt": "2020-11-14T16:28:56Z",
@@ -6673,7 +6666,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 158,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "j_sBht2wGhA"
@@ -6684,7 +6677,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fA1Hms8p27tse2RKfKnYjS7vmAE",
+    "etag": "PRsbhK4wcuwetpiR1KEWAA_KiX0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlVPTi1RZzhPR3dB",
     "snippet": {
       "publishedAt": "2020-11-14T16:25:57Z",
@@ -6720,7 +6713,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 159,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UON-Qg8OGwA"
@@ -6731,7 +6724,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "4Euj4Try2kyFsPyA0LK5AtCi53s",
+    "etag": "pt8t9AlpBumLZO832Fxl8w6NZOo",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnU4V0dIQnJYWHR3",
     "snippet": {
       "publishedAt": "2020-11-14T16:15:23Z",
@@ -6757,7 +6750,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 160,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u8WGHBrXXtw"
@@ -6768,7 +6761,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hIHL85IjwZEqa34v45FNhC6QykI",
+    "etag": "j2b1-hvXHrygn4_nV9Uw_1i9Lqg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkZzS0N2X0YyREhF",
     "snippet": {
       "publishedAt": "2020-11-14T16:14:46Z",
@@ -6799,7 +6792,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 161,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FsKCv_F2DHE"
@@ -6810,7 +6803,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oX7jrRNsxUkkyyVyOJIaQbxHHlY",
+    "etag": "9eyVNCGxYMaxoMKNMSCPOBt8HnE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnZZVW4zakoyMVM4",
     "snippet": {
       "publishedAt": "2020-11-14T03:36:05Z",
@@ -6841,7 +6834,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 162,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vYUn3jJ21S8"
@@ -6852,7 +6845,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5lOXzfsemREYG2Qz8tphTk26mso",
+    "etag": "LVw9-lAb7M26JgWL-s7H3jRlCyU",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLktPRFhYcGJXUlBF",
     "snippet": {
       "publishedAt": "2020-11-13T22:32:05Z",
@@ -6878,7 +6871,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 163,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KODXXpbWRPE"
@@ -6889,7 +6882,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1i7p2P3GKVhfGKS-ZeKhNuz1Qes",
+    "etag": "H4WLvKnc6XL-fmxU_4fMvc9cpH0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlNvM29EdUJ4MVNr",
     "snippet": {
       "publishedAt": "2020-11-13T22:26:29Z",
@@ -6925,7 +6918,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 164,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "So3oDuBx1Sk"
@@ -6936,7 +6929,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nvtKoLhkk8RhX60Q6aHg_esOz8U",
+    "etag": "-9tzYkSA3FlZaTmtMwqhlk8ARY4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnVuUUs5VEgxNDZj",
     "snippet": {
       "publishedAt": "2020-11-13T22:13:25Z",
@@ -6972,7 +6965,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 165,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "unQK9TH146c"
@@ -6983,7 +6976,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n_yqbAEoi-rzP_3VfjabEuaJcFM",
+    "etag": "ZL7xOCWLWL9wznKWmvK14iXW_SQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlFYenZwdm9GZEJj",
     "snippet": {
       "publishedAt": "2020-11-13T16:14:50Z",
@@ -7009,7 +7002,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 166,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QXzvpvoFdBc"
@@ -7020,7 +7013,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ul0ykHDoFNLPf_0EO6_yXk26rr4",
+    "etag": "ay1Ce2N6rNVtqIGmpIpAh07OW2s",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmFzLVAtMGtPSzBB",
     "snippet": {
       "publishedAt": "2020-11-13T04:01:32Z",
@@ -7051,7 +7044,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 167,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "as-P-0kOK0A"
@@ -7062,7 +7055,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1yASj70EAWoqM-vuJ_N05nXzVqA",
+    "etag": "dBqS-MZcvXAqKrMXt5yMzOD_odo",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkZySjBPQ0lUdzZn",
     "snippet": {
       "publishedAt": "2020-11-12T16:18:40Z",
@@ -7088,7 +7081,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 168,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FrJ0OCITw6g"
@@ -7099,7 +7092,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VvD7j2_Pvo9bNZhbst21oWPt5Rs",
+    "etag": "9csOb93G-bUFvgCo9fROwlaQJ-k",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkpnWFhFSTBQSHhz",
     "snippet": {
       "publishedAt": "2020-11-11T20:07:43Z",
@@ -7130,7 +7123,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 169,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JgXXEI0PHxs"
@@ -7141,7 +7134,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2h_3sZW6MWt2rLsj0J27NnKSqiU",
+    "etag": "FEKaGqA-n2AmT_Sl0XmoTUi889Y",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm8tcXhzelFfN0hv",
     "snippet": {
       "publishedAt": "2020-11-11T14:48:02Z",
@@ -7177,7 +7170,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 170,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o-qxszQ_7Ho"
@@ -7188,7 +7181,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7FshgkM9YiHkLFr2TRQkYWS79P8",
+    "etag": "zngp8Xb8ofLEwgFPmxUCxAKVi0k",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmt0OG81ZHROVnlr",
     "snippet": {
       "publishedAt": "2020-11-11T14:47:15Z",
@@ -7214,7 +7207,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 171,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kt8o5dtNVyk"
@@ -7225,7 +7218,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "x9fJCJ-xEiXLh_Ye7b2PV3LmMEM",
+    "etag": "5YOkgmBlJPpqZRX-isxmjv_GFV4",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmhob1QxbW5rR09r",
     "snippet": {
       "publishedAt": "2020-11-11T14:39:58Z",
@@ -7251,7 +7244,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 172,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hhoT1mnkGOk"
@@ -7262,7 +7255,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q_QGpS3CRIABVipQutGJe96Tp-g",
+    "etag": "ew1hd_mgyY69I9PK2gAPMiMWSrI",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmpwNHBQb1JJR0xV",
     "snippet": {
       "publishedAt": "2020-11-11T13:55:33Z",
@@ -7293,7 +7286,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 173,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jp4pPoRIGLU"
@@ -7304,7 +7297,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IronkHgCo7efCeVIzFKR9GPoKTY",
+    "etag": "zw44X_2y_2-OD8VEjyT9mX6GtWU",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkpIdjVocW41a0dV",
     "snippet": {
       "publishedAt": "2020-11-11T13:36:17Z",
@@ -7335,7 +7328,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 174,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JHv5hqn5kGU"
@@ -7346,7 +7339,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Nv5UzsxTWW_xeD-HssgIp4Bsk5I",
+    "etag": "KGIpE6LLN9UXbosv1qG2bn-b6Ic",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm9jWW1ua0sycFpj",
     "snippet": {
       "publishedAt": "2020-11-10T18:34:44Z",
@@ -7382,7 +7375,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 175,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ocYmnkK2pZc"
@@ -7393,7 +7386,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7NxZ5tfWVpVWoaQ4kawl_MPiuWw",
+    "etag": "gIe0jCXIinctUB6zo9UGYiG22h0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjdGNU04RVF4ZTNv",
     "snippet": {
       "publishedAt": "2020-11-10T16:14:34Z",
@@ -7424,7 +7417,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 176,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7F5M8EQxe3o"
@@ -7435,7 +7428,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "we6fOQbUbdMgjUyOaM9RkB8QA1E",
+    "etag": "kMEzq-Wo6RxKKJqzAnaEeWKJs-8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmcxNnlWM0IwbHpv",
     "snippet": {
       "publishedAt": "2020-11-10T16:05:57Z",
@@ -7466,7 +7459,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 177,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "g16yV3B0lzo"
@@ -7477,7 +7470,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ThNBjj2DA6CxkpfCmGyHREEbAN0",
+    "etag": "FDsaPZeX_6qbNE6c_Xc-hlX2UFQ",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmZzWWxBWG5zZ1Fv",
     "snippet": {
       "publishedAt": "2020-11-10T15:45:05Z",
@@ -7513,7 +7506,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 178,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fsYlAXnsgQo"
@@ -7524,7 +7517,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IQ1DnzdynnNLzBFbY-45t0mq71k",
+    "etag": "TIwAxdQyRlDb16x4TSwOD5KG-Hw",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjN1bU5hMC1YTFJn",
     "snippet": {
       "publishedAt": "2020-11-10T15:41:42Z",
@@ -7560,7 +7553,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 179,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3umNa0-XLRg"
@@ -7571,7 +7564,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RruNRUfiO7sh0QXuGbc3GwMRt3o",
+    "etag": "kNwdoUVp28mX2FvvfqTLKQeQv28",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlBYM29QNWpvV0JJ",
     "snippet": {
       "publishedAt": "2020-11-10T15:18:22Z",
@@ -7607,7 +7600,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 180,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PX3oP5joWBI"
@@ -7618,7 +7611,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2Efb_c1S-b7AmNgq4zeqWU51AJk",
+    "etag": "Lfve2R4PN4Ae-tdthwtSnGmG3y0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlllQW56QWFOMFpV",
     "snippet": {
       "publishedAt": "2020-11-09T16:20:37Z",
@@ -7654,7 +7647,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 181,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YeAnzAaN0ZU"
@@ -7665,7 +7658,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iaex4F-jiUvWl41Wc2sKNBcoC5U",
+    "etag": "a3zfMD0V_Gu8mpeKQD9VVJ8dF7U",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmlIaGFVZGZlSnFB",
     "snippet": {
       "publishedAt": "2020-11-09T16:12:57Z",
@@ -7696,7 +7689,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 182,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iHhaUdfeJqA"
@@ -7707,7 +7700,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "e7mSIloV5sSv2XIoMwuBGMJVFyU",
+    "etag": "7-LZ2C0jLfvi7eqTyi9PvBbLNkY",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlNBZTMxcFo2WFpZ",
     "snippet": {
       "publishedAt": "2020-11-09T16:08:53Z",
@@ -7743,7 +7736,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 183,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SAe31pZ6XZY"
@@ -7754,7 +7747,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "S0yC5ZqAPlW7AiV-iNuZUirBxJY",
+    "etag": "2wt_4WJND7Y1sLYhiXuABxnMHI8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmpCVWplT0J6a0lr",
     "snippet": {
       "publishedAt": "2020-11-09T15:54:07Z",
@@ -7790,7 +7783,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 184,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jBUjeOBzkIk"
@@ -7801,7 +7794,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eiO-vVeSnY5-r8CUeWsFUPFmUOg",
+    "etag": "_4xeBrYOb58MCIDIrMCaRaJKIcg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm8zbnVrakVJaUZR",
     "snippet": {
       "publishedAt": "2020-11-09T15:47:00Z",
@@ -7832,7 +7825,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 185,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o3nukjEIiFQ"
@@ -7843,7 +7836,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SQBjLEcoBZCdgEVcFtEvVrWsBkI",
+    "etag": "pbc3-ql_YJ8h8YtNp50mbIQeojc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnB4bzhFdTB6X0Rr",
     "snippet": {
       "publishedAt": "2020-11-09T15:43:50Z",
@@ -7869,7 +7862,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 186,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pxo8Eu0z_Dk"
@@ -7880,7 +7873,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "albaX-iQQjW1kweVrTEM_nggEi0",
+    "etag": "3OTEyFTjhHnzWKh5_wCI_LYhRBg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlFaOV9VSjduMXBF",
     "snippet": {
       "publishedAt": "2020-11-09T15:38:26Z",
@@ -7906,7 +7899,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 187,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QZ9_UJ7n1pE"
@@ -7917,7 +7910,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fMc3HnqP5ANnOzjLqSoXndqyboE",
+    "etag": "RpluiIpv_wndLxj8m8Nsq7n0UTI",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmJhWDVjTDdabVpB",
     "snippet": {
       "publishedAt": "2020-11-09T15:38:04Z",
@@ -7948,7 +7941,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 188,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "baX5cL7ZmZA"
@@ -7959,7 +7952,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "P0Zw96EFGPOYAMhh2gR6oBbCX_8",
+    "etag": "FgQMt5l4bQ5tbOcsQRG_ytqgpF8",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmZxTmt3R29VbVlR",
     "snippet": {
       "publishedAt": "2020-11-09T15:32:19Z",
@@ -7995,7 +7988,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 189,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fqNkwGoUmYQ"
@@ -8006,7 +7999,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2QX4c1c1eJY3krOiKYZEfT7R2cE",
+    "etag": "_xJ7VYQTVYskPpJqzrxa-u6br9k",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLm4yeGZ2eWx5aWZ3",
     "snippet": {
       "publishedAt": "2020-11-08T22:03:09Z",
@@ -8037,7 +8030,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 190,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n2xfvylyifw"
@@ -8048,7 +8041,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RA92i6ydfu-yQsWSfkuG9jSN5YY",
+    "etag": "re87t-vjbq-NvSIygQPRS1iIc7Q",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLjgtRG4tdVZzbjNV",
     "snippet": {
       "publishedAt": "2020-11-08T20:21:40Z",
@@ -8074,7 +8067,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 191,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8-Dn-uVsn3U"
@@ -8085,7 +8078,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GVYBMbvdfc-lT-wv0q0RTT5lpkA",
+    "etag": "obVdvejNRH2sE-dDyRK1TqInhFE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLk1nd1RFQUF6cm5r",
     "snippet": {
       "publishedAt": "2020-11-08T20:15:23Z",
@@ -8121,7 +8114,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 192,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MgwTEAAzrnk"
@@ -8132,7 +8125,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "DGGaB0VtSH-feXeeeKt4HKFwO0c",
+    "etag": "WTmiA9wfz3tUBTLcmzZGM-APsC0",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnJSbmN5dzZxaDJj",
     "snippet": {
       "publishedAt": "2020-11-08T20:12:07Z",
@@ -8163,7 +8156,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 193,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rRncyw6qh2c"
@@ -8174,7 +8167,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dcOtK9ZdmoIOGLS-9PsujnSV5K4",
+    "etag": "s2R1D0OAHtRMS-VhOF06N1y49Go",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLldNdmo4RHRaN1VN",
     "snippet": {
       "publishedAt": "2020-11-08T19:51:23Z",
@@ -8200,7 +8193,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 194,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WMvj8DtZ7UM"
@@ -8211,7 +8204,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AHgMmoSMK9g4wpJIUJfupMX3CZM",
+    "etag": "XyYeGndmiehEaCiuG9dFE5jGVJE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlJkVTRGSEg0Rm5F",
     "snippet": {
       "publishedAt": "2020-11-08T02:00:00Z",
@@ -8237,7 +8230,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 195,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RdU4FHH4FnE"
@@ -8248,7 +8241,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i-qWgIRk9kEZ2EC_zacXWXy7KdQ",
+    "etag": "e99TTpHGcdtDuTUKPD26EcCLkGg",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLmJfTUtWWHRfRU40",
     "snippet": {
       "publishedAt": "2020-11-08T01:55:46Z",
@@ -8279,7 +8272,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 196,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "b_MKVXt_EN4"
@@ -8290,7 +8283,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "w-Qa8U4GdQ69fQhl46SY9ytOnQ4",
+    "etag": "er3tKNdROQawiHylg6eEKkM33JE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLnkzMXc3Z3JSNTJZ",
     "snippet": {
       "publishedAt": "2020-11-08T01:55:24Z",
@@ -8321,7 +8314,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 197,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "y31w7grR52Y"
@@ -8332,7 +8325,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mj6PUXuvjZZsMvE9wf-smul5WgM",
+    "etag": "z1uAIaydLzabwRPJnG-86r0-jxE",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLk5Yam1veU1zMmlv",
     "snippet": {
       "publishedAt": "2020-11-08T01:54:11Z",
@@ -8368,7 +8361,7 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 198,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NXjmoyMs2io"
@@ -8379,7 +8372,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D-DhYz76USPnomZeSiZyN0XmYqU",
+    "etag": "LeRyP3dMJfddsbOl6noYGguQjGc",
     "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLkZGM3dRcGhmSDlJ",
     "snippet": {
       "publishedAt": "2020-11-08T01:53:51Z",
@@ -8405,10 +8398,52 @@
       },
       "channelTitle": "Classic Rock",
       "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
-      "position": 199,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FF3wQphfH9I"
+      },
+      "videoOwnerChannelTitle": "Classic Rock",
+      "videoOwnerChannelId": "UCXynnXkWjVqGgZo02vCfl9g"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "-hXMqFCNKlsVWCdl-srtwL0vnd4",
+    "id": "VVVYeW5uWGtXalZxR2dabzAydkNmbDlnLlpUa0gxa1Bfa3g0",
+    "snippet": {
+      "publishedAt": "2020-11-08T01:52:17Z",
+      "channelId": "UCXynnXkWjVqGgZo02vCfl9g",
+      "title": "The C̲a̲rs -The C̲a̲rs Full Album 1978",
+      "description": "The C̲a̲rs -The C̲a̲rs Full Album 1978",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ZTkH1kP_kx4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ZTkH1kP_kx4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ZTkH1kP_kx4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ZTkH1kP_kx4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "channelTitle": "Classic Rock",
+      "playlistId": "UUXynnXkWjVqGgZo02vCfl9g",
+      "position": 199,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "ZTkH1kP_kx4"
       },
       "videoOwnerChannelTitle": "Classic Rock",
       "videoOwnerChannelId": "UCXynnXkWjVqGgZo02vCfl9g"
