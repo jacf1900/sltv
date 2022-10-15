@@ -523,8 +523,11 @@ var m3=0;
 function sendVideo(vidId){
 
     var scrollPos = ($("#conteiner").scrollTop() );
-var roomName="teste";
-    window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+roomName, "_self");
+
+    var randomRoom = Math.floor(Math.random() * 10000);
+   console.log("random room"+randomRoom);
+
+    window.open("./tvytube?"+vidId+"&"+scrollPos+"&"+randomRoom, "_self");
     console.log(vidId)
      
 }
