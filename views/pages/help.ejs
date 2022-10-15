@@ -33,6 +33,7 @@ background: DarkSlateGrey;
 padding: 1px 40px 1px 40px;
 color:yellow;
 font-size: 37px;
+width: 205px;
 }
 #header #aa:hover {
   background: rgb(235, 114, 114);
@@ -67,7 +68,7 @@ p{
 margin:23px;
 }
 .text{
-
+          position: fixed;
 }
 .btn:hover{
 color:black;
@@ -81,20 +82,19 @@ color:black;
  <body> 
      
 <div id="header" >
-<p style="color:yellow;font-size:45px;">                             INSTRUCTIONS </p>
+<p class="text" style="top:10px;left:440px;color:yellow;font-size:45px;">                             INSTRUCTIONS </p>
 
-<p class="text" style="top:370px;left:75px;color:#eef3f1;font-size:40px;"> Frame Buttons </p>
-<p class="text" style="top:415px;left:75px;color:#e4e7e6;"> ( Right Button -  settings Hud to change, Size, Aspect ratio, Orientation, Textures and more) </p> 
-<p class="text" style="top:460px;left:75px;color:#e4e7e6;"> ( Left Button - use this button to get a page back when browsing external pages )</p> 
-<p style="top:530px;left:75px;color:SpringGreen;"> ( when watching a video move the mouse to the top of the screen to get a back button ) </p>
+<p class="text" style="top:75px;left:515px;color:#eef3f1;font-size:30px;"> Frame Buttons </p>
+<p class="text" style="top:125px;left:30px;color:#e4e7e6;"> ( Right Button -  settings Hud to change, Size, Aspect ratio, Orientation, Textures and more) </p> 
+<p class="text" style="top:170px;left:90px;color:#e4e7e6;"> ( Left Button - use this button to get a page back when browsing external pages )</p> 
 
-<p class="text" style="top:580px;left:75px;color:#e6ee2f;"> ---------- </p>
-<p class="text" style="color:yellow;"> ( your Tv only have a center button please send me a Note and i will send you the new version ) </p>
-<p style="color:OrangeRed;"> ( this Tv is based on Internet Video Links, they can change or stop to work at any time ) </p>
+<p class="text" style="top:210px;left:560px;color:#e6ee2f;"> ---------- </p>
+<p class="text" style="top:250px;left:1px;color:SpringGreen;"> ( use SETUP button to get the Setup Menu or get the Settings Hud on the Right Frame Button ) </p>
 
-<p class="text" style="top:500px;left:75px;color:#e4e7e6;"> ( for security and legal reasons we dont stream copyright movies but ) </p>
+<p class="text" style="top:300px;left:55px;color:SpringGreen;"> ( when watching a video move the mouse to the top of the screen to get a back button ) </p>
 
 
+<p class="text" style="top:545px;left:245px;color:#e4e7e6;font-size:25px;"> ( for legal and security reasons we dont stream copyright movies ) </p>
 
 
 <div style="border-radius:10px;border:3px solid #ff4900;padding:2px 10px;color:#251c18;background:#aebab3;font-size:28px;position:fixed;top:610px;left:36px;width:1180px;height: 75px;" </div>
@@ -102,8 +102,8 @@ color:black;
 <p style="color:#251c18;font-size:27px;position:fixed;top:600px;left:32px"> ( this tv does not have any content on it, all the media is broadcast directly from the original sites ) <p>
 <p style="color:#251c18;font-size:25px;position:fixed;top:632px;left:80px"> ( content is based on Internet Video Links, they can be changed, updated or deleted at any time ) <p>
 
-<button id='aa' style="position:fixed;top:500px;left:350px"" onclick="location.href = './settings?'+return_url" class="btn" >SETTINGS</button>  
-<button id='aa' style="position:fixed;top:500px;left:650px"" onclick="location.href = './?'+return_url" class="btn" >BACK</button>
+<button id='aa' style="position:fixed;top:500px;left:415px"" onclick="location.href = './settings?'+return_url" class="btn" >SETUP</button>  
+<button id='aa' style="position:fixed;top:500px;left:665px"" onclick="location.href = './?'+return_url" class="btn" >BACK</button>
 
 </div>
 
