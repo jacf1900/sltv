@@ -4,7 +4,7 @@
 // FUNCTION POST TO CHECK TV STATUS ///////////////////////////////////
 function post(url){
  
-      // console.log("POST URL: " + url);
+       console.log("POST URL: " + url);
 
      functABC(url).then(function(data) {
 
@@ -55,7 +55,7 @@ console.log("xx: "+check_tv)
 function invalid()
 {
 localStorage.setItem("status", "invalid");
-//location.href = 'https:\\www.google.com'
+location.href = 'https:\\www.google.com'
 }
 ////////////////////////////////////////////////////////////////////////
 // CHECCK BROWSER  /////////////////////////////////////////////////////
