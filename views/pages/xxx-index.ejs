@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="./../js/myScripts.js"></script>
+
+
+
+
+<style>
+
+body{
+         height:100%;
+         width:1270px;
+         color: #fff;
+         background: black;
+         font: 100 1.5em 'Fira Sans', sans-serif;
+         justify-content: center;
+         align-content: center;
+         align-items: center;
+         text-align: center;
+         margin:0px
+}
+
+
+
+
+.btn {
+  display:inline-block;
+  width:600px;
+  text-decoration:none;
+  color: #ffa260;
+  background: none;
+  border: 4px solid;
+  border-radius:12px;
+ border-color:transparent;
+  font: inherit;
+  line-height: 1;
+  margin: 10px;
+  padding: 20px;
+  font-size:25px;
+  cursor:pointer;
+}
+
+.btn:hover, .btn:focus {
+  border-color: var(--hover);
+   color: yellow;
+  background: green;
+}
+#back{
+        position: fixed;
+        top: 620px;
+        left:315px;
+        width:600px;
+         padding: 5px;
+  font: 400 1.5em 'Fira Sans', sans-serif;
+       
+}
+#back:hover{
+          background: #bd4d82;
+          color: black ;
+}  
+
+
+
+/* width */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: red; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: yellowgreen; 
+}
+
+#footer{
+        position:fixed;
+        top:600px;
+        left:430px;
+        background:transparent;
+        width:400px;
+        height:75px;
+        overflow:scroll;
+        overflow-x:hidden;
+
+}
+hr.ldw{
+        position:fixed;
+        width:450px;
+        top:570px;
+        left:410px;
+       border: 2px solid;
+    
+}
+
+#title{
+       display:inline-block;
+       width:600px;
+       border: 4px solid;
+       border-radius:12px;
+       border-color:transparent;
+       font: inherit;
+       line-height: 1;
+       margin: 30px;
+       padding: 5px;
+       font: 400 1.55em 'Fira Sans', sans-serif;
+       
+}
+
+.conteiner {
+                display: block;
+                position:fixed;
+                top:120px;
+                left:290px;
+                background:transparent;
+                width:700px;
+                height:480px;
+                overflow:scroll;
+                overflow-x:hidden;
+  
+}
+.conteiner a {
+                 
+                  font-size: 33px;
+                  border: 3px solid;
+                 border-color:transparent;
+                 color:transparent;
+                  text-decoration: none;
+                  margin: 5px;
+                  padding: 10px;
+}
+
+</style>
+
+</head>
+
+
+
+<body >
+
+
+<div>
+   <p id='title' >XXX Menu</p> 
+</div>
+
+
+
+<div class="conteiner">
+ 
+    <a  id="xxx01"  onClick="reply_click(); sendUrl('xvideos')" class="btn first">Xvideos</a>  
+    <a  id="xxx03"  onClick="reply_click(); sendUrl('eporner')" class="btn first">Eporner</a>
+    <a  id="xxx07"  onClick="reply_click(); sendUrl('eroticMovies')" class="btn first">Erotic Movies</a> 
+  <!--  <a  id="xxx02"  onClick="reply_click();" href='./red/red' class="btn first">RED TUBE</a>  -->
+      
+    <a  id="xxx04"  onClick="reply_click();" href='./xxx/redbust/redbust' class="btn first"> Erotic Pics</a> 
+    <a  id="xxx05"  onClick="reply_click();" href='./voypics/voypics' class="btn first"> Voy Pics</a> 
+    <a  id="xxx06"  onClick="reply_click();" href='./voyhd/black/black' class="btn first">Black & White </a> 
+   
+ <!--   <a  id="xxx07"  onClick="reply_click(); sendUrl('xeMovies')" class="btn first">XE MOVIES</a> -->
+    <a  id="xxx08"  onClick="reply_click();" href='./xxx-browsers' class="btn first">Porn Links</a> 
+   
+</div>
+
+
+<a id="back" onclick="back();" class="btn" >Back to Main Menu</a>
+
+<script>
+
+
+
+function sendUrl(mode){
+         
+         if(mode==="xvideos")     location.href='./xvid/xvid?main'+'&'+'A';
+         if(mode==="eporner")     location.href='./xxx/eporner/eporner?main'+'&'+'A';
+         if(mode==="eroticMovies")     location.href='./xxx/eroticMovies/erotic-movies?main'+'&'+'A';
+         if(mode==="xeMovies")     location.href='./movies/xemovie/xemovie?'+backPic+'&'+'main'+'&'+'A';
+}
+
+function back(){
+    
+       location.href = "./?"+return_url;
+       
+  }
+
+ //// SESSION VARIABLES RETRIVE /////////////////////////////////////////////////
+        check_browser();
+         var pic = localStorage.getItem("pic");
+         document.body.style.backgroundImage = "url("+pic+")";
+        
+        // var url1 = localStorage.getItem("url1");
+        // var url2 = localStorage.getItem("url2");
+         var return_url=url1+"&"+url2
+ //////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////
+// FUNCTION TO GET THE ATRIBUTES PASSED ON THE URL
+
+var queryString = decodeURIComponent(window.location.search); //parsing 
+      queryString = queryString.substring(1); 
+      var queries = queryString.split("&"); 
+    
+      var url1 = (queries[0]);
+      var url2 = (queries[1]);
+   //   console.log("INDEX URL1: " + url1);
+   //   console.log("INDEX URL2: " + url2);
+      
+          
+      var check_tv= url1+".agni.secondlife.io:"+url2+"?check"; // get the TV inworld Url
+      
+      var return_url=url1+"&"+url2
+      
+      
+      post(check_tv, "")  // on js/myScrypts  check if TV respond see valid() and invalid() return functions
+
+      clear_url();
+               
+/////////////////////////////////////////////
+
+const colorChange = () => {
+
+    const swatch = document.querySelectorAll('.btn');
+  
+   for (var i=0; i < swatch.length; i++) {
+    
+    if(mode==="title") document.getElementById('title').style.color = getHSL();
+    if(mode==="text") swatch[i].style.color = getHSL();
+   if(mode==="border") swatch[i].style.borderColor = getHSL();
+    if(mode==="frame") document.getElementById('title').style.borderColor = getHSL();
+  
+   
+                     
+  }
+  
+};
+
+/// F4
+const getHSL = () => {
+
+
+    return `hsl(${hue}, ${sat}%, ${light}%)`;
+};
+ ///////////////////////////////////////////////////////////////
+ 
+readIndex();
+
+var backPic;
+var hue;
+var sat;
+var light;
+var mode;
+function readIndex(){
+                         fetch('./colors.txt')
+                                .then(response => response.text())
+                                .then(data => {
+                                              //  console.log(JSON.parse(data));
+                                                 data=(JSON.parse(data));
+                                       
+                                          
+                                       backPic=((data.pic));
+                                           hue =   data.text_hue;
+                                           sat =   data.text_sat;
+                                           light = data.text_light;
+             //  console.log(backPic);                 
+                                           mode="text";
+                                           colorChange();
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.border_hue;
+                                           sat =   data.border_sat;
+                                           light = data.border_light;
+                                           
+                                           mode="border";
+                                           colorChange();
+                                           
+                                       backPic=((data.pic));
+                                           hue =   data.title_hue;
+                                           sat =   data.title_sat;
+                                           light = data.title_light;
+                                           mode="title";
+                                           colorChange(); 
+                                           
+                                        backPic=((data.pic));
+                                           hue =   data.frame_hue;
+                                           sat =   data.frame_sat;
+                                           light = data.frame_light;
+                                           mode="frame";
+                                           colorChange();   
+                                           
+                        document.body.style.backgroundImage = "url("+backPic+")";                                    
+                                           
+});
+ }         
+
+///////////////////////////////////////////////////////////////////////////////
+// SEND CLICK COUNTER /////////////////////////////////////////////////////////
+function reply_click(){
+                        var a=(event.srcElement.id);
+                        console.log(a);
+                        var title = document.getElementById(a).textContent;
+                        console.log (title);
+                        send_click(a, title)
+}
+</script>
+
+</body>
+</html>
