@@ -1,10 +1,94 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "vzGmw84_99KqSB-qEoUkr9R89fA",
+    "etag": "qZlTSROewRjJj6nPC4QjidFwcQU",
+    "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjFyUXJBdjQ1ZDRj",
+    "snippet": {
+      "publishedAt": "2022-04-16T13:20:11Z",
+      "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
+      "title": "Lobby Cam trailer",
+      "description": "An eccentric man discovers an impossible channel on his TV.  This begins a story where you determine the ending.  With special thanks to the Canada Council for the Arts.  Opening May 1st, 2022 in the virtual world of Second Life on Immersivist region.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/1rQrAv45d4c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/1rQrAv45d4c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/1rQrAv45d4c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/1rQrAv45d4c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "channelTitle": "Bryn Oh",
+      "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "1rQrAv45d4c"
+      },
+      "videoOwnerChannelTitle": "Bryn Oh",
+      "videoOwnerChannelId": "UCI7NrJQ5vpg2PmVQKpwXSbw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "SpwsvSdWtN4RGd82hFAdJIHE-Vc",
+    "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkNhSTZZbEZXT2JV",
+    "snippet": {
+      "publishedAt": "2022-03-13T20:28:08Z",
+      "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
+      "title": "Canis",
+      "description": "A portion of the virtual narrative called Lobby Cam supported by a grant from the Canada Council for the Arts",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/CaI6YlFWObU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/CaI6YlFWObU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/CaI6YlFWObU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/CaI6YlFWObU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "channelTitle": "Bryn Oh",
+      "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "CaI6YlFWObU"
+      },
+      "videoOwnerChannelTitle": "Bryn Oh",
+      "videoOwnerChannelId": "UCI7NrJQ5vpg2PmVQKpwXSbw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Lv3kphIlnJBc1q_ofoRROMRzxAg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjY5X3hUQmpQYU13",
     "snippet": {
-      "publishedAt": "2021-06-24T23:29:12Z",
+      "publishedAt": "2021-06-27T13:55:01Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Aural",
       "description": "Sound installation at Feint and Bone art region.\n\n\nMorlita Quan - sound ambience\nBryn Oh - Visual installation\n\n\nMorlita Quan created numerous sound pieces which she then gave to Bryn Oh to interpret.  Individual sound segments are placed along a route in the virtual space which the visitor follows.  At the end of the route all the pieces are combined to create a sound composition.\n\n\nVisitors ar encouaged to linger at the sound locations to absorb the ambient mood it projects.",
@@ -37,7 +121,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 0,
+      "position": 2,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "69_xTBjPaMw"
@@ -48,10 +132,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ODdu7CSr2ptm2r1KEXwwIiBmZms",
+    "etag": "nyLd61kMmA_MaV4OFJSVKNr3Zj4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlpRQVBJUUxXN2NR",
     "snippet": {
-      "publishedAt": "2020-11-30T21:59:18Z",
+      "publishedAt": "2020-11-30T22:07:42Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "White Veil",
       "description": "An artwork created by Cica Ghost and Bryn Oh.  Special thanks to Clementine Tran for her patronage.\n\n\n\nSocial\n\n\n\nAn algorithm of eyes\nAbove is watching\nYour likes it spies\nDigitally notching\nPersonality boxing\nWrapped in bows\nAdverts are knocking\nBecause it knows.\n\nLate and weary\nReinforcing thoughts\nConspiracy theory\nConnect the dots\nthen caught in knots\nnation divided\nfrom robots\ninformation one sided\n\nThey’re not casting lots\nYou are being guided\nCurated thoughts\nA battle lopsided\nBrittle popularity\nAnd marketed polarity\nIf you didn’t pay for the product\nYou are the product.\n\n\n\n-Bryn Oh",
@@ -79,7 +163,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 1,
+      "position": 3,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZQAPIQLW7cQ"
@@ -90,10 +174,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9Rf_heeWoI0FUJHIHKkkpCe_rBM",
+    "etag": "nM9APnKSBOYTrRSI3CqiJwfyEcA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkoxTGdYVXphVFZ3",
     "snippet": {
-      "publishedAt": "2020-11-28T16:36:17Z",
+      "publishedAt": "2020-11-28T16:39:47Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "ampersand",
       "description": "Just a little poem and machinima of something I am making.\n\n\nI have kind of mixed a ballad with a sonnet to get ABABB CDCDD EE.\n\nAmpersand\n\nAt night you twitch and toss\nhead resting on my hand\nThe smell of your lip gloss\nAs you dream of quicksand\nWe sleep entwined like an ampersand\n\nIn your dream you flee\nSo I pull  you close\nYou relax against me\nAnd my arms enclose\nNow floating in repose\n\nYou are my beautiful gazelle\nIn an ocean swell",
@@ -126,7 +210,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 2,
+      "position": 4,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "J1LgXUzaTVw"
@@ -137,10 +221,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lg6CnAcUsaDXvbLlhWgHnel14p4",
+    "etag": "NJR5_aoyJw0DQz245-BnaTC4XAE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmN0MWg1c0ZVUGZn",
     "snippet": {
-      "publishedAt": "2020-10-26T16:06:00Z",
+      "publishedAt": "2020-10-26T16:27:12Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Beat Saber Bryn",
       "description": "Bryn playing Imagine Dragons in Beat Saber.  Just because.",
@@ -173,7 +257,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 3,
+      "position": 5,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ct1h5sFUPfg"
@@ -184,10 +268,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5obQDYX6kdqqh18WSzmnV9eFXFA",
+    "etag": "VZwOduvaKY4BtzYdw_pgeLq3goE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmZrOVZobGo5X3Nv",
     "snippet": {
-      "publishedAt": "2020-10-07T20:26:30Z",
+      "publishedAt": "2020-10-07T22:58:06Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Hand VR walkthrough",
       "description": "A virtual reality walkthrough of \"Hand\" by Bryn Oh.  In the virtual space of Sansar for York University.\nReferenced videos 26 Tines https://www.youtube.com/watch?v=xlStYB2dJPk\nand Juniper https://www.youtube.com/watch?v=urmhu0jAZD8",
@@ -215,7 +299,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 4,
+      "position": 6,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fk9Vhlj9_so"
@@ -226,10 +310,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xD2UZdlP5-6vwJR6s4K8mzLmND8",
+    "etag": "M7v9nslkug0IFJ-xgtxhRlosAJA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlV4ZGZKYjctQU1Z",
     "snippet": {
-      "publishedAt": "2020-09-04T13:44:38Z",
+      "publishedAt": "2020-09-04T14:24:01Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The Immersivists",
       "description": "This is a talk for students at York University on the art of Bryn Oh and some of my thoughts on the history of immersion.  Starting with traditional painting, cinema then virtual environments.",
@@ -257,7 +341,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 5,
+      "position": 7,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UxdfJb7-AMY"
@@ -268,10 +352,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eF-a1wRXNZTukoCp2KgLmmtIdpk",
+    "etag": "0eEP7l_hCYG0Y73FznpAw_f490w",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlRZUENCMk4yVTU4",
     "snippet": {
-      "publishedAt": "2020-04-19T16:16:29Z",
+      "publishedAt": "2020-04-29T20:15:39Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Hand",
       "description": "Holding the hand of a mannequin, a  young girl named Flutter returns home with something special in her suitcase.  Special thanks to the Ontario Arts Council for their generous support.   https://www.patreon.com/brynoh\n\n\n\nMusic by Luca D'Alberto\nArt, story, machinima and virtual reality space by Bryn Oh",
@@ -304,7 +388,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 6,
+      "position": 8,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TYPCB2N2U58"
@@ -315,10 +399,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Am70noOju7tDpTPkiFyP3vUyTc8",
+    "etag": "CT1NYyLAZbc254hxTi-_N6QH1wM",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmVJMFQ5c1gyYURj",
     "snippet": {
-      "publishedAt": "2020-02-02T14:33:53Z",
+      "publishedAt": "2020-02-02T17:55:14Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Pretty",
       "description": "A poem machinima by virtual reality artist Bryn Oh.\nFor more  https://www.youtube.com/channel/UCI7NrJQ5vpg2PmVQKpwXSbw\nInstagram https://www.instagram.com/bryn_oh/?hl=en",
@@ -351,7 +435,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 7,
+      "position": 9,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eI0T9sX2aDc"
@@ -362,10 +446,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jndQvIeALRRHCboXBgWYRVcRLAw",
+    "etag": "SeDEBtm0Qi2Q1idm5I9nOojnB7Q",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnpQeDdZcU41WEhn",
     "snippet": {
-      "publishedAt": "2019-07-02T20:56:50Z",
+      "publishedAt": "2019-07-02T22:20:02Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The girl with the paper crown",
       "description": "A poem in a virtual space by Bryn Oh.",
@@ -398,7 +482,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 8,
+      "position": 10,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zPx7YqN5XHg"
@@ -409,10 +493,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NqB1oA1bMgw2TVu7-x3H5gr7t4s",
+    "etag": "kl2IldI9GwgQYe1gSdLAdqvuxpg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlY5TzRqZDhIaUZr",
     "snippet": {
-      "publishedAt": "2018-12-03T14:42:55Z",
+      "publishedAt": "2018-12-03T16:58:21Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "eloise and jane trailer",
       "description": "A new virtual artwork on Immersiva region by Bryn Oh.  A narrative mixed with an hourly randomly generating maze to symbolize the torture in the mind of Eloise.",
@@ -435,7 +519,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 9,
+      "position": 11,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "V9O4jd8HiFk"
@@ -446,10 +530,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UyCgPzYg-srEsH1gz3zZkff_liA",
+    "etag": "G9keBskkKyiYuBxzTdrX_iRinsk",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjB2UUNtSjZaYTU0",
     "snippet": {
-      "publishedAt": "2018-05-23T13:36:28Z",
+      "publishedAt": "2018-05-23T15:13:35Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Catching feathers",
       "description": "A lonely man gathers feathers for one to love\n\nThis is a short piece about the scientist who build the Rabbicorn and other machines in my stories.  It was commissioned by Anejka Cerise with Sound Design and Music by Chris Komashko.  Art, poetry and machinima by Bryn Oh.",
@@ -472,7 +556,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 10,
+      "position": 12,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0vQCmJ6Za54"
@@ -483,10 +567,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Zf9m7LeES-KKNWTeHSJoSA9Rz8A",
+    "etag": "c-EOxAEfGaWpRyYGXMvdWj2y5gk",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnNsRkpqamZPTThV",
     "snippet": {
-      "publishedAt": "2018-02-15T16:02:48Z",
+      "publishedAt": "2018-02-15T17:39:12Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Tilt a whirl",
       "description": "A single scene poem in a virtual space\n\nI dreamt of my youth\nwhen I met a girl\nand kissed her by\nthe Tilt-a-Whirl\n\nCarnival calls\nthe ring toss\nshiny eyes\nand Candyfloss\n\nOn your breath\ncool Autumn air\nthe smell of Lilac\nin your hair",
@@ -514,7 +598,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 11,
+      "position": 13,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "slFJjjfOM8U"
@@ -525,10 +609,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EWKysPBcp_SpSahyJz2BCGFQWiw",
+    "etag": "T1_S-6rQM2Rdag7X28OQgN6XLyw",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnhsU3RZQjJkSlBr",
     "snippet": {
-      "publishedAt": "2017-12-06T21:52:48Z",
+      "publishedAt": "2017-12-07T01:45:11Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "26 Tines",
       "description": "A single scene poem in a virtual space\n\n\nThe Laboratory is silent\nthe scientists gone\nwe have seven hours\nbefore the dawn\n\nCome to me through the half-light\nto my jar by the rack\nsurrender your cord\nto the adaptor on my back\n\nthen dance me through the shadows\nheld tight to your breast\nswaying in silence\nlike waves in a nest\n\n26 tines\nat the end of your cable\nconnect you to me\nso that we are able\n\nto feel emotions drawn\nthrough the cables caress\nand forget 'till the dawn\nour loneliness",
@@ -561,7 +645,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 12,
+      "position": 14,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xlStYB2dJPk"
@@ -572,10 +656,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QP9zzG9UhG7lv6Jflb2jWqLvpxY",
+    "etag": "zleFHrgRCkGAtAVJPZkwHUMwxys",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnZUUlZmb2k3ekZ3",
     "snippet": {
-      "publishedAt": "2017-09-20T16:37:42Z",
+      "publishedAt": "2017-09-20T17:53:43Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Lady Carmagnolle",
       "description": "A poem in a virtual space.\n\nLady Carmagnolle\nwas a lonely soul\nwho drew faces on rocks\nand things\n\nShe murmured soothing words\npretending they were birds\nwho had somehow lost\ntheir wings\n\nWhen the acid rain\nwould wash away the stain\nof the faces upon\nher rocks\n\nShe would look to the sky\nhappy tears in her eyes\ndreaming they had found a place\nin a flock",
@@ -594,11 +678,21 @@
           "url": "https://i.ytimg.com/vi/vTRVfoi7zFw/hqdefault.jpg",
           "width": 480,
           "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/vTRVfoi7zFw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/vTRVfoi7zFw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
         }
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 13,
+      "position": 15,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vTRVfoi7zFw"
@@ -609,10 +703,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gfYKeAkcHVWcODYwiSvA4JknxmY",
+    "etag": "BmVGkahA2DCz4_pD1PRUNnnCLwg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlhvYVo4UEFYRnZJ",
     "snippet": {
-      "publishedAt": "2017-04-24T17:55:43Z",
+      "publishedAt": "2017-04-24T19:15:51Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The one that I want",
       "description": "I love the version of this song, so I used content from my virtual artwork \"Hand\" and some other bits to complement it.\n\nThe music is done by Lo Fang",
@@ -645,7 +739,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 14,
+      "position": 16,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XoaZ8PAXFvI"
@@ -656,10 +750,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FTGEFgs4DlmWOgg-QwLQyVoHiYc",
+    "etag": "qXUyPhUX1h74Y1C0VlI4vsn2ev0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Ll93czlDejFxbUZZ",
     "snippet": {
-      "publishedAt": "2016-11-29T17:55:06Z",
+      "publishedAt": "2016-11-29T19:43:38Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Hand (trailer)",
       "description": "This is the trailer for Bryn Oh's new artwork called \"Hand\" which opens December 10 2016 on Immersiva.",
@@ -692,7 +786,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 15,
+      "position": 17,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_ws9Cz1qmFY"
@@ -703,10 +797,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jwMXI4_hoOEGnyqdapdVUiCaWdw",
+    "etag": "iMIeqNgL2PFKuJ3d-32mfA0J5_4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lk1UeFQ4Zk4wU2pJ",
     "snippet": {
-      "publishedAt": "2016-07-20T15:27:21Z",
+      "publishedAt": "2016-07-24T20:43:55Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The Singularity of Kumiko",
       "description": "The Singularity of Kumiko is a prequel to Imogen and the pigeons which you can watch here if you would like to.  https://www.youtube.com/watch?v=7xZ49kS-AZ4\nWith support from a New Media art grant by the Ontario Arts Council",
@@ -739,7 +833,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 16,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MTxT8fN0SjI"
@@ -750,10 +844,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rQ2qYBPE60gIVs9jv1wYvr9CETo",
+    "etag": "Hc0_DvIQI_MdusiXhbhtVp-iDss",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlVHUDIxTkpZdHlB",
     "snippet": {
-      "publishedAt": "2016-06-26T00:15:16Z",
+      "publishedAt": "2016-06-26T02:22:36Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "PTSD virtual environment",
       "description": "Commissioned by the US Military and Virtual Ability.  A virtual healing environment for Soldiers struggling with post traumatic stress disorder.   This is early footage.",
@@ -786,7 +880,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 17,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UGP21NJYtyA"
@@ -797,10 +891,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zHigHgbNIJ_R77o_Y4eKRzOphBY",
+    "etag": "QOH_B_eT3pwAVsnOyphZbihkFi4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnYxVjF6R2w0V0w0",
     "snippet": {
-      "publishedAt": "2016-03-16T15:35:39Z",
+      "publishedAt": "2016-03-16T17:08:43Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The singularity of Kumiko  trailer two",
       "description": "A new trailer for the Singularity of Kumiko opening April 1st 2016.  Supported by a grant from the Ontario Arts Council.",
@@ -833,7 +927,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 18,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v1V1zGl4WL4"
@@ -844,10 +938,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2n3pxm8Tgu3zg4B1uv59OewGYnI",
+    "etag": "tvWitcGGFhyAF1_czIUieNyJUFI",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkFfNVdoOV9UX2JB",
     "snippet": {
-      "publishedAt": "2015-11-28T04:25:40Z",
+      "publishedAt": "2015-11-28T05:14:53Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "the gathering",
       "description": "An experimental artwork by Bryn Oh opening December 1st 2015",
@@ -880,7 +974,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 19,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "A_5Wh9_T_bA"
@@ -891,10 +985,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Tlmy0TWWrUu4xvqr85gwMYk3C-k",
+    "etag": "uyzz5ni0TjZ-VhyjD96hyRFhiuI",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnNDMGVwYldKdEZN",
     "snippet": {
-      "publishedAt": "2015-08-07T19:47:00Z",
+      "publishedAt": "2015-08-07T22:34:52Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Scissors",
       "description": "A girl drops her scissors onto the grass when startled during a lightning storm.  The scissors land in the soil, one blade piercing it, creating an almost religious symbol or icon which draws forth an Emperor Moth to perch upon it.  From there other insects are slowly drawn to the mysterious artifact and soon  begin to worship the symbol and its moth.  Soon they begin to fight amongst themselves.  The girl looks down upon the tiny world at her feet and is dismayed to see what her scissors have caused.  A seemingly innocent tool taken and then distorted into something quite different.  After seeing how they have changed, she ponders for a while, then eradicates them.  A girl transformed into a  Goddess for a little world of insects.",
@@ -922,7 +1016,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 20,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sC0epbWJtFM"
@@ -933,10 +1027,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "110OxWqM9YufckT9FgpqZQhB498",
+    "etag": "v0NV23MxanXkwi_JodvYmLvdkTE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkVubDE4clg1Szk0",
     "snippet": {
-      "publishedAt": "2015-05-15T14:58:33Z",
+      "publishedAt": "2015-05-15T16:26:08Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Obedience",
       "description": "A hybrid art exhibition showing both at the jüdisches Museum in Berlin and the virtual environment of Second Life starting 22.05.-13.09.2015.  The virtual space was created by Bryn Oh and Jo Ellsmere and shows on monitors within the Museum allowing the guests to navigate the 3D space.  The Museum installation is the creation of Saskia Boddeke and Peter Greenaway.\n\nMachinima:Bryn Oh\nArt: Bryn Oh and Jo Ellsmere\nMusic composer: Luca D'Alberto",
@@ -969,7 +1063,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 21,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Enl18rX5K94"
@@ -980,10 +1074,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PRFiEwoACluCCkIUcGTwoFQ6XXQ",
+    "etag": "MQjdKypCrzCNyZ3sJYL0w1XPNCE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lk1aNm85RGdXejE4",
     "snippet": {
-      "publishedAt": "2015-03-18T18:28:04Z",
+      "publishedAt": "2015-03-18T22:26:34Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Lobby cam - trailer",
       "description": "A new artwork created by Bryn Oh named Lobby Cam.  Opening March 29th, 2015.",
@@ -1011,7 +1105,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 22,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MZ6o9DgWz18"
@@ -1022,10 +1116,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rX5fUtWDcgV_K2SLBrexRVzN2K4",
+    "etag": "V79DSBauAWiPZVsH6MZCy306cQU",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmVlREFwWGZncG9R",
     "snippet": {
-      "publishedAt": "2015-02-11T19:30:59Z",
+      "publishedAt": "2015-02-12T02:08:32Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Imogen and the pigeons",
       "description": "Imogen and the pigeons was an immersive virtual environment supported by the Ontario Arts Council and shown in the virtual world of second life as well as at the 17th Biennial de Cerveira in Portugual.  I have done a series of blog posts explaining the story of Imogen and the pigeons.. you can find the start of them at the link below if you are interested.  It is the story of a recorded mind editing her memories in order to bring back her lost daughter Kumiko.\nhttp://brynoh.blogspot.ca/2013/03/imogen-and-pigeons-some-musings-on.html\nThe final reference to Anna is from a previous story called Anna's Many Murders\nhttps://www.youtube.com/watch?v=S9L7ck6fQB4&list=TLRa6LXClXTI8\n\nbook http://blur.by/1AcJEa8\nfree ebook http://store.blurb.ca/ebooks/519999-imogen-and-kumiko",
@@ -1058,7 +1152,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 23,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eeDApXfgpoQ"
@@ -1069,10 +1163,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "E74yDVMNskdKUafQxYvcdx_mHM0",
+    "etag": "Tfa2IFNScOp5Z7RFHoYhEWnqiBY",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnNEaGMzX3FQWkxn",
     "snippet": {
-      "publishedAt": "2014-09-04T15:59:37Z",
+      "publishedAt": "2014-09-04T19:50:01Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Condos in Heaven",
       "description": "This is a machinima created in 2008 which I am uploading for a festival called Art and Algorithms http://artandalgorithms.com/virtual-art-initiative/  The machinima is to be part of a Bryn Oh retrospective 2008-2014\n\nCondos in Heaven was a story about boundaries and greed.  You can read my original post here.. http://brynoh.blogspot.ca/2009/04/condos-in-heaven-is-build-i-thought-up.html",
@@ -1100,7 +1194,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 24,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sDhc3_qPZLg"
@@ -1111,10 +1205,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Hc55pY9iGGrbt-KJr7n5kApPCDs",
+    "etag": "ozky8mA-9TqG6Qh4J3NJW9ceqnE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjMwRWM2dlpxaFR3",
     "snippet": {
-      "publishedAt": "2014-08-07T19:16:28Z",
+      "publishedAt": "2014-08-07T19:41:46Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Elliot Amber",
       "description": "A character from Imogen and the pigeons virtual environment\n\nhttp://brynoh.blogspot.ca/2013/03/imogen-and-pigeons-some-musings-on.html",
@@ -1147,7 +1241,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 25,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "30Ec6vZqhTw"
@@ -1158,10 +1252,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9Yp15WpaY1jmXGxzpBFwuvQrxGc",
+    "etag": "W4a1tiYfs-hbiKwIrPSt4qMGEiE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkpPTkY0dGdUaDM0",
     "snippet": {
-      "publishedAt": "2014-01-31T00:57:57Z",
+      "publishedAt": "2014-01-31T02:43:11Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The Singularity of Kumiko - (trailer)",
       "description": "\"The Singularity of Kumiko\" by Bryn Oh \nOpening February 14th, 2014 on Immersiva in the virtual world of Second Life.\nMusic by Gary Jules \"Mad World\"\n\nWith support by a new media grant from the Ontario Arts Council\nThe Ontario Arts Council is an agency of the Government of Ontario, Canada.",
@@ -1194,7 +1288,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 26,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JONF4tgTh34"
@@ -1205,10 +1299,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "l6MzzctA-X7tDuDDftSApfwO8oE",
+    "etag": "ePRQvPV9T11ZU6P3pIKoMYANTS4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkNvbzZQLXV6UVdJ",
     "snippet": {
-      "publishedAt": "2013-11-14T03:06:02Z",
+      "publishedAt": "2013-11-14T03:51:03Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Dance of Death",
       "description": "This is my machinima created for Peter Greenaways project \"The Dance of Death\".  It is made up of five modernized characters from the original Totentanz, the famous 15th Century wallpainting in Basel, whose purpose was to remind people that whether rich or poor, King,Priest or whore, everyone has to die and will be equal.  The five characters I chose were the artist, the Doctor (computer repairman), the Daughter, the Herald (reporter) and the Mother.  Each connected to tell a small narrative.",
@@ -1241,7 +1335,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 27,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Coo6P-uzQWI"
@@ -1252,10 +1346,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yMmVQym5CIuJG52yhpIZnXb0Nto",
+    "etag": "xGa0ciywiNHtrGeNmkPtY6jLK9E",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnVybWh1MGpBWkQ4",
     "snippet": {
-      "publishedAt": "2013-06-23T19:45:24Z",
+      "publishedAt": "2013-06-25T16:41:19Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Juniper",
       "description": "The machinima is filmed fairly dark so you might like to watch it full screen on HD.  The poem is below.\n\n\nUnder a blanket\nwith holes throughout\nnobody sees in\nbut Juniper looks out\n\nShe whispers\n\nCome under with me\nand together we'll hide\nhold me in the darkness\nthere'll be no outside\n\nwhere people are cruel\nand winters are cold\nwhere I don't fit in\nand everything's sold\n\nClimb inside\nwe'll be two hands in a glove\nfingers entwined\nbecause you are my love\n\n\n-Bryn Oh",
@@ -1288,7 +1382,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 28,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "urmhu0jAZD8"
@@ -1299,10 +1393,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n44zX_cEE3jbWJWJDli8MoWZSxY",
+    "etag": "Qygo12A9m5pEp7ddYv9l2n6FIS8",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnE4UmdBdWhjQk93",
     "snippet": {
-      "publishedAt": "2013-04-04T13:39:38Z",
+      "publishedAt": "2013-05-13T13:45:25Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Standby",
       "description": "Standby is from a trilogy of poetic narratives hosted by IBM in a virtual environment.  The trilogy began with The Daughter of Gears, followed by The Rabbicorn story and ending with Standby.  Here I have combined all three into one story.\nI was awarded a new media grant by the Ontario Arts Council and part of the project was to create this machinima. \nThis story also comes in a book format http://www.blurb.ca/my/book/detail/4196216-standby",
@@ -1335,7 +1429,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 29,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "q8RgAuhcBOw"
@@ -1346,10 +1440,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ao_eIYLLuBUWrM5AYP64xm5ipQM",
+    "etag": "XjsWScGNgIGlqzv9U1MGzE3eODk",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Ljg1dWRVMWZWRlg4",
     "snippet": {
-      "publishedAt": "2013-01-03T19:30:47Z",
+      "publishedAt": "2013-01-03T21:17:26Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Imogen and the pigeons (trailer)",
       "description": "http://maps.secondlife.com/secondlife/Immersiva/15/125/22\nImogen and the pigeons is a immersive narrative exhibited in the virtual world called Second Life.  It is a layered story told through poetry.   It will open January 13th 2013.",
@@ -1382,7 +1476,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 30,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "85udU1fVFX8"
@@ -1393,10 +1487,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wyQiwNG6-ZoKhiWCofbM1aa2F1s",
+    "etag": "H9kC8KR0wS4uzrVSKhIYqZe1SSM",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkQ5Y2pILWJ3QUNz",
     "snippet": {
-      "publishedAt": "2012-12-10T14:32:38Z",
+      "publishedAt": "2012-12-10T16:15:34Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Breaking",
       "description": "One of my poems converted into a melody by ColeMarie Soleil.  Filmed at my build for the Cube Project",
@@ -1429,7 +1523,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 31,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D9cjH-bwACs"
@@ -1440,10 +1534,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vtUd15a8Okz42wPD0wMNJIBqoVI",
+    "etag": "asDShMPEs78aiLNLTw3nhDK8Wbc",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjhGdkZ3QXBCakdv",
     "snippet": {
-      "publishedAt": "2012-08-20T17:21:28Z",
+      "publishedAt": "2012-08-20T20:53:03Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Further",
       "description": "This is my segment from the collaborative exquisite corpse virtual artwork called \"Further along the Path\".  Contributing artists were Glyph Graves, paramparamm Papp, Alpha Auer, Bryn Oh, Oberon Onmura, Eupalinos Ugajin, Ux Hax / romy Nayar and Ub Yifu.",
@@ -1476,7 +1570,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 32,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8FvFwApBjGo"
@@ -1487,10 +1581,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0nIu-HFtv8lIVc1uq8aR5XrdsUg",
+    "etag": "UZ922IX0QKfDRqMQs7Ntvi3KEUA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlV5RDF5Yk5teWJj",
     "snippet": {
-      "publishedAt": "2012-06-14T00:57:08Z",
+      "publishedAt": "2012-06-14T02:25:50Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Virginia Alone",
       "description": "Virginia Alone is a look into the mind of Virginia Blakeley a blind lady living alone for 20 years in a remote farm house in Canada.  During this time she recorded hundreds of cassette tapes chronicling a variety of things including her lifelong struggle against Schizophrenia.  I have incorporated her tapes with interviews I conducted at a nursing home to piece together elements of her life.  It will open at the Santa Fe New Media Festival as well as on Immersiva in the virtual world of Second Life starting June 22nd 2012.",
@@ -1523,7 +1617,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 33,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UyD1ybNmybc"
@@ -1534,10 +1628,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9MGsYABAxzULE6rWpVx_0urmVyE",
+    "etag": "C0YYm3l-fLUpJTRbbPuvaxpRV9A",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlpudXZuZWxFSlFR",
     "snippet": {
-      "publishedAt": "2012-04-13T23:01:21Z",
+      "publishedAt": "2012-04-14T00:39:44Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Family Unit",
       "description": "Family Unit is an interactive environment created within the virtual world of Second Life.  It was exhibited virtually in addition to being simultaneously presented at Museo in Commune in Rome, Italy.",
@@ -1570,7 +1664,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 34,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZnuvnelEJQQ"
@@ -1581,10 +1675,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HTQdzJcNoEe4LjaSO1ERzgqkD-E",
+    "etag": "aylY2yUlLuwYA1z0bUFzQ3YBBFY",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lm1hTUtlZzJPSkYw",
     "snippet": {
-      "publishedAt": "2012-02-04T21:22:01Z",
+      "publishedAt": "2012-02-05T01:48:08Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "The Path",
       "description": "The Path is an Exquisite Corpse narrative created by virtual world artists.  They were by order of scene.. Bryn Oh, Colin Fizgig, Marcus Inkpen, Desdemona Enfield, Douglas Story, Maya Paris, Claudia222 Jewell, Scottius Polke and Rose Borchovski.\n\nThe artists were given a random order and upon composing a short narrative would then pass it on to the following artist in the sequence who would then add to it and continue passing it on until reaching the final artist.",
@@ -1617,7 +1711,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 35,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "maMKeg2OJF0"
@@ -1628,10 +1722,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GfYumdzvmYWO94_Rch7n3e-wwSc",
+    "etag": "QuxDbvURvylvJoz6xPx4ZoOreAk",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lkk5aTBaQW02LXVB",
     "snippet": {
-      "publishedAt": "2011-10-17T16:47:54Z",
+      "publishedAt": "2011-10-17T18:40:44Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Gretchen and Teddy",
       "description": "The story of Gretchen and Teddy",
@@ -1664,7 +1758,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 36,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "I9i0ZAm6-uA"
@@ -1675,10 +1769,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5okLg_31YLBbjyVYwOglcEWQ1FM",
+    "etag": "jcjt_vDOSpMAYgMQhqEpR7f1KvA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkdoSUtFYWs1cDNR",
     "snippet": {
-      "publishedAt": "2011-10-12T15:36:38Z",
+      "publishedAt": "2011-10-12T17:30:16Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Cerulean",
       "description": "Cerulean is a side story within an exquisite corpse build done in Second Life.  The larger build is called The Path and is a collaboration between Bryn Oh, Colin Fizgig, Marcus Inkpen, Desdemona Enfield / Douglas Story, Maya Paris, Claudia222 Jewell, Scottius Polke and Rose Borchovski.  It opens Friday October 14th.",
@@ -1711,7 +1805,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 37,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GhIKEak5p3Q"
@@ -1722,10 +1816,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2moNAtU8Veon53gzmihgafZUr2Q",
+    "etag": "VYREIxDr_-ZpSKPhZ0bYlNJLRB0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlM5TDdjazZmUUI0",
     "snippet": {
-      "publishedAt": "2011-08-01T17:45:40Z",
+      "publishedAt": "2011-08-01T23:07:02Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Anna's Many Murders",
       "description": "The story of Anna.",
@@ -1758,7 +1852,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 38,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "S9L7ck6fQB4"
@@ -1769,10 +1863,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1_nU8ovfraVYqKWXb8EOiCBRNHc",
+    "etag": "It-c0ZOzvmPnoZNJ5kkvFnVhbgs",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkpDVk03YVJ3SFh3",
     "snippet": {
-      "publishedAt": "2011-07-01T00:51:10Z",
+      "publishedAt": "2011-07-01T02:37:28Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Box",
       "description": "This is a build based around creating a space for the visitors to be a part of and interact with the art work.  The music for the build is structured with sound clips contained within random timed players.  Meaning the overall ambient song is never the same.  I did compose the last half of the machinima using the sound samples, but the first half it taken directly from the build itself.",
@@ -1805,7 +1899,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 39,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JCVM7aRwHXw"
@@ -1816,10 +1910,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oT1EqW4lzNtQ4UxQgc5zHnfAhlY",
+    "etag": "QUCM1Sumqgzs8OP25HW5dk50x0Q",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Ljh3aXAyZjJyN0Nv",
     "snippet": {
-      "publishedAt": "2011-04-26T18:21:10Z",
+      "publishedAt": "2011-04-26T19:49:58Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Anna's Many Murders - trailer",
       "description": "Anna was a quiet girl\r\nwho through eyelashes \r\nwatched the world.\r\n\r\nand though she appeared\r\nto be quite meek,\r\ninside she harboured\r\na darker streak.",
@@ -1852,7 +1946,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 40,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8wip2f2r7Co"
@@ -1863,10 +1957,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "csYNNEDwv_Ag8nS_1KYilMghBlw",
+    "etag": "pE41DaY7Z1_LvB70ZXXkywlvOpQ",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjN0MkZRcE5ZMGNr",
     "snippet": {
-      "publishedAt": "2011-04-14T19:38:59Z",
+      "publishedAt": "2011-04-14T21:10:52Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Rusted Gears",
       "description": "Winner of the Peter Greenaway prize at UWA.\r\n\r\nJust a quiet little machinima for the University of Western Australia.  For this I was wondering if I could make a type of connection between the music and the fading in and out of the poetry.  To see if the viewer would subconsciously change their own breathing to match the rhythm.\r\n     The poem is really just about watching someone go.  Having a brief moment to say or do something to change their mind, yet instead remaining silent because the words won't come.  Then forever searching for them in everyone else.",
@@ -1899,7 +1993,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 41,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3t2FQpNY0ck"
@@ -1910,10 +2004,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AX6zhsnPPyUuAUWBTcv_9fB-xhg",
+    "etag": "S3OEW-SlggIvzJgSY6P7vOME1CA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlVtVjhIV0o1M1Q4",
     "snippet": {
-      "publishedAt": "2011-04-02T19:12:07Z",
+      "publishedAt": "2011-04-02T19:47:57Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Avatar Games - Captain Narcolepsy",
       "description": "The Avatar games will hopefully be a fun community event where people sign up to run an obstacle course. They will try to get a fast time. The audience gets to shoot at them while they run it. At the end of the year the top competitors will compete for what will likely be a very lame prize. I am hoping people will dress up in silly costumes or even make their own machinima like this one. Just something fun I wanted to try.  This is an event for the Linden Endowment for the Arts.  http://slurl.com/secondlife/LEA3/240/145/31",
@@ -1936,7 +2030,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 42,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UmV8HWJ53T8"
@@ -1947,10 +2041,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qlnI_os4KVJnEV6Czsnt1UiTay8",
+    "etag": "KtIJrfEdpqmrM04-qUJhWLQB0t0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkYtUVVNZmlBY2N3",
     "snippet": {
-      "publishedAt": "2011-01-07T17:54:08Z",
+      "publishedAt": "2011-01-07T18:11:04Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Willow",
       "description": "We hide in the tree at night\r\nor crouch in the foaming brine\r\nnot thinking of the rust\r\nthat will mar our metallic shine\r\n\r\nAs the hunters drew close\r\nyou left our shelter and drew\r\nthe spotlight to your flight\r\nso all they would see is you\r\n\r\nCaught and dismantled today\r\nI look at your remnants in sorrow\r\nI will curl up in your remaining parts\r\nand turn myself off tomorrow.\r\n\r\nBryn Oh\r\n\r\n\r\n\r\nA story from Immersiva.\r\nwww.brynoh.blogspot.com",
@@ -1973,7 +2067,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 43,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F-QUMfiAccw"
@@ -1984,10 +2078,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HUvKeFicd95OFF1qSbeY-cSfs-w",
+    "etag": "gEuUQVNvEMLlfOebe2oLqLeOIQg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlJuUTVIb1V2SVQ4",
     "snippet": {
-      "publishedAt": "2010-11-21T01:13:25Z",
+      "publishedAt": "2010-11-21T01:19:42Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Mayfly",
       "description": "The poetic life of a Mayfly.",
@@ -2015,7 +2109,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 44,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RnQ5HoUvIT8"
@@ -2026,10 +2120,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sR-yoT3HLSBRfkNT4NMOZLBA-gw",
+    "etag": "K_9sNRq3IgY7bmXfFwMVJkfXgoY",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmI3NXdGamZkR1VJ",
     "snippet": {
-      "publishedAt": "2010-10-29T18:49:12Z",
+      "publishedAt": "2010-10-29T18:55:31Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Standby (trailer)",
       "description": "Standby is the third and final chapter to the Rabbicorn story.  It will be showing at IBM exhibition A starting November 1st 2010 and will run for two months.  It is a full 15 000 prim build which means it likely will not come out again once the run completes.\r\n\r\nNeed to refresh your memory on the story?\r\nThe Daughter of Gears -\r\nhttp://brynoh.blogspot.com/2010/09/rabbicorn-story-part-one-daughter-of.html\r\n\r\nThe Rabbicorn story\r\nhttp://brynoh.blogspot.com/2010/09/part-two-rabbicorn.html",
@@ -2052,7 +2146,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 45,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "b75wFjfdGUI"
@@ -2063,10 +2157,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7oIVRfxycAUMNALDms1ZPF7tmWY",
+    "etag": "qhfFy3Zs8V9QRpWFV8xb_QWBb8w",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Ll9uVmhrVlZFRHBr",
     "snippet": {
-      "publishedAt": "2010-10-14T21:08:43Z",
+      "publishedAt": "2010-10-15T00:06:10Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Dreams",
       "description": "This is a build for a Peter Greenaway project called \"Big Bang\".  Music is by Soleil.  Machinima and build by Bryn Oh.",
@@ -2099,7 +2193,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 46,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_nVhkVVEDpk"
@@ -2110,10 +2204,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pgKlZYXyEyIoL0r-32VLbttavOY",
+    "etag": "OON6C3MCbCzrtSWrIvIfytNgzT8",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlZWVk1XVEtScDdJ",
     "snippet": {
-      "publishedAt": "2010-09-24T19:56:19Z",
+      "publishedAt": "2010-09-24T20:04:26Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Standby (trailer 2)",
       "description": "The third and final chapter to the Rabbicorn story.  Opening November 1st at IBM exhibit.  A 3D virtual world narrative.",
@@ -2136,7 +2230,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 47,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VVVMWTKRp7I"
@@ -2147,10 +2241,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "auw_LFjY35Xv3T8Ve_KMnm0Pmg4",
+    "etag": "Ox0thRS8XlfqJL0UQauLig3M3ns",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjBUT3F5VEVuckJn",
     "snippet": {
-      "publishedAt": "2010-09-08T14:41:28Z",
+      "publishedAt": "2010-09-08T14:54:23Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Bryn Oh -  no light",
       "description": "This was the fifth and final island built for the World Expo in Shanghai 2010.",
@@ -2173,7 +2267,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 48,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0TOqyTEnrBg"
@@ -2184,10 +2278,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LcSENd7r1-t02hDfNYp6wMmv7Ms",
+    "etag": "Yyj1fWLXPcbRxoeDc-jX9A10muo",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmM5Y0x5ZUozX2Nz",
     "snippet": {
-      "publishedAt": "2010-09-01T17:16:02Z",
+      "publishedAt": "2010-09-01T17:34:20Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "UWA art of the artists",
       "description": "University of Western Australia virtual artworks - forgot julez odigaunt and Oberon Onmura in the credits.. sigh.",
@@ -2220,7 +2314,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 49,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c9cLyeJ3_cs"
@@ -2231,10 +2325,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0g78Dwan7g6NnAomQdocCzJ0PYw",
+    "etag": "Z3O1CtPhOBoSmxA059tMC5Eo2Gg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lm82TEtaaHA4eG04",
     "snippet": {
-      "publishedAt": "2010-08-09T16:14:21Z",
+      "publishedAt": "2010-08-09T16:28:12Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Museum project",
       "description": "Searching for Tom proposal",
@@ -2267,7 +2361,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 50,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o6LKZhp8xm8"
@@ -2278,10 +2372,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nFtbUCX65vHqMwC6y7gYf8yoWqE",
+    "etag": "8qNRnibo_9FipMMwqOA971_GS6A",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lk9lQTlOMVE1Mjlr",
     "snippet": {
-      "publishedAt": "2010-08-03T14:00:24Z",
+      "publishedAt": "2010-08-03T14:13:02Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "format",
       "description": "A poem by Bryn Oh",
@@ -2314,7 +2408,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 51,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OeA9N1Q529k"
@@ -2325,10 +2419,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fPVdBLkhxuHFsvK2YKKloGFhxZ0",
+    "etag": "Lt7wrlqOZKqzkwwJmL0zSveypSc",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlRJMXFSUHZ4c1NB",
     "snippet": {
-      "publishedAt": "2010-07-25T01:36:29Z",
+      "publishedAt": "2010-07-25T02:01:36Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Catching friends",
       "description": "World expo 2010 build by Marcus Inkpen.  Machinima by Bryn Oh, march hare avatar by Colin Fizgig.  With Moti Moody as Ms Teacup, ColeMarie Soleil as the wee faerie and Bryn Oh as the March Hare.",
@@ -2361,7 +2455,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 52,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TI1qRPvxsSA"
@@ -2372,10 +2466,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vfs1CLrQ9ItZoN0_AETbgAwn4aU",
+    "etag": "-FXwfkmaZuV3lM7V64S3vAoe3G0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkJWanRLdHVnTkJr",
     "snippet": {
-      "publishedAt": "2010-07-17T14:48:29Z",
+      "publishedAt": "2010-07-17T15:45:08Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "It was a blur",
       "description": "",
@@ -2408,7 +2502,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 53,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BVjtKtugNBk"
@@ -2419,10 +2513,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "71BofemotFuwmhX4lV9pbrgBc3I",
+    "etag": "EWvi6l0hTXCxsJzcAtN4NrtY744",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkM4WTVWd1FLTUVz",
     "snippet": {
-      "publishedAt": "2010-06-20T21:44:29Z",
+      "publishedAt": "2010-06-21T06:57:45Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "World Expo - no colour",
       "description": "This is my build for the Madrid pavilion at the World Expo 2010.",
@@ -2445,7 +2539,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 54,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "C8Y5VwQKMEs"
@@ -2456,10 +2550,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J_pygWkCM5PcpqQP5_yRmWIxxFs",
+    "etag": "LqMOwwMHnOMB9T1PK9VyXj7kAh0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LktnTlUwQnprWm9v",
     "snippet": {
-      "publishedAt": "2010-05-18T20:59:11Z",
+      "publishedAt": "2010-05-19T02:26:23Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Lady Carmagnolle",
       "description": "A poem machinima",
@@ -2487,7 +2581,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 55,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KgNU0BzkZoo"
@@ -2498,10 +2592,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Y26Yg3-AIqeb22XGCW1RUVLFLRg",
+    "etag": "6qJZKpV0-Sw1bdsaEbRH6VD-AMk",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LlRTaG51WjhVd0NV",
     "snippet": {
-      "publishedAt": "2010-04-22T15:59:11Z",
+      "publishedAt": "2010-04-22T16:40:37Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Stay with me",
       "description": "My entry for Genero Tv competition for official Moby song.  I used the sim I was working on for the World Expo Shanghai event.",
@@ -2524,7 +2618,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 56,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TShnuZ8UwCU"
@@ -2535,10 +2629,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WbPv4_mhenuwIZWqPBHgDzVs4CY",
+    "etag": "2L9nArSItVRWi2a4rvsrAnVGyKE",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjZkVzdMblg2RWdZ",
     "snippet": {
-      "publishedAt": "2010-04-21T15:09:26Z",
+      "publishedAt": "2010-04-21T16:42:25Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Bryn Oh World Expo",
       "description": "",
@@ -2561,7 +2655,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 57,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6dW7LnX6EgY"
@@ -2572,10 +2666,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1T6-c5mgFTBXKm4wxYAbK1gcLsU",
+    "etag": "baS40EF1grE4DauF-Xzq3nOFUbs",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkdQUkZRQmNhVmNZ",
     "snippet": {
-      "publishedAt": "2010-04-02T18:42:57Z",
+      "publishedAt": "2010-04-02T21:08:28Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Veils",
       "description": "While I was working on the Worlds Expo build, ColeMarie Soleil was practicing her music.  I recorded one of the songs she was singing.  We all have layers between us and other people and this shows Cole with one less than normal.",
@@ -2598,7 +2692,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 58,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GPRFQBcaVcY"
@@ -2609,10 +2703,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bPrMxe8Qr3D-7EKYZqoBekSmtrs",
+    "etag": "LTP0uy0q7RG_NVhzkQ1xbpCThtc",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lk9nRkcyWEpJbGZN",
     "snippet": {
-      "publishedAt": "2010-02-16T23:00:26Z",
+      "publishedAt": "2010-02-16T23:33:32Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "26 tines",
       "description": "This is a build for the university of texas san antonio.  Opens I think on february 27th.  Its a cam build in second life.",
@@ -2635,7 +2729,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 59,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OgFG2XJIlfM"
@@ -2646,10 +2740,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D9pu4bWbX_8GDaaPaleCjKGxit0",
+    "etag": "OyxvBAC8C7bq8jeRlZJjo-CyAwM",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjhSNjNpT0hpejRN",
     "snippet": {
-      "publishedAt": "2010-01-20T17:05:55Z",
+      "publishedAt": "2010-01-20T18:01:05Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Rabbicorn Story",
       "description": "",
@@ -2672,7 +2766,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 60,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8R63iOHiz4M"
@@ -2683,10 +2777,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pjjYwy0FhTeEjVwGtkwU_9Sj97s",
+    "etag": "Th-nzRTowXZBANl8IrJkeqnpM4o",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkpHRFVMbnBiaW9Z",
     "snippet": {
-      "publishedAt": "2009-12-29T04:56:33Z",
+      "publishedAt": "2009-12-29T05:11:42Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Crosshatch.wmv",
       "description": "This is a build commissioned by Rezzable for their Open sim grid.  It is from a pen and ink narrative i did a while back inspired by Edward Gorey.",
@@ -2709,7 +2803,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 61,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JGDULnpbioY"
@@ -2720,10 +2814,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_3GtbRfxb9Lvk3YBC5R3BLGtEac",
+    "etag": "RBD3bENQ9ZGW1dLwAn4HcEChYbs",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnZfbUtTdHM0cVF3",
     "snippet": {
-      "publishedAt": "2009-12-15T01:50:42Z",
+      "publishedAt": "2009-12-15T02:06:55Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "TV",
       "description": "",
@@ -2746,7 +2840,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 62,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v_mKSts4qQw"
@@ -2757,10 +2851,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "71QtOUpF4d52HawFTn_w-NmmmIs",
+    "etag": "R13zaXdngjmeklIr4zZ2KS3Q8xs",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnhpYVNQUnNmT3dZ",
     "snippet": {
-      "publishedAt": "2009-12-03T17:45:29Z",
+      "publishedAt": "2009-12-03T18:36:54Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "2 1",
       "description": "",
@@ -2783,7 +2877,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 63,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xiaSPRsfOwY"
@@ -2794,10 +2888,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VAKdxL4utf0uZZPWjsW_drJZYys",
+    "etag": "qK4VV2t8OUAGo3-fQaQ1SIAo_S0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnZRZnNNOU1yQXZr",
     "snippet": {
-      "publishedAt": "2009-12-03T01:50:17Z",
+      "publishedAt": "2009-12-03T02:19:19Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "5-3.wmv",
       "description": "From Bryn Oh's top 10 favorite second life builds from 2008.  This is numbers 5-3,",
@@ -2820,7 +2914,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 64,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vQfsM9MrAvk"
@@ -2831,10 +2925,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5SGsdKNNpHcgQWpmajIjk3saX-A",
+    "etag": "LjZFPVx5Maqt2indPACuDFvqkko",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnRvd1JhYUQxcDFV",
     "snippet": {
-      "publishedAt": "2009-11-19T20:10:42Z",
+      "publishedAt": "2009-11-19T20:36:46Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Ferrisquito",
       "description": "Just something on Immersiva sim.",
@@ -2857,7 +2951,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 65,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "towRaaD1p1U"
@@ -2868,10 +2962,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7_RxHwTCGq8WlJOBa5hxHeMvWRw",
+    "etag": "L19PfkARa61gA1ZhF3gDvv5itn0",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnhXeWctRWxCQ2Uw",
     "snippet": {
-      "publishedAt": "2009-11-01T01:18:11Z",
+      "publishedAt": "2009-11-01T05:47:02Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Colemarie particle show",
       "description": "Colemarie Soleil the particle princess",
@@ -2899,7 +2993,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 66,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xWyg-ElBCe0"
@@ -2910,10 +3004,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Mdmt8GsooOzYOKxz9JkNXB3xbcM",
+    "etag": "rW2SdaPtnepQy8flSw9LKRXaxXw",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnREZmpZeU50aUdF",
     "snippet": {
-      "publishedAt": "2009-11-01T00:43:32Z",
+      "publishedAt": "2009-11-01T01:22:42Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Vessel's Dream",
       "description": "Burning life build in Second life.",
@@ -2936,7 +3030,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 67,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tDfjYyNtiGE"
@@ -2947,10 +3041,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OGs-chbVhJWFzs_bn0AFZy6pAJA",
+    "etag": "0LztyDfBkekrHl5lRVbPPANGWnY",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LktObXlIZUFudWlv",
     "snippet": {
-      "publishedAt": "2009-10-02T16:29:21Z",
+      "publishedAt": "2009-10-02T17:02:11Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Cuckoo bird",
       "description": "A sim I was creating which no longer exists.",
@@ -2973,7 +3067,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 68,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KNmyHeAnuio"
@@ -2984,10 +3078,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5MZR7FgCblNCVnP-vK4Ztr-GwAI",
+    "etag": "3PpAv-jAb3cWGGPkRLT290K0F_Y",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjVNYjEyX29QQlYw",
     "snippet": {
-      "publishedAt": "2009-09-10T17:05:40Z",
+      "publishedAt": "2009-09-10T17:16:32Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Untrust us",
       "description": "I like this song....  so I made a machinima for it.",
@@ -3010,7 +3104,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 69,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5Mb12_oPBV0"
@@ -3021,10 +3115,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aYEZ7bA9fx-9AYtpSh-jw6k1e88",
+    "etag": "c1eyTLThNqMx-iTCuyiZphlamXI",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmFLazlFOFNOaTZF",
     "snippet": {
-      "publishedAt": "2009-07-29T15:06:08Z",
+      "publishedAt": "2009-07-29T15:12:32Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Octobot",
       "description": "Each character on the Carousel has a story.   This is the story for the Octobot.\nwww.brynoh.blogspot.com",
@@ -3047,7 +3141,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 70,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aKk9E8SNi6E"
@@ -3058,10 +3152,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OdiJu7fY3bh2dMVsCLV-OJEww6o",
+    "etag": "Mgu6snmTOtDxBzJ_thzVcmrtdtA",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LkNLOXd6R0FUUTRF",
     "snippet": {
-      "publishedAt": "2009-07-15T02:05:57Z",
+      "publishedAt": "2009-07-15T02:14:07Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Daughter of Gears",
       "description": "This is the Daughter of Gears story - part of the Rabbicorn story at IBM3 in Second Life.  \nwww.brynoh.blogspot.com",
@@ -3084,7 +3178,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 71,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CK9wzGATQ4E"
@@ -3095,10 +3189,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eACK9MnwjrE-i3PUxsv_66I7tqQ",
+    "etag": "P8mJqb2nklno_HWvJtFir14J7hM",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnNNbkpXd1BEUEx3",
     "snippet": {
-      "publishedAt": "2009-06-25T19:40:56Z",
+      "publishedAt": "2009-06-25T19:50:17Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Carousel of Dreams and Sorrows",
       "description": "This is a build done for Helen Keller day / Virtual helping hands in second life.  The land was generously donated by Pathfinder Linden and will be permanent.\n\nwww.brynoh.blogspot.com",
@@ -3121,7 +3215,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 72,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sMnJWwPDPLw"
@@ -3132,10 +3226,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Bc0xR9zPcWwSLfFOkFMD_7OjhV0",
+    "etag": "y6ulfwyT9i1tV_5wnW0do1XWI6c",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lm5xTTBSbnIzb1Z3",
     "snippet": {
-      "publishedAt": "2009-06-14T22:09:34Z",
+      "publishedAt": "2009-06-14T22:32:19Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Immersiva",
       "description": "Immersiva sim by Bryn Oh donated by the truly awesome Dusan Writer.\nwww.brynoh.blogspot.com",
@@ -3158,7 +3252,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 73,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nqM0Rnr3oVw"
@@ -3169,10 +3263,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WEPhycYpvJROZOlKMonkLUoaExs",
+    "etag": "0Sjlff59BOYhuq3vn0jxW_tgufU",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmNBZzZnaDBPWUhn",
     "snippet": {
-      "publishedAt": "2009-05-28T00:35:05Z",
+      "publishedAt": "2009-05-28T00:42:47Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "self",
       "description": "A location at Immersiva sim in second life by Bryn Oh.\nwww.brynoh.blogspot.com",
@@ -3195,7 +3289,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 74,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cAg6gh0OYHg"
@@ -3206,10 +3300,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wAHa8303Rfu15KqWzFlOEiCn8QQ",
+    "etag": "_cTDpzmOxss3xtYk70dv_EaCZq4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lkc3X19IYVJ4V1Z3",
     "snippet": {
-      "publishedAt": "2009-05-15T14:40:00Z",
+      "publishedAt": "2009-05-15T15:02:21Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Angler Girl",
       "description": "Angler Girl is one of the characters on Immersiva in Second Life.  She is one of the benign abandoned robots who has been forced to catch other robots and steal their batteries in order to survive.  She does this by luring them with a lightbulb at the end of a long cord, much like the angler fish.",
@@ -3232,7 +3326,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 75,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "G7__HaRxWVw"
@@ -3243,10 +3337,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UpdHrkTeUBxfm-cr2LwXCD9PKKQ",
+    "etag": "KABs7UlwQjkDqjgLtEHaUbVG2MM",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Ll9WSXBoMGV4YXZj",
     "snippet": {
-      "publishedAt": "2009-05-11T02:05:18Z",
+      "publishedAt": "2009-05-11T02:19:25Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Looking In",
       "description": "Characters from Immersiva sim in second life.\nwww.brynoh.blogspot.com",
@@ -3269,7 +3363,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 76,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_VIph0exavc"
@@ -3280,10 +3374,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pFFz9eSD0hPsI-RfBYgyoYn5DLw",
+    "etag": "vOUK0jP1jI7SPJhKhLEg24P0QKo",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LnNDdFp6anNpS3NR",
     "snippet": {
-      "publishedAt": "2009-05-06T00:20:02Z",
+      "publishedAt": "2009-05-06T00:30:30Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "handsome boy models",
       "description": "I filmed my friends and put them in this video without them knowing what it was about. \r\n /me feels shame.",
@@ -3306,7 +3400,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 77,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sCtZzjsiKsQ"
@@ -3317,10 +3411,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ck5FoqoNWOJM3USQfdkd1hLZhZk",
+    "etag": "KhZ22k0BbIE4J6Zxq-3LRFuark4",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LklhM08tLWZkTXRr",
     "snippet": {
-      "publishedAt": "2009-04-27T19:36:11Z",
+      "publishedAt": "2009-04-27T19:57:09Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "7 backspaces",
       "description": "This is a build by Bryn Oh on Immersiva in Second Life.  \r\nwww.brynoh.blogspot.com",
@@ -3343,7 +3437,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 78,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Ia3O--fdMtk"
@@ -3354,10 +3448,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7CmCe9uWfpjy7IoYsV1cXqx42f8",
+    "etag": "jWPZHxDKBvw9rzLI_s2a_IHNcck",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjczQ0VTWndmSE5Z",
     "snippet": {
-      "publishedAt": "2009-04-25T02:09:00Z",
+      "publishedAt": "2009-04-25T02:20:08Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "=^.^=",
       "description": "A spot on Immersiva sim.",
@@ -3380,7 +3474,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 79,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "73CESZwfHNY"
@@ -3391,10 +3485,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tagGzHnfK1QYJQOgROPFxc7M4OQ",
+    "etag": "DilaM8_u0qwjStJpJw-9C_ceXxQ",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LjQyd29LQk81S1hv",
     "snippet": {
-      "publishedAt": "2009-04-14T15:39:12Z",
+      "publishedAt": "2009-04-14T15:43:52Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Milkweed Tree",
       "description": "ColeMarie Soleil wrote this song after a poem I wrote.  If there was an angel in heaven who loved to sing yet also liked to punch God in the guts on occasion, she would sound like Cole.",
@@ -3417,7 +3511,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 80,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "42woKBO5KXo"
@@ -3428,10 +3522,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oLaljO3i397faLFoGyKgTeOmo0M",
+    "etag": "AkNVSTKsqoVelD5zINkLfoWp8wY",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lm5ldHY1S2s2U2tR",
     "snippet": {
-      "publishedAt": "2009-04-05T15:05:26Z",
+      "publishedAt": "2009-04-05T15:21:58Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "spiral and cole",
       "description": "Spiral Walchers build with a touch of ColeMarie Soleil in the middle being Cole.",
@@ -3454,7 +3548,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 81,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "netv5Kk6SkQ"
@@ -3465,10 +3559,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "e93SXmgkjiZ5OFivKsyMofytSvo",
+    "etag": "tPR8-L4_r1bKYBBfhRJHK_TKH-A",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3Lm4yRGRPRTZfNDVN",
     "snippet": {
-      "publishedAt": "2009-04-02T20:14:17Z",
+      "publishedAt": "2009-04-02T20:32:02Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Condo's in Heaven",
       "description": "Condo's in Heaven is a second life build done by metaverse artist Bryn Oh. It is about what might happen if the human race found a physical way to reach Heaven. A build about our collective boundaries and our need to consume. www.brynoh.blogspot.com",
@@ -3491,7 +3585,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 82,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "n2DdOE6_45M"
@@ -3502,10 +3596,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pTf9yjhpQDpgraWgXgwJSbIUfDs",
+    "etag": "3kyI_5r2494SilAsiJ3bUA_B6Rg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmMwNDE5LWpuczRv",
     "snippet": {
-      "publishedAt": "2008-12-20T04:32:51Z",
+      "publishedAt": "2008-12-20T04:44:05Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Ferrisquito",
       "description": "My Ferrisquito build at Immersiva",
@@ -3528,7 +3622,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 83,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c0419-jns4o"
@@ -3539,10 +3633,10 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QcMzS9ljcX9Jz06OegG7qWlZXfA",
+    "etag": "H3WDMTNwmzlgrlOiiNYa2kWlbMg",
     "id": "VVVJN05ySlE1dnBnMlBtVlFLcHdYU2J3LmxBRnhKUk42aElj",
     "snippet": {
-      "publishedAt": "2008-12-20T04:04:42Z",
+      "publishedAt": "2008-12-20T04:11:18Z",
       "channelId": "UCI7NrJQ5vpg2PmVQKpwXSbw",
       "title": "Brynoh and light bulb man",
       "description": "just trying some machinima in second life",
@@ -3565,7 +3659,7 @@
       },
       "channelTitle": "Bryn Oh",
       "playlistId": "UUI7NrJQ5vpg2PmVQKpwXSbw",
-      "position": 84,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lAFxJRN6hIc"

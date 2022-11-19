@@ -1,7 +1,984 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "3gtMvzFzCXaiHWvrVOVA3dKY8VA",
+    "etag": "SpyMW2_tA5TDcW4_kT9PQ8LhrCc",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmxId1VzY1FyOVBB",
+    "snippet": {
+      "publishedAt": "2022-11-18T19:00:30Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Comedy Drama I Divorce American Style (1967) I Retrospective",
+      "description": "After seventeen years of marriage, Richard and Barbara discover that they no longer can communicate even to argue, and eventually file for divorce. Is there still a chance for reconciliation?\n\nFilm: Divorce American Style (1967) \nStudio: Columbia Pictures\nDirector: Bud Yorkin\nWriter: Norman Lear\nCast: Dick Van Dyke, Debbie Reynolds, Jason Robards, Jean Simmons, Van Johnson\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/lHwUscQr9PA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/lHwUscQr9PA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/lHwUscQr9PA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/lHwUscQr9PA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "lHwUscQr9PA"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "1ItmoQi_5K9YT3JMppSfQ7uxZ58",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjBaYXNmdjltX19Z",
+    "snippet": {
+      "publishedAt": "2022-11-17T18:00:00Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Dystopian Sci-Fi Thriller I Mars (1998) I Retrospective",
+      "description": "In the future, Mars has been colonized. A martial artist arrives to investigate what happened to his brother. A powerful mining company is the prime suspect.\n\nFilm: Mars (1998)\nDirector: Jon Hess\nWriter: Steven Hartov, Avi Nesher\nCast: Olivier Gruner, Shari Belafonte, Gabriel Dell Jr.\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Music Video Distributors",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/0Zasfv9m__Y/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/0Zasfv9m__Y/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/0Zasfv9m__Y/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/0Zasfv9m__Y/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/0Zasfv9m__Y/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "0Zasfv9m__Y"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "SUE7u21ZrwPA9BCEVGdr-H1E124",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkFIdnRtU2JFT19v",
+    "snippet": {
+      "publishedAt": "2022-11-16T18:00:09Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Elizabeth Taylor's Afterparty I Retro Shorts",
+      "description": "Film: The Last Time I Saw Paris (1954)\nStudio: Metro-Goldwyn-Mayer\nDirector: Richard Brooks\nWriter: Julius J. Epstein, Philip G. Epstein, Richard Brooks \nCast: Elizabeth Taylor, Van Johnson, Walter Pidgeon, Donna Reed, Eva Gabor, Kurt Kasznar\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/AHvtmSbEO_o/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/AHvtmSbEO_o/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/AHvtmSbEO_o/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/AHvtmSbEO_o/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/AHvtmSbEO_o/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "AHvtmSbEO_o"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "PJy1KV0J1tfb8JsH2_XKGXJ5VDY",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkR4azE3Mm5ETmZB",
+    "snippet": {
+      "publishedAt": "2022-11-15T18:00:07Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Legendary Mae West and Cary Grant Classic Movie I She Done Him Wrong (1933) I Retrospective",
+      "description": "In the Gay Nineties, a seductive nightclub singer contends with several suitors, including a jealous escaped convict and a handsome temperance league member.\n\nFilm: She Done Him Wrong (1933)\nStudio: Paramount Pictures\nDirector: Lowell Sherman\nWriter: Harvey F. Thew, John Bright\nCast: Mae West, Cary Grant, Owen Moore, Gilbert Roland, Noah Beery Sr.\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Dxk172nDNfA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Dxk172nDNfA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Dxk172nDNfA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Dxk172nDNfA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Dxk172nDNfA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 3,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Dxk172nDNfA"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "19sEmSPeZzK7X4-B98-WrclYN6o",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkxTX25xYnRib3Jj",
+    "snippet": {
+      "publishedAt": "2022-11-11T19:00:18Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Oscar Winning Classic Mystery Thriller I To Kill a Mockingbird (1962) I Retrospective",
+      "description": "Atticus Finch, a widowed lawyer in Depression-era Alabama, defends a black man against an undeserved rape charge, and his children against prejudice.\n\nFilm:To Kill a Mockingbird (1962)\nStudio: Universal Pictures\nDirector: Robert Mulligan\nWriter: Horton Foote, Harper Lee\nCast: Gregory Peck, Mary Badham, Phillip Alford, Ruth White, Paul Fix, Brock Peters, Frank Overton, James Anderson\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/LS_nqbtborc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/LS_nqbtborc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/LS_nqbtborc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/LS_nqbtborc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/LS_nqbtborc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "LS_nqbtborc"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "kwhed5YEBqlg163bWzZXGvHfS5I",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlc5T3BIOUpfczU0",
+    "snippet": {
+      "publishedAt": "2022-11-10T18:00:22Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Sexy Sci-Fi Classic Movie I The Girl from Rio (1969) I Retrospective",
+      "description": "Sumuru, the beautiful leader of the all-female kingdom of Femina, plans to use her women to take over the world.\n\nFilm: The Girl from Rio (1969)\nStudio:Ada Films, Terra-Filmkunst, Udastex Films Inc.\nDirector: Jesús Franco\nWriter: Peter Welbeck, Franz Eichhorn, Bruno Leder\nCast: Shirley Eaton, Richard Wyler, George Sanders, Maria Rohm\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/W9OpH9J_s54/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/W9OpH9J_s54/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/W9OpH9J_s54/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/W9OpH9J_s54/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/W9OpH9J_s54/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 5,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "W9OpH9J_s54"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "6Ff_7zCfEuipaSCPgET03nAv3II",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjBSSi1qekNnZV9B",
+    "snippet": {
+      "publishedAt": "2022-11-09T18:00:01Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Ringo Starr is Caveman! I Retro Shorts",
+      "description": "Film: Caveman (1981)\nStudio:Turman-Foster Company, Estudios Churubusco\nDirector: Carl Gottlieb\nWriter: Rudy De Luca, Carl Gottlieb\nCast: Ringo Starr, Barbara Bach, Dennis Quaid, Shelley Long, John Matuszak, Avery Schreiber, Jack Gilford\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/0RJ-jzCge_A/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/0RJ-jzCge_A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/0RJ-jzCge_A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/0RJ-jzCge_A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/0RJ-jzCge_A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 6,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "0RJ-jzCge_A"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Q30Lpwkp5kMsS57-yZYwB2DfJgI",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLndPaEFwN1R2eWZB",
+    "snippet": {
+      "publishedAt": "2022-11-08T18:00:26Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Sir Laurence Olivier and Vivien Leigh in Classic Drama I 21 Days Together (1940) I Retrospective",
+      "description": "Larry Durrant, an Englishman, loves a woman, Wanda. However, he inadvertently kills her husband. But a set of circumstances ensures that an innocent man gets arrested for the crime.\n\nFilm: 21 Days (1940)\nStudio: London Film Productions, Ltd.\nDirector: Basil Dean \nWriter: Graham Greene, Basil Dean\nCast: Vivien Leigh, Laurence Olivier, Leslie Banks\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: ITV",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wOhAp7TvyfA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/wOhAp7TvyfA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/wOhAp7TvyfA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wOhAp7TvyfA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/wOhAp7TvyfA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 7,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "wOhAp7TvyfA"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "h7-T4yqkeHD52gAjfu2R2gnqa6c",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkl5aXRyZTg5S3pn",
+    "snippet": {
+      "publishedAt": "2022-11-04T18:00:07Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Audrey Hepburn and Humphrey Bogart's Legendary Romantic Movie I Sabrina (1954) I Retrospective",
+      "description": "A playboy becomes interested in the daughter of his family's chauffeur, but it's his more serious brother who would be the better man for her.\n\nFilm: Sabrina (1954)\nStudio:Paramount Pictures\nDirector: Billy Wilder\nWriter: Billy Wilder\nCast: Humphrey Bogart, Audrey Hepburn, William Holden\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Iyitre89Kzg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Iyitre89Kzg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Iyitre89Kzg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Iyitre89Kzg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Iyitre89Kzg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 8,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Iyitre89Kzg"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "ss8bZlIqGe7fa509wY7UeyMDRS8",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnBudGtKaWROTVJv",
+    "snippet": {
+      "publishedAt": "2022-11-03T18:00:22Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Sci-Fi Superhero Movie I The Batwoman (1968) I Retrospective",
+      "description": "A sexy, masked crime-fighter battles a mad scientist who's harvesting the glands of wrestlers.\n\nFilm: The Batwoman (1968)\nDirector: René Cardona\nWriter: Alfredo Salazar, Bob Kane, Bill Finger\nCast: Maura Monti, Roberto Cañedo, Héctor Godoy\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Music Video Distributors Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/pntkJidNMRo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/pntkJidNMRo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/pntkJidNMRo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/pntkJidNMRo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/pntkJidNMRo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 9,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "pntkJidNMRo"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "k16yxx4NKMKQD_jv2DswXix9ZXo",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlZBYmRIUk1HQ0Fr",
+    "snippet": {
+      "publishedAt": "2022-11-02T18:00:11Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Marilyn Monroe in \"Home Town Story\" I Retro Shorts",
+      "description": "Film: Home Town Story (1951)\nStudio: Metro-Goldwyn-Mayer\nDirector: Arthur Pierson\nWriter: Arthur Pierson\nCast: Marilyn Monroe, Jeffrey Lynn, Donald Crisp, Marjorie Reynolds, Alan Hale Jr.\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/VAbdHRMGCAk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/VAbdHRMGCAk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/VAbdHRMGCAk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/VAbdHRMGCAk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 10,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "VAbdHRMGCAk"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "JSI3y9zeuGOe1iDWcL_QYElz2Cw",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkRxUWRyY01nNnhB",
+    "snippet": {
+      "publishedAt": "2022-11-01T18:00:04Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Elizabeth Taylor's Classic Romance I The Last Time I Saw Paris (1954) I Retrospective",
+      "description": "Charles returns to Paris to regain custody of his daughter Vicki and begins to reminisce about the time when he was with his wife Helen.\n\nFilm: The Last Time I Saw Paris (1954)\nStudio: Metro-Goldwyn-Mayer\nDirector: Richard Brooks\nWriter: Julius J. Epstein, Philip G. Epstein, Richard Brooks \nCast: Elizabeth Taylor, Van Johnson, Walter Pidgeon, Donna Reed, Eva Gabor, Kurt Kasznar\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/DqQdrcMg6xA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/DqQdrcMg6xA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/DqQdrcMg6xA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/DqQdrcMg6xA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/DqQdrcMg6xA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 11,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "DqQdrcMg6xA"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "EvuOcXkIW81Ej4u2vpFEEC85s8E",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnI5eC1XZ3Fobm5r",
+    "snippet": {
+      "publishedAt": "2022-10-28T17:00:36Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Marilyn Monroe First Movie I Home Town Story (1951) I Retrospective",
+      "description": "A reporter's crusade against big business ends abruptly when a local company is his daughter's only hope for survival.\n\nFilm: Home Town Story (1951)\nStudio: Metro-Goldwyn-Mayer\nDirector: Arthur Pierson\nWriter: Arthur Pierson\nCast: Marilyn Monroe, Jeffrey Lynn, Donald Crisp, Marjorie Reynolds, Alan Hale Jr.\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/r9x-Wgqhnnk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/r9x-Wgqhnnk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/r9x-Wgqhnnk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/r9x-Wgqhnnk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/r9x-Wgqhnnk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 12,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "r9x-Wgqhnnk"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "2bc5wOQharIqaavhkcRr-c0jpFs",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnFZc1BxZUswUzhN",
+    "snippet": {
+      "publishedAt": "2022-10-27T17:00:27Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Horror Documentary I Texas Chain Saw Massacre: The Shocking Truth (2000) I Retrospecive",
+      "description": "A documentary primarily focusing on the filming and release of the original Texas Chainsaw Massacre.\n\nFilm: Texas Chain Saw Massacre: The Shocking Truth (2000)\nStudio: \nDirector: David Gregory\nWriter: David Gregory\nCast: Matthew Bell(voice), Robert A. Burns, Tobe Hooper\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Music Video Distributors Inc.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/qYsPqeK0S8M/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/qYsPqeK0S8M/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/qYsPqeK0S8M/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/qYsPqeK0S8M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/qYsPqeK0S8M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 13,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "qYsPqeK0S8M"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "wfSWA6AcAqAyh9wiZU__Sg2gFdc",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlNDVmNNQ1VHQ1Iw",
+    "snippet": {
+      "publishedAt": "2022-10-26T17:00:26Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "When your boyfriend comes late from the bar on Friday night I Charde (1963)",
+      "description": "Watch now only On Retrospective: https://youtu.be/BJ_njww9SOQ\n\n\n\nLicensed from: Echelon Studios Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/SCVcMCUGCR0/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/SCVcMCUGCR0/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/SCVcMCUGCR0/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/SCVcMCUGCR0/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/SCVcMCUGCR0/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 14,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "SCVcMCUGCR0"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "pUO33NqsSK5upzSjD-MWBQE0sJg",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLldScGFtaTZyQjlV",
+    "snippet": {
+      "publishedAt": "2022-10-25T17:00:19Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Golden Age Hollywood Movie I Gentlemen Marry Brunettes (1955) I Retrospective",
+      "description": "Sisters Bonnie and Connie Jones are showgirls who work on Broadway in New York. Tired of their mundane life, they quit their jobs and travel to Paris in search of fame and love.\n\nFilm: Gentlemen Marry Brunettes (1955)\nStudio: Russ-Field Productions\nDirector: Richard Sale\nWriter: Mary Loos, Richard Sale\nCast: Jane Russell, Jeanne Crain, Alan Young, Scott Brady, Rudy Vallee\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/WRpami6rB9U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/WRpami6rB9U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/WRpami6rB9U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/WRpami6rB9U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/WRpami6rB9U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 15,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "WRpami6rB9U"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "6y2OttBeQEHI1DGQ9Nje70oAqE8",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkJKX25qd3c5U09R",
+    "snippet": {
+      "publishedAt": "2022-10-21T18:00:10Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Audrey Hepburn's and Cary Grant's Classic Mystery Movie I Charade (1963) I Retrospective",
+      "description": "Romance and suspense ensue in Paris as a woman is pursued by several men who want a fortune her murdered husband had stolen. Whom can she trust?\n\nFilm: Charade (1963)\nStudio: Universal Pictures\nDirector: Stanley Donen\nWriter: Peter Stone\nCast: Cary Grant, Audrey Hepburn, Walter Matthau, James Coburn\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/BJ_njww9SOQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/BJ_njww9SOQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/BJ_njww9SOQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/BJ_njww9SOQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/BJ_njww9SOQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 16,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "BJ_njww9SOQ"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "55cdxP63AJ2cLj5eyPuJuZJv7C8",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkdoT1hheGhSMmtr",
+    "snippet": {
+      "publishedAt": "2022-10-20T17:00:14Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Ringo Starr's Comedy Movie I Caveman (1981) I Retrospective",
+      "description": "Atouk (Ringo Starr) is the leader of a small band of misfit cavemen who are part of a larger community headed by strongman Tonda (John Matuszak). Atouk is madly in love with Tonda's woman, Lana (Barbara Bach). He even ignores the advances of the lovely Tala (Shelley Long) and sets his mind to finding some way of wooing Lana. During Atouk's quest for romance, he and his cohorts fend off dinosaurs, indulge in hallucinogens and invent cooking, music and medicine.\n\nFilm: Caveman (1981)\nStudio:Turman-Foster Company, Estudios Churubusco\nDirector: Carl Gottlieb\nWriter: Rudy De Luca, Carl Gottlieb\nCast: Ringo Starr, Barbara Bach, Dennis Quaid, Shelley Long, John Matuszak, Avery Schreiber, Jack Gilford\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/GhOXaxhR2kk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/GhOXaxhR2kk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/GhOXaxhR2kk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/GhOXaxhR2kk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/GhOXaxhR2kk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 17,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "GhOXaxhR2kk"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "NmKI1RE-V5PIevbgD2J4OXV_arQ",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLl9IdExkRU9HZ1Zv",
+    "snippet": {
+      "publishedAt": "2022-10-19T17:00:30Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Retro Shorts I Eagle's Wing (1979) I #sub #subscribe #movie",
+      "description": "Watch now: https://youtu.be/ctPM0NP-UNk\n\nLicensed from: ITV Global",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/_HtLdEOGgVo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/_HtLdEOGgVo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/_HtLdEOGgVo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/_HtLdEOGgVo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/_HtLdEOGgVo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 18,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "_HtLdEOGgVo"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "N9bAlfLSF4ww97eod36tgnhwLXY",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjRjd2JzM1RLUzdr",
+    "snippet": {
+      "publishedAt": "2022-10-18T17:00:02Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Classic Romantic Drama I Intermezzo: A Love Story (1939) I Retrospective",
+      "description": "Successful concert violinist Holger Brandt (Howard) returns home to his wife (Best) and children (Scott, Todd) after a concert tour. He falls for his daughter’s piano teacher Anita Hoffman (Bergman). Holger leaves his wife and goes on tour with Anita.\n\nFilm: Intermezzo: A Love Story (1939) \nStudio:Selznick International Pictures\nDirector: Gregory Ratoff\nWriter: George O'Neil, Gösta Stevens, Gustaf Molander\nCast: Leslie Howard, Ingrid Bergman, Edna Best, John Halliday, Cecil Kellaway\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Echelon Studios Inc, Albatros World Sales",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4cwbs3TKS7k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4cwbs3TKS7k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4cwbs3TKS7k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4cwbs3TKS7k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4cwbs3TKS7k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 19,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "4cwbs3TKS7k"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "f0iwWeR46o70-mVFplKQH_jp-Gc",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjNHc3FqSGZkeEtv",
+    "snippet": {
+      "publishedAt": "2022-10-14T18:00:01Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "Steven Seagal's Action Thriller I A dangerous Man (2009) I Retrospective",
+      "description": "Shane Daniels is released after serving six years in prison for a crime he did not commit. As he begins a new life, he gets involved in a street war between Chinese drug dealers and corrupt cops.\n\nFilm: A dangerous Man (2009)\nStudio: Legacy Filmworks, Steamroller Productions, Voltage Pictures\nDirector: Keoni Waxman\nWriter: Keoni Waxman\nCast: Steven Seagal, Daryl Shuttleworth, Mike Dopud, Jerry Wasserman, Byron Mann\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: MVD",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/3GsqjHfdxKo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/3GsqjHfdxKo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/3GsqjHfdxKo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/3GsqjHfdxKo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/3GsqjHfdxKo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 20,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "3GsqjHfdxKo"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "h9Xi2EMD2Lolx6tDmRbO4j3NLsw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm0yR3RxNHVUWnJB",
     "snippet": {
       "publishedAt": "2022-10-13T17:00:26Z",
@@ -37,7 +1014,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 0,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "m2Gtq4uTZrA"
@@ -48,7 +1025,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UjSA3bx4xJNk4F1YSVDSYduz71A",
+    "etag": "we0Fm_G5cdm1Mnw8RZNM86ZbEbA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlljWWJ2UUdHbHdR",
     "snippet": {
       "publishedAt": "2022-10-11T17:00:30Z",
@@ -84,7 +1061,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 1,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YcYbvQGGlwQ"
@@ -95,7 +1072,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7Q50hBxwBBXNz572Tr2y41AXXeM",
+    "etag": "2BA1shTHdlfJLsNxYLOg4SmJUi0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnZuWDFld1Y4dUFR",
     "snippet": {
       "publishedAt": "2022-10-07T18:00:17Z",
@@ -131,7 +1108,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 2,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vnX1ewV8uAQ"
@@ -142,7 +1119,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PDDHtv8yn6shMCvK4XPwlvyCj4I",
+    "etag": "dH_pn57qKxP8PzoL1bxQ09T7hZE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnFPdEhveFlWeXdF",
     "snippet": {
       "publishedAt": "2022-10-06T18:00:30Z",
@@ -178,7 +1155,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 3,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qOtHoxYVywE"
@@ -189,7 +1166,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VCsW55qqtvIMIaBRFAb6hEai0Xg",
+    "etag": "f4YzxVhUsAtl1aUgAUYVAmdy3Dc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjJZTHVmZXRmMmlR",
     "snippet": {
       "publishedAt": "2022-10-04T17:00:04Z",
@@ -225,7 +1202,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 4,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2YLufetf2iQ"
@@ -236,7 +1213,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aPbLA94ha4BzV6zpspeSdic0RM0",
+    "etag": "gOK7Hgs_XRqvdKtecbXOfXWR__g",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjl0cVV2c2FVX18w",
     "snippet": {
       "publishedAt": "2022-10-03T17:39:17Z",
@@ -272,7 +1249,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 5,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9tqUvsaU__0"
@@ -283,7 +1260,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JXRKS3dzIdFosIXXW-KXnL3PfTs",
+    "etag": "BXCU7RAcZUaroq3FqKeC3nQjYXU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlBpMDJFX1FsYVc4",
     "snippet": {
       "publishedAt": "2022-09-30T18:00:20Z",
@@ -319,7 +1296,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 6,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Pi02E_QlaW8"
@@ -330,7 +1307,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cdeDYa5EHXj8dIcCo8uQItNncJc",
+    "etag": "JnSG5H-JCJOTQFKbskrPDvGD9Uk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkJ2RnU3WjVjYzg4",
     "snippet": {
       "publishedAt": "2022-09-29T17:00:05Z",
@@ -366,7 +1343,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 7,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BvFu7Z5cc88"
@@ -377,7 +1354,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zSJKApyfLTMnI2GSXvpYYV3dxLA",
+    "etag": "pbj8wzKLppOTXQNZV_ndfN_NBZk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkQxNFV3VUNiZGZz",
     "snippet": {
       "publishedAt": "2022-09-27T17:00:16Z",
@@ -413,7 +1390,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 8,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D14UwUCbdfs"
@@ -424,7 +1401,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pnp4ZBmi5kR5hxBjqwrwwK5-ckI",
+    "etag": "5Igv5y6sWLNcw6vDom5txlFe2N4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkp2UG9oN1YzX3F3",
     "snippet": {
       "publishedAt": "2022-09-23T18:00:06Z",
@@ -460,7 +1437,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 9,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JvPoh7V3_qw"
@@ -471,7 +1448,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N8yKBmtnJ8rxtGu4z-Uv_jInw2I",
+    "etag": "Jio10l6MkKwuu-XX-FK1zqe1po0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkNodG9qZUpRQTVJ",
     "snippet": {
       "publishedAt": "2022-09-22T17:00:07Z",
@@ -507,7 +1484,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 10,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ChtojeJQA5I"
@@ -518,7 +1495,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "64BvaxRND-P2RqHRwUBvSn2ERbE",
+    "etag": "4pLJf9-xr2yNeMOuxBw0Pe8XU2A",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkFldTIwNEZrNm1v",
     "snippet": {
       "publishedAt": "2022-09-20T17:00:06Z",
@@ -554,7 +1531,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 11,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Aeu204Fk6mo"
@@ -565,7 +1542,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wtvkMEbykyMkcdZ_ElCmXGxVew0",
+    "etag": "FaKsuh8f5pLGS4SPgeKrOmkpHcw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnRqZTE3QXJybXZn",
     "snippet": {
       "publishedAt": "2022-09-16T18:00:21Z",
@@ -601,7 +1578,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 12,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tje17Arrmvg"
@@ -612,7 +1589,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YaUamktCMF6xxjDXaBHoYnKt4MU",
+    "etag": "GYNEbLlZt4ZnMzXGcAjwxqYpvZk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlUyb19GZXRHR2dv",
     "snippet": {
       "publishedAt": "2022-09-15T17:00:14Z",
@@ -648,7 +1625,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 13,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "U2o_FetGGgo"
@@ -659,7 +1636,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CT8n1ovL_cbGQ1Y-pSVOsXTrFd0",
+    "etag": "grsxvrz3Cbprs3ZesnfBa0LUnuc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmtLMS1UQVZveGtB",
     "snippet": {
       "publishedAt": "2022-09-14T17:25:24Z",
@@ -695,7 +1672,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 14,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kK1-TAVoxkA"
@@ -706,7 +1683,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PmGiCrH8INjWl7775iMj98X343g",
+    "etag": "_6_rZgAswihig0HRufovA9DApIU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkVObHBBUHBiMWRN",
     "snippet": {
       "publishedAt": "2022-09-13T17:00:08Z",
@@ -742,7 +1719,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 15,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ENlpAPpb1dM"
@@ -753,7 +1730,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5DycKRyfJMcy2RO5xmN2Z7IWSaI",
+    "etag": "Bx0cB7ISNsOhzILSO2Uy96T8GCA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLndPUEJYbXZTSktn",
     "snippet": {
       "publishedAt": "2022-09-09T18:00:30Z",
@@ -789,7 +1766,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 16,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wOPBXmvSJKg"
@@ -800,7 +1777,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UO6ms4dEFcFOxtPBNEwi5tdpG-I",
+    "etag": "QC4i1UrXAxR0wHRkgBfEZBTtX1Q",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLldRc2s2RFdZdkF3",
     "snippet": {
       "publishedAt": "2022-09-08T17:00:16Z",
@@ -836,7 +1813,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 17,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WQsk6DWYvAw"
@@ -847,7 +1824,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uOBwWvyJY0Sjxj1MoCcfRFUdXRE",
+    "etag": "nOEq3_TxwSL2Z9rnC19fsatLKBI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnRKZkdkQ3hMN0cw",
     "snippet": {
       "publishedAt": "2022-09-06T17:00:22Z",
@@ -883,7 +1860,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 18,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tJfGdCxL7G0"
@@ -894,7 +1871,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uS99qrJNJePPTDPNaO3BAdXJQrI",
+    "etag": "4GVBMy8AQuqaG0AJZArOIy8-p5E",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLndtdFZOTFQ5bmE0",
     "snippet": {
       "publishedAt": "2022-09-02T18:00:32Z",
@@ -930,7 +1907,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 19,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wmtVNLT9na4"
@@ -941,7 +1918,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yN-7KGfQuAzdDOnGP9Ob6trAOK4",
+    "etag": "XTLBmj404T2aYOMqDc3IaFtSf6E",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm9Ia29CczNwZ3JB",
     "snippet": {
       "publishedAt": "2022-09-01T17:00:34Z",
@@ -977,7 +1954,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 20,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oHkoBs3pgrA"
@@ -988,7 +1965,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2iStxVAmRY6KjDjIw_Oh9sOdxOw",
+    "etag": "YMnZXEz6Wbx03NmjP-AIFZ6lPCc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkh1UDZyUnRGY1Iw",
     "snippet": {
       "publishedAt": "2022-08-30T17:00:09Z",
@@ -1024,7 +2001,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 21,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HuP6rRtFcR0"
@@ -1035,7 +2012,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6i9PIPsYxnEKcUBfSFytwnh__RM",
+    "etag": "H59p49DECbEyksVc2uStHnHOtNo",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmRUYktoVkx3NVhF",
     "snippet": {
       "publishedAt": "2022-08-25T17:00:31Z",
@@ -1071,7 +2048,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 22,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dTbKhVLw5XE"
@@ -1082,7 +2059,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_mP-roujckCmfBhqxBhmCRgiV5o",
+    "etag": "Ja0p_xH_l5OdEV8v-qyoy8x0oS0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlVub1RibUJ0QzBr",
     "snippet": {
       "publishedAt": "2022-08-23T17:00:13Z",
@@ -1118,7 +2095,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 23,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UnoTbmBtC0k"
@@ -1129,7 +2106,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JF77NQuyl4FKEUy4dwIZeuHKsTc",
+    "etag": "f96R8-3CECm4wh_WYxmwlAMWkt8",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkp4cWY2RWRua1pF",
     "snippet": {
       "publishedAt": "2022-08-22T17:00:07Z",
@@ -1155,7 +2132,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 24,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Jxqf6EdnkZE"
@@ -1166,7 +2143,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ciPqeUhcwkay6W3s3Dg7vZDhvEE",
+    "etag": "IfrMl8D_IxpwBhUJPcqmrgI4q3E",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmJIUjhWOVBnQ21Z",
     "snippet": {
       "publishedAt": "2022-08-19T18:00:12Z",
@@ -1202,7 +2179,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 25,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bHR8V9PgCmY"
@@ -1213,7 +2190,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xp_kIkdCUPD7jHkOo-oTO8Lgft0",
+    "etag": "r_l-GWuenUCV61lfnMI5wLR7XEI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmxsaXd6OE0xbWNN",
     "snippet": {
       "publishedAt": "2022-08-16T17:00:34Z",
@@ -1249,7 +2226,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 26,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lliwz8M1mcM"
@@ -1260,7 +2237,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7GvHkgjRH0mvSmegHbgxdt736ig",
+    "etag": "1Jp2AQIYl_JF8pgFphDlHmnsq5Y",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm0wdTViTm80WG9Z",
     "snippet": {
       "publishedAt": "2022-08-12T18:00:15Z",
@@ -1296,7 +2273,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 27,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "m0u5bNo4XoY"
@@ -1307,7 +2284,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CYlCUjstMAz5ZGjq1gy9f3m2ZPk",
+    "etag": "Tl5Lxqtvb1kcwt0YetSuJeFt5K0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjN0ZkpNT0h3cmRv",
     "snippet": {
       "publishedAt": "2022-08-11T17:00:03Z",
@@ -1343,7 +2320,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 28,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3tfJMOHwrdo"
@@ -1354,7 +2331,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J6N7vt0mr6iwSPXGnzz5FaX-IR0",
+    "etag": "bYNHzn6th-_1vyMLJmr5w4XFxMw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjVCbE5iY0lieURB",
     "snippet": {
       "publishedAt": "2022-08-09T17:00:04Z",
@@ -1390,7 +2367,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 29,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5BlNbcIbyDA"
@@ -1401,7 +2378,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sQRzHimUuaH4nqE_KwWg4QbXkb0",
+    "etag": "j-hi7otQjfEQYLTHcJvrMtKhzcg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkJqaTlNTC1rajJ3",
     "snippet": {
       "publishedAt": "2022-08-05T22:26:43Z",
@@ -1437,7 +2414,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 30,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Bji9ML-kj2w"
@@ -1448,7 +2425,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_VoEfT_S7z9h6P40NIx9_vUo-SY",
+    "etag": "YQW33cydZiS5GWvgakT6YWbOtG8",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlpNYU1YOFNCRElv",
     "snippet": {
       "publishedAt": "2022-08-04T17:00:40Z",
@@ -1484,7 +2461,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 31,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZMaMX8SBDIo"
@@ -1495,7 +2472,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IUCtKPpo_sFDDUFgEYkyOYtIfRM",
+    "etag": "VYOo4tjxBSOAwnoGzidDEF4-ais",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjNYRDk1b2NWalpB",
     "snippet": {
       "publishedAt": "2022-08-03T17:00:03Z",
@@ -1531,7 +2508,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 32,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3XD95ocVjZA"
@@ -1542,7 +2519,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rLrZty1ZApdCVEKV2qYGuHdpqTQ",
+    "etag": "cW-7jplE_7_I8hyJbC5vcPRamqk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkxhekp2VmIxc21B",
     "snippet": {
       "publishedAt": "2022-08-02T17:00:11Z",
@@ -1578,7 +2555,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 33,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LazJvVb1smA"
@@ -1589,7 +2566,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WCrw8sHwOaOsPMQl9v0H0juIZxY",
+    "etag": "IiptIAos_3gZGMOQQcWwZarDXxM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk8tRmhrRUZON1pR",
     "snippet": {
       "publishedAt": "2022-07-29T18:00:09Z",
@@ -1625,7 +2602,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 34,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O-FhkEFN7ZQ"
@@ -1636,7 +2613,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3I3czLbO8-Nu_G3yxJEVHRrY-C8",
+    "etag": "KGHVZKaT6S-ud7tnAbjE9xBjwPU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLl96QWF1QlRfZ3Rj",
     "snippet": {
       "publishedAt": "2022-07-28T17:00:16Z",
@@ -1672,7 +2649,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 35,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_zAauBT_gtc"
@@ -1683,7 +2660,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-S-PA7Nd_ZEOFXmrDwsNBrMwC2w",
+    "etag": "fr5BVlltGzfjMsbCmcwun5KQhTU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkdfNEx1aFF6OGNJ",
     "snippet": {
       "publishedAt": "2022-07-26T17:00:15Z",
@@ -1719,7 +2696,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 36,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "G_4LuhQz8cI"
@@ -1730,7 +2707,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "M-3yYK_zZ2aVKjhGLcChQ5iITtA",
+    "etag": "lwzCrSgkO0I751PRVZORO1AHWXI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlc0NnJ5cmJPaGdZ",
     "snippet": {
       "publishedAt": "2022-07-23T16:00:17Z",
@@ -1766,7 +2743,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 37,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "W46ryrbOhgY"
@@ -1777,7 +2754,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FF5RptPOyfM-a2t0fXcH3jDFnmQ",
+    "etag": "TF0xOQNFw3rlOoim14K_1YBmXEE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkhFRjZSMGxvaWtZ",
     "snippet": {
       "publishedAt": "2022-07-22T18:00:08Z",
@@ -1813,7 +2790,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 38,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HEF6R0loikY"
@@ -1824,7 +2801,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zz5BtdFGerQd6HH7w7ND8bVRxnM",
+    "etag": "XAfAr88VFYc65oqxJS0WwT1m_Iw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlVQbkRrVDFWaWNv",
     "snippet": {
       "publishedAt": "2022-07-21T17:00:30Z",
@@ -1860,7 +2837,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 39,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UPnDkT1Vico"
@@ -1871,7 +2848,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AiT9H7zQXRO7HPSrnoTBve-vySY",
+    "etag": "xUbE0gvdiOaIOu9s5wF0I2F95PM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmE2VTd3b0liZmJF",
     "snippet": {
       "publishedAt": "2022-07-19T17:00:00Z",
@@ -1907,7 +2884,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 40,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "a6U7woIbfbE"
@@ -1918,7 +2895,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ePA8DM7CVxvQkrB6arNvaf2BOSM",
+    "etag": "2xJXotUXvV5Bc4tH5bYIzF2kx3E",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkxaTUY2YVlzbGhN",
     "snippet": {
       "publishedAt": "2022-07-15T17:30:02Z",
@@ -1954,7 +2931,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 41,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LZMF6aYslhM"
@@ -1965,7 +2942,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TUkzDBlTGzxpzj_HMjo_WXZGo5Q",
+    "etag": "BTz3yjwxoXqo5Vdq3wwfCzmKkDk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLklsRS1wZ2FVQXZr",
     "snippet": {
       "publishedAt": "2022-07-14T19:00:07Z",
@@ -2001,7 +2978,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 42,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IlE-pgaUAvk"
@@ -2012,7 +2989,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5Lj2em_ZpONRsCnvPTXRyYSwu4M",
+    "etag": "Tr0KxxrFf1XNOiuR1e2xjtcqF2k",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkp5aGxHd0JhUHU4",
     "snippet": {
       "publishedAt": "2022-07-14T18:00:05Z",
@@ -2048,7 +3025,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 43,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JyhlGwBaPu8"
@@ -2059,7 +3036,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jptvQ2NltPlmTuDIRWNhUz4xTMI",
+    "etag": "MdRLLbt8Ly6VWIxGK--5c8ITIlg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjF4QUlxRE1XOGRF",
     "snippet": {
       "publishedAt": "2022-07-14T17:00:10Z",
@@ -2095,7 +3072,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 44,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1xAIqDMW8dE"
@@ -2106,7 +3083,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pYmrZ5DOBbZLgV5ggJ9kpMpUrXI",
+    "etag": "QDLG_spKu_4s-u3tBCP3Fd9k4gg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjQxcGZyQ0pMOGdv",
     "snippet": {
       "publishedAt": "2022-07-12T17:00:06Z",
@@ -2142,7 +3119,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 45,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "41pfrCJL8go"
@@ -2153,7 +3130,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "akgKh8MMaD_No6IlEfcOtEX-Vd0",
+    "etag": "0jE7eQmvn2S2UmDIg3ZAOweEkvw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLl9DTll2b1dLQzhz",
     "snippet": {
       "publishedAt": "2022-07-09T16:30:04Z",
@@ -2189,7 +3166,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 46,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_CNYvoWKC8s"
@@ -2200,7 +3177,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y0kwYjY2A2faraZfUmjXgn2pz4k",
+    "etag": "dosKB3O-D79r72SVjXQNA27F6Lw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnhCdU9CelZ1eFY0",
     "snippet": {
       "publishedAt": "2022-07-08T17:30:06Z",
@@ -2236,7 +3213,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 47,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xBuOBzVuxV4"
@@ -2247,7 +3224,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qI7EYk0WmYm1EOy6NiR8DM4luyE",
+    "etag": "RU5fFfAyWFr-PWQoPq74Op71wrA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkZVZ085WG1PUDV3",
     "snippet": {
       "publishedAt": "2022-07-07T17:00:09Z",
@@ -2283,7 +3260,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 48,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FUgO9XmOP5w"
@@ -2294,7 +3271,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "QS_c-Xl98G0SUPtiXOUrOwbT5l0",
+    "etag": "Y0X23cnsxZNJw1pV6CZVEYSFoiI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm9zcW1DRjhRNXFv",
     "snippet": {
       "publishedAt": "2022-07-05T17:00:35Z",
@@ -2330,7 +3307,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 49,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "osqmCF8Q5qo"
@@ -2341,7 +3318,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U8384R3Od2l3mVnxJiY_9E3jgl0",
+    "etag": "GX7octZxWYitSGZju_rF-CAm1M4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmNtLVNHVzR6b0lr",
     "snippet": {
       "publishedAt": "2022-07-01T18:00:12Z",
@@ -2377,7 +3354,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 50,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cm-SGW4zoIk"
@@ -2388,7 +3365,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hzeDuhZp6qP25D7Jw17JFoUW-cM",
+    "etag": "GyNKCJxwiS5kOLnBs3Kq-5X8Gxs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmdzMnNMM0d3Q1V3",
     "snippet": {
       "publishedAt": "2022-06-30T17:00:20Z",
@@ -2424,7 +3401,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 51,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gs2sL3GwCUw"
@@ -2435,7 +3412,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "T0raq-sh1Bjwq6GfwuO8GZzTjB4",
+    "etag": "aX58nLAI26PKOOAUaWgrD7S1y7E",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmRTZEhYMmRkX3Bv",
     "snippet": {
       "publishedAt": "2022-06-28T17:00:11Z",
@@ -2471,7 +3448,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 52,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dSdHX2dd_po"
@@ -2482,7 +3459,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qK2bqkbJeLh1MsysrZyzgkY6u60",
+    "etag": "jB2q3GoBkcpKfYjYOjCLIGiS_To",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkFJOHFySk1zNGpR",
     "snippet": {
       "publishedAt": "2022-06-24T17:00:13Z",
@@ -2518,7 +3495,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 53,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AI8qrJMs4jQ"
@@ -2529,7 +3506,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "x5QYwzlQ_6LCaWIpnaPJTQEdkjo",
+    "etag": "VEa5jmLeONfIyRLultdcvtS1Ko0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjRYWDJJRnVUOXlj",
     "snippet": {
       "publishedAt": "2022-06-23T17:00:04Z",
@@ -2565,7 +3542,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 54,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4XX2IFuT9yc"
@@ -2576,7 +3553,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0z4jfK0dIhSyHcxSAQxE94DyPbI",
+    "etag": "M6hyXmFFQwW4E3vOonz8CD2okNE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLi1sSE5GRGs3b0NV",
     "snippet": {
       "publishedAt": "2022-06-21T17:45:01Z",
@@ -2612,7 +3589,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 55,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-lHNFDk7oCU"
@@ -2623,7 +3600,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7SrMaxpAUopPmcTNHss7JnvjiCA",
+    "etag": "opRImzNRPU5I1JLt9pshd6mF-sQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmlTZU1JR1Y0elN3",
     "snippet": {
       "publishedAt": "2022-06-18T16:00:33Z",
@@ -2659,7 +3636,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 56,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iSeMIGV4zSw"
@@ -2670,7 +3647,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "kQriWila13Hih4kKaqLcoiIse0g",
+    "etag": "lZCjfo7m1ATcKNatvepRIMvwwhE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlJ4YnB6Nl91dl8w",
     "snippet": {
       "publishedAt": "2022-06-17T17:30:03Z",
@@ -2706,7 +3683,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 57,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Rxbpz6_uv_0"
@@ -2717,7 +3694,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N9VQ_pue5YeVBCVYN1p_jYl35B4",
+    "etag": "FdKKSh9eXz-Y4CDC5ZPo_3NBMz0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnNaQ1o4MV9JR1ln",
     "snippet": {
       "publishedAt": "2022-06-16T17:30:07Z",
@@ -2753,7 +3730,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 58,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sZCZ81_IGYg"
@@ -2764,7 +3741,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VV8h72ou3O9fz4CmpdEOM7QUlMg",
+    "etag": "8ExUoJYdVUV2SYTijOKLZtBjh2U",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkhDNzg2YVNsZWpZ",
     "snippet": {
       "publishedAt": "2022-06-13T23:00:06Z",
@@ -2800,7 +3777,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 59,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HC786aSlejY"
@@ -2811,7 +3788,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HEPLBGZ0UrBhFmg3fpeyhguBdow",
+    "etag": "tElNDG9vrRt49F0d7ZcHphAfh0c",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkFKcE9iX2QzbWVn",
     "snippet": {
       "publishedAt": "2022-06-11T17:00:05Z",
@@ -2847,7 +3824,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 60,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AJpOb_d3meg"
@@ -2858,7 +3835,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-5Jt0N_3H7huJCsHwNUVcmUfJCg",
+    "etag": "smMed6Du2AfCl8sgYehkt2LBfTc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmVKb1ZlTVA2SXhV",
     "snippet": {
       "publishedAt": "2022-06-10T17:30:04Z",
@@ -2894,7 +3871,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 61,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eJoVeMP6IxU"
@@ -2905,7 +3882,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vsiKHYISXTHVI893AvmDpKHBlQ0",
+    "etag": "N33dqrIQ9HtoEzE91DfJRRSsbvQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjZWb1dPRjdHeVJV",
     "snippet": {
       "publishedAt": "2022-06-09T17:30:00Z",
@@ -2941,7 +3918,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 62,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6VoWOF7GyRU"
@@ -2952,7 +3929,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oQcdWyB5NGPwXZrjRjPhiGTEQfE",
+    "etag": "i2m7h9e65Gc0Tl2rxzVDNDKPMy0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLldqajBIZ242bXo0",
     "snippet": {
       "publishedAt": "2022-06-09T17:15:48Z",
@@ -2988,7 +3965,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 63,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Wjj0Hgn6mz4"
@@ -2999,7 +3976,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0nG3zilkgeDVCOMcFpBxBsPnUp4",
+    "etag": "pKRc19VC_AtdoVjbtBSNqNg-eXk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnFyTm13MDUxUFFj",
     "snippet": {
       "publishedAt": "2022-06-07T17:00:32Z",
@@ -3035,7 +4012,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 64,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qrNmw051PQc"
@@ -3046,7 +4023,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ceby49lDcgjtdGvAYPCqLRqwC9g",
+    "etag": "gwEbrhg8sKTzFDnVwaDcebfi1tY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnlkc2dFUk5DbmJr",
     "snippet": {
       "publishedAt": "2022-06-05T15:30:07Z",
@@ -3082,7 +4059,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 65,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ydsgERNCnbk"
@@ -3093,7 +4070,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EsZu5Z8T8aSbyj6H7vZog-54kT4",
+    "etag": "lB-4bioHqUZgUr2vIvb2ElradsM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmwzNEE1SldlY0Zn",
     "snippet": {
       "publishedAt": "2022-06-03T18:00:12Z",
@@ -3129,7 +4106,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 66,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "l34A5JWecFg"
@@ -3140,7 +4117,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Ri0-WjNFRmpSpvK1PCM7oDU-2Yg",
+    "etag": "nFunZ1Na77vAlsOhgPghVewKRiA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk5EbVRVRDJ2NnUw",
     "snippet": {
       "publishedAt": "2022-06-02T17:00:25Z",
@@ -3176,7 +4153,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 67,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NDmTUD2v6u0"
@@ -3187,7 +4164,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Fa8cR2QOgt-LWRPm0JvjEKLiFAo",
+    "etag": "0DZeVTZWhGq91_Q94dL84FaBLxw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLl9qc2JqTGM5UnBB",
     "snippet": {
       "publishedAt": "2022-06-01T16:00:19Z",
@@ -3213,7 +4190,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 68,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_jsbjLc9RpA"
@@ -3224,7 +4201,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MPSGNsnQdoyo_bP0lSPhIFGgRVs",
+    "etag": "CkQkd3_hE4gb2qOB2oNwLfZGsG4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkpNbHNUTlZTVU9j",
     "snippet": {
       "publishedAt": "2022-05-31T17:00:17Z",
@@ -3260,7 +4237,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 69,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "JMlsTNVSUOc"
@@ -3271,7 +4248,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "geYGIwGY5vDq2Ikfapl3F5EOurY",
+    "etag": "qv_waim4ZM_cBN-if5DeQtcuEBs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmE4T1hfNU4wM2tj",
     "snippet": {
       "publishedAt": "2022-05-28T17:00:01Z",
@@ -3307,7 +4284,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 70,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "a8OX_5N03kc"
@@ -3318,7 +4295,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sBA-4FI0i3si9mSUrwbZ-N-_Nw4",
+    "etag": "txQbIqCJ6MllXCaRqWR0I55Px2k",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmJwZjlUX2pxNlpj",
     "snippet": {
       "publishedAt": "2022-05-27T18:00:12Z",
@@ -3354,7 +4331,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 71,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bpf9T_jq6Zc"
@@ -3365,7 +4342,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3Q1W4oadLCJ1cfnoFlrehn-BzKc",
+    "etag": "RH1bMhGVrQcnnp2FQdl5U01VI_o",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmdTSmY2TGdHYVE0",
     "snippet": {
       "publishedAt": "2022-05-27T18:00:12Z",
@@ -3401,7 +4378,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 72,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gSJf6LgGaQ4"
@@ -3412,7 +4389,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YBFa10JX7NHpLtNd_tHtepaznzM",
+    "etag": "sZF90qEqFdNCUk1-US6gUhx9Mws",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLndPaHE5bGhmczQw",
     "snippet": {
       "publishedAt": "2022-05-26T17:00:36Z",
@@ -3448,7 +4425,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 73,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wOhq9lhfs40"
@@ -3459,7 +4436,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VZXB22w_Vt61uREUGc47EWtv4Wc",
+    "etag": "TJGGoXMSaBEUD10EEc0cT2ekxdU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkNOQWZzUmNsMTF3",
     "snippet": {
       "publishedAt": "2022-05-24T17:00:05Z",
@@ -3495,7 +4472,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 74,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CNAfsRcl11w"
@@ -3506,7 +4483,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0H2098rgKlKgCR-VZZxHGWp4s_I",
+    "etag": "T64e5FYbW0I8rmQ_RCQsyhSpAVg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjg4WUozTnBCaFlB",
     "snippet": {
       "publishedAt": "2022-05-21T17:30:00Z",
@@ -3532,7 +4509,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 75,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "88YJ3NpBhYA"
@@ -3543,7 +4520,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VLsBFV7eEZc53XSEwIFRSYbZWo0",
+    "etag": "8bx-2A-AUe4BXKWNWzFdHE2X_ho",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk1XSm5za1RuN3hn",
     "snippet": {
       "publishedAt": "2022-05-21T17:00:09Z",
@@ -3579,7 +4556,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 76,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MWJnskTn7xg"
@@ -3590,7 +4567,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ghpoXIVioroIoOvfd-0V-3vqWGE",
+    "etag": "QdntSsGKzhvExtoEeK9L0Lc_hNU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjdhSTFKZlNYam1z",
     "snippet": {
       "publishedAt": "2022-05-20T18:00:14Z",
@@ -3626,7 +4603,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 77,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7aI1JfSXjms"
@@ -3637,7 +4614,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "I632fuxIO45fdmTo0eCh4txVfJU",
+    "etag": "jY3Dlbpqd9i5x5EgfIoRYPfAsTQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnFwTmIwaTZ1TWlz",
     "snippet": {
       "publishedAt": "2022-05-20T17:30:05Z",
@@ -3673,7 +4650,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 78,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qpNb0i6uMis"
@@ -3684,7 +4661,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9m89oFeogv3dyg-vsvf3YbEch64",
+    "etag": "weA6EIDRi2fD9XZoWoXDanmLgSY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlVSNjd2cUFpY3RR",
     "snippet": {
       "publishedAt": "2022-05-19T18:30:49Z",
@@ -3720,7 +4697,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 79,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UR67vqAictQ"
@@ -3731,7 +4708,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X3SUAniufIG-fTi6oF4Cp0o8B2Q",
+    "etag": "AA3jjQIwHd7PuGV027S97GKo9Pw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnVZcVRSS0Y5ZFA0",
     "snippet": {
       "publishedAt": "2022-05-19T17:30:06Z",
@@ -3767,7 +4744,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 80,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "uYqTRKF9dP4"
@@ -3778,7 +4755,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZdYyL9wtgWNC70AgadGhYkA59ZI",
+    "etag": "yajMd1vPzZOmq1twX9uNpYx6k5s",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlRjaGVINUZyWmVz",
     "snippet": {
       "publishedAt": "2022-05-17T17:30:03Z",
@@ -3814,7 +4791,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 81,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TcheH5FrZes"
@@ -3825,7 +4802,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q_Tx8cy5E81lT77AH3GhHl2kv0k",
+    "etag": "Gg7NikN5yN6gBEGhVOAUSJFtzT8",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjd0UmFrRnk3TWdJ",
     "snippet": {
       "publishedAt": "2022-05-17T17:00:04Z",
@@ -3861,7 +4838,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 82,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7tRakFy7MgI"
@@ -3872,7 +4849,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Sts6tSv-KOTANs2TzRxiNubk_vw",
+    "etag": "V4nixMgQDVZ2rdz5-LvPozScrj4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmtVb3RySk9vVFpn",
     "snippet": {
       "publishedAt": "2022-05-14T17:00:21Z",
@@ -3908,7 +4885,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 83,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kUotrJOoTZg"
@@ -3919,7 +4896,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uzDT5vU25S8w5esT8TLQEqDKLd4",
+    "etag": "WICfSdGoUh8Q-lAl9oTraNGWI4s",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhuTkNmUk5WU0Nn",
     "snippet": {
       "publishedAt": "2022-05-13T18:00:11Z",
@@ -3955,7 +4932,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 84,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XnNCfRNVSCg"
@@ -3966,7 +4943,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7_VqTSZN4Q45Ipngextajynr6Dw",
+    "etag": "k0Dw8-gNpCoq0Johne2a03bJC3g",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjUzajJXMGVYOERF",
     "snippet": {
       "publishedAt": "2022-05-12T18:00:01Z",
@@ -4002,7 +4979,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 85,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "53j2W0eX8DE"
@@ -4013,7 +4990,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZZzLBEumSzuRKJVpHe_JzTY6mAE",
+    "etag": "nOPHuChp2F0DZ8-FcWl24fTcnpQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlBSWVVkeW82b1RR",
     "snippet": {
       "publishedAt": "2022-05-11T23:00:06Z",
@@ -4049,7 +5026,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 86,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PRYUdyo6oTQ"
@@ -4060,7 +5037,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jlglKGiRgeFNOGT6sv6rTOdLIEQ",
+    "etag": "OExFAQlK_gd14f-eeErXO91Yl28",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnUwY2xST3FGT3M0",
     "snippet": {
       "publishedAt": "2022-05-11T16:00:37Z",
@@ -4096,7 +5073,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 87,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u0clROqFOs4"
@@ -4107,7 +5084,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NJQ3Ro42sknRmjyAJfYE0WP7CaM",
+    "etag": "43aNpDfhFVreUarnGd8WjFNhc9Q",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmFoY28zcjhfRnlJ",
     "snippet": {
       "publishedAt": "2022-05-10T17:30:01Z",
@@ -4143,7 +5120,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 88,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ahco3r8_FyI"
@@ -4154,7 +5131,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LZ7Q86Tmt8mHJLw9QNLKBv1_La8",
+    "etag": "msgR62kPESGeaxxmaeY8QtDDXRs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLllyLWl3cE11TTNR",
     "snippet": {
       "publishedAt": "2022-05-07T17:00:30Z",
@@ -4190,7 +5167,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 89,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Yr-iwpMuM3Q"
@@ -4201,7 +5178,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Khewimc7cf1m_bb_hStkpq8tToM",
+    "etag": "kh6pr6CIoFpJHKDpc2WU3NVXJpU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnZ0ZWJpQzl6LURB",
     "snippet": {
       "publishedAt": "2022-05-06T17:00:26Z",
@@ -4237,7 +5214,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 90,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vtebiC9z-DA"
@@ -4248,7 +5225,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MffSmcaV1N9h1oq_6BmQao_1dOc",
+    "etag": "UrC_J63eGL0kdFLuQGcqGd7Qm2A",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkdXUVFHWllJa0Nv",
     "snippet": {
       "publishedAt": "2022-05-06T11:56:58Z",
@@ -4284,7 +5261,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 91,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GWQQGZYIkCo"
@@ -4295,7 +5272,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LMfGM--sbXHR54PzWY9hD6OnGPE",
+    "etag": "sB2gVemcF7xGKcmPTKBSgMYtt_4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjVDTFoxNG5vRGMw",
     "snippet": {
       "publishedAt": "2022-05-05T17:00:05Z",
@@ -4331,7 +5308,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 92,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5CLZ14noDc0"
@@ -4342,7 +5319,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TYcIlZxaXszDeqnJ6IvDAnHZIhU",
+    "etag": "IuiWeNfqT6dfHY16ZWOI8vqUZM0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkZqdHJfc3BkUEdB",
     "snippet": {
       "publishedAt": "2022-05-03T17:00:18Z",
@@ -4378,7 +5355,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 93,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fjtr_spdPGA"
@@ -4389,7 +5366,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3qbdLZj8KwvkUAD_MT2d2mYx4Wg",
+    "etag": "8e0YcyyTctyW0MUiRc4_jO8eBTg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjkyQThTRldqVkVj",
     "snippet": {
       "publishedAt": "2022-04-30T18:00:04Z",
@@ -4425,7 +5402,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 94,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "92A8SFWjVEc"
@@ -4436,7 +5413,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "J4AyO10Iudi9R_NosWVl22ZTYgM",
+    "etag": "yBr3UghXFbbqF27NlGO92q4ao-c",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmdydUZPa1V3Y2RN",
     "snippet": {
       "publishedAt": "2022-04-29T18:00:13Z",
@@ -4472,7 +5449,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 95,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gruFOkUwcdM"
@@ -4483,7 +5460,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-P0MitfudG7gzzMZtb_y2M1bNmE",
+    "etag": "KQyKOyOOkpnABWaDD5ULTCg6RbQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnlabE4xbVlOVUVz",
     "snippet": {
       "publishedAt": "2022-04-28T18:00:10Z",
@@ -4519,7 +5496,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 96,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yZlN1mYNUEs"
@@ -4530,7 +5507,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pWW9kLCsIUUHbtw1ufr8wVbGksc",
+    "etag": "vXFNrj8aNuJznFWBw4snnenL3Io",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlpERDB5MzJrQVlZ",
     "snippet": {
       "publishedAt": "2022-04-26T18:00:11Z",
@@ -4566,7 +5543,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 97,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZDD0y32kAYY"
@@ -4577,7 +5554,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6WZqIMgQFKNj5CufwJ00738yKE0",
+    "etag": "UWVGYz6Z3ygzD1_chEfQrOB43WA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkduTWlsUld6SF9N",
     "snippet": {
       "publishedAt": "2022-04-24T17:00:06Z",
@@ -4613,7 +5590,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 98,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GnMilRWzH_M"
@@ -4624,7 +5601,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GT0n0mvALkxuy3nqIBkneS197BE",
+    "etag": "lXoXyCFPsYi7tQDH5ZOnjOO9RhA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjhvczI3LXdRU0xB",
     "snippet": {
       "publishedAt": "2022-04-23T17:00:05Z",
@@ -4660,7 +5637,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 99,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8os27-wQSLA"
@@ -4671,7 +5648,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IeAPXzZXF602j_Q7iBHEJ7ju7bw",
+    "etag": "bEpB3K2JU8DdD47G5j8stBEAtrw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjhSdk1GTTBIeEhJ",
     "snippet": {
       "publishedAt": "2022-04-22T18:00:14Z",
@@ -4707,7 +5684,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 100,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8RvMFM0HxHI"
@@ -4718,7 +5695,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mRkWMFtErTS4pMWLxVUWG_tTGBg",
+    "etag": "iLYHZlYM3uIOAuHlTj2-QMaW8ds",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmJabkhWb2dnbkhJ",
     "snippet": {
       "publishedAt": "2022-04-19T17:00:16Z",
@@ -4754,7 +5731,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 101,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "bZnHVoggnHI"
@@ -4765,7 +5742,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7V57bCbOe_G4PERxSWvlSKI2wS8",
+    "etag": "7dliMsze49jgt_NYUQyYvSVP67o",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk1UeHFBX2Z2SVM0",
     "snippet": {
       "publishedAt": "2022-04-16T17:00:16Z",
@@ -4801,7 +5778,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 102,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MTxqA_fvIS4"
@@ -4812,7 +5789,54 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SPodfqE0kLKjRGsVtc7mWAK1XLs",
+    "etag": "IE_mFzVb8wYPqci4cmVPBVbe_Jk",
+    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmlYYmZPQ0Z4RHhr",
+    "snippet": {
+      "publishedAt": "2022-04-15T18:00:22Z",
+      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
+      "title": "PRIVATE_DOLEMITE SUPERCUT 1975-1979 I Dolemite I The Human Tornado I Disco Godfather I Retrospective",
+      "description": "Film: Dolemite (1975), The Human Tornado (1976), Disco Godfather (1979)\nStudio: Dimension Pictures, Comedian International, Transvue Pictures\nDirector: D'Urville Martin, Cliff Roquemore, J. Robert Wagoner\nWriter: Rudy Ray Moore, Jerry Jones, Cliff Roquemore, J. Robert Wagoner\nCast: Rudy Ray Moore, Java, Carol Speed, Hy Pyke, Jerry Jones, Lady Reed\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nClick the link below to check out our high-quality Cinema-inspired gifts and merchandise. \nhttps://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA/store\n\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Legacy Distribution",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/iXbfOCFxDxk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/iXbfOCFxDxk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/iXbfOCFxDxk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/iXbfOCFxDxk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/iXbfOCFxDxk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Retrospective - Classic Movies",
+      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
+      "position": 124,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "iXbfOCFxDxk"
+      },
+      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
+      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "xD4oNVozOVUPUwC8qzPO_FzyU70",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLklET3RKckJNdzkw",
     "snippet": {
       "publishedAt": "2022-04-14T17:00:08Z",
@@ -4848,7 +5872,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 103,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "IDOtJrBMw90"
@@ -4859,7 +5883,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5LTn0MavW3fUGeIcDg966_vUPoo",
+    "etag": "X-LWxfq0JWa-LE3NEAZP9SDkeV8",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmNGeWJtbk0yS3Zr",
     "snippet": {
       "publishedAt": "2022-04-12T17:00:20Z",
@@ -4895,7 +5919,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 104,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cFybmnM2Kvk"
@@ -4906,7 +5930,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Vd6ngTDcYFbqqIfv0YX-8eiu2lw",
+    "etag": "YO4s_dXSCN-YzEDAOE7ESWw1cuE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnphelN6aURCVHNF",
     "snippet": {
       "publishedAt": "2022-04-07T17:00:34Z",
@@ -4942,7 +5966,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 105,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zazSziDBTsE"
@@ -4953,7 +5977,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VPk1N-F9O_wkNa6KvXU4pS99gFM",
+    "etag": "BhYBlDfzdZpH_kKON-TxXzI8E6s",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnRaNFpRYUd4d01F",
     "snippet": {
       "publishedAt": "2022-04-05T17:00:23Z",
@@ -4989,7 +6013,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 106,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tZ4ZQaGxwME"
@@ -5000,7 +6024,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "q16OSy3VuGhHtQdTO8dcVsnqunw",
+    "etag": "-E4b_3_ext1XNo5XMWY7HVsCJPg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk44MDhsVlBaM1JN",
     "snippet": {
       "publishedAt": "2022-04-01T20:04:02Z",
@@ -5036,7 +6060,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 107,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N808lVPZ3RM"
@@ -5047,7 +6071,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xZs6YSOBoFMWuuBkWqpqI7cB3Yg",
+    "etag": "thyiO9WMfFUD26GY4skaab0b2PY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhCa2VOY3BBMkZj",
     "snippet": {
       "publishedAt": "2022-04-01T18:00:11Z",
@@ -5083,7 +6107,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 108,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XBkeNcpA2Fc"
@@ -5094,7 +6118,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iSmviNxG157zwxQO_LNhwJ4VpSQ",
+    "etag": "mr98T85YWDsvYzLDw0vipHZ2ae4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjVpcnJQZVBibHMw",
     "snippet": {
       "publishedAt": "2022-03-25T19:00:02Z",
@@ -5130,7 +6154,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 109,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5irrPePbls0"
@@ -5141,7 +6165,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FWe2GUPvakfpbXSZQruI0lUtXZE",
+    "etag": "mr2D-oZ5OwWOsd6nBh2hoJRQAO4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmlYUGJMQlZTdG5n",
     "snippet": {
       "publishedAt": "2022-03-21T21:19:13Z",
@@ -5177,7 +6201,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 110,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iXPbLBVStng"
@@ -5188,7 +6212,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Xj5_yCV7jG8yxK7xRM0p2cwz9us",
+    "etag": "eNvUEloC2gDLPK4kdcvfmg93IgQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkM0S2FsQ2F5Rldn",
     "snippet": {
       "publishedAt": "2022-03-16T17:16:10Z",
@@ -5224,7 +6248,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 111,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "C4KalCayFWg"
@@ -5235,7 +6259,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3xxmtBsI0i0SUJfTNJuLjXZLn8M",
+    "etag": "eZgQvUZ67U52lQ9WQRULv0m4Twc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjZlcmZXYTNGMHZJ",
     "snippet": {
       "publishedAt": "2022-03-16T13:40:34Z",
@@ -5271,7 +6295,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 112,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6erfWa3F0vI"
@@ -5282,7 +6306,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "V03mKzLVvNKNRAFBfp5f-KGiwOk",
+    "etag": "5cM3X6D2opdStimksLEjxSrLT2M",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmF2bHdMUFZDNlc0",
     "snippet": {
       "publishedAt": "2022-03-15T19:00:01Z",
@@ -5318,7 +6342,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 113,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "avlwLPVC6W4"
@@ -5329,7 +6353,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WOgTg1IpkZ3d6kR0O5rE_kGfWfE",
+    "etag": "vRq5-RRH2Fb9t7iZPk5IK-7_X-g",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjFLMF9ETkFJOTVj",
     "snippet": {
       "publishedAt": "2022-03-12T19:00:01Z",
@@ -5365,7 +6389,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 114,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1K0_DNAI95c"
@@ -5376,7 +6400,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dkeKM0-l_zVIt2_gyV6ivEH3tq4",
+    "etag": "a2fSu8qeiCT4oJwjRaPj831S_Cs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjBNazYycGNaVXo4",
     "snippet": {
       "publishedAt": "2022-03-11T19:00:00Z",
@@ -5412,7 +6436,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 115,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0Mk62pcZUz8"
@@ -5423,7 +6447,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WAycGcrXvL-zzYaS5MhwwuKziJ8",
+    "etag": "b7kZog7U-LmBfjeif3WK9XiLABU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmhPWFNFZEx4SUQ0",
     "snippet": {
       "publishedAt": "2022-03-11T11:39:49Z",
@@ -5459,7 +6483,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 116,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hOXSEdLxID4"
@@ -5470,7 +6494,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IOvXu-e4p-v5B9bctQecGc-Mt-I",
+    "etag": "q8AFbRislG3rcmWUlbWUzHDVAEo",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlZxUzRubDVqU3hJ",
     "snippet": {
       "publishedAt": "2022-03-10T19:57:01Z",
@@ -5506,7 +6530,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 117,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VqS4nl5jSxI"
@@ -5517,7 +6541,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iAMUsjSsTt_1Xts8HDuheJqp1bE",
+    "etag": "a3qp_sAlQRRBpTZYrh4nDTe_yxw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm9QeUdoNGFHa3pn",
     "snippet": {
       "publishedAt": "2022-03-10T17:00:37Z",
@@ -5553,7 +6577,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 118,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oPyGh4aGkzg"
@@ -5564,7 +6588,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cGkGzruUMdjZcr5iV6v15_YN3QQ",
+    "etag": "Bgs7UyrFP7G9FCA0xEbaFF_4CWM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLi1uaXppbjA4WjFN",
     "snippet": {
       "publishedAt": "2022-03-08T17:00:00Z",
@@ -5600,7 +6624,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 119,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-nizin08Z1M"
@@ -5611,7 +6635,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NvvWmaovgtbjoWO6ka_azJ1KvVU",
+    "etag": "9v7z5uOw9e0Tu5tceu5srW6tL1I",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkx4bFVYV0pvelYw",
     "snippet": {
       "publishedAt": "2022-03-05T17:00:11Z",
@@ -5647,7 +6671,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 120,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LxlUXWJozV0"
@@ -5658,7 +6682,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "V4ZXncuLgHXY-7eW6JBXJ5HWxis",
+    "etag": "pROLUHPskalsWfoULNu4bexxw08",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlFTTDZkUC05LXdR",
     "snippet": {
       "publishedAt": "2022-03-04T17:00:27Z",
@@ -5694,7 +6718,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 121,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QSL6dP-9-wQ"
@@ -5705,7 +6729,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-EodC1ZUUYZD3Vi2DRQgJ8zLvP4",
+    "etag": "5IMVjru41ZFGaizIGmO1tk_oqwo",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlJHeFd4ZWtLNktJ",
     "snippet": {
       "publishedAt": "2022-03-03T17:00:14Z",
@@ -5741,7 +6765,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 122,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RGxWxekK6KI"
@@ -5752,7 +6776,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OOE4ZWHLjG1b9zMhWBklO2qbWaA",
+    "etag": "gId6d8o438oNx95GXlkrdbPRiMc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmFMeW9ybGZrRlIw",
     "snippet": {
       "publishedAt": "2022-03-01T17:00:01Z",
@@ -5788,7 +6812,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 123,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aLyorlfkFR0"
@@ -5799,7 +6823,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tJjjWvdgloWuzmxPEDZQWdMxT-E",
+    "etag": "UV8DskprtvutQwMBt9atA0W9bLA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjVyc0VXc3kzT0NJ",
     "snippet": {
       "publishedAt": "2022-02-26T17:00:06Z",
@@ -5835,7 +6859,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 124,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5rsEWsy3OCI"
@@ -5846,7 +6870,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "DVZLz23rFbCj_gV9UvtHbymTgns",
+    "etag": "-jUt4abaMsxZRT0jRpXsiRu6tbY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjVMXzFaV2F2bG0w",
     "snippet": {
       "publishedAt": "2022-02-25T17:00:06Z",
@@ -5882,7 +6906,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 125,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5L_1ZWavlm0"
@@ -5893,7 +6917,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "A3pyJLHW5aTARxty4bzvrWEa64A",
+    "etag": "bDpk3XUZmYF8Yq7h-_J-2kPzsuU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm5FWS1HMGlvWlZF",
     "snippet": {
       "publishedAt": "2022-02-24T17:00:26Z",
@@ -5929,7 +6953,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 126,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nEY-G0ioZVE"
@@ -5940,7 +6964,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zbLLbLvWFYtosa4s7Ufmc3Pee-U",
+    "etag": "paeaXuFFJG2enn-lxWSYyxOGPfU",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk85SWNjRUw5c2NJ",
     "snippet": {
       "publishedAt": "2022-02-22T17:00:26Z",
@@ -5976,7 +7000,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 127,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "O9IccEL9scI"
@@ -5987,7 +7011,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZlxcOQR2MioOaV5oPmA20UwltNw",
+    "etag": "_KaW8RF-wad12OcpVEVNpSuYbdA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmZDa1ZNMWl1aFh3",
     "snippet": {
       "publishedAt": "2022-02-19T17:00:22Z",
@@ -6023,7 +7047,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 128,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fCkVM1iuhXw"
@@ -6034,7 +7058,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U3vQgheIc0kHF24uGG1F-J-EkKQ",
+    "etag": "sENlxSBw7r9hnuJ_fOLgdxoqtnE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjcyZEVmY0MxM2c0",
     "snippet": {
       "publishedAt": "2022-02-18T17:00:04Z",
@@ -6070,7 +7094,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 129,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "72dEfcC13g4"
@@ -6081,7 +7105,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bTjdYnYJOiKua8NTUgI8-wIoiyA",
+    "etag": "5Y9YtvLkqpro_vQ0gsy4tuREw1I",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnRqVzFjOE9fVEw0",
     "snippet": {
       "publishedAt": "2022-02-17T17:00:41Z",
@@ -6117,7 +7141,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 130,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tjW1c8O_TL4"
@@ -6128,7 +7152,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "w4d1mhCUf8N1UR2UmHx0hqSzP7I",
+    "etag": "jl0nLglw3cK9EfCDrcfmrYbRDXs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjI3bUQ3Rkl0RHI4",
     "snippet": {
       "publishedAt": "2022-02-15T17:00:05Z",
@@ -6164,7 +7188,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 131,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "27mD7FItDr8"
@@ -6175,7 +7199,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D1MfWcP0oag1ewod2-YuXeFuTlM",
+    "etag": "Z7AO96iCXbD-e7RUF-hOIHWi7ro",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlotNW5ZcFhvVmtz",
     "snippet": {
       "publishedAt": "2022-02-12T17:00:30Z",
@@ -6211,7 +7235,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 132,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Z-5nYpXoVks"
@@ -6222,7 +7246,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AG1LcZ2qLj6Chq2pSEktSXNJIh0",
+    "etag": "lUnNVJXVGvbS7FCGsYpCZBru7tM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmNxLWRSMHJDNWJR",
     "snippet": {
       "publishedAt": "2022-02-11T17:00:23Z",
@@ -6258,7 +7282,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 133,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cq-dR0rC5bQ"
@@ -6269,7 +7293,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yjnR585vEV5ndNB4nx3W-Wq2EUA",
+    "etag": "195uLFjRjx_PHp_Tw6PAd0PJ4MM",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjJxaHVrdmNIeXJR",
     "snippet": {
       "publishedAt": "2022-02-10T17:00:02Z",
@@ -6305,7 +7329,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 134,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2qhukvcHyrQ"
@@ -6316,7 +7340,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AslTyKXIq67fLUdVPDuJ032pwhM",
+    "etag": "HLcGIPDmHgJYACDhUokrVdhpu5k",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnlON0VmdEdQRFVR",
     "snippet": {
       "publishedAt": "2022-02-08T17:00:39Z",
@@ -6352,7 +7376,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 135,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yN7EftGPDUQ"
@@ -6363,7 +7387,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RHxm1fypnw-NBe2rW-9euvpqKgk",
+    "etag": "q2wnIbNbnv_jLc4ZefbEZcci0ZI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnFzUHVja0pQdl9F",
     "snippet": {
       "publishedAt": "2022-02-05T17:00:36Z",
@@ -6399,7 +7423,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 136,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "qsPuckJPv_E"
@@ -6410,7 +7434,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Xhs83OOp3rkWibrxdo8It1o79Vg",
+    "etag": "mBhOs7PZqchDdmuaIaCZ0QP7mWI",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjFXdU9NYkFWcm1R",
     "snippet": {
       "publishedAt": "2022-02-04T17:00:01Z",
@@ -6446,7 +7470,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 137,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1WuOMbAVrmQ"
@@ -6457,7 +7481,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YbR3c-PdgHrKHGqdhrgUEuDiXuY",
+    "etag": "oFuOAPy0JgJHrRHansRFNnsrbGQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk5EWXZwWHZ5M0NN",
     "snippet": {
       "publishedAt": "2022-02-01T17:00:11Z",
@@ -6493,7 +7517,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 138,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NDYvpXvy3CM"
@@ -6504,7 +7528,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L5zB8y42n0puoqI_cz9C_FPbc3s",
+    "etag": "Xixdf9J6DkD8lSmYs3CQz8kaDN4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkNyZWk2UmNUTjFn",
     "snippet": {
       "publishedAt": "2022-01-29T17:00:06Z",
@@ -6540,7 +7564,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 139,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Crei6RcTN1g"
@@ -6551,7 +7575,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jqKYJOkRUre6sg6TgputLWVoOJE",
+    "etag": "all9IhCP5SAD3ljX0pBaZm9ApMo",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlN1MjVYQUs1Tzcw",
     "snippet": {
       "publishedAt": "2022-01-28T17:00:31Z",
@@ -6587,7 +7611,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 140,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Su25XAK5O70"
@@ -6598,7 +7622,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "w7nlVzZL0zmKXe_BavgLkwx7IfI",
+    "etag": "q-O8Aysvv7mUI5mJ6RJUavl4apQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLldQR2hHQkUtM2Zv",
     "snippet": {
       "publishedAt": "2022-01-27T17:00:22Z",
@@ -6634,7 +7658,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 141,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WPGhGBE-3fo"
@@ -6645,7 +7669,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mb78aW_WA9L7JgnfaBGrNv2VCgQ",
+    "etag": "L7Se8TwjAPAsZBEQSfjhmj_4zu4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlJWUlNPN0dKZ1BF",
     "snippet": {
       "publishedAt": "2022-01-25T17:00:30Z",
@@ -6681,7 +7705,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 142,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RVRSO7GJgPE"
@@ -6692,7 +7716,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BkFzgBit7q5zjkhvZCn76HMhgEk",
+    "etag": "y8pE8qG8ngKxP-0BoRbIn6XHy2c",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLllRTUwxVzhteTUw",
     "snippet": {
       "publishedAt": "2022-01-22T17:00:32Z",
@@ -6728,7 +7752,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 143,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YQML1W8my50"
@@ -6739,7 +7763,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TFe4jSGtXEe1Oe4Z_L-xjX5UGm8",
+    "etag": "TalIKEoWl-2In10jFCHBytF-LlA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm95V3Bjb0pjUncw",
     "snippet": {
       "publishedAt": "2022-01-21T17:00:36Z",
@@ -6775,7 +7799,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 144,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oyWpcoJcRw0"
@@ -6786,7 +7810,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "JgS-3NF8_nlKnXg4qkvwIeT2Q7g",
+    "etag": "d_J40vVGdCeimMpQvrFy1S2pSXA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmpERDJCd1Aza0dB",
     "snippet": {
       "publishedAt": "2022-01-20T17:00:25Z",
@@ -6822,7 +7846,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 145,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jDD2BwP3kGA"
@@ -6833,7 +7857,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "y-LOh4w3LBD6Nd2Co2Sr4FqXbSk",
+    "etag": "4pWCcCWi3x7UUxwttiMAnD7aSSo",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLngzZW5iU0lPb2RR",
     "snippet": {
       "publishedAt": "2022-01-18T17:00:46Z",
@@ -6869,7 +7893,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 146,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x3enbSIOodQ"
@@ -6880,7 +7904,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Dl1iOWJ1kQ8b104a9GI02ELaesI",
+    "etag": "CrKOzoK5OpIsP3IRfhDGmvQIwvs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkZMYUhpSXU1SHpB",
     "snippet": {
       "publishedAt": "2022-01-15T17:00:18Z",
@@ -6916,7 +7940,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 147,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FLaHiIu5HzA"
@@ -6927,7 +7951,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EQEEahgiAw_e7b1k8H3SuTbPlPo",
+    "etag": "VdgLXbnZGEWPBGwtKILinkxf660",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmo3Vm4zQ1A2aFVJ",
     "snippet": {
       "publishedAt": "2022-01-14T17:00:36Z",
@@ -6963,7 +7987,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 148,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "j7Vn3CP6hUI"
@@ -6974,7 +7998,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "NhRh2XouHcA_0CGjRAYnsEUCiG8",
+    "etag": "5PzaNx-kpHysiokRUPmVPpaVsRA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmkxemp0cmJ6X3ln",
     "snippet": {
       "publishedAt": "2022-01-11T17:00:33Z",
@@ -7010,7 +8034,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 149,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "i1zjtrbz_yg"
@@ -7021,7 +8045,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YMT008NLLAiVOmlQScGsRDz-jj4",
+    "etag": "L1y2PTeE739qlAM-NkKCIcYpIfE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmFlVXdjbUlVOVpv",
     "snippet": {
       "publishedAt": "2022-01-08T17:00:01Z",
@@ -7057,7 +8081,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 150,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aeUwcmIU9Zo"
@@ -7068,7 +8092,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Tf3cy0mLQwIn7g-e1yNb39qQpBU",
+    "etag": "GA8Z_FWuFRzicOmhBXydDNww0F0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmVKaXJzTzYzbm1J",
     "snippet": {
       "publishedAt": "2022-01-07T17:00:35Z",
@@ -7104,7 +8128,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 151,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eJirsO63nmI"
@@ -7115,7 +8139,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rUTuOGktc8ibhZarBZMWIwbhvRs",
+    "etag": "GmPhOgidcFNUifb6EumtWhi5AQQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm1HMFFUNHl3RW1n",
     "snippet": {
       "publishedAt": "2022-01-06T17:00:36Z",
@@ -7151,7 +8175,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 152,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mG0QT4ywEmg"
@@ -7162,7 +8186,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "UxYA2yXP_I_etMsC4fg9LbXQgpY",
+    "etag": "ITa0vLGIaINryyGf0rcfgK-KaRs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmdhY1padnNaNnQ4",
     "snippet": {
       "publishedAt": "2022-01-04T17:00:27Z",
@@ -7198,7 +8222,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 153,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gacZZvsZ6t8"
@@ -7209,7 +8233,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "W-p93O3kRiE68uogB67yPGXPj3g",
+    "etag": "4svas23QqLhkF6K3FVOnYxky3Vs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk5rRUd1bm5BalEw",
     "snippet": {
       "publishedAt": "2022-01-01T17:00:15Z",
@@ -7245,7 +8269,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 154,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NkEGunnAjQ0"
@@ -7256,7 +8280,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3h7BTSDSLbhLZIZCLhvnnZj2eLU",
+    "etag": "GpA4dTaiA74NOAcukIKgM-DwwhQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkdwS2xHTjhiZmtV",
     "snippet": {
       "publishedAt": "2021-12-31T17:00:11Z",
@@ -7292,7 +8316,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 155,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GpKlGN8bfkU"
@@ -7303,7 +8327,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vVjHDzglGFBN0e5THV18vZV93YE",
+    "etag": "j79hwceVsvCCSYHEEzzeGEzdxXc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnVDcmk4VHNDUDRr",
     "snippet": {
       "publishedAt": "2021-12-28T17:00:37Z",
@@ -7339,7 +8363,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 156,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "uCri8TsCP4k"
@@ -7350,7 +8374,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Bu0eiwEBBLvcBUldnj5IH7hXSp8",
+    "etag": "1ClKUrKj5W8QSGHgflRSwmMh7Ig",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLng3QUwxMzZPQ1NZ",
     "snippet": {
       "publishedAt": "2021-12-25T17:00:42Z",
@@ -7386,7 +8410,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 157,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "x7AL136OCSY"
@@ -7397,7 +8421,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_XMwmzF0Msbz-PAqNDTBWhuwsso",
+    "etag": "REwrPsrXRojil4ttB4T0pME-ym0",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjFZSXNNMmdpN084",
     "snippet": {
       "publishedAt": "2021-12-24T17:00:03Z",
@@ -7433,7 +8457,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 158,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1YIsM2gi7O8"
@@ -7444,7 +8468,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SO0mdgEL2xE2Tloxq9wh-qY3GcA",
+    "etag": "I3JIvanp9qPvf1wp2f9wrPZ9sBE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjZZclhtbFZWTVg4",
     "snippet": {
       "publishedAt": "2021-12-23T17:00:05Z",
@@ -7480,7 +8504,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 159,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6YrXmlVVMX8"
@@ -7491,7 +8515,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yqh3N65mExn9r7oByN-UKBnEFx4",
+    "etag": "Oz94XgLNpW7BGkIKpoIiAe1JNzQ",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkR6OEJ0Z3V2Wjhz",
     "snippet": {
       "publishedAt": "2021-12-21T17:00:07Z",
@@ -7527,7 +8551,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 160,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Dz8BtguvZ8s"
@@ -7538,7 +8562,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZmxIF7lQ3pnbCy3xtq9CCX6eV30",
+    "etag": "MhOQLfar1lMQLb6_OOk8VpwgEyk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnhxSWNNTS1FRlpz",
     "snippet": {
       "publishedAt": "2021-12-18T17:00:39Z",
@@ -7574,7 +8598,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 161,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xqIcMM-EFZs"
@@ -7585,7 +8609,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "txXrfdQKLr_TkA1BBNHSZKVJiOc",
+    "etag": "yNE2rXxRjA5lU-ov_6RFXHPS6zY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk9ubVlabng0ZG5r",
     "snippet": {
       "publishedAt": "2021-12-17T17:00:31Z",
@@ -7621,7 +8645,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 162,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OnmYZnx4dnk"
@@ -7632,7 +8656,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "mfq-Kp_-gxIQBqoBolSfz8qO5wI",
+    "etag": "7HvLDJ_Zq1iwFJ6tytiCQQtWgAk",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm1pN1BUeU5jQW1n",
     "snippet": {
       "publishedAt": "2021-12-16T17:00:39Z",
@@ -7668,7 +8692,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 163,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mi7PTyNcAmg"
@@ -7679,7 +8703,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1b0NChO-UbX0-RacmnlhJA9Mn8Y",
+    "etag": "2ewNfec97YhUflzzYuU4kXfVPXc",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmV4Slp1aFRWSlY4",
     "snippet": {
       "publishedAt": "2021-12-14T17:00:24Z",
@@ -7715,7 +8739,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 164,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "exJZuhTVJV8"
@@ -7726,7 +8750,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "XmCZZkJsihZI8Ds8zGPZUVza-9s",
+    "etag": "_HpHsaXhw6VwjJGaARCm-gzCe7o",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlFhT3ZYUl9CTG44",
     "snippet": {
       "publishedAt": "2021-12-11T17:00:25Z",
@@ -7762,7 +8786,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 165,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QaOvXR_BLn8"
@@ -7773,7 +8797,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hKE6whMoIHrdcZQuwZPBeN14-DM",
+    "etag": "j6f-n_lIJQxR_I1dN74psTOT8Ec",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnhzeDU2T3I3WjZ3",
     "snippet": {
       "publishedAt": "2021-12-09T17:00:48Z",
@@ -7809,7 +8833,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 166,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xsx56Or7Z6w"
@@ -7820,7 +8844,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HosIHIsJiWCSyaGAiMu2qwtrlBU",
+    "etag": "3JhAsTY_vMb2CZY2nnAigGF456I",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkFDb1RZeHpRVFBz",
     "snippet": {
       "publishedAt": "2021-12-07T17:00:04Z",
@@ -7856,7 +8880,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 167,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ACoTYxzQTPs"
@@ -7867,7 +8891,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nrWVGAi-HO5CXRZIFILbYnowka8",
+    "etag": "piT6HsTWLZfGQzJlYpYlB6wg3-s",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkRfcTVPZ014T2xJ",
     "snippet": {
       "publishedAt": "2021-12-04T17:00:09Z",
@@ -7903,7 +8927,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 168,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D_q5OgMxOlI"
@@ -7914,7 +8938,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "0JS8WcJThUctjGY4-KSF68yU8SA",
+    "etag": "Hl8oO8eaJfEf1TebbjOONDIYsjY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjNhdjItb21PMUs4",
     "snippet": {
       "publishedAt": "2021-12-02T17:00:07Z",
@@ -7950,7 +8974,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 169,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "3av2-omO1K8"
@@ -7961,7 +8985,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gRuzLYRjdeQlyJHCsb-JgElp6qw",
+    "etag": "1y0sPS3Qy1iOmCZLfOo25nb92kE",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlNYVm9QV3J3NFNJ",
     "snippet": {
       "publishedAt": "2021-11-30T17:00:14Z",
@@ -7997,7 +9021,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 170,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SXVoPWrw4SI"
@@ -8008,7 +9032,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fSWM7Z7cQhajVykUWwA1cv5Sodo",
+    "etag": "NEUhZTpMg11xRLsFzkbCl0AG7fA",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhmRktTdzdMeGhr",
     "snippet": {
       "publishedAt": "2021-11-28T17:00:29Z",
@@ -8044,7 +9068,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 171,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XfFKSw7Lxhk"
@@ -8055,7 +9079,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Y8vD0PhosDRWnwqGKKWciPf7ecU",
+    "etag": "aDdN1Tqpphqn6c_9kixuaL02mw4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjBuNktRQ3JRYVZF",
     "snippet": {
       "publishedAt": "2021-11-27T17:00:01Z",
@@ -8091,7 +9115,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 172,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0n6KQCrQaVE"
@@ -8102,7 +9126,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FkeuFnS0f_oggNlB_XgtWM6hUoI",
+    "etag": "DrBAt1O6dnIb-O0mVfFbrGIGJlY",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk1YNXU0TUJlOTlN",
     "snippet": {
       "publishedAt": "2021-11-25T17:00:24Z",
@@ -8138,7 +9162,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 173,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MX5u4MBe99M"
@@ -8149,7 +9173,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YxWTGQcWVelNAtg5Q6awbkY4ELU",
+    "etag": "LQC0Cy_PBFIklVEFSqTWq5ZOLFs",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlZ1Y0VZRWpmY0ZZ",
     "snippet": {
       "publishedAt": "2021-11-23T17:00:16Z",
@@ -8185,7 +9209,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 174,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VucEYEjfcFY"
@@ -8196,7 +9220,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "buIQ3JJm71mVfrooXxB1KWtMs4g",
+    "etag": "xq2gyJ_8mQ6fQzJzgitSE47q7Mw",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLm1qR3pqSUFWOXhj",
     "snippet": {
       "publishedAt": "2021-11-21T17:00:22Z",
@@ -8232,7 +9256,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 175,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "mjGzjIAV9xc"
@@ -8243,7 +9267,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tqTZhuGec1R0Kk_3YNoZAO0lBrI",
+    "etag": "3fT4bUYZbKCRQiQJgmv8oLJPIQg",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLl80blQ2UHQ3TVRV",
     "snippet": {
       "publishedAt": "2021-11-20T17:00:17Z",
@@ -8279,7 +9303,7 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 176,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_4nT6Pt7MTU"
@@ -8290,7 +9314,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "inQGEL717LZ4dGRydRMzlpowNMU",
+    "etag": "5i1lltNcQoxHkY8HU_MyjeTOSq4",
     "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjBGUy1YcVM2R3BF",
     "snippet": {
       "publishedAt": "2021-11-18T17:00:00Z",
@@ -8326,1044 +9350,10 @@
       },
       "channelTitle": "Retrospective - Classic Movies",
       "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 177,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "0FS-XqS6GpE"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "VTOaPwirFpC_akA6_2SwvgP5l_M",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLktINlVqQTBrYVJz",
-    "snippet": {
-      "publishedAt": "2021-11-16T17:00:12Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Mystery/Detective Full Movie | Bulldog Drummond's Secret Police (1939) | Retrospective",
-      "description": "Captain Drummond wants to marry his girlfriend. However, a hidden treasure in their house complicates the situation.\n\nFilm: Bulldog Drummond's Secret Police (1939)\nDirector: James P. Hogan\nProducer: Stuart Walker\nStory by: H. C. McNeile\nScreenplay: H. C. McNeile, Garnett Weston \nCast: John Howard , Leo G. Carroll , Heather Angel , E. E. Clive , Reginald Denny, Forrester Harvey\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/KH6UjA0kaRs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 178,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "KH6UjA0kaRs"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "9ft3TVIZernvZwrwyVBYbv_gwy4",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhBZlZnVnA2aTZJ",
-    "snippet": {
-      "publishedAt": "2021-11-14T17:00:17Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Maureen O'Hara Brian Keith Western Full Movie | The Deadly Companions (1961) | Retrospective",
-      "description": "To make amends for killing a man, a Civil War veteran accompanies his corpse through dangerous territory.\n\nFilm: The Deadly Companions (1961)\nDirector: Sam Peckinpah\nMusic by: Marlin Skiles\nProduction company: Carousel Productions\nWriter: A. S. Fleischman\nCast: Maureen O'Hara, Brian Keith, Steve Cochran, Chill Wills\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/XAfVgVp6i6I/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/XAfVgVp6i6I/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/XAfVgVp6i6I/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/XAfVgVp6i6I/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/XAfVgVp6i6I/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 179,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "XAfVgVp6i6I"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "toHx9ugEf6iLPs6F0fI3uOiEPe0",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhXYXV2X0w0b29F",
-    "snippet": {
-      "publishedAt": "2021-11-13T17:00:31Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Warner Oland Mystery Thriller Full Movie | The Drums Of Jeopardy (1931) | Retrospective",
-      "description": "A mad doctor blames Russian nobles for his daughter's death, because of jewels hidden in drumheads, and vows to take revenge on the family.\n\nFilm: The Drums Of Jeopardy (1931)\nAdapted from: The Drums of Jeopardy\nDirector: George B. Seitz\nEditor: Otto Ludwig\nArt director: Fay Babcock\nDistributed by: Tiffany Pictures\nWriter: Harold McGrath (novel The Drums of Jeopardy)\nFlorence Ryerson (writer)\nCast: Warner Oland, June Collyer, Lloyd Hughes, Clara Blandick, Hale Hamilton\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/XWauv_L4ooE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/XWauv_L4ooE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/XWauv_L4ooE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/XWauv_L4ooE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/XWauv_L4ooE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 180,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "XWauv_L4ooE"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "dqTNTp4X6hhBU7f5B-CAVTXvIig",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkh1djFsWEZGNkYw",
-    "snippet": {
-      "publishedAt": "2021-11-11T17:00:23Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Fred Astaire, King Of Tap Dancing | Retrospective #Shorts",
-      "description": "Fred got the moves.\n\nFilm: Royal Wedding (1951)\nStudio:  Metro-Goldwyn-Mayer\nDirector: Stanley Donen\nWriter: Alan Jay Lerner, Alan Jay Lerner\nCast: Fred Astaire, Jane Powell, Peter Lawford \n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/Huv1lXFF6F0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/Huv1lXFF6F0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/Huv1lXFF6F0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/Huv1lXFF6F0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/Huv1lXFF6F0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 181,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "Huv1lXFF6F0"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "-7IrtykdO0b6KksKUYz-UgzOvHs",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnMtbTRHekN1VFVJ",
-    "snippet": {
-      "publishedAt": "2021-11-09T17:00:41Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Arthur Wontner Detective Full Movie | The Triumph Of Sherlock Holmes (1935) | Retrospective",
-      "description": "Sherlock Holmes (Arthur Wontner) puts his retirement on hold to investigate one last murder. With his trusty sidekick, Dr. Watson (Ian Fleming), in tow, Holmes uses his unique insights and techniques to find clues about the murderer. He soon discovers that the diabolical plot involves not only his arch rival, professor Moriarty (Lyn Harding), but also an international cabal including American gangsters and a secret society. Holmes must unravel the case before it's too late.\n\nFilm: The Triumph Of Sherlock Holmes (1935)\nStory by: Arthur Conan Doyle\nMusic composed by: William Trytel\nDirector: Leslie S. Hiscott \nScreenplay: Cyril Twyford, H. Fowler Mear\nProduction companies: Twickenham Studios, Real Art Productions \nCast: Arthur Wontner, Ian Fleming, Lyn Harding\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/s-m4GzCuTUI/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/s-m4GzCuTUI/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/s-m4GzCuTUI/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/s-m4GzCuTUI/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/s-m4GzCuTUI/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 182,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "s-m4GzCuTUI"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Syx4g_dw0rKb73r-ZOY8exq-BSw",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlJ6R184M1BsX1hz",
-    "snippet": {
-      "publishedAt": "2021-11-06T17:00:11Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Tod Slaughter British Thriller Full Movie | Crimes Of The Dark House (1940) | Retrospective",
-      "description": "A madman kills a man who has just inherited a large estate, then impersonates his victim to gain entrance to the estate.\n\nFilm: Crimes Of The Dark House (1940)\nDirector: George King\nStory by: Wilkie Collins\nProducers: George King, Odette King\nScreenplay: H. F. Maltby, Edward Dryhurst, Frederick Hayward\nCast: Tod Slaughter, Sylvia Marriott, Hilary Eaves, Hay Petrie, Margaret Yarde, Geoffrey Wardwell, Elsie Wagstaff\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/RzG_83Pl_Xs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/RzG_83Pl_Xs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/RzG_83Pl_Xs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/RzG_83Pl_Xs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/RzG_83Pl_Xs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 183,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "RzG_83Pl_Xs"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "bXVHe6hHCi6kt5KWzcHQlJZCb0g",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkhieHhwV0RvMVJV",
-    "snippet": {
-      "publishedAt": "2021-11-04T17:00:17Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "\"Time Is A Crook\" | Retrospective #Shorts",
-      "description": "From Beat The Devil (1953)  \n\n\nStudio: Romulus Films, Santana Pictures Corporation\nDirector: John Huston\nBased on: Beat the Devil by James Helvick\nWriter: John Huston, Truman Capote\nCast: Humphrey Bogart\nJennifer Jones\nGina Lollobrigida\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/HbxxpWDo1RU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/HbxxpWDo1RU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/HbxxpWDo1RU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/HbxxpWDo1RU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/HbxxpWDo1RU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 184,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "HbxxpWDo1RU"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "ZU2lxp21Jusshk_DcPsu485wPtk",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk16UWI5ZnNqTHhV",
-    "snippet": {
-      "publishedAt": "2021-11-02T17:00:20Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Mystery Detective Full Movie | Sherlock Holmes And The Secret Weapon (1942) | Retrospective",
-      "description": "Sherlock Holmes (Basil Rathbone) saves noted Swiss physicist Franz Tobel (William Post Jr.) from the Gestapo in Zurich and smuggles him to London. There, Tobel is reunited with his wife, Charlotte (Kaaren Verne), to whom he gives a coded message in the event he disappears. Tobel presents the weapon he developed to government officials, and when he is subsequently abducted by arch-villain Professor Moriarty (Lionel Atwill), Holmes and Dr. Watson (Nigel Bruce) risk their lives to find him.\n\n\nFilm: Sherlock Holmes And The Secret Weapon (1942) \nDirector: Roy William Neill\nAdapted from: The Adventure of the Dancing Men\nMusic by: Frank Skinner\nWriter: Sir Arthur Conan Doyle, W. Scott Darling, Edward T. Lowe Jr.\nCast: Basil Rathbone, Nigel Bruce, Lionel Atwill\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/MzQb9fsjLxU/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/MzQb9fsjLxU/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/MzQb9fsjLxU/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/MzQb9fsjLxU/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/MzQb9fsjLxU/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 185,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "MzQb9fsjLxU"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Av05iKoAmxevr2kXIlCPBBdM9co",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmpNd2ZoQ1Q4Q1NF",
-    "snippet": {
-      "publishedAt": "2021-10-30T16:00:25Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Richard Boone Cult Horror Full Movie | I Bury The Living (1958) | Retrospective",
-      "description": "Robert Kraft (Richard Boone) inherits a familial post as the chairman of a small-town cemetery. The centerpiece of the cemetery office is a map of all the plots: White pins signify those claimed, black pins those occupied. When Robert accidentally puts a black pin in the just-purchased plots of a friend (Glenn Vernon) and his new wife, they die in a freak accident. Robert's uncle (Howard Smith) convinces him to make another switch, to see if it's coincidence or something more sinister.\n\nFilm: I Bury The Living (1958)\nDistributed by: United Artists\nDirector: Albert Band \nEditor: Frank Sullivan \nCast: Richard Boone, Theodore Bikel, Peggy Maurer, Howard Smith, Herbert Anderson, Robert Osterloh\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/jMwfhCT8CSE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/jMwfhCT8CSE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/jMwfhCT8CSE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/jMwfhCT8CSE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/jMwfhCT8CSE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 186,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "jMwfhCT8CSE"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "wIW9ZwGUkGDgQ2Wl36_EiOa3R5A",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLjdpQnRrZUQ2Q0Vv",
-    "snippet": {
-      "publishedAt": "2021-10-28T16:00:11Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "That Friday Feeling | Dallas Cowboy Cheerleaders | Retrospective #Shorts",
-      "description": "A magazine editor sends his girlfriend undercover to get an inside story on pro football cheerleaders working for the Dallas Cowboys.\n\nFilm: Dallas Cowboy Cheerleaders (1979\nDirector: Bruce Bilson\nWriter: Robert Hamner\nCast: Jane Seymour,  Laraine Stephens, Bert Convy, Dallas Cowboys Cheerleaders, Pamela Susan Shoop, Ellen Bry, Jenifer Shaw\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/7iBtkeD6CEo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/7iBtkeD6CEo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/7iBtkeD6CEo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/7iBtkeD6CEo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/7iBtkeD6CEo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 187,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "7iBtkeD6CEo"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "mNraOjJhcmtQKS9iTPKmKOIx8o8",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnluZmIxNnFEUmlN",
-    "snippet": {
-      "publishedAt": "2021-10-26T16:00:35Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Jeff Goldblum Mystery/Thriller Full Movie | Rehearsal For Murder (1982) | Retrospective",
-      "description": "Alex Dennison (Robert Preston) is a playwright engaged to actress Monica Welles (Lynn Redgrave). But on the opening night of her new Broadway play, she kills herself over some bad reviews. Thoroughly distraught, Alex can't believe she'd commit suicide and begins to suspect she was actually murdered. Under the pretext of having them read for his new play, Alex invites all of the suspicious parties to an empty theater and locks them in until the truth comes out.\n\n\nFilm: Rehearsal For Murder (1982)\nDirector: David Greene\nWriter: Richard Levinson, William Link\nCast: Jeff Goldblum, Robert Preston, Lynn Redgrave\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/ynfb16qDRiM/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/ynfb16qDRiM/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/ynfb16qDRiM/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/ynfb16qDRiM/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/ynfb16qDRiM/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 188,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "ynfb16qDRiM"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "k3RMkKlwAsBPXp2_4VfzvxKIL-A",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk92SlM5V0ZXN1Vj",
-    "snippet": {
-      "publishedAt": "2021-10-24T16:00:26Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Cult Sci-fi/Thriller Full Movie | The Amazing Transparent Man (1960) | Retrospective",
-      "description": "Paul Krenner forces scientist Peter Ulof to develop an invisibility formula based on radiation, to turn men invisible. He planned to create an invisible army and make money from it.\n\nFilm: The Amazing Transparent Man (1960)\nStudio: Miller Consolidated Pictures\nDirector: Edgar G. Ulmer \nWriter: Jack Lewis\nCast: Marguerite Chapman, Douglas Kennedy, James Griffith, Ivan Triesault\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/OvJS9WFW7Uc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/OvJS9WFW7Uc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/OvJS9WFW7Uc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/OvJS9WFW7Uc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/OvJS9WFW7Uc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 189,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "OvJS9WFW7Uc"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "PeRY3UJw8m1z8u-0nRWq6AEBzSk",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnRwQTdSdWNuNnNB",
-    "snippet": {
-      "publishedAt": "2021-10-19T16:00:24Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Carole Lombard Romantic Comedy Full | Nothing Sacred (1937) | Retrospective",
-      "description": "When a small-town girl is diagnosed with a rare, deadly disease, an ambitious newspaper man turns her into a national heroine.\n\nFilm: Nothing Sacred (1937)\nProduced by: David O. Selznick\nDirector: William A. Wellman\nMusic by: Oscar Levant\nBased on: \"Letter to the Editor\"; 1937 short story; Cosmopolitan; by James H. Street \nWriter: Ben Hecht (screenplay) \nCast: Carole Lombard, Fredric March, Charles Winninger, Walter Connolly, Sig Ruman, Frank Fay, \n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/tpA7Rucn6sA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/tpA7Rucn6sA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/tpA7Rucn6sA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/tpA7Rucn6sA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/tpA7Rucn6sA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 190,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "tpA7Rucn6sA"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "9hKBwftePx9-eA8sOYUe1yrPmvo",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmJRNHFJTDVlVGx3",
-    "snippet": {
-      "publishedAt": "2021-10-17T16:00:28Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Charlie Chaplin's Mutual Comedies | Behind The Screen (1916) | Retrospective",
-      "description": "An overwhelmed set dresser (Charles Chaplin) at a film studio helps a young woman (Edna Purviance) find a job there, while his co-workers strike against the tyrannical boss.\n\nBehind the Screen is a 1916 American silent short comedy film written by, directed by, and starring Charlie Chaplin, and also starring Eric Campbell and Edna Purviance. \n\nFilm: Charlie Chaplin's Mutual Comedies | The Cure (1916)\nProduced by: Henry P. Caulfield\nDirector: Charlie Chaplin, Edward Brewer (technical director)\nWritten by: Charles Chaplin (scenario); Vincent Bryan (scenario); Maverick Terrell (scenario)\nCast: Charles Chaplin, Edna Purviance,  Eric Campbell, \n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: WAG TV",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/bQ4qIL5eTlw/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/bQ4qIL5eTlw/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/bQ4qIL5eTlw/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/bQ4qIL5eTlw/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/bQ4qIL5eTlw/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 191,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "bQ4qIL5eTlw"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "EIFOMZMyc-n6lRJSfUkWI_nD014",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnl1QW83N2xaLU9R",
-    "snippet": {
-      "publishedAt": "2021-10-16T16:00:26Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Charles Coburn Farce Comedy Full Movie | Colonel Effingham's Raid (1946) | Retrospective",
-      "description": "When retired Col. William Seaborn Effingham (Charles Coburn) comes back home to small-town Fredericksville, Ga., he finds little has changed in his absence of several decades, until he unwillingly becomes involved in local politics. Upon learning that corrupt mayor Edgar (Thurston Hall) and his cronies plan to knock down the historic town courthouse, the colonel becomes the star columnist at the local newspaper and attempts to rally the townsfolk to save their town's heritage.\n\nFilm: Colonel Effingham's Raid (1946)\nProduction company: 20th Century Studios\nProducer: Lamar Trotti\nDirector: Irving Pichel\nMusic composed by: Cyril J. Mockridge \nScreenplay: Berry Fleming, Kathryn Scola \nCast: Charles Coburn, Joan Bennett, William Eythe, Allyn Joslyn, Elizabeth Patterson, Donald Meek\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/yuAo77lZ-OQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/yuAo77lZ-OQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/yuAo77lZ-OQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/yuAo77lZ-OQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/yuAo77lZ-OQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 192,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "yuAo77lZ-OQ"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "hG8xUtoWhfUJGau8_S2gVr6LLBk",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnduWVZqdXRaVHVj",
-    "snippet": {
-      "publishedAt": "2021-10-14T16:00:39Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Laurel And Hardy: King Of Slapstick | Retrospective #Shorts",
-      "description": "\"Get me some smelling salt\" \n\nOliver is dejected when he finds out that his lady love is married. To forget her, he and Stan join the Foreign Legion but get in trouble when they try to master the discipline the Legion requires.\n\nThe Flying Deuces, also known as Flying Aces, is a 1939 comedy film starring Laurel and Hardy, in which the duo join the French Foreign Legion. It is a partial remake of their 1931 short film Beau Hunks.\n\nFilm: The Flying Deuces (1939)\nStudio: Boris Morros Productions\nDirector:  A. Edward Sutherland\nWriter: Ralph Spence, Charley Rogers, Fred Schiller, Harry Langdon\nCast: \nStan Laurel as  Stan\nOliver Hardy as Ollie\nJean Parker as Georgette\nReginald Gardiner as François\nCharles B. Middleton as the Legion Commandant\nJean Del Val as Sergeant\nClem Wilenchick as Corporal\nJimmy Finlayson as Jailer\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/wnYVjutZTuc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/wnYVjutZTuc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/wnYVjutZTuc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/wnYVjutZTuc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/wnYVjutZTuc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 193,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "wnYVjutZTuc"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "EwZQKkvZ5SWk2czE5eKvQZtbh_A",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmdZd3plS2xVRDNz",
-    "snippet": {
-      "publishedAt": "2021-10-12T16:00:22Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Murder In London Horror Full Movie | The Crimes of Stephen Hawke (1936) | Retrospective",
-      "description": "An 1800s London moneylender leads another life as the murderous Spine Breaker, terrorising the city with a series of grisly murders, and the police seem powerless to stop him.\n\nFilm: The Crimes of Stephen Hawke (1936)\nProduction companies: George King, George King Productions\nDirector: George King\nMusic composed by: Colin Wark \nScreenplay: H. F. Maltby, Frederick Hayward \nCast: Tod Slaughter, Marjorie Taylor, Eric Portman, D.J. Williams, Graham Soutten, Charles Penrose\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/gYwzeKlUD3s/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/gYwzeKlUD3s/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/gYwzeKlUD3s/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/gYwzeKlUD3s/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/gYwzeKlUD3s/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 194,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "gYwzeKlUD3s"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "GprMBbl3n7Awyv7ToobsGfRrBrE",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLlhaN285NGpMRVVj",
-    "snippet": {
-      "publishedAt": "2021-10-10T16:00:14Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Bing Crosby Douglas Fairbanks Musical Full Movie | Reaching For The Moon (1930) | Retrospective",
-      "description": "Coached by his valet (Edward Everett Horton), a Wall Street man (Douglas Fairbanks) chases a flirt (Bebe Daniels) to an ocean liner, where a potent cocktail is served.\n\nFilm: Reaching For The Moon (1930) \nProducers: Douglas Fairbanks, Joseph M. Schenck\nDirector: Edmund Goulding \nMusic composed by: Irving Berlin, Alfred Newman\nProduction companies: Joseph M. Schenck Productions, Feature Productions\nScreenplay: Edmund Goulding, Elsie Janis, Irving Berlin \nCast: Douglas Fairbanks, Edward Everett Horton, Bebe Daniels, June MacCloy, Claud Allister, Bing Crosby, Jack Mulhall, \n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/XZ7o94jLEUc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/XZ7o94jLEUc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/XZ7o94jLEUc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/XZ7o94jLEUc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/XZ7o94jLEUc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 195,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "XZ7o94jLEUc"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "6i8wFRvsjC5UskVKyoTGoSMXEco",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLkh5N1FHczd1cGww",
-    "snippet": {
-      "publishedAt": "2021-10-09T16:00:06Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Yvonne De Carlo Drama Full Movie | Salome Where She Danced (1945) | Retrospective",
-      "description": "Anna Marie (Yvonne De Carlo) is a graceful Viennese ballerina as known as \"Salome.\" After a prince she loved is killed in the Franco-Prussian war, she falls for an American journalist (Rod Cameron), who leads her into the treacherous world of espionage. When she makes her way to the Wild West, Salome becomes involved with an outlaw named Cleve (David Bruce), whom she tries to reform. Then, to help her theater career, she befriends a Russian diplomat (Walter Slezak), making Cleve jealous.\n\nFilm: Salome Where She Danced (1945)\nMusic by: Edward Ward\nDirector: Charles Lamont\nCinematography: Hal Mohr, W. Howard Greene, В. Ховард Грин\nBased on: short story by Michael J. Phillips\nCast: Yvonne De Carlo, Rod Cameron, David Bruce (actor), Walter Slezak, Albert Dekker, Marjorie Rambeau, \n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/Hy7QGs7upl0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/Hy7QGs7upl0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/Hy7QGs7upl0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/Hy7QGs7upl0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/Hy7QGs7upl0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 196,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "Hy7QGs7upl0"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "eePxlk_z-xm-GMJZOqkYIq8X5gs",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLmRaZ2hpUTVLVnBj",
-    "snippet": {
-      "publishedAt": "2021-10-07T16:00:15Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Rowan Atkinson In Dead On Time (1983) | Retrospective #Shorts",
-      "description": "Bernard Fripp is told he has around thirty minutes to live. In a confused state, Fripp sets out to discover the best way to spend his dying moments. Will he be able to make peace with God, appreciate the Mona Lisa and find love all in half an hour?\n\nDead On Time (1983)\nStudio: Michael White Productions\nDirector: Lyndall Hobbs\nWriter: Rowan Atkinson, Richard Curtis\nCast: Rowan Atkinson, Jim Broadbent\n\nFor more classic movies and clips, subscribe to Retrospective: https://www.youtube.com/channel/UCibOdW_Yj0-pj5SQGZxZIgA?sub_confirmation=1\n\nVisit ITV Global Entertainment:\nhttps://itvstudios.com/programmes",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/dZghiQ5KVpc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/dZghiQ5KVpc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/dZghiQ5KVpc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/dZghiQ5KVpc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/dZghiQ5KVpc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 197,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "dZghiQ5KVpc"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Y5h8p-NVqo_ohsIzInB4VjPNiO8",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLk81RkwzdkcxcVkw",
-    "snippet": {
-      "publishedAt": "2021-10-03T16:00:09Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Charlie Chaplin's Mutual Comedies | The Rink (1916) | Retrospective",
-      "description": "After causing restaurant chaos at work, a bumbling waiter tears up the local roller rink with his skating.\n\nThe Rink, a silent film from 1916, was Charlie Chaplin's eighth film for Mutual Films. The film co-starred Edna Purviance, Eric Campbell, Henry Bergman, and Albert Austin, and is best known for showcasing Chaplin's roller skating skills.\n\nFilm: Charlie Chaplin's Mutual Comedies | The Cure (1916)\nProduced by: Henry P. Caulfield\nDirector: Charlie Chaplin, Edward Brewer (technical director)\nWritten by: Charles Chaplin (scenario); Vincent Bryan (scenario); Maverick Terrell (scenario)\nCast: Charles Chaplin, Edna Purviance,  Eric Campbell, James T. Kelley \n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: WAG TV",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/O5FL3vG1qY0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/O5FL3vG1qY0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/O5FL3vG1qY0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/O5FL3vG1qY0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/O5FL3vG1qY0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
-      "position": 198,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "O5FL3vG1qY0"
-      },
-      "videoOwnerChannelTitle": "Retrospective - Classic Movies",
-      "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "7cgOdHB7UbJCQc3_y9yQLOLAZcA",
-    "id": "VVVpYk9kV19ZajAtcGo1U1FHWnhaSWdBLnlzbDhaajgyZXhn",
-    "snippet": {
-      "publishedAt": "2021-10-02T16:00:35Z",
-      "channelId": "UCibOdW_Yj0-pj5SQGZxZIgA",
-      "title": "Lon Chaney Jr. Historical Western Full Movie | Battles Of Chief Pontiac (1952) | Retrospective",
-      "description": "A lieutenant's (Lex Barker) treaty with Chief Pontiac (Lon Chaney Jr.) is broken by a Hessian colonel's peace offering of blankets infested with smallpox.\n\nFilm: Battles Of Chief Pontiac (1952)\nMusic composed by: Elmer Bernstein\nDirector: Felix E. Feist\nProducer: Irving Starr\nWriter: Jack DeWitt\nCast: Lex Barker, Helen Westcott, Lon Chaney Jr.\n\nFollow us on Instagram https://www.instagram.com/retrospective_film/\n\nFor more classic movies and clips, subscribe to Retrospective: www.youtube.com/c/Retrospectivefilms\n\nLicensed from: Canamedia",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/ysl8Zj82exg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/ysl8Zj82exg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/ysl8Zj82exg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/ysl8Zj82exg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/ysl8Zj82exg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Retrospective - Classic Movies",
-      "playlistId": "UUibOdW_Yj0-pj5SQGZxZIgA",
       "position": 199,
       "resourceId": {
         "kind": "youtube#video",
-        "videoId": "ysl8Zj82exg"
+        "videoId": "0FS-XqS6GpE"
       },
       "videoOwnerChannelTitle": "Retrospective - Classic Movies",
       "videoOwnerChannelId": "UCibOdW_Yj0-pj5SQGZxZIgA"

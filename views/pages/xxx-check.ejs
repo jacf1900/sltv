@@ -103,6 +103,14 @@ input:focus{
      color:white;
      font-size:36px;
 }
+#l4{
+     display:none;
+     position:fixed;
+     top:525px;
+     left:130px;
+     color:white;
+     font-size:30px;
+}
 #sub{
      position:fixed;
      top:345px;
@@ -148,6 +156,8 @@ img{
 <div id="l1" > ( the following pages are for adult viewers only ) </div>
 <div id="l2" > ( enter password to access or click the Back button to get back ) </div>
 <div id="l3" > ( check the Tv info notecard for the password ) </div>
+<div id="l4" > ( if you are using a japanese or chinese keyboard, send me a notecard please) </div>
+
 
 <div id="sub" >
 <p>   <input  type="password" id="myPsw" value="" ></p>
@@ -186,16 +196,13 @@ function checkPswd() {
   var x = document.getElementById("myPsw").value;
   if (x=="slxxx")
   { 
-   
-       window.location.href = './xxx-index?'+return_url; 
-      
- 
+     window.location.href = './xxx-index?'+return_url; 
   }
   else
   {
      document.getElementById("errorMsg").innerHTML = "Wrong Password !!";
     
-     
+     $('#l4').show();
      $('#errorBut').show();
      $('#errorMsg').show();
      $('#myPsw').val("");
@@ -203,7 +210,8 @@ function checkPswd() {
 };
 
 function tryAgain() {
-                     $('#errorBut').hide();
+                      $('#l4').hide();     
+                      $('#errorBut').hide();
                       $('#errorMsg').hide();
                       var input = document.getElementById('myPsw');
                      input.focus();

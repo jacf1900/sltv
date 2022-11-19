@@ -497,6 +497,20 @@ p{
           color:gold;
          
         }
+#refresh {
+          
+          position:fixed;
+          top:675px;
+          left:35px;
+          font-size:20px;
+          width:50px;
+          border: 2px solid transparent;
+          border-radius: 12px;
+          height: 34px;
+          background: transparent;
+          color:transparent;
+         
+        }
 #title {
             display: none;
             position: fixed;
@@ -631,6 +645,7 @@ p{
  <!-- <button  id="butInfo" class="backBut" style="width:340px;left:750px; top:680px;font-size:21px;"> use Menu to search options</button> -->
 
  <input id="countInfo"  type="button"  class="backbut" value="videos not found" />
+ <input id="refresh"   type="button"  class="backBut" value="Refresh" onclick="refresh()" />
       
               
 <!-- GALLERY DISPLAY DIV DINAMIC -->    
@@ -727,6 +742,12 @@ var updateFlag=0;
 
 startSetup();
 
+function refresh(){
+                     updateFlag=1;
+                     console.log("Refresh: "+updateFlag)
+
+}
+
 function startSetup() {
     $('#menu').text('HIDE MENU')
 
@@ -744,6 +765,7 @@ function menu(){
             {
               $("#menu").text("SHOW MENU");
               $('#countInfo').show();
+              
               $('#title').show();
               $("#header").hide();
             }
@@ -751,6 +773,7 @@ function menu(){
             { 
               $("#menu").text("HIDE MENU");
               $('#countInfo').hide();
+            
               $('#title').hide();
               $("#header").show();
             }              
