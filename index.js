@@ -1121,7 +1121,7 @@ app.post('/getClipThumb', function (req, res) {
   console.log('UURL: '+ url)
   var endFlag=0;
   var videosArray=[];
-
+getCl
 
   ClipGames.browse(url, videosArray)
   .then(info => {
