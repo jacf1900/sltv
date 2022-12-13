@@ -1,7 +1,336 @@
 [
   {
     "kind": "youtube#playlistItem",
-    "etag": "zge7oIUCT8xhakuTXGsDQnLynIo",
+    "etag": "23xzRxASnOxD8rbfvUBKEXOITXU",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjA1SGZWQ3UwOVBR",
+    "snippet": {
+      "publishedAt": "2022-12-12T18:30:16Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "Welcome to Soothing Relaxation - Home of Relaxing Music and Beautiful Nature 😴",
+      "description": "Welcome to Soothing Relaxation, home of relaxing music and beautiful nature. 🥰\n\nFollow Soothing Relaxation on...\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\n© Copyright:\nMusic composed by Peder B. Helland. \n\n☀️ Relevant hashtags:\n#relaxingmusic, #soothingrelaxation, #piano",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/05HfVCu09PQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/05HfVCu09PQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/05HfVCu09PQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/05HfVCu09PQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/05HfVCu09PQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "05HfVCu09PQ"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "Hb86Xw0eRv8eBmUMPYbRbD9FzmQ",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlhkZV9iQktjR2hN",
+    "snippet": {
+      "publishedAt": "2022-12-09T11:18:58Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "One of Peder B. Helland's most popular piano tracks",
+      "description": "Listen to one of Peder B. Helland's most popular piano tracks. The track is called \"Always\" and you can listen to the full version here: https://www.youtube.com/watch?v=tSc8WROtNfc\n\nFollow Soothing Relaxation on...\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\n© Copyright:\nMusic composed by Peder B. Helland. \n\n☀️ Relevant hashtags:\n#relaxingmusic, #soothingrelaxation, #piano",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Xde_bBKcGhM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Xde_bBKcGhM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Xde_bBKcGhM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Xde_bBKcGhM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Xde_bBKcGhM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Xde_bBKcGhM"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "0xpRZyG9HuruJwUiwA0TVTtuqsw",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lm5pbG92ZWRiY19J",
+    "snippet": {
+      "publishedAt": "2022-12-05T22:21:56Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "When piano music makes you fall asleep... • \"You & Me\" by Peder B. Helland #shorts",
+      "description": "When piano music makes you fall asleep... Music by Peder B. Helland called \"You & Me\". Available for streaming everywhere.\n\nFollow Soothing Relaxation on...\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\n© Copyright:\nMusic composed by Peder B. Helland. \n\n☀️ Relevant hashtags:\n#relaxingmusic, #soothingrelaxation, #sleepmusic",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/nilovedbc_I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/nilovedbc_I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/nilovedbc_I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/nilovedbc_I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/nilovedbc_I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "nilovedbc_I"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "tqyZDICuSHWvaePiYX6P_7CxrSM",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LklOSHJ4NEszbHBN",
+    "snippet": {
+      "publishedAt": "2022-11-23T15:57:09Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "Ice • Beautiful Relaxing Music for Meditation, Stress Relief, Yoga & Sleep",
+      "description": "Relax with beautiful relaxing music for meditation, stress relief, yoga, and sleep, composed by the Norwegian composer Peder B. Helland. This piece is called \"Ice\". Stream or download music from Soothing Relaxation: https://soothingrelaxation.lnk.to/listenYL\n\n💿 Track information:\nTitle: Ice \nComposer: Peder B. Helland\nIndex: ★271\n\nFollow Soothing Relaxation on...\nSoothing Relaxation: https://soothingrelaxation.lnk.to/websiteYL\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\nFollow Peder B. Helland on...\nWebsite: https://pederbhelland.lnk.to/websiteYL\nFacebook: https://pederbhelland.lnk.to/facebookYL\nInstagram: https://pederbhelland.lnk.to/instagramYL\n\nListen to our playlists on other music services: https://www.soothingplaylists.com/\nListen to more relaxing music: https://www.youtube.com/playlist?list=PLQ_PIlf6OzqL3BE0rB6clb9IzLLkkSKUF\nGet a free music download and stay updated with our newsletter: https://soothingrelaxation.lnk.to/newsletterYL\n\n📜 Message from the composer and creator of Soothing Relaxation:\n\"I am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that often can be described as sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\"\n\n- Peder B. Helland, composer for Soothing Relaxation\n\n© Copyright:\nMusic composed/arranged by Peder B. Helland. \nFootage/photos licensed from:\n• iStockPhoto: Roman Razhyk, SimonSkafar, muraviov, Michal Balada, Mik122, thomasfiller, Oleksandr Umanskyi, Pavlas23, 2exVia, river34, artiemedvedev, Wesley Aston, OceanFishing\n\n☀️ Relevant hashtags:\n#relaxingmusic, #relax, #soothingrelaxation, #music, #sleep",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/INHrx4K3lpM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/INHrx4K3lpM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/INHrx4K3lpM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/INHrx4K3lpM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/INHrx4K3lpM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 3,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "INHrx4K3lpM"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "7_3SqJH6DiEUcVxIHYXyqNdRVFo",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmNNYTBhMjFLZ0g0",
+    "snippet": {
+      "publishedAt": "2022-11-23T14:17:56Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "Merry Christmas from Soothing Relaxation! 🎅❤",
+      "description": "Merry Christmas! 🎅❤ Celebrate Christmas with Soothing Relaxation: https://www.youtube.com/playlist?list=PLQ_PIlf6OzqIXsnC0esLUHp9UQ2rv5umA\n\nFollow Soothing Relaxation on...\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\n☀️ Relevant hashtags:\n#relaxingmusic, #soothingrelaxation, #relax",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/cMa0a21KgH4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/cMa0a21KgH4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/cMa0a21KgH4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/cMa0a21KgH4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/cMa0a21KgH4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "cMa0a21KgH4"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "DKuDU1j7fPLfSX28Bi-pMj2ZGYI",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Li01YWpWSjFZeGxn",
+    "snippet": {
+      "publishedAt": "2022-11-21T10:41:21Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "Relaxing Piano Music & Rain Sounds 24/7",
+      "description": "Relaxing piano music & rain sounds 24/7 for sleep, relaxation, studying, reading, focus, concentration, yoga, spa, mindfulness, and more. Listen to our piano music on Spotify, Apple Music, Amazon Music, and more: https://soothingrelaxation.lnk.to/PianoPlaylistYL\n\nStream/download Peder B. Helland's music: https://soothingrelaxation.lnk.to/listenYL\n\nFollow Soothing Relaxation on...\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\n© Copyright:\nMusic composed by Peder B. Helland. \nFootage licensed from:\n• Pond5: photosoup \n\n☀️ Relevant hashtags:\n#relaxingmusic, #rain, #piano",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/-5ajVJ1Yxlg/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/-5ajVJ1Yxlg/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/-5ajVJ1Yxlg/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/-5ajVJ1Yxlg/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/-5ajVJ1Yxlg/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 5,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "-5ajVJ1Yxlg"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "FZSmivDNSTnibfWFZ9bSyUnkezM",
+    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjJPTTdhZFFsLVlR",
+    "snippet": {
+      "publishedAt": "2022-11-21T10:32:26Z",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "title": "Beautiful Piano Music 24/7 • Relaxing Music for Sleep, Studying & Relaxation",
+      "description": "Beautiful piano music 24/7 live stream featuring relaxing music by me, Peder B. Helland. \nListen to this playlist on Spotify, YouTube Music, Apple Music and more: https://soothingrelaxation.lnk.to/PianoPlaylistYL\n\nThis music can be suitable as study music, sleep music, meditation music and background music. I hope you enjoy! 😊\n\nStream or purchase my music: https://soothingrelaxation.lnk.to/listenYL\n\nFollow Soothing Relaxation on...\nWebsite: https://soothingrelaxation.com\nFacebook: https://www.facebook.com/SoothingRelaxation\nInstagram: https://www.instagram.com/soothing.relaxation/\nNewsletter (+ free gift): https://soothingrelaxation.lnk.to/NewsletterYL\n\n📜 Message from the composer and creator of Soothing Relaxation:\n\"I am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\"\n\n- Peder B. Helland, composer for Soothing Relaxation\n\n☀️ Relevant hashtags:\n#relaxingmusic, #piano, #studymusic, #sleep, #meditation, #music\n\n© Copyright:\nAll music composed by Peder B. Helland. \nVideo clip licensed from BananaRepublic via Pond5.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/2OM7adQl-YQ/default_live.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/2OM7adQl-YQ/mqdefault_live.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/2OM7adQl-YQ/hqdefault_live.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/2OM7adQl-YQ/sddefault_live.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/2OM7adQl-YQ/maxresdefault_live.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Soothing Relaxation",
+      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
+      "position": 6,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "2OM7adQl-YQ"
+      },
+      "videoOwnerChannelTitle": "Soothing Relaxation",
+      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "-uofzAsCofmYwbNfIjWfyY-2tm8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlZEd0ZaX0FJblh3",
     "snippet": {
       "publishedAt": "2022-11-17T14:36:42Z",
@@ -37,7 +366,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 0,
+      "position": 7,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VDwFZ_AInXw"
@@ -48,7 +377,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sUf8uZrHcbSD5UiK4rILC4NVb2E",
+    "etag": "e_mj5n3xO-7qGPMCboAfJX3mUg0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lnk3ZS1HQzZvR2hn",
     "snippet": {
       "publishedAt": "2022-11-17T14:35:50Z",
@@ -84,7 +413,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 1,
+      "position": 8,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "y7e-GC6oGhg"
@@ -95,7 +424,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6PuLz3qbDRbH3zfLpSOLpPBlZrY",
+    "etag": "xdRqSCpQDM6dFzAabGvNZZL_oFY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnZTMzVGdUt2Y0xN",
     "snippet": {
       "publishedAt": "2022-11-01T15:02:29Z",
@@ -131,7 +460,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 2,
+      "position": 9,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vS35FuKvcLM"
@@ -142,7 +471,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "eM810-USzWHXFXXa44KPo4BDq4c",
+    "etag": "Va3OBw3K1pFXDYvDtdCWbOoHgPI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZlMzIyMUM2WXRr",
     "snippet": {
       "publishedAt": "2022-08-25T13:00:15Z",
@@ -178,7 +507,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 3,
+      "position": 10,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Fe3221C6Ytk"
@@ -189,7 +518,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CY-bbPubb7V9zwJYqlfiVNIfGPY",
+    "etag": "IwhjZ96fRpELbpYCtvKXHaVmik4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkdNcndXRzFLamRV",
     "snippet": {
       "publishedAt": "2022-08-08T11:40:45Z",
@@ -225,7 +554,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 4,
+      "position": 11,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GMrwWG1KjdU"
@@ -236,7 +565,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X-Q2FxhkLV_VPp6pOucga3Y0_Vc",
+    "etag": "MNaQEEuj1PCPvf76GWUufZmDXIY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjhtZk9MWHdCRldR",
     "snippet": {
       "publishedAt": "2022-07-27T09:54:08Z",
@@ -272,7 +601,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 5,
+      "position": 12,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8mfOLXwBFWQ"
@@ -283,7 +612,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sPI8ZS4wJdu1P-TSMw1ZSyaRLKQ",
+    "etag": "p2xURQtje1yjVhq8AOYOeXx4M1o",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnUyemI0RDlUZjRz",
     "snippet": {
       "publishedAt": "2022-07-25T13:00:36Z",
@@ -319,7 +648,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 6,
+      "position": 13,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u2zb4D9Tf4s"
@@ -330,7 +659,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5RXvXnPbF7a82CpkgQ9g62jvLOM",
+    "etag": "uR8NX9UMKNi_4lRkIRo6VrmIyps",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnBxV1BxanB6MnZv",
     "snippet": {
       "publishedAt": "2022-07-20T13:52:09Z",
@@ -366,7 +695,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 7,
+      "position": 14,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pqWPqjpz2vo"
@@ -377,7 +706,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "c4SlYCbFU5RNhJfRi4VoFo0YPFE",
+    "etag": "1w9Crr4DhSz9SqummDi_cNTYX_M",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjQzM0VrbXYyd2Y0",
     "snippet": {
       "publishedAt": "2022-07-12T07:06:24Z",
@@ -413,7 +742,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 8,
+      "position": 15,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "433Ekmv2wf4"
@@ -424,7 +753,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MHFu37kcPE977BskxsZGTuP1_aI",
+    "etag": "UTUMCSgDg8ctYD12OvVhFe-Bvkk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkM3U2RabUVvSF9z",
     "snippet": {
       "publishedAt": "2022-07-07T13:30:36Z",
@@ -460,7 +789,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 9,
+      "position": 16,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "C7SdZmEoH_s"
@@ -471,7 +800,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "x9XbI6xXvQjtBrWnaU3ajB4mD_A",
+    "etag": "499DhLBjDiTQXCCmBH0mYXiXubk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjhRcWgzYkx2VXdv",
     "snippet": {
       "publishedAt": "2022-07-06T11:03:23Z",
@@ -507,7 +836,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 10,
+      "position": 17,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8Qqh3bLvUwo"
@@ -518,7 +847,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZAeCCmT1uhpap1Wk70dOqrhjTSs",
+    "etag": "66_WHPjtNbYbzQZITeJJKWCO9aw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkFnd0JiT2w3X0Nz",
     "snippet": {
       "publishedAt": "2022-07-02T10:39:11Z",
@@ -554,7 +883,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 11,
+      "position": 18,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AgwBbOl7_Cs"
@@ -565,7 +894,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "laqOcS38As9YsAiAI7hEYNbTtL8",
+    "etag": "WVe9aE8Wef7Mzy5i-hS_G5oXvfU",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkEwaW1mSDk4cnhB",
     "snippet": {
       "publishedAt": "2022-03-18T15:16:21Z",
@@ -601,7 +930,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 12,
+      "position": 19,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "A0imfH98rxA"
@@ -612,7 +941,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "509X1N090cW31PGPvYlKhBy0UI0",
+    "etag": "SbjMblHnMZiuT4Lcsagg59lTNjQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmNlMGNEa05Zb2hr",
     "snippet": {
       "publishedAt": "2022-03-14T14:26:42Z",
@@ -648,7 +977,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 13,
+      "position": 20,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ce0cDkNYohk"
@@ -659,7 +988,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xy1JcnLAW0Ka9s5GxbWRhcbKwGE",
+    "etag": "k94klKi2l_PcQvd8nW7ri5_tCeE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnpMSDNpWkt2aEtn",
     "snippet": {
       "publishedAt": "2022-03-10T10:03:11Z",
@@ -695,7 +1024,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 14,
+      "position": 21,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zLH3iZKvhKg"
@@ -706,7 +1035,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RG4BQKdgjeY-TnpRiXpvnb95fGI",
+    "etag": "zvmWJHla7JUJs8wFYx8WSJlJ5OI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlcyNnNMZEMwNE53",
     "snippet": {
       "publishedAt": "2022-02-28T04:00:05Z",
@@ -742,7 +1071,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 15,
+      "position": 22,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "W26sLdC04Nw"
@@ -753,7 +1082,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BpKspA2nEjVo4LuWut4ZFmNItCg",
+    "etag": "ucRAdnIBG1bLZQ90xflvCiC-uEQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9VUXU1RU45U1Jv",
     "snippet": {
       "publishedAt": "2022-02-23T18:08:44Z",
@@ -789,7 +1118,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 16,
+      "position": 23,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OUQu5EN9SRo"
@@ -800,7 +1129,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ObEylvoLhK2lnk6cwM7FFLR7-Lg",
+    "etag": "R0wiUWDzbtQpkzqd80pdDf78jOg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZiWENqZndOT1JB",
     "snippet": {
       "publishedAt": "2022-02-22T16:29:21Z",
@@ -836,7 +1165,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 17,
+      "position": 24,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FbXCjfwNORA"
@@ -847,7 +1176,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gt-9dvgDgux2W79uzjA5pMW--t4",
+    "etag": "s3DAdlkXuxxctS1Nrc-iCqcAjFI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjYtTktHLThIQi1V",
     "snippet": {
       "publishedAt": "2022-02-21T18:54:25Z",
@@ -883,7 +1212,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 18,
+      "position": 25,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6-NKG-8HB-U"
@@ -894,7 +1223,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cwpDbuWxvnEnDNoCMb-mLou00Jc",
+    "etag": "xOR4owdZ4mDOCSm0U020CvSuH3I",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjRmNnV0V3lFWUo0",
     "snippet": {
       "publishedAt": "2022-02-07T19:42:51Z",
@@ -930,7 +1259,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 19,
+      "position": 26,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4f6utWyEYJ4"
@@ -941,7 +1270,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "12SVLo2IhKXEU6vYjRRafOEWzHA",
+    "etag": "ww19AC_mHJZXgoTY9ipstq64oKs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjF2VmJXd3NUNmpF",
     "snippet": {
       "publishedAt": "2022-01-19T13:53:44Z",
@@ -977,7 +1306,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 20,
+      "position": 27,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1vVbWwsT6jE"
@@ -988,7 +1317,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "89fQCPdqne2bp6cqtFzfzxYTA0g",
+    "etag": "UZUG5OkrAPeKWfPCsmpwxp76K8g",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LldSNlJVMU1nWU40",
     "snippet": {
       "publishedAt": "2022-01-12T11:42:33Z",
@@ -1024,7 +1353,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 21,
+      "position": 28,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WR6RU1MgYN4"
@@ -1035,7 +1364,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HMqS-S7PBbCOHknsL-g6AmAkXYk",
+    "etag": "YBaiHzDAuVyEBIJRD0d77w3HcIk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZfRXJHWjVFbVNN",
     "snippet": {
       "publishedAt": "2021-11-09T08:54:32Z",
@@ -1071,7 +1400,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 22,
+      "position": 29,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "F_ErGZ5EmSM"
@@ -1082,7 +1411,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "dpHMgS2ijhPuJ0WAd46vsKXODN0",
+    "etag": "CpAyP2vwQU_SdCVyg7PfrvcUyW8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmRfWnJYTUdxU21z",
     "snippet": {
       "publishedAt": "2021-11-04T10:11:09Z",
@@ -1118,7 +1447,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 23,
+      "position": 30,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "d_ZrXMGqSms"
@@ -1129,7 +1458,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Lni03hMRcWYbnrVcAcNtM2fx4aY",
+    "etag": "FKsvn_i___wi5aK5KeKh_xRf9Kw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxkZ2prMkdpcFA4",
     "snippet": {
       "publishedAt": "2021-11-03T14:42:22Z",
@@ -1165,7 +1494,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 24,
+      "position": 31,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ldgjk2GipP8"
@@ -1176,7 +1505,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gVRsogK3vpBgQBQlT_LArDg5v_Y",
+    "etag": "vg_k7GvZIiUoEZ996__hvtLkEsw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkdCSUlfQlE5a0Y0",
     "snippet": {
       "publishedAt": "2021-10-28T06:46:39Z",
@@ -1212,7 +1541,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 25,
+      "position": 32,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "GBII_BQ9kF4"
@@ -1223,7 +1552,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xZmL_1rWfrtfrjYxUO6xW3BZOaI",
+    "etag": "9mp4mww0lZlKM5hjC4FQgqZ9DuQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxNTFZvZUVydldv",
     "snippet": {
       "publishedAt": "2021-09-02T08:39:51Z",
@@ -1259,7 +1588,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 26,
+      "position": 33,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LMLVoeErvWo"
@@ -1270,7 +1599,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2mj_0o4iLoZbexNd4tHEVfNm6Tw",
+    "etag": "FpsqYmG2tg-J_fJSXfwe8SyK7AE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmtlRWVSNElvWnR3",
     "snippet": {
       "publishedAt": "2021-08-20T16:27:59Z",
@@ -1306,7 +1635,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 27,
+      "position": 34,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "keEeR4IoZtw"
@@ -1317,7 +1646,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uijrAAfTu_MdFCPf4Moo-ABdi2w",
+    "etag": "1EfrezqRHF1uDc8NNCb0rMuc6tc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnBuWVBGcDVnWlZF",
     "snippet": {
       "publishedAt": "2021-08-13T15:12:50Z",
@@ -1353,7 +1682,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 28,
+      "position": 35,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pnYPFp5gZVE"
@@ -1364,7 +1693,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FYyVZ823zBwgLVwVqq3SHyiNwNM",
+    "etag": "5YADLfRPYkMp3zaU29YDo0y0PEU",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmpDcXB6Q2xVdzF3",
     "snippet": {
       "publishedAt": "2021-08-13T07:20:24Z",
@@ -1400,7 +1729,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 29,
+      "position": 36,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jCqpzClUw1w"
@@ -1411,7 +1740,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "uvdxVCELxkOT_b05X2toYhHkCd0",
+    "etag": "SgZsPFeHN_RQuvDWCu8t6nTS4Xw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ljh3WHVTbkZtYldV",
     "snippet": {
       "publishedAt": "2021-06-22T07:58:01Z",
@@ -1447,7 +1776,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 30,
+      "position": 37,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8wXuSnFmbWU"
@@ -1458,7 +1787,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qAVXsSz2Tw_VJKC98J3apHg1jHQ",
+    "etag": "K1ZwiZh16b7AUhmF_g_5Q_v_cZI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnRNMjZqZTRqbTFz",
     "snippet": {
       "publishedAt": "2021-06-16T14:04:22Z",
@@ -1494,7 +1823,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 31,
+      "position": 38,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tM26je4jm1s"
@@ -1505,7 +1834,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3gy5GIIexGzoizZd0kd0dlUodTo",
+    "etag": "LIktYsHfA2DjsfOCGwSg-Gefpgo",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlFRLVdBQ0pxYzRZ",
     "snippet": {
       "publishedAt": "2021-04-30T05:50:09Z",
@@ -1541,7 +1870,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 32,
+      "position": 39,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "QQ-WACJqc4Y"
@@ -1552,7 +1881,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "W0eF3ITdXoZw4oHTaONUTDfQTXQ",
+    "etag": "5X06Fe5PpzlSj5MMOJOjLfl0Wp8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LktXYVRpWXdzT1hv",
     "snippet": {
       "publishedAt": "2021-04-14T15:40:07Z",
@@ -1588,7 +1917,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 33,
+      "position": 40,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "KWaTiYwsOXo"
@@ -1599,7 +1928,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zor5-PX46OC_5ZGOzGN3XbQm2y0",
+    "etag": "lgSzudj1-h-f2EOjw0r--DvAse8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnU0cFE3Tzh1UVJ3",
     "snippet": {
       "publishedAt": "2021-04-08T08:53:39Z",
@@ -1635,7 +1964,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 34,
+      "position": 41,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "u4pQ7O8uQRw"
@@ -1646,7 +1975,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3dddtgdHExDDe4bmYqOzzBr9biY",
+    "etag": "KPnTNMn63n5kHIh46K_Wz-GRnNQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkExSVlmN2ZLZGhZ",
     "snippet": {
       "publishedAt": "2021-03-23T17:45:37Z",
@@ -1682,7 +2011,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 35,
+      "position": 42,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "A1IYf7fKdhY"
@@ -1693,7 +2022,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cU5gOX_RV22igUxiM_Nbyf2RIOw",
+    "etag": "15UqyKp1KaC_1MczOnufB1dYKJs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlUzdlBESjhuVGNz",
     "snippet": {
       "publishedAt": "2021-03-05T12:46:30Z",
@@ -1729,7 +2058,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 36,
+      "position": 43,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "U3vPDJ8nTcs"
@@ -1740,7 +2069,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zv_IUT2EuSY2Q_YRfdLXt4YPujk",
+    "etag": "CKdSOCdRFQMIXvAxA97iLU_5x28",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ll9QbmloRjZqOW9N",
     "snippet": {
       "publishedAt": "2021-02-04T14:00:10Z",
@@ -1776,7 +2105,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 37,
+      "position": 44,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_PnihF6j9oM"
@@ -1787,7 +2116,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "STq0saQ1Hb1MHiVfTvRSGrzM6t0",
+    "etag": "ddLZJfDQMe3J9w5_IaKh-eg9N5o",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9wbVpsZDdLV2Zv",
     "snippet": {
       "publishedAt": "2021-02-01T17:05:03Z",
@@ -1823,7 +2152,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 38,
+      "position": 45,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OpmZld7KWfo"
@@ -1834,7 +2163,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7BEEgXYX8VOe3i3VWe9kk9qEo7U",
+    "etag": "GjvsmCpFZk0wdsm1-FbRyLZwEbw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmV3TUR4cnBqM3gw",
     "snippet": {
       "publishedAt": "2021-01-29T14:00:10Z",
@@ -1870,7 +2199,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 39,
+      "position": 46,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ewMDxrpj3x0"
@@ -1881,7 +2210,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Sl0wpjqvAREhOwegBDwJGFtcugs",
+    "etag": "rdzlsqGBnfiH-ctdd7ltLJ9vZ6g",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmgtVXE4ZmtiZ3VR",
     "snippet": {
       "publishedAt": "2021-01-27T12:44:52Z",
@@ -1917,7 +2246,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 40,
+      "position": 47,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "h-Uq8fkbguQ"
@@ -1928,7 +2257,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1uO4LDgS5iUwQMAUl2a2Zm3hmfU",
+    "etag": "p_bLBtLT_rWlOV9zH2-HJfeTf9g",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9BR3ZSb1BiVVJj",
     "snippet": {
       "publishedAt": "2021-01-25T20:29:50Z",
@@ -1964,7 +2293,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 41,
+      "position": 48,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OAGvRoPbURc"
@@ -1975,7 +2304,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "u6GYpDSa3wk6t2VGKKeKtGGTtfw",
+    "etag": "gOeZp3R_i3rzBUSjDAQDD7sCs9o",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlVXbVZBeUxRanRr",
     "snippet": {
       "publishedAt": "2021-01-24T11:26:50Z",
@@ -2011,7 +2340,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 42,
+      "position": 49,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UWmVAyLQjtk"
@@ -2022,7 +2351,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "obhksvMnVm-5KOvOZNfdhawfi8E",
+    "etag": "t6V0tcbtbkr35cdB_7o9eJ40xd0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlhNZ3hma3daTDRr",
     "snippet": {
       "publishedAt": "2020-12-14T22:16:29Z",
@@ -2058,7 +2387,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 43,
+      "position": 50,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XMgxfkwZL4k"
@@ -2069,7 +2398,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rv3lgehoWOTv-SAmGjItjlwkUwM",
+    "etag": "qUwIJKsM5V0x1cHQybOYH59Saog",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkNwZnExUjlvT3hB",
     "snippet": {
       "publishedAt": "2020-12-14T15:00:12Z",
@@ -2105,7 +2434,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 44,
+      "position": 51,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Cpfq1R9oOxA"
@@ -2116,7 +2445,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Kk6UlaW5AJjMSQy6SbfD6queVys",
+    "etag": "bRKC86RVKJq0rPmoaRDzoyVavx4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnRxZm04eUZvZEFj",
     "snippet": {
       "publishedAt": "2020-12-14T04:00:06Z",
@@ -2152,7 +2481,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 45,
+      "position": 52,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tqfm8yFodAc"
@@ -2163,7 +2492,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X-Zoc9gn6z_B2Ju86GKahaaVnlc",
+    "etag": "nebS5jSFUfTKmyWzlFC5LFcGr3k",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk42a19QU2E4c3Jv",
     "snippet": {
       "publishedAt": "2020-12-13T14:00:10Z",
@@ -2199,7 +2528,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 46,
+      "position": 53,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N6k_PSa8sro"
@@ -2210,7 +2539,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pO7Fv2sHRXw166AsHUadzlJkKxE",
+    "etag": "_S7cDZfqLHvlTHxWcxtQxTsKPcY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmlCbzZJb1g1X3RZ",
     "snippet": {
       "publishedAt": "2020-12-13T04:00:10Z",
@@ -2246,7 +2575,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 47,
+      "position": 54,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iBo6IoX5_tY"
@@ -2257,7 +2586,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RSLNB3nS30xRnjoHgaIHjnFo7VQ",
+    "etag": "SJrU1aEzOUv7hEtka0zvlTWqtdw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkF2UlJsVFhNbkhV",
     "snippet": {
       "publishedAt": "2020-12-12T17:11:50Z",
@@ -2293,7 +2622,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 48,
+      "position": 55,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AvRRlTXMnHU"
@@ -2304,7 +2633,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pJewnYlD_vpnATYygyvsVtlVC30",
+    "etag": "D5apugSBDaS4Ytk6J7LLixLtGj0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlZCZUk1MlVvV1g4",
     "snippet": {
       "publishedAt": "2020-12-12T13:00:18Z",
@@ -2340,7 +2669,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 49,
+      "position": 56,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VBeI52UoWX8"
@@ -2351,7 +2680,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VCnyzQKXbVAFB7tpvmQ_thETFzw",
+    "etag": "gvO-XdllpUJtlauKS2JVUqlo22A",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ll9qMzdXbndtelNJ",
     "snippet": {
       "publishedAt": "2020-12-11T08:59:17Z",
@@ -2387,7 +2716,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 50,
+      "position": 57,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_j37WnwmzSI"
@@ -2398,7 +2727,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PB2YN7_Vn69tlXEMFgIt8tP1pTE",
+    "etag": "XVnqvnBuFvonYRgQGBBGgDgVDw4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlEtNW5wME42RVkw",
     "snippet": {
       "publishedAt": "2020-12-10T17:42:49Z",
@@ -2434,7 +2763,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 51,
+      "position": 58,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Q-5np0N6EY0"
@@ -2445,7 +2774,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8yxRWrM4VpWPDLehTZtQgPTcgQs",
+    "etag": "Hpl3xwxNfQ59yLdfGy4brwJYAjE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnptSzllOEFLelhF",
     "snippet": {
       "publishedAt": "2020-11-14T07:55:56Z",
@@ -2481,7 +2810,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 52,
+      "position": 59,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zmK9e8AKzXE"
@@ -2492,7 +2821,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fDjcvgZgqKUXXGmPdLlWCUcB7Wc",
+    "etag": "ABdjqeVWshRtNqHA9N0vhhfF_ig",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmY2OWtnaXNzd3NF",
     "snippet": {
       "publishedAt": "2020-11-09T10:15:46Z",
@@ -2528,7 +2857,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 53,
+      "position": 60,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "f69kgisswsE"
@@ -2539,7 +2868,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YojxEtRqFZfHmACQJEMF-E9Zgiw",
+    "etag": "PsxUOMvP0-VXpMkJdpV9c4dUuIE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmdGLUZGdHYxcUU0",
     "snippet": {
       "publishedAt": "2020-10-11T18:24:42Z",
@@ -2575,7 +2904,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 54,
+      "position": 61,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gF-FFtv1qE4"
@@ -2586,7 +2915,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "evkoAszH1eZKpB80MpK67o77sjM",
+    "etag": "EmUhQIK3suiRcoYAJV7x0TlNKus",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjFiTFRTb2taSHNV",
     "snippet": {
       "publishedAt": "2020-09-30T14:59:08Z",
@@ -2622,7 +2951,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 55,
+      "position": 62,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1bLTSokZHsU"
@@ -2633,7 +2962,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "S9PomvsOtEWhS3KbLmVM4Q7ULxY",
+    "etag": "w0BTBRSE4hwg8OtczZ3Azu4V1lM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmdaWlJGZjJ2NXdR",
     "snippet": {
       "publishedAt": "2020-09-22T12:09:37Z",
@@ -2669,7 +2998,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 56,
+      "position": 63,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gZZRFf2v5wQ"
@@ -2680,7 +3009,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8kpdfAut2WJNN2nLKM3y0tHHC5I",
+    "etag": "FTpoX-CpMBVaV4LR62WKa2K35Tg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjRjN1c5N1VsbzZZ",
     "snippet": {
       "publishedAt": "2020-09-10T12:20:06Z",
@@ -2716,7 +3045,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 57,
+      "position": 64,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4c7W97Ulo6Y"
@@ -2727,7 +3056,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "32-Ni2knCdeaG-7sBBHFw9keF6Y",
+    "etag": "UYIFC427zhtfQAqocQWvpuF7HK0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnhOcmpQSUZOSzAw",
     "snippet": {
       "publishedAt": "2020-09-04T15:20:18Z",
@@ -2763,7 +3092,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 58,
+      "position": 65,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "xNrjPIFNK00"
@@ -2774,7 +3103,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "IuFiCPgwsoVTJn6oAg3ulnrFI6c",
+    "etag": "Sryr1WEbka-AgnbddCNDpQDyxx0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxEU1lBWnQwWnM4",
     "snippet": {
       "publishedAt": "2020-08-10T07:30:16Z",
@@ -2810,7 +3139,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 59,
+      "position": 66,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lDSYAZt0Zs8"
@@ -2821,7 +3150,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "fQFEvj190dacEKWfCNop8T3R83Y",
+    "etag": "K59GigVKH-2XPs4RYXBx7AoaN4w",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Li1DREgyZk43WFhB",
     "snippet": {
       "publishedAt": "2020-07-23T19:58:22Z",
@@ -2857,7 +3186,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 60,
+      "position": 67,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-CDH2fN7XXA"
@@ -2868,7 +3197,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "k61Y2QueomLcm4fNLa0taGQGqI8",
+    "etag": "FE1kPm6b95EIMivLcZFqAR7AL4g",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ll96LWd2QWkyM0Rr",
     "snippet": {
       "publishedAt": "2020-07-15T14:44:25Z",
@@ -2904,7 +3233,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 61,
+      "position": 68,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_z-gvAi23Dk"
@@ -2915,7 +3244,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "TIo4-mT6XkvsQp119YG5zdTZ1Xo",
+    "etag": "h_q4L3E4Y6S9BSgTc81_39aivAY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LldfNUtSYW5wNURR",
     "snippet": {
       "publishedAt": "2020-07-08T14:07:48Z",
@@ -2951,7 +3280,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 62,
+      "position": 69,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "W_5KRanp5DQ"
@@ -2962,7 +3291,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hvlktELRG3CagGMXPh2eYE_6nH8",
+    "etag": "RLPwfCoWkFucwY4Ml7krjAotOnk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlRkUlJKeEswODgw",
     "snippet": {
       "publishedAt": "2020-07-01T15:00:15Z",
@@ -2998,7 +3327,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 63,
+      "position": 70,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TdRRJxK0880"
@@ -3009,7 +3338,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AgrhpHlQntH43Ehu3gATuvM_ThA",
+    "etag": "DCvaQOxX2ZSVccRzTwjbDt2KZQE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxYSzNzcGhjYkFR",
     "snippet": {
       "publishedAt": "2020-06-03T09:12:50Z",
@@ -3045,7 +3374,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 64,
+      "position": 71,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LXK3sphcbAQ"
@@ -3056,7 +3385,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6LtPFkRUonl6H7_2XuPNrbwfUcg",
+    "etag": "diSd3y20I_LlBVsRaqAGlLpIKjA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk1UNXFQb2l5Rmkw",
     "snippet": {
       "publishedAt": "2020-05-19T21:39:02Z",
@@ -3092,7 +3421,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 65,
+      "position": 72,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "MT5qPoiyFi0"
@@ -3103,7 +3432,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "YHnAAp4ApQszns09kmoQkSKnong",
+    "etag": "qv-s_U2I-yjPvxBmIzAK2yWbDP0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lmd1OFg4allHTTJn",
     "snippet": {
       "publishedAt": "2020-05-14T07:29:56Z",
@@ -3139,7 +3468,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 66,
+      "position": 73,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gu8X8jYGM2g"
@@ -3150,7 +3479,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6rEB4fpLtpuNOjmCOklFWQ-bDpE",
+    "etag": "xlWVA6MLSVGTMJXOQl2YHXxSfag",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmJ5Ny13Uy1NWVhv",
     "snippet": {
       "publishedAt": "2020-05-13T16:44:43Z",
@@ -3186,7 +3515,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 67,
+      "position": 74,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "by7-wS-MYXo"
@@ -3197,7 +3526,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iCe66w1q5dMiyVR18nmMk3vUuwk",
+    "etag": "Mo6fB6tfQhWVGebDDLfGcrGkFx8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjZoNjlXX1ltdThR",
     "snippet": {
       "publishedAt": "2020-05-11T08:02:03Z",
@@ -3233,7 +3562,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 68,
+      "position": 75,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6h69W_Ymu8Q"
@@ -3244,7 +3573,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "funEgdFmV2dX46olUiIgGsEL_xs",
+    "etag": "qkpFdnUlt08VoCRapCx765du-3I",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkN6UUdsMFZwZTBr",
     "snippet": {
       "publishedAt": "2020-05-07T05:53:20Z",
@@ -3280,7 +3609,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 69,
+      "position": 76,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CzQGl0Vpe0k"
@@ -3291,7 +3620,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8lt3_EIrIbuqGzwuWKQA8Yec2L8",
+    "etag": "r-TW6kR-4fqjMNYR0SrUPI8oBEg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxPQ213ellENlRj",
     "snippet": {
       "publishedAt": "2020-04-15T12:16:19Z",
@@ -3327,7 +3656,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 70,
+      "position": 77,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LOCmwzYD6Tc"
@@ -3338,7 +3667,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6jZLh-TCVvbZkO8TchiZr7btU2A",
+    "etag": "NK7w0yXqBoDfIgxZ6RPa7uD7IfI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmgyODdidDZqU2pB",
     "snippet": {
       "publishedAt": "2020-04-05T16:48:25Z",
@@ -3374,7 +3703,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 71,
+      "position": 78,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "h287bt6jSjA"
@@ -3385,7 +3714,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "p7mtkm3WOdJzbwxw4NX36tAFU5M",
+    "etag": "9braP_ECCPN1O4dOmLMV7Y51uG0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlJtOHNheFRzdkE4",
     "snippet": {
       "publishedAt": "2020-03-27T13:55:25Z",
@@ -3421,7 +3750,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 72,
+      "position": 79,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Rm8saxTsvA8"
@@ -3432,7 +3761,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "9UDs1JXTet8iq1W7smktKGcuLTo",
+    "etag": "sER68nFA4X_jY0p9mBQ39VChLEU",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjVkaHhLd3I2RzVj",
     "snippet": {
       "publishedAt": "2020-03-26T12:32:14Z",
@@ -3468,7 +3797,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 73,
+      "position": 80,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5dhxKwr6G5c"
@@ -3479,7 +3808,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tWDHC-lio-il4Vmtp_DyfIqWiwQ",
+    "etag": "11Pzs2017x7A-x30QJ-5W-Egvb0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnVEOVZBYUVGZFdj",
     "snippet": {
       "publishedAt": "2020-03-22T17:18:39Z",
@@ -3515,7 +3844,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 74,
+      "position": 81,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "uD9VAaEFdWc"
@@ -3526,7 +3855,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "U1SBkKjNA6Ba0fn8d1rov44yzjM",
+    "etag": "g7f8d-SMKG-Delyh4EBPXII4u5c",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxCZmZ5UmZZa1Uw",
     "snippet": {
       "publishedAt": "2020-03-20T15:09:38Z",
@@ -3562,7 +3891,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 75,
+      "position": 82,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LBffyRfYkU0"
@@ -3573,7 +3902,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "SZ9O0rl4usbiUdvB3OQi4PqvSrU",
+    "etag": "v2n2WXeGlft56gL-4REV8emtqpA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkNUMG5MYVFiaWRj",
     "snippet": {
       "publishedAt": "2020-03-18T18:35:37Z",
@@ -3609,7 +3938,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 76,
+      "position": 83,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CT0nLaQbidc"
@@ -3620,7 +3949,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i_BnCCUdKtI3qNzRGDDgW2JHv4c",
+    "etag": "wlsY5IIo5LXRsX7OILIwk9uFbLc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9VNjlNWGdydG5J",
     "snippet": {
       "publishedAt": "2020-03-17T12:00:59Z",
@@ -3656,7 +3985,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 77,
+      "position": 84,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OU69MXgrtnI"
@@ -3667,7 +3996,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "g8H5HflPMIbcyCvuIMYnP5iM-X8",
+    "etag": "oGAGj7ejltsxVcgm-kIpQ4fsTX4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnJHUzQwVC1qSXdB",
     "snippet": {
       "publishedAt": "2020-02-21T16:32:09Z",
@@ -3703,7 +4032,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 78,
+      "position": 85,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rGS40T-jIwA"
@@ -3714,7 +4043,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "jT-aFXZ9O80CrmyP6QBIwBNs2Cs",
+    "etag": "QUDTT3EXpqjJ-WkOOCx5jGf8XAo",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnpRTnlCbHZtazln",
     "snippet": {
       "publishedAt": "2020-01-31T22:32:12Z",
@@ -3750,7 +4079,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 79,
+      "position": 86,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zQNyBlvmk9g"
@@ -3761,7 +4090,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bkClV9zHrvW1-2qZEw_3qLwFhSA",
+    "etag": "ViKf2IwDMRWKHQBo9kSeFDF5_vA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxoNEpkWlRKZTdr",
     "snippet": {
       "publishedAt": "2020-01-27T12:11:20Z",
@@ -3797,7 +4126,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 80,
+      "position": 87,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lh4JdZTJe7k"
@@ -3808,7 +4137,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D4lFS5bFXPrLOrvk3QPdbUROvjA",
+    "etag": "UYa9-o7PkRPECr7U7KbUvi09x2c",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjM4UmN1a1l5NUpB",
     "snippet": {
       "publishedAt": "2020-01-24T12:20:18Z",
@@ -3844,7 +4173,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 81,
+      "position": 88,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "38RcukYy5JA"
@@ -3855,7 +4184,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "rLi-8X-yTNrMg2c6i7-2nsWeBnM",
+    "etag": "RAX9B9e4wlIZ7S9JSM5NnfEKfJQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnJVNWxtLTR2R3lF",
     "snippet": {
       "publishedAt": "2020-01-18T15:01:12Z",
@@ -3891,7 +4220,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 82,
+      "position": 89,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rU5lm-4vGyE"
@@ -3902,7 +4231,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "M4ZNhEMyY4ffYfH4uKZhGqpxgn8",
+    "etag": "FQpHHfSHh2GgR8tMJymF7BPGWnI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlZCUTFzRTFRd29j",
     "snippet": {
       "publishedAt": "2020-01-16T09:02:03Z",
@@ -3938,7 +4267,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 83,
+      "position": 90,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VBQ1sE1Qwoc"
@@ -3949,7 +4278,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5lw0kJuJ-b6DI70G9ccoY-5gssQ",
+    "etag": "Wl4qpq6LAz7EauHyiO-Ezmxz2NA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlVqX0VYVThNZHdz",
     "snippet": {
       "publishedAt": "2019-12-20T13:05:41Z",
@@ -3985,7 +4314,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 84,
+      "position": 91,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Uj_EXU8Mdws"
@@ -3996,7 +4325,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yw9_lM4sdgdb1waURHJ6866Gm5w",
+    "etag": "yqJl9B4ipkofdPQ5Ei7RO-ZeU7w",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lm5sVlowOEVMTWlB",
     "snippet": {
       "publishedAt": "2019-11-19T12:46:47Z",
@@ -4032,7 +4361,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 85,
+      "position": 92,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "nlVZ08ELMiA"
@@ -4043,7 +4372,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zkoD56eewrHTuxoeF3_K2qfdoG8",
+    "etag": "1ashBC7GdgrULv2TAFfACSPWusc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlYxUlBpMk1ZcHRN",
     "snippet": {
       "publishedAt": "2019-11-08T23:05:43Z",
@@ -4079,7 +4408,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 86,
+      "position": 93,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "V1RPi2MYptM"
@@ -4090,7 +4419,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WBTThagZlvs63QLeb6q-93Ttp1c",
+    "etag": "BmCv82YBsBIHB5EZKxblGvoDUr8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmZCVkpvSWJOamRR",
     "snippet": {
       "publishedAt": "2019-11-08T14:46:41Z",
@@ -4126,7 +4455,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 87,
+      "position": 94,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fBVJoIbNjdQ"
@@ -4137,7 +4466,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-qXIqyhe_qrVJEiLS8TkG_tTSO8",
+    "etag": "yHtg41iGRcTPS6omt56_zF9BiQ8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnRwWW5ZY3pOa1Fj",
     "snippet": {
       "publishedAt": "2019-11-07T11:09:36Z",
@@ -4173,7 +4502,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 88,
+      "position": 95,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "tpYnYczNkQc"
@@ -4184,7 +4513,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yww_DlO-4rfNNoLAufxASNLswvc",
+    "etag": "IfM7JuTtDoklkeRVr0J7kfwN3NM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlR3WGlscDJtVXRF",
     "snippet": {
       "publishedAt": "2019-11-01T15:11:03Z",
@@ -4220,7 +4549,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 89,
+      "position": 96,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TwXilp2mUtE"
@@ -4231,7 +4560,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "f0AlYEuoP_JJgGO_Gy7JsyyE-TA",
+    "etag": "_BbSVpypghHGK8QsEjTSQtLXub8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjdabzNTM3VMZUZv",
     "snippet": {
       "publishedAt": "2019-10-22T18:04:55Z",
@@ -4267,7 +4596,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 90,
+      "position": 97,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "7Zo3S3uLeFo"
@@ -4278,7 +4607,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VkQN4yD8P8MQACZKVb8DAdT_I6s",
+    "etag": "Q7YOHmgXkkPRYrW9mpfoth--B4E",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjZHVmduY0E5b2l3",
     "snippet": {
       "publishedAt": "2019-10-17T13:32:01Z",
@@ -4314,7 +4643,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 91,
+      "position": 98,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6GVgncA9oiw"
@@ -4325,7 +4654,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qWm9pMBXwGwFyLpk7m-khuq72wU",
+    "etag": "yegyeHxCtnca6qFdU2-3PYoi9uc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjZ6R1FTV2liMzJF",
     "snippet": {
       "publishedAt": "2019-09-22T18:00:01Z",
@@ -4361,7 +4690,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 92,
+      "position": 99,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "6zGQSWib32E"
@@ -4372,7 +4701,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-PTnvhlaEbJ5XZ65KU2aE29LlaQ",
+    "etag": "HRpS_-kuxbMItUzELbrvK5tinyU",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk43RVNTbjBTZEdj",
     "snippet": {
       "publishedAt": "2019-09-17T20:10:06Z",
@@ -4408,7 +4737,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 93,
+      "position": 100,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "N7ESSn0SdGc"
@@ -4419,7 +4748,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Cnfr6UT0QxPNFU8zY7EAmQpCbE0",
+    "etag": "8bm1B_vS5YX4sWz_P9qUauY3XAY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LktrbDY3X3hnV3Jv",
     "snippet": {
       "publishedAt": "2019-09-08T18:02:24Z",
@@ -4455,7 +4784,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 94,
+      "position": 101,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Kkl67_xgWro"
@@ -4466,7 +4795,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tBqozPkDUrXA9z8Ou3xqRlDu_dA",
+    "etag": "TVurExdlkoHhVwYayEX7uJFQfF8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjJPRUw0UDFSejA0",
     "snippet": {
       "publishedAt": "2019-09-04T13:08:32Z",
@@ -4502,7 +4831,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 95,
+      "position": 102,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "2OEL4P1Rz04"
@@ -4513,7 +4842,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i1YojEgDCv8SAzpNUPwEgGxNGRs",
+    "etag": "Kcs4JSoxUBhpF6eP9CBlFto11dM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlVPSFA4SlNFSlJr",
     "snippet": {
       "publishedAt": "2019-08-25T18:00:03Z",
@@ -4549,7 +4878,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 96,
+      "position": 103,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UOHP8JSEJRk"
@@ -4560,7 +4889,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iZvcwEDOO2YPHoq8CZYY1OkU0C4",
+    "etag": "WoVCmImjbC73NBqZ8UxKFiYuJaM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmszR2MtMWMyZGZN",
     "snippet": {
       "publishedAt": "2019-08-18T18:00:02Z",
@@ -4596,7 +4925,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 97,
+      "position": 104,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k3Gc-1c2dfM"
@@ -4607,7 +4936,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-Vf4gcfU45pYBhOiLfVqBSoRo9M",
+    "etag": "Ipl0hixHXRRj465zmVJKcAhDZjw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnBURWdfZ0R1UHl3",
     "snippet": {
       "publishedAt": "2019-08-11T18:00:04Z",
@@ -4643,7 +4972,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 98,
+      "position": 105,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "pTEg_gDuPyw"
@@ -4654,7 +4983,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GRoOHNkGdvHpQxUDumQnvT1RSY4",
+    "etag": "BFb_cDb7OEZh_oID4Uo-tD3Aip8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk5GZjJaRDFYNmxN",
     "snippet": {
       "publishedAt": "2019-08-04T18:00:02Z",
@@ -4690,7 +5019,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 99,
+      "position": 106,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "NFf2ZD1X6lM"
@@ -4701,7 +5030,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "aDPpcnsKrdX3nOpi4QtosKD7A1Y",
+    "etag": "5N7SqBRFt1kdn36qOVwUtqwOrHs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxhRW9iS3VpZXRV",
     "snippet": {
       "publishedAt": "2019-07-28T18:00:04Z",
@@ -4737,7 +5066,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 100,
+      "position": 107,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "laEobKuietU"
@@ -4748,7 +5077,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Rm0kZFBO9C81liqn1k6kVnPxm2c",
+    "etag": "9Q3aL7meNftq_4LIPQiu2o481XQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlRsMUJTSm14Rzdn",
     "snippet": {
       "publishedAt": "2019-07-21T18:00:03Z",
@@ -4784,7 +5113,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 101,
+      "position": 108,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Tl1BSJmxG7g"
@@ -4795,7 +5124,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "OzozIoL_WRRozbJZhmAz0lbTfw0",
+    "etag": "Kuk2RhTLHD3P26heiRdu-EWt_Mw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjFlMmhCelNhOTIw",
     "snippet": {
       "publishedAt": "2019-07-14T18:00:00Z",
@@ -4831,7 +5160,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 102,
+      "position": 109,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1e2hBzSa920"
@@ -4842,7 +5171,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "yLLBCGGtAD_GxgZ-boa2c8o1t08",
+    "etag": "XcZq1pKXjXiLps-vJgMPydhqBEQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxwTmdTVDNSWDRR",
     "snippet": {
       "publishedAt": "2019-07-07T18:00:30Z",
@@ -4878,7 +5207,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 103,
+      "position": 110,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lpNgST3RX4Q"
@@ -4889,7 +5218,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LP5yHHqWmefev2q8xJISwk6KHJE",
+    "etag": "FM6oIvKMMBnMWo8hmwoQ2EFmMMI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlB4bmVnSmRSblVn",
     "snippet": {
       "publishedAt": "2019-06-30T18:00:08Z",
@@ -4925,7 +5254,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 104,
+      "position": 111,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PxnegJdRnUg"
@@ -4936,7 +5265,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZJXRWimrgqdBtRZ_YBmC1OQRfxY",
+    "etag": "0j5eCMgrE-gCMNa2_k8k4Gpfy18",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjlkS0dVb2RoQ3ZJ",
     "snippet": {
       "publishedAt": "2019-06-23T18:00:57Z",
@@ -4972,7 +5301,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 105,
+      "position": 112,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9dKGUodhCvI"
@@ -4983,7 +5312,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "X5xvYU60zIciC7EF9XYglFcRMeA",
+    "etag": "FmhqH89lYvXMODPtixlzAxDy3_Y",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnJsV01EWXBJN2ZN",
     "snippet": {
       "publishedAt": "2019-06-16T18:00:06Z",
@@ -5019,7 +5348,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 106,
+      "position": 113,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rlWMDYpI7fM"
@@ -5030,7 +5359,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7WMoNsjV8ObcNSMfDgK2YbO4mOs",
+    "etag": "VzcqFmFaRoM99SsQKWvLyK_xbgM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxwVWd1OG5UMW5J",
     "snippet": {
       "publishedAt": "2019-06-09T18:00:02Z",
@@ -5066,7 +5395,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 107,
+      "position": 114,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "LpUgu8nT1nI"
@@ -5077,7 +5406,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZXl5LUbRcO20sY5PHWQzPo1J5So",
+    "etag": "aGSUr_7yDsEs7C1Cc3YQnvM0R00",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlpwU3haZUlMMXNV",
     "snippet": {
       "publishedAt": "2019-06-02T18:00:59Z",
@@ -5113,7 +5442,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 108,
+      "position": 115,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ZpSxZeIL1sU"
@@ -5124,7 +5453,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "R0l8X8Gz1p-NGFU9OdlC4D726UQ",
+    "etag": "qe7zGieHZGb0RAMkeEHXKCdRSgY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LldyUEV1dDdISDNB",
     "snippet": {
       "publishedAt": "2019-05-29T21:51:50Z",
@@ -5160,7 +5489,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 109,
+      "position": 116,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "WrPEut7HH3A"
@@ -5171,7 +5500,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "umKKX89vDcJP9nutQDidvYHi1Gc",
+    "etag": "8joNBzD75A7BiduFvMT6e5KKeNY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Li1iNEJqeHJJcDhv",
     "snippet": {
       "publishedAt": "2019-05-26T18:19:23Z",
@@ -5207,7 +5536,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 110,
+      "position": 117,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-b4BjxrIp8o"
@@ -5218,7 +5547,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qFYpGZsk6teqvpFM0xcRT424Q60",
+    "etag": "8mLwYROHKmzAgW9R2a1PfbynDF0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkJNZGZYM0xuSEsw",
     "snippet": {
       "publishedAt": "2019-05-22T15:06:27Z",
@@ -5254,7 +5583,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 111,
+      "position": 118,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "BMdfX3LnHK0"
@@ -5265,7 +5594,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "pEtH8spcaPvA7XM1pTMYQdeWeZo",
+    "etag": "khh0acaEizqbEpK_Rrcl9kJ9Bqk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ljh1WW5xWVBRdjJJ",
     "snippet": {
       "publishedAt": "2019-05-19T19:44:18Z",
@@ -5301,7 +5630,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 112,
+      "position": 119,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8uYnqYPQv2I"
@@ -5312,7 +5641,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "8Wx1TB1-FqADa6yxq27Zb4WMerc",
+    "etag": "h4LRkCDeP2gQlDUqcYS1lB0KH60",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlZKaFE3RFhMcW1j",
     "snippet": {
       "publishedAt": "2019-05-12T18:00:35Z",
@@ -5348,7 +5677,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 113,
+      "position": 120,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VJhQ7DXLqmc"
@@ -5359,7 +5688,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qmewjM_CFic6KU50NNwbmWUDb00",
+    "etag": "0mPZVG8a0a_QGk4zoetOEYxw_Hk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmRJbWx6Tl9jcXA0",
     "snippet": {
       "publishedAt": "2019-05-08T14:38:32Z",
@@ -5395,7 +5724,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 114,
+      "position": 121,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "dImlzN_cqp4"
@@ -5406,7 +5735,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "i1RB8rxa6MIsb05583TeGwtYuzA",
+    "etag": "lr1ME5m73z2cnctHXMLE-P0Hhew",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnZmbkdKT1R0cDBr",
     "snippet": {
       "publishedAt": "2019-05-05T18:00:56Z",
@@ -5442,7 +5771,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 115,
+      "position": 122,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vfnGJOTtp0k"
@@ -5453,7 +5782,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "LNnTocMFxvdsUwnzMFLMol9B13k",
+    "etag": "Ffc92B5JvxOrIl_sApyhbiVAwRg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnJ1bHZjVGZlejV3",
     "snippet": {
       "publishedAt": "2019-04-30T15:50:34Z",
@@ -5489,7 +5818,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 116,
+      "position": 123,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rulvcTfez5w"
@@ -5500,7 +5829,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "5WqV4xK1ik2RQJmwCqpaEu39mGQ",
+    "etag": "MCqrXv6kaO5W_MRnxvnbRhUjm7s",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjF6S0F6MXZERHNj",
     "snippet": {
       "publishedAt": "2019-04-28T18:00:01Z",
@@ -5536,7 +5865,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 117,
+      "position": 124,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1zKAz1vDDsc"
@@ -5547,7 +5876,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "qg8aVVJIxu6wwPN5e38m4pW_gNw",
+    "etag": "5nyV8NlNfyvZ2tMVGQ7qNuoNQyk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Li1ReTNMSmhXS1JJ",
     "snippet": {
       "publishedAt": "2019-04-21T18:00:17Z",
@@ -5583,7 +5912,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 118,
+      "position": 125,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "-Qy3LJhWKRI"
@@ -5594,7 +5923,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ULvDuCMp3_-10WQ2QOIcxPHCFDs",
+    "etag": "8iSiJteGdLZCCxtFTkdf7hVSKig",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlM2akNkMmhTVktB",
     "snippet": {
       "publishedAt": "2019-04-18T20:42:58Z",
@@ -5630,7 +5959,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 119,
+      "position": 126,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "S6jCd2hSVKA"
@@ -5641,7 +5970,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6grPG9D8cVg7v9en6zDIpwSh9n4",
+    "etag": "pfIQIKlWyut1MRgHVD4fSoGEoVQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjhJejZ1aTlZOGM0",
     "snippet": {
       "publishedAt": "2019-04-17T18:17:35Z",
@@ -5677,7 +6006,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 120,
+      "position": 127,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8Iz6ui9Y8c4"
@@ -5688,7 +6017,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "sMnHXGzUlR3vE0kodeNaJYI8BEM",
+    "etag": "C6r21eW8BVWo2XdtUE42joTeXMI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxWMHFzSEtNME5r",
     "snippet": {
       "publishedAt": "2019-04-16T23:28:55Z",
@@ -5724,7 +6053,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 121,
+      "position": 128,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lV0qsHKM0Nk"
@@ -5735,7 +6064,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nENYSU_PUcsq2rvoxzq2p14Dreo",
+    "etag": "7_sx3vU_ahHcwbXelSLkKf0dXQM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlZBRGZEakxyWVJB",
     "snippet": {
       "publishedAt": "2019-04-16T10:22:05Z",
@@ -5771,7 +6100,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 122,
+      "position": 129,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "VADfDjLrYRA"
@@ -5782,7 +6111,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "ZsnmWtIS8SXWc0CIYBn8xQ66cmI",
+    "etag": "taJ5hS1i5oaPAYPQYmo-gbkNwcQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnYtdDNMN25XRWJn",
     "snippet": {
       "publishedAt": "2019-04-15T16:48:11Z",
@@ -5818,7 +6147,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 123,
+      "position": 130,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "v-t3L7nWEbg"
@@ -5829,7 +6158,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "plKel8Wk7EV_FkEQP9NGxFoibRk",
+    "etag": "D6jS9jYIgaAvoaLGdW4W-zJe-3U",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmMyQnNuS2NOLWsw",
     "snippet": {
       "publishedAt": "2019-04-09T18:41:58Z",
@@ -5865,7 +6194,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 124,
+      "position": 131,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "c2BsnKcN-k0"
@@ -5876,7 +6205,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "c6c4NtgrJYvs_hKg_un4VqspaVo",
+    "etag": "erxVYSCIa8tQuSKpF5zK_C5klOY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZNcnRTSEFBUGhN",
     "snippet": {
       "publishedAt": "2019-04-04T17:15:32Z",
@@ -5912,7 +6241,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 125,
+      "position": 132,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FMrtSHAAPhM"
@@ -5923,7 +6252,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iqckHBeDaBnLYznc99CR50cFYtk",
+    "etag": "nPuL8W8abpu_89m6ABd2M4WYrig",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkNVMkdneDJVeVZF",
     "snippet": {
       "publishedAt": "2019-04-03T11:22:09Z",
@@ -5959,7 +6288,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 126,
+      "position": 133,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "CU2Ggx2UyVE"
@@ -5970,7 +6299,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "GpEO5eeAmRn2vkls9OyBBb_G820",
+    "etag": "__Baz5kWLERtF8clHsjN0EVqId4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmFldWlMZ1VCSzlv",
     "snippet": {
       "publishedAt": "2019-04-02T10:30:32Z",
@@ -6006,7 +6335,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 127,
+      "position": 134,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "aeuiLgUBK9o"
@@ -6017,7 +6346,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "n-1SAZaS2Dv8FEar04Em7neZN5I",
+    "etag": "AsIx30dhHBs4Pnk7_NU7D6NenPQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LllodWtRQXpPd1hJ",
     "snippet": {
       "publishedAt": "2019-03-28T18:06:24Z",
@@ -6053,7 +6382,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 128,
+      "position": 135,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "YhukQAzOwXI"
@@ -6064,7 +6393,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "6m3Asp-E-ZmJkO2Ina9eQdFt1Pc",
+    "etag": "q_xWSjOEGy18GQKVz9K-vnk9zsk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlB3M21ocmY3VXVv",
     "snippet": {
       "publishedAt": "2019-03-21T18:17:20Z",
@@ -6100,7 +6429,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 129,
+      "position": 136,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Pw3mhrf7Uuo"
@@ -6111,7 +6440,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "HX4piFgy-p7eNaTPjjCx6KNyxqE",
+    "etag": "YrFYEPvTCsX6MwLsAvH7SUaVfbE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlV4T3BuaFk2T2JV",
     "snippet": {
       "publishedAt": "2019-03-14T18:23:27Z",
@@ -6147,7 +6476,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 130,
+      "position": 137,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UxOpnhY6ObU"
@@ -6158,7 +6487,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "wxohKNrdFWjhf9anpds9t8tbRpg",
+    "etag": "LylIfwdmqtpyXWUfw1l2jkQMrMQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkJycXgwTmpKTkNr",
     "snippet": {
       "publishedAt": "2019-03-12T14:19:54Z",
@@ -6194,7 +6523,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 131,
+      "position": 138,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Brqx0NjJNCk"
@@ -6205,7 +6534,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "cczwClqAVQxEAJfwRKyQtrPoBOU",
+    "etag": "iNxGnl11Ef4wB642ynTGkCMr0DE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lmx3UkV2RHR4eFRF",
     "snippet": {
       "publishedAt": "2019-03-10T22:28:56Z",
@@ -6241,7 +6570,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 132,
+      "position": 139,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lwREvDtxxTE"
@@ -6252,7 +6581,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "gB9Ofo3rwybJvduE7HBgmd0ge-w",
+    "etag": "Oe1l3dM_KBPdBQBf9nCh2cOUI-U",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmtZMUZfWTBHbmlR",
     "snippet": {
       "publishedAt": "2019-03-03T09:04:54Z",
@@ -6288,7 +6617,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 133,
+      "position": 140,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "kY1F_Y0GniQ"
@@ -6299,7 +6628,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "2dCVOjh79c_f1lj2B1wVsm0lM1s",
+    "etag": "OBORKPbfIrBsjwzHEFBsRBtGUtw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ljh1Y3ktalBpb1Vj",
     "snippet": {
       "publishedAt": "2019-03-02T12:59:25Z",
@@ -6335,7 +6664,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 134,
+      "position": 141,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8ucy-jPioUc"
@@ -6346,7 +6675,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "f3HL5iRm_yCw_gIXNjOkHG9OuOc",
+    "etag": "rJFgsbtbidu-hIDpx4YQqIwTVYs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmdtVTlQQkRTLTBr",
     "snippet": {
       "publishedAt": "2019-02-28T10:54:43Z",
@@ -6382,7 +6711,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 135,
+      "position": 142,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "gmU9PBDS-0k"
@@ -6393,7 +6722,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VDzDNq9HbXrfJH5QVIqUqIdllpQ",
+    "etag": "mJXYa8tAFDWMicUJ3wpwqCb71Mo",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmpGc3loS1ltNERj",
     "snippet": {
       "publishedAt": "2019-02-27T13:54:50Z",
@@ -6429,7 +6758,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 136,
+      "position": 143,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "jFsyhKYm4Dc"
@@ -6440,7 +6769,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Zs2MMNnYxNIfmmEe6jmcB31REw4",
+    "etag": "dkSOnHn43JISTHWZYkTrcc3JTNs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnpUMC10T2lhbl9R",
     "snippet": {
       "publishedAt": "2019-02-26T10:32:58Z",
@@ -6476,7 +6805,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 137,
+      "position": 144,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "zT0-tOian_Q"
@@ -6487,7 +6816,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VT6bFY70nB8KVZPnwNjToBnD6tM",
+    "etag": "QfTG1a5ocy1GpTpasp-6lQtRcuM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjROcnBwclVBYTJV",
     "snippet": {
       "publishedAt": "2019-02-25T17:34:05Z",
@@ -6523,7 +6852,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 138,
+      "position": 145,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4NrpprUAa2U"
@@ -6534,7 +6863,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "tEBS1m-6xAOpU6RCbJ1avloa_DA",
+    "etag": "s1lBj68VeUjLIeRh2fx_B-z_le0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lkg5SHd2cnA0UXRr",
     "snippet": {
       "publishedAt": "2019-02-21T00:06:23Z",
@@ -6570,7 +6899,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 139,
+      "position": 146,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "H9Hwvrp4Qtk"
@@ -6581,7 +6910,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AkiQ5vdNPILTSs_MyOuFr7e25M0",
+    "etag": "WY5m8_RG8L833fEcJu3QZFdyqNk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjBuSkF0TktjcVc0",
     "snippet": {
       "publishedAt": "2019-02-20T00:20:30Z",
@@ -6617,7 +6946,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 140,
+      "position": 147,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "0nJAtNKcqW4"
@@ -6628,7 +6957,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zItcFyo9VdQHkcCHlY8WdjE251g",
+    "etag": "HZlwDC1Pt32PaqcKxJED-gUi8Xc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlQ4eUVkTng0ZEIw",
     "snippet": {
       "publishedAt": "2019-02-17T10:20:37Z",
@@ -6664,7 +6993,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 141,
+      "position": 148,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "T8yEdNx4dB0"
@@ -6675,7 +7004,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "3NuTQ8WgkZ47uKHD6UJWoaHs5tU",
+    "etag": "CaX5lXalGuaaIdTUEugpSvc1j6Y",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmZOaDJ5QjB3OGdV",
     "snippet": {
       "publishedAt": "2019-02-15T21:24:21Z",
@@ -6711,7 +7040,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 142,
+      "position": 149,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fNh2yB0w8gU"
@@ -6722,7 +7051,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_zaorMVfTT1Y12p0kfblPIb80yg",
+    "etag": "edQdyEXnwaTY7E5zVGrT__ktsMw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjhXVlhrMEd6NjZF",
     "snippet": {
       "publishedAt": "2019-02-08T16:45:22Z",
@@ -6758,7 +7087,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 143,
+      "position": 150,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8WVXk0Gz66E"
@@ -6769,7 +7098,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "po8kWbOYsAUnN1gdv8qSInJ_z4U",
+    "etag": "tW6pAzy_SqzU2YB5LHx0xcQe1bs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LldxeDA2RHRZSVpz",
     "snippet": {
       "publishedAt": "2019-01-31T10:14:53Z",
@@ -6805,7 +7134,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 144,
+      "position": 151,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Wqx06DtYIZs"
@@ -6816,7 +7145,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lWJuasx7UgfdfDaj2jY_t0Hgkp0",
+    "etag": "sQ0oQ7v5PT6BWTKOCgb_9NSozsQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lm9ZWXd3blNxeEdB",
     "snippet": {
       "publishedAt": "2019-01-26T01:32:22Z",
@@ -6852,7 +7181,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 145,
+      "position": 152,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "oYYwwnSqxGA"
@@ -6863,7 +7192,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Wph9QY76VfIqC0yME8Y14fmNqUI",
+    "etag": "57y9yGe1QimTYr86kUnoEg27A94",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlRDV1hidHFieGF3",
     "snippet": {
       "publishedAt": "2019-01-24T15:10:00Z",
@@ -6899,7 +7228,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 146,
+      "position": 153,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "TCWXbtqbxaw"
@@ -6910,7 +7239,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "CgJlALh28qoeiEHECx9hrmKlA-Y",
+    "etag": "WG0HwmpAkD_xB6a3YCKykzryXms",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjhmSnlfajBoOG9V",
     "snippet": {
       "publishedAt": "2019-01-09T13:53:04Z",
@@ -6946,7 +7275,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 147,
+      "position": 154,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "8fJy_j0h8oU"
@@ -6957,7 +7286,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "1yfMGaVnbiwEnYeiE4nMt5mBw5Y",
+    "etag": "tFeDXDcay9EhOMFttfgNIzrldvA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnZsclBoZnJkZ2Vz",
     "snippet": {
       "publishedAt": "2018-11-28T17:55:39Z",
@@ -6993,7 +7322,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 148,
+      "position": 155,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "vlrPhfrdges"
@@ -7004,7 +7333,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "V7S4qqOEsmAuiAp22NreQGkyDCg",
+    "etag": "yI750zBP2OQmeXShBpaEd6UrG-M",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ljl1SWtfOTFHUVlJ",
     "snippet": {
       "publishedAt": "2018-11-14T00:04:27Z",
@@ -7040,7 +7369,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 149,
+      "position": 156,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "9uIk_91GQYI"
@@ -7051,7 +7380,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "E5Q6hJK3iGOyHnbJOrLRT6MNJ5k",
+    "etag": "gjXjbaCsKRLYR48jtYI2gx65XL8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ll9EVTdZcVFtZHRZ",
     "snippet": {
       "publishedAt": "2018-11-09T14:46:52Z",
@@ -7087,7 +7416,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 150,
+      "position": 157,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_DU7YqQmdtY"
@@ -7098,7 +7427,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "oJ0C78jejXgZfT_iYLcRe45Kb10",
+    "etag": "c7oFM3tJCUYhQPEMNa004KQXPLQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkQxbEg1NU43MlUw",
     "snippet": {
       "publishedAt": "2018-11-08T09:42:46Z",
@@ -7134,7 +7463,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 151,
+      "position": 158,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D1lH55N72U0"
@@ -7145,7 +7474,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "l4EsrfEAdWR14IStFyV9KhZDg5g",
+    "etag": "ZIr1f4LPDNJhi6mYWB13HpquKYo",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkQ0QlpzaE5XSk1j",
     "snippet": {
       "publishedAt": "2018-11-07T09:40:29Z",
@@ -7181,7 +7510,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 152,
+      "position": 159,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "D4BZshNWJMc"
@@ -7192,7 +7521,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "xLWJaDgrkq7eLvii2NF_UtZuEp0",
+    "etag": "vq99zWMx09xcIUh_NHjnK_TleIY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lm84R3JxVVNkemkw",
     "snippet": {
       "publishedAt": "2018-11-01T12:02:37Z",
@@ -7228,7 +7557,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 153,
+      "position": 160,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "o8GrqUSdzi0"
@@ -7239,7 +7568,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "N9b5URy8sFdbGJ3MqTlKEm6RSMI",
+    "etag": "FD-ZrxdHqbhMIRESzEITct8e8xI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlNZdFlOeUVTajhJ",
     "snippet": {
       "publishedAt": "2018-10-31T12:15:30Z",
@@ -7275,7 +7604,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 154,
+      "position": 161,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SYtYNyESj8I"
@@ -7286,7 +7615,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "K-GycTA6rScD0AsDFVsHXVSj9Ds",
+    "etag": "Ehfohgrdm77Pf5Tgxlwg3IpQruM",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ljc4YklPbjY4YTVj",
     "snippet": {
       "publishedAt": "2018-10-30T04:00:00Z",
@@ -7322,7 +7651,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 155,
+      "position": 162,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "78bIOn68a5c"
@@ -7333,7 +7662,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VldZJ3aHXyhr1GIb1yzGVPENDK0",
+    "etag": "uajjh_2H1iclOGtjgASj43SGi7I",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmZKUl9WSHNzaXNN",
     "snippet": {
       "publishedAt": "2018-10-29T12:53:06Z",
@@ -7369,7 +7698,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 156,
+      "position": 163,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "fJR_VHssisM"
@@ -7380,7 +7709,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WwESnP93kbHTGplbCTNqsWzv6YY",
+    "etag": "dXd5EM_EXOehSzsTYWK-8EHeZo0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lms3TGhkSlBVVFEw",
     "snippet": {
       "publishedAt": "2018-10-26T23:34:31Z",
@@ -7416,7 +7745,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 157,
+      "position": 164,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "k7LhdJPUTQ0"
@@ -7427,7 +7756,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Zb-sbEvT5qv4IWR30A1tLwdk4w4",
+    "etag": "-YqwRi60uk_PKrGvrGj1jx001-g",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjVnQkpyWm1iR0xv",
     "snippet": {
       "publishedAt": "2018-10-26T02:30:00Z",
@@ -7463,7 +7792,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 158,
+      "position": 165,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "5gBJrZmbGLo"
@@ -7474,7 +7803,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "hKtTTTiyHShfcn11ZhBW1ADEiFI",
+    "etag": "v4c5XnikrzhwwX3wbX0_izxJT8Q",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjRvWTN2MGpBV3I0",
     "snippet": {
       "publishedAt": "2018-10-24T16:01:29Z",
@@ -7510,7 +7839,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 159,
+      "position": 166,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "4oY3v0jAWr4"
@@ -7521,7 +7850,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "D0qDZHrF1dqb6aF1zj8-ECtzZTo",
+    "etag": "rhoEHuFx9kCj-4lLDnUdiGrPOUk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lnl3MUR1NXJsM0Jn",
     "snippet": {
       "publishedAt": "2018-10-22T15:28:40Z",
@@ -7557,7 +7886,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 160,
+      "position": 167,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "yw1Du5rl3Bg"
@@ -7568,7 +7897,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "_YcLKcNYDzmMY4bPeun26POSbRI",
+    "etag": "j_2y-9adUSx-rRTVsv88N_WAI9w",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmlZekVyTDdBVE1v",
     "snippet": {
       "publishedAt": "2018-10-21T19:58:27Z",
@@ -7604,7 +7933,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 161,
+      "position": 168,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "iYzErL7ATMo"
@@ -7615,7 +7944,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "A9LUdMAZkWbjngNpsv0RVCavoVs",
+    "etag": "rfj-YWBXodlRbM9F1vX6CiKmJGg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lmx2TjdiYzl2VTdR",
     "snippet": {
       "publishedAt": "2018-10-16T06:57:44Z",
@@ -7651,7 +7980,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 162,
+      "position": 169,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "lvN7bc9vU7Q"
@@ -7662,7 +7991,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "iT2XZod8iL5jf6SiLEfXxR_x-6Q",
+    "etag": "Tp5HhJ2xgEjo6YEOwILhz5Yx_OE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk01VjlDRVJiTGNB",
     "snippet": {
       "publishedAt": "2018-10-11T18:21:00Z",
@@ -7698,7 +8027,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 163,
+      "position": 170,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "M5V9CERbLcA"
@@ -7709,7 +8038,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nBrKZKZJBsBrQ2p4sGWuNbtG5_o",
+    "etag": "l8joy2RTUaq3UYroaucoLg8u6QE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkRHUXdkMV9kcHVj",
     "snippet": {
       "publishedAt": "2018-10-10T15:45:02Z",
@@ -7745,7 +8074,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 164,
+      "position": 171,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "DGQwd1_dpuc"
@@ -7756,7 +8085,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "bFfe0xBba-7h5I6JXt5CH6wYwhc",
+    "etag": "yVw3xUbWphrMtfdgeq1Z_eycGbg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkVibkgzVkh6aHU4",
     "snippet": {
       "publishedAt": "2018-10-08T13:29:01Z",
@@ -7792,7 +8121,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 165,
+      "position": 172,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "EbnH3VHzhu8"
@@ -7803,7 +8132,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "PxFcci_RT0dWdtaAC6FT_xTqPUQ",
+    "etag": "VocaARN5ZDcGztFEXjZ3ovRma_I",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmhsV2lJNHhWWEtZ",
     "snippet": {
       "publishedAt": "2018-10-07T15:22:12Z",
@@ -7839,7 +8168,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 166,
+      "position": 173,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "hlWiI4xVXKY"
@@ -7850,7 +8179,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "o2Xy_cAQJ9kqabFpGPgw_dleXW4",
+    "etag": "Re4b23Gcc1azocezx8EK82Ib1is",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnNIb2g3V3cxM2RF",
     "snippet": {
       "publishedAt": "2018-10-03T20:55:19Z",
@@ -7886,7 +8215,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 167,
+      "position": 174,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sHoh7Ww13dE"
@@ -7897,7 +8226,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "7qGKXkqA_c50aEPWD9XFSMIj2W8",
+    "etag": "uTkCHV_5Efk6uMdOgRj_hfKpoIU",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkFia1dERG1WNy1N",
     "snippet": {
       "publishedAt": "2018-09-30T19:34:34Z",
@@ -7933,7 +8262,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 168,
+      "position": 175,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "AbkWDDmV7-M"
@@ -7944,7 +8273,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "MzcERNLoM2vqLPI9v0JmBZkDfvg",
+    "etag": "knmYcxwKn8T7YDA9Pq_ZsiN5V98",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlJRdFAxY0pUdzFj",
     "snippet": {
       "publishedAt": "2018-09-28T12:17:31Z",
@@ -7980,7 +8309,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 169,
+      "position": 176,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "RQtP1cJTw1c"
@@ -7991,7 +8320,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "L2nvnCOBkEk7rt4-AqDAArTv1KQ",
+    "etag": "tSHSpSc2FnlmqUWOTkFKUccnMoE",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlN1WXdtLXdCd0JZ",
     "snippet": {
       "publishedAt": "2018-09-08T19:34:20Z",
@@ -8027,7 +8356,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 170,
+      "position": 177,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "SuYwm-wBwBY"
@@ -8038,7 +8367,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Bp-GbG9nZDfQA8Y4ITc6ReGMCsc",
+    "etag": "aidWHl9f53m2V7EhIk8Lky4kyZk",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmNqa0ZHNmJIR05j",
     "snippet": {
       "publishedAt": "2018-08-24T08:22:07Z",
@@ -8074,7 +8403,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 171,
+      "position": 178,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cjkFG6bHGNc"
@@ -8085,7 +8414,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "vza4tny5Uf8r8LkzvSV8CB-aEfM",
+    "etag": "Q_smHehEuhmqob6OmZYy18YbIE4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkxwNlhsc0JtX0x3",
     "snippet": {
       "publishedAt": "2018-08-18T12:50:29Z",
@@ -8121,7 +8450,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 172,
+      "position": 179,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "Lp6XlsBm_Lw"
@@ -8132,7 +8461,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "WKPvAoCfe5yoWsPvRS5QX8uavtE",
+    "etag": "nMOXwISw2C6Rx0UUgpxsxM7_TBs",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlN0M3dyczBaR040",
     "snippet": {
       "publishedAt": "2018-07-23T17:28:10Z",
@@ -8168,7 +8497,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 173,
+      "position": 180,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "St3wrs0ZGN4"
@@ -8179,7 +8508,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "-cH9D9jnnRasK5DHV1M3A7zQdQc",
+    "etag": "6rMyX0k-jMG1wi89XzsebLrKYLA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjFVY296WEI1UGcw",
     "snippet": {
       "publishedAt": "2018-07-04T23:29:26Z",
@@ -8215,7 +8544,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 174,
+      "position": 181,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "1UcozXB5Pg0"
@@ -8226,7 +8555,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "svrgIEdcSbxSLABz8yL8pvWmpoM",
+    "etag": "oDW0gBb6MzBSOq6U5QfVue20_7Q",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9WY3QzNE5VazNV",
     "snippet": {
       "publishedAt": "2018-06-28T07:44:39Z",
@@ -8262,7 +8591,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 175,
+      "position": 182,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "OVct34NUk3U"
@@ -8273,7 +8602,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "EgLArzqfpvG9l4KHnZW6y3hp0aM",
+    "etag": "yMyP6E_LIh3RRp1sE-S3C1VcAL8",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZrV0hnM2x2Wlh3",
     "snippet": {
       "publishedAt": "2018-06-26T10:53:54Z",
@@ -8309,7 +8638,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 176,
+      "position": 183,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "FkWHg3lvZXw"
@@ -8320,7 +8649,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "10LO1vY9xAMn8e4gNuj056OJHiY",
+    "etag": "cvbtPTZXIs0oJq85QhxN_1_RkQ4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkhoRUI3VXBZYnl3",
     "snippet": {
       "publishedAt": "2018-06-15T16:52:11Z",
@@ -8356,7 +8685,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 177,
+      "position": 184,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "HhEB7UpYbyw"
@@ -8367,7 +8696,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "Kb9N9Gi4hfvB7Hv4vBLSNImDKCE",
+    "etag": "QY6pdKhtjU4e4Q5ganpK-kM_mig",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LndxSEhSY3VKM09V",
     "snippet": {
       "publishedAt": "2018-06-12T10:18:13Z",
@@ -8403,7 +8732,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 178,
+      "position": 185,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "wqHHRcuJ3OU"
@@ -8414,7 +8743,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "o-W4l2LWE0FV-YZP9MncnKevX3c",
+    "etag": "MOP1zVLeSlcvHy06HXdFUo8SSgY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlhRTDJuaVk3c2ZN",
     "snippet": {
       "publishedAt": "2018-06-11T10:12:03Z",
@@ -8450,7 +8779,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 179,
+      "position": 186,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "XQL2niY7sfM"
@@ -8461,7 +8790,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "h7mXT6FRnOLXQ7BZeNxwj1fE_to",
+    "etag": "ZEvpcCQxxA1s0gEVpMiHTr0qXmY",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlVRbkxCeG5rdDNR",
     "snippet": {
       "publishedAt": "2018-05-28T18:49:35Z",
@@ -8497,7 +8826,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 180,
+      "position": 187,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "UQnLBxnkt3Q"
@@ -8508,7 +8837,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "BV5tc4BbjTAMweepkizwoRziqIQ",
+    "etag": "z3cevex9-nz8-EiKREh0Q2q9N60",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lkw2VkJIZmxPZXVZ",
     "snippet": {
       "publishedAt": "2018-05-27T08:29:42Z",
@@ -8544,7 +8873,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 181,
+      "position": 188,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "L6VBHflOeuY"
@@ -8555,7 +8884,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "AXBfng777A0jsQzsGsTCs-4IiJw",
+    "etag": "pxa6E2ShUNxyrI9JJSWTvhoY2sg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmVHdjlHSUtOSktJ",
     "snippet": {
       "publishedAt": "2018-05-24T01:09:54Z",
@@ -8591,7 +8920,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 182,
+      "position": 189,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "eGv9GIKNJKI"
@@ -8602,7 +8931,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "nHUQs-8xStzGc5Ff5sAQ9o38qUg",
+    "etag": "qgiYx9ic2m_Dgjw7Pcllb6suM30",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lnl0clJNdnNSODhN",
     "snippet": {
       "publishedAt": "2018-05-14T10:51:10Z",
@@ -8638,7 +8967,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 183,
+      "position": 190,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "ytrRMvsR88M"
@@ -8649,7 +8978,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VX82O2Eu78OU5GAR82P1I1VDJ_c",
+    "etag": "JKkV6FFCAG6wB5rov2nnpNZueHg",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lm00S25weGRid3JZ",
     "snippet": {
       "publishedAt": "2018-05-11T11:27:52Z",
@@ -8685,7 +9014,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 184,
+      "position": 191,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "m4KnpxdbwrY"
@@ -8696,7 +9025,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RvFvCDZwqiAmZkPtJGg4FgURdBc",
+    "etag": "KcpUwOHlilJ5OBN2zDIGzIy6NW4",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Ll9YUlpNS1c2eEdJ",
     "snippet": {
       "publishedAt": "2018-05-06T18:08:28Z",
@@ -8732,7 +9061,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 185,
+      "position": 192,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "_XRZMKW6xGI"
@@ -8743,7 +9072,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "VI_6XjgNwChfF0kuGUCA9FveqMI",
+    "etag": "B2zjAjk59_5gSbgvQqbTcCX0jo0",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnNBWUp3S1U4MUl3",
     "snippet": {
       "publishedAt": "2018-04-29T21:54:22Z",
@@ -8779,7 +9108,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 186,
+      "position": 193,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "sAYJwKU81Iw"
@@ -8790,7 +9119,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "zSsH-ZJeHj4EWNUTDJMaJtMdrJ4",
+    "etag": "AkNWt42ig5M31yVLwPIvy6JS4fQ",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmNDMGZTQTdTTlE4",
     "snippet": {
       "publishedAt": "2018-04-28T07:45:14Z",
@@ -8826,7 +9155,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 187,
+      "position": 194,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "cC0fSA7SNQ8"
@@ -8837,7 +9166,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "RtsTSTofaSJMvf-a5OaAInA59nM",
+    "etag": "wJJH7STOtgpw011Z1KyHqNhjeVA",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lmo3WnV5Z3BZRDRr",
     "snippet": {
       "publishedAt": "2018-04-24T08:08:35Z",
@@ -8873,7 +9202,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 188,
+      "position": 195,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "j7ZuygpYD4k"
@@ -8884,7 +9213,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "FYhm30-SNm42V59ySLF7cqC5cT4",
+    "etag": "qsGYztJRyL1W4dlDxw1ih5XpdwI",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LlBna3Z3Rzk3MWh3",
     "snippet": {
       "publishedAt": "2018-04-19T18:12:34Z",
@@ -8920,7 +9249,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 189,
+      "position": 196,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "PgkvwG971hw"
@@ -8931,7 +9260,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "lC241rZBpygD2iBXC8g0Sy26ylQ",
+    "etag": "PgnepZo8tlf531uaP4fHU9dYA0c",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnJtOVVkTWRLaVpF",
     "snippet": {
       "publishedAt": "2018-04-10T19:00:06Z",
@@ -8967,7 +9296,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 190,
+      "position": 197,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "rm9UdMdKiZE"
@@ -8978,7 +9307,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "w9ybRQYRJnc93uTmTVa00gWpi_E",
+    "etag": "M94w9cxqLV90KgViWsuRNVRbevw",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjU4R1F4NHhFZGxZ",
     "snippet": {
       "publishedAt": "2018-04-09T08:52:20Z",
@@ -9014,7 +9343,7 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 191,
+      "position": 198,
       "resourceId": {
         "kind": "youtube#video",
         "videoId": "58GQx4xEdlY"
@@ -9025,7 +9354,7 @@
   },
   {
     "kind": "youtube#playlistItem",
-    "etag": "F9GaNIJ8DtnPkoo8aUVW5sqX0sk",
+    "etag": "pny4wij5EgTuv_W_60fF6onnYUc",
     "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmhxakVEUGlrZ0Fz",
     "snippet": {
       "publishedAt": "2018-04-05T21:41:21Z",
@@ -9061,339 +9390,10 @@
       },
       "channelTitle": "Soothing Relaxation",
       "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 192,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "hqjEDPikgAs"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "Dyldw8_jt0bDDKXk3Rw-Jw5B0x4",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3Lk9lSExITktRQ1hB",
-    "snippet": {
-      "publishedAt": "2018-04-01T22:05:11Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "8 Hours of Beautiful Piano Music • Sleep Music, Fall Asleep, Relaxing Sleeping Music",
-      "description": "Beautiful piano music (8 hours, see track list below) that can be used as sleep music to help you fall asleep. This relaxing music is composed by Peder B. Helland. Stream or download music from Soothing Relaxation: https://soothingrelaxation.lnk.to/listenYL\n\n0:00 - Peder B. Helland - Always\n6:40 - Peder B. Helland - Our Journey\n13:25 - Peder B. Helland - Our Future (Piano Version)\n21:48 - Peder B. Helland - Rose Petals\n28:43 - Peder B. Helland - Winter Breeze\n35:44 - Peder B. Helland - Together\n41:49 - Peder B. Helland - A Long Time Ago\n48:35 - Peder B. Helland - Bedtime Lullaby\n\nFollow Soothing Relaxation on...\nSoothing Relaxation: https://soothingrelaxation.lnk.to/websiteYL\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\nFollow Peder B. Helland on...\nWebsite: https://pederbhelland.lnk.to/websiteYL\nFacebook: https://pederbhelland.lnk.to/facebookYL\nInstagram: https://pederbhelland.lnk.to/instagramYL\n\nListen to our playlists on other music services: https://www.soothingplaylists.com/\nListen to more relaxing music: https://www.youtube.com/playlist?list=PLQ_PIlf6OzqL3BE0rB6clb9IzLLkkSKUF\nGet a free music download and stay updated with our newsletter: https://soothingrelaxation.lnk.to/newsletterYL\n\n📜 Message from the composer and creator of Soothing Relaxation:\n\"I am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\"\n\n- Peder B. Helland, composer for Soothing Relaxation\n\n© Copyright:\nMusic composed/arranged by Peder B. Helland. \nFootage licensed from:\n• Shutterstock: Tithi Luadthong\n\n☀️ Relevant hashtags:\n#relaxingmusic, #relax, #soothingrelaxation, #music, #sleep",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/OeHLHNKQCXA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/OeHLHNKQCXA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/OeHLHNKQCXA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/OeHLHNKQCXA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/OeHLHNKQCXA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 193,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "OeHLHNKQCXA"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "hf8Kw_SWdlJX9t594tKdiY-ybfQ",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LnZDUVRpSV9FU2ww",
-    "snippet": {
-      "publishedAt": "2018-03-30T20:16:54Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "Fall Asleep Fast: Deep Relaxing Music, Sleep Music, Meditation Music, Sleeping Music ★135",
-      "description": "Fall asleep fast to amazing nature videos and relaxing sleep music by Peder B. Helland. I make deep relaxing music, sleeping music, meditation music, relaxation music, background music, spa music, study music and a lot more. Listen to more instrumental music here ► https://www.youtube.com/watch?v=bqWDLQVpHzk&list=PLQ_PIlf6OzqIeQygYMd8DccQ3XnJlSGcG&index=1\nDownload my music ►https://itunes.apple.com/us/artist/peder-b.-helland/id670633352\n\n------------------------------------------------------------------------------\nI am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. All your warm support really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\n\n~Peder B. Helland\n\n------------------------------------------------------------------------------\n~Places to download my music~\nItunes ► https://itunes.apple.com/us/artist/peder-b.-helland/id670633352\nBandcamp ► http://soothingrelaxation.bandcamp.com\nAmazon ► http://www.amazon.com/s/ref=ntt_srch_drd_B00FGLK06C?ie=UTF8&field-keywords=Peder%20B.%20Helland&index=digital-music&search-type=ss\nGoogle Play ►https://play.google.com/store/music/artist/Peder_B_Helland?id=Aknsdtud7aeouew6ny2zv5d3xhq\nSoothing Relaxation ► https://soothingrelaxation.com \n\n------------------------------------------------------------------------------\nIf you want to listen to all of my music (in other genres as well), feel free to check out my other channel ► https://www.youtube.com/user/MusicLoverOriginals\n\nFacebook ► https://www.facebook.com/SoothingRelaxation\nMy personal Facebook page ► https://www.facebook.com/PederBHelland",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/vCQTiI_ESl0/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/vCQTiI_ESl0/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/vCQTiI_ESl0/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/vCQTiI_ESl0/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/vCQTiI_ESl0/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 194,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "vCQTiI_ESl0"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "oqDS8zAUddxXCGjI4n1q0moinAY",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkZmZElwRE5WX1RR",
-    "snippet": {
-      "publishedAt": "2018-03-07T21:28:27Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "Fall Asleep Quickly • Deep Sleep Music, Meditation Music, Relaxing Music, Sleeping Music",
-      "description": "Fall asleep quickly in a tropical paradise with deep sleep music by Peder B. Helland. Relax with beautiful nature videos and relaxing music to inspire sweet dreams. Stream or download music from Soothing Relaxation: https://soothingrelaxation.lnk.to/listenYL\n\n💿 Track information:\nTitle: Tropical Paradise \nComposer: Peder B. Helland\nIndex: ★134\n\nFollow Soothing Relaxation on...\nSoothing Relaxation: https://soothingrelaxation.lnk.to/websiteYL\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\nFollow Peder B. Helland on...\nWebsite: https://pederbhelland.lnk.to/websiteYL\nFacebook: https://pederbhelland.lnk.to/facebookYL\nInstagram: https://pederbhelland.lnk.to/instagramYL\n\nListen to our playlists on other music services: https://www.soothingplaylists.com/\nListen to more relaxing music: https://www.youtube.com/playlist?list=PLQ_PIlf6OzqL3BE0rB6clb9IzLLkkSKUF\nGet a free music download and stay updated with our newsletter: https://soothingrelaxation.lnk.to/newsletterYL\n\n📜 Message from the composer and creator of Soothing Relaxation:\n\"I am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that often can be described as sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\"\n\n- Peder B. Helland, composer for Soothing Relaxation\n\n© Copyright:\nMusic composed/arranged by Peder B. Helland. \nFootage/photos licensed from:\n• Pond5: various artists \n\n☀️ Relevant hashtags:\n#relaxingmusic, #relax, #soothingrelaxation, #music, #sleep",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/FfdIpDNV_TQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/FfdIpDNV_TQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/FfdIpDNV_TQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/FfdIpDNV_TQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/FfdIpDNV_TQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 195,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "FfdIpDNV_TQ"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "XEmtDJ8KJGuJX08hldjoYGhEDQg",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmNVWTNRRWxlSWpR",
-    "snippet": {
-      "publishedAt": "2018-03-01T12:03:40Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "Bright Future - AVAILABLE NOW | Relaxing Piano Music Album",
-      "description": "I am really excited to release \"Bright Future\" - an album featuring only relaxing piano music composed by me, Peder B. Helland.\niTunes: https://itunes.apple.com/us/album/bright-future/1354010610\nSpotify: https://open.spotify.com/album/26M9epU3xkYWrQOuuxEEQ6?si=BaTCFU3DSXSG-VBjzWqB0g\nBandcamp: https://soothingrelaxation.bandcamp.com/album/bright-future\nGoogle Play: https://play.google.com/store/music/album/Peder_B_Helland_Bright_Future?id=Be7q77x5f75kgmkg23x35cawkxq\nSoothing Relaxation: https://soothingrelaxation.com/collections/albums/products/relaxing-piano-music\nAmazon: http://amzn.eu/7yiGgpx\n\nAnd many more... Search your favorite digital store for Peder B. Helland and the album is probably there (or will be in the coming days).\n\n1. Always ★89\n2. Our Journey ★122\n3. Together ★128\n4. Our Future ★92\n5. Rose Petals ★132\n6. A New Day ★97\n7. Bedtime Lullaby ★98\n8. A Long Time Ago ★99\n9. I Will Remember ★95\n10. Bright Future ★96\n\n\nI am really excited to release my third album for the Soothing Relaxation project (after \"Dance of Life\" and \"Purple Flowers\"). This time it's an album featuring only relaxing piano music. \n\nYou can see the tracklist above. I have included the stars after the titles so that you know what video the music has been featured in.\n\nThank you very much if you decide to purchase it. I hope you enjoy it as much as I enjoyed making it! \n\n- Peder B. Helland",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/cUY3QEleIjQ/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/cUY3QEleIjQ/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/cUY3QEleIjQ/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/cUY3QEleIjQ/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/cUY3QEleIjQ/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 196,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "cUY3QEleIjQ"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "8fnsHqkpJvok_k_Pp34f-LVNXYY",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LkhrdkVwSGJVM0RB",
-    "snippet": {
-      "publishedAt": "2018-02-08T05:27:22Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "9 Hours of Soothing Sleep Music: Relaxing Piano Music, Sleeping Music, Fall Asleep ★77",
-      "description": "Soothing sleep music (9 hours) featuring relaxing piano music. Fall asleep to sleeping music composed by Peder B. Helland/Soothing Relaxation with beautiful images to inspire sweet dreams. Download the music ► https://soothingrelaxation.bandcamp.com/track/relaxing-piano-music-77-short?campaign=9hours77description\n\n------------------------------------------------------------------------------\nI am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit in order to chill out & relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Have a wonderful day or evening!\n\n~Peder B. Helland\n\n------------------------------------------------------------------------------\n~Places to download my music~\nItunes ► https://itunes.apple.com/us/artist/peder-b.-helland/id670633352\nBandcamp ► http://soothingrelaxation.bandcamp.com\nAmazon ► http://www.amazon.com/s/ref=ntt_srch_drd_B00FGLK06C?ie=UTF8&field-keywords=Peder%20B.%20Helland&index=digital-music&search-type=ss\nGoogle Play ►https://play.google.com/store/music/artist/Peder_B_Helland?id=Aknsdtud7aeouew6ny2zv5d3xhq\n\n------------------------------------------------------------------------------\nIf you want to listen to all of my music (in other genres as well), feel free to check out my other channel ► https://www.youtube.com/user/MusicLoverOriginals\n\nMy personal Facebook page ► https://www.facebook.com/SoothingRelaxation",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/HkvEpHbU3DA/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/HkvEpHbU3DA/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/HkvEpHbU3DA/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/HkvEpHbU3DA/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/HkvEpHbU3DA/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 197,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "HkvEpHbU3DA"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "ivsNbnHiQZJP12Ph4MrSDBCdjDk",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LjdDcmdqY1Fzb1lv",
-    "snippet": {
-      "publishedAt": "2018-02-04T08:59:05Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "9 Hours of Relaxing Music - Beautiful Piano Music, Sleep Music, Soothing Relaxation",
-      "description": "Relaxing piano music (9 hours, ★99) that can be used as deep sleep music, spa music, meditation music or just as beautiful relaxing music in the background of whatever you're doing. If you use it to beat insomnia, this video will hopefully help you to fall asleep fast and have sweet dreams. Listen to more soothing music by Peder B. Helland ► https://www.youtube.com/watch?v=AV81KkVVTHE&list=PLQ_PIlf6OzqIbDAB-ErHx6LYIsseKs8Eg&index=1\n\n------------------------------------------------------------------------------\nI am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\n\n~Peder B. Helland\n\n------------------------------------------------------------------------------\n~Places to download my music~\nItunes ► https://itunes.apple.com/us/artist/peder-b.-helland/id670633352\nBandcamp ► http://soothingrelaxation.bandcamp.com\nAmazon ► http://www.amazon.com/s/ref=ntt_srch_drd_B00FGLK06C?ie=UTF8&field-keywords=Peder%20B.%20Helland&index=digital-music&search-type=ss\nGoogle Play ►https://play.google.com/store/music/artist/Peder_B_Helland?id=Aknsdtud7aeouew6ny2zv5d3xhq\n\n------------------------------------------------------------------------------\nIf you want to listen to all of my music (in other genres as well), feel free to check out my other channel ► https://www.youtube.com/user/MusicLoverOriginals\n\nFacebook ► https://www.facebook.com/PederBHelland\nInstagram ► https://www.instagram.com/pederbhelland/\nWebsite ►http://www.pederbhelland.com/",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/7CrgjcQsoYo/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/7CrgjcQsoYo/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/7CrgjcQsoYo/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/7CrgjcQsoYo/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/7CrgjcQsoYo/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
-      "position": 198,
-      "resourceId": {
-        "kind": "youtube#video",
-        "videoId": "7CrgjcQsoYo"
-      },
-      "videoOwnerChannelTitle": "Soothing Relaxation",
-      "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"
-    }
-  },
-  {
-    "kind": "youtube#playlistItem",
-    "etag": "vp9Kt8hQRnWTEaxPkitVGaCbzE0",
-    "id": "VVVqekhlRzFLV29vbm1mOWQ1S0J2U2l3LmxDT0Y5TE5fWnhz",
-    "snippet": {
-      "publishedAt": "2018-01-30T13:23:06Z",
-      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
-      "title": "Beautiful Piano Music, Vol. 1 ~ Relaxing Music for Studying, Relaxation or Sleeping",
-      "description": "Beautiful piano music (vol. 1) for studying and sleeping (no loop, see track list below). This relaxing music is composed by me, Peder B. Helland, and can be used as study music, sleep music and relaxation music. Stream or download music from Soothing Relaxation: https://soothingrelaxation.lnk.to/listenYL\n\n0:00 - Peder B. Helland - Always\n06:40 - Peder B. Helland - Our Journey\n13:25 - Peder B. Helland - Our Future (Piano Version)\n21:48 - Peder B. Helland - Rose Petals\n28:43 - Peder B. Helland - Winter Breeze\n35:44 - Peder B. Helland - Together\n41:49 - Peder B. Helland - A Long Time Ago\n48:35 - Peder B. Helland - Bedtime Lullaby\n\nFollow Soothing Relaxation on...\nSoothing Relaxation: https://soothingrelaxation.lnk.to/websiteYL\nFacebook: https://soothingrelaxation.lnk.to/FacebookYL\nInstagram: https://soothingrelaxation.lnk.to/InstagramYL\nSpotify: https://soothingrelaxation.lnk.to/listenYL/spotify\nApple Music: https://soothingrelaxation.lnk.to/listenYL/applemusic\nYouTube Music: https://soothingrelaxation.lnk.to/listenYL/youtubemusic\nAmazon Music: https://soothingrelaxation.lnk.to/listenYL/amazonmusic\nDeezer: https://soothingrelaxation.lnk.to/listenYL/deezer\n\nFollow Peder B. Helland on...\nWebsite: https://pederbhelland.lnk.to/websiteYL\nFacebook: https://pederbhelland.lnk.to/facebookYL\nInstagram: https://pederbhelland.lnk.to/instagramYL\n\nListen to our playlists on other music services: https://www.soothingplaylists.com/\nListen to more relaxing music: https://www.youtube.com/playlist?list=PLQ_PIlf6OzqL3BE0rB6clb9IzLLkkSKUF\nGet a free music download and stay updated with our newsletter: https://soothingrelaxation.lnk.to/newsletterYL\n\n📜 Message from the composer and creator of Soothing Relaxation:\n\"I am a composer from Norway and I started this channel with a simple vision: to create a place that you can visit whenever you want to sit down and relax. I compose music that can be labeled as for example: sleep music, calm music, yoga music, study music, peaceful music, beautiful music and relaxing music. I love to compose music and I put a lot of work into it. \n\nThank you very much for listening and for leaving feedback. Every single day I am completely astonished by all your warm support and it really inspires me to work even harder on my music. If you enjoy my work, I would be very happy if you decided to subscribe and join our community. Have a wonderful day or evening!\"\n\n- Peder B. Helland, composer for Soothing Relaxation\n\n© Copyright:\nMusic composed/arranged by Peder B. Helland. \nFootage licensed from:\n• Shutterstock: Tithi Luadthong\n\n☀️ Relevant hashtags:\n#relaxingmusic, #relax, #soothingrelaxation, #music, #sleep",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/lCOF9LN_Zxs/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/lCOF9LN_Zxs/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/lCOF9LN_Zxs/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/lCOF9LN_Zxs/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/lCOF9LN_Zxs/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "Soothing Relaxation",
-      "playlistId": "UUjzHeG1KWoonmf9d5KBvSiw",
       "position": 199,
       "resourceId": {
         "kind": "youtube#video",
-        "videoId": "lCOF9LN_Zxs"
+        "videoId": "hqjEDPikgAs"
       },
       "videoOwnerChannelTitle": "Soothing Relaxation",
       "videoOwnerChannelId": "UCjzHeG1KWoonmf9d5KBvSiw"

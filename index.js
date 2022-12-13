@@ -10,6 +10,8 @@ const { Server } = require("socket.io");
 const io = new Server(server);
 const screenshot = require('screenshot-desktop');
 const { v4: uuidv4 } = require('uuid');
+const url = require('url');
+
 
 const PORT = process.env.PORT || 3000;
 
@@ -57,10 +59,20 @@ app.get('/display', function (req, res) {
 app.get('/index-xxx', function (req, res) {
   res.render('pages/index-xxx');
 });
+
+
+
 // OPEN PG VER ENTRY MENU
-app.get('/index-pg', function (req, res) {
-  res.render('pages/index-pg');  
+app.get('/teste', function (req, res) {
+ 
+  const queryObject = url.parse(req.url, true).query;
+    console.log(queryObject);
+ // res.render('pages/index-pg');  
 });
+
+
+
+
 // OPEN XXX VER CHECK MENU
 app.get('/xxx-ver-check', function (req, res) {
   res.render('pages/xxx-ver-check');

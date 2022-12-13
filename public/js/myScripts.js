@@ -63,7 +63,7 @@ function check_browser() {
 
   var acess_flag = navigator.userAgent.search("SecondLife");
 
-  //if (acess_flag === -1) location.href = 'https://music.youtube.com/';
+  // if (acess_flag === -1) location.href = 'https://music.youtube.com/';
  
   
 }
