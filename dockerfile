@@ -9,4 +9,6 @@ ENV NEW_RELIC_LOG=stdout
 ENV NEW_RELIC_APP_NAME=sltv
 ENV NEW_RELIC_LICENSE_KEY=b0070abf1af437d97fc440b51c0119dbFFFFNRAL
 
-CMD ["node", "index.js"]
+
+
+RUN node -r newrelic index.js
