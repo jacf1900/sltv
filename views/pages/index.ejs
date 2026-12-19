@@ -317,53 +317,33 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 
 
 .demo-1 {
- height: 100px;	
- overflow: hidden;
- position: fixed;
- top:-45px;
- left:0px;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  position: fixed;
+  top: -40px;
+  left: 0;
 }
 
 .demo-1 h3 {
- font-size: 0.5em;
- color: lime;
- position: relative;
- width: 1270px;
- height: 100%;
- 
- line-height: 80px;
- text-align: center;
- /* Starting position */
- -moz-transform:translateX(100%);
- -webkit-transform:translateX(100%);	
- transform:translateX(100%);
- /* Apply animation to this element */	
- -moz-animation: demo-1 25s linear infinite;
- -webkit-animation: demo-1 25s linear infinite;
- animation: demo-1 25s linear infinite;
-}
-/* Move it (define the animation) */
-@-moz-keyframes demo-1 {
- 0%   { -moz-transform: translateX(100%); }
- 100% { -moz-transform: translateX(-100%); }
-}
-@-webkit-keyframes demo-1 {
- 0%   { -webkit-transform: translateX(100%); }
- 100% { -webkit-transform: translateX(-100%); }
-}
-@keyframes demo-1 {
- 0%   { 
- -moz-transform: translateX(100%); /* Firefox bug fix */
- -webkit-transform: translateX(100%); /* Firefox bug fix */
- transform: translateX(100%); 		
- }
- 100% { 
- -moz-transform: translateX(-100%); /* Firefox bug fix */
- -webkit-transform: translateX(-100%); /* Firefox bug fix */
- transform: translateX(-100%); 
- }
+  display: inline-block;
+  font-size: 20px;
+  color: lime;
+  height: 100%;
+  line-height: 80px;
+  white-space: nowrap;
+  padding-left: 100%; /* starts right at the visible right edge of the screen */
+  animation: demo-1 50s linear infinite;
 }
 
+@keyframes demo-1 {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
 
 #up{
        visibility:hidden;
@@ -400,7 +380,6 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
 
 <div id="main" onmouseenter="resetScroll();">
 
-        <a id="main01"  style="font-size:19px;color:yellow;width:392px;background:darkgreen;" class="btn" >New TV Model Released!! Old customers get 60% OFF. Check out the Marketplace or contact us directly!.</a>
         <a id="main01" onClick="reply_click();  sendUrl('radios');"   class="btn" >RADIOS</a>         
         <a id="main02" onClick="reply_click();  sendUrl('music');"    class="btn" >MUSIC</a>
         <a id="main03" onClick="reply_click();  sendUrl('movies');"   class="btn" >MOVIES</a>
@@ -447,11 +426,10 @@ box-shadow: 13px 11px 28px 3px rgba(0,0,0,0.24);
             <a id="main17" style="width:250px;"onclick="reply_click(); clockToggle()" class="btn ft" >Clock on/off</a> 
          <!--   <a id="main18" style="width:250px;"onclick="reply_click(); myFunction()" class="btn ft" >empty</a> -->
 
-<!--
- <div class="demo-1">
-<h3 style="font-size:20px;">we are cleaning and updating some of the Tv content, problems may be found during the process, we will try get it done soon</h3>
-</div> 
--->
+<div class="demo-1">
+    <h3 style="font-size:18px;">
+★ After 5 years of streaming, this TV is no longer supported and will stop working in the coming months. Upgrade to our new model for 60% off as a valued customer,contact us today! Grab the demo on Marketplace and test the new features and upgraded sync engine with a friend. ★    </h3>
+</div>
      
 
    <div class="colorpicker" id="colorpicker">
