@@ -14,53 +14,34 @@
 <style>
 
 .demo-1 {
- height: 100px;	
- overflow: hidden;
- position: fixed;
- top:-40px;
- left:0px;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  position: fixed;
+  top: -40px;
+  left: 0;
 }
 
 .demo-1 h3 {
- font-size: 0.5em;
- color: lime;
- position: relative;
- width: 1500px;
- height: 100%;
-  
+  display: inline-block;
+  font-size: 20px;
+  color: lime;
+  height: 100%;
+  line-height: 80px;
+  white-space: nowrap;
+  padding-left: 100%; /* starts right at the visible right edge of the screen */
+  animation: demo-1 50s linear infinite;
+}
 
- line-height: 80px;
- text-align: center;
- /* Starting position */
- -moz-transform:translateX(100%);
- -webkit-transform:translateX(100%);	
- transform:translateX(100%);
- /* Apply animation to this element */	
- -moz-animation: demo-1 25s linear infinite;
- -webkit-animation: demo-1 25s linear infinite;
- animation: demo-1 25s linear infinite;
-}
-/* Move it (define the animation) */
-@-moz-keyframes demo-1 {
- 0%   { -moz-transform: translateX(100%); }
- 100% { -moz-transform: translateX(-100%); }
-}
-@-webkit-keyframes demo-1 {
- 0%   { -webkit-transform: translateX(100%); }
- 100% { -webkit-transform: translateX(-100%); }
-}
 @keyframes demo-1 {
- 0%   { 
- -moz-transform: translateX(100%); /* Firefox bug fix */
- -webkit-transform: translateX(100%); /* Firefox bug fix */
- transform: translateX(100%); 		
- }
- 100% { 
- -moz-transform: translateX(-100%); /* Firefox bug fix */
- -webkit-transform: translateX(-100%); /* Firefox bug fix */
- transform: translateX(-100%); 
- }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
 }
+
 
 
 body{
@@ -441,10 +422,10 @@ p{
 #conteiner{
    
         position:fixed;
-        top:55px;
+        top:70px;
         left:17px;
         width:1233px;
-        height:612px;
+        height:590px;
         background:transparent;
  
         overflow: scroll;
@@ -514,7 +495,7 @@ p{
 #title {
             display: none;
             position: fixed;
-            top: 12px;
+            top: 35px;
             left: 40px;
             width: 1175px;
             color: gold;
@@ -654,7 +635,11 @@ p{
  </div>
            
 <!-- HTML END -->
-      
+  <div class="demo-1">
+    <h3 style="font-size:18px;">
+★ After 5 years of streaming, this TV is no longer supported and will stop working in the coming months. Upgrade to our new model for 60% off as a valued customer,contact us today! Grab the demo on Marketplace and test the new features and upgraded sync engine with a friend. ★    </h3>
+    </h3>
+</div>    
 
 <script src="./../socket.io/socket.io.js"></script>
 
